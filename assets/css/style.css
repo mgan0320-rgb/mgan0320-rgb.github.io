@@ -1065,7 +1065,7 @@ body.lightbox-open { overflow: hidden; }
   .post-body h3 { font-size: 22px; }
   .post-body blockquote { font-size: 19px; padding: 22px 20px; }
   .post-body .code-block pre { padding: 20px 18px; border-radius: 10px; }
-  .post-body .code-block code { font-size: 15.5px; line-height: 1.7; }
+  .post-body .code-block code { font-size: 17px; line-height: 1.7; }
   .card-title { font-size: 22px; }
   .card-summary { font-size: 18px; }
   .post-figure figcaption { font-size: 15.5px; }
