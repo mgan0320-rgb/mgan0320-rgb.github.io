@@ -119,6 +119,14 @@ def read_time(body):
     return max(2, round(len(re.sub(r"\s", "", plain)) / 500))
 
 
+def plain(text):
+    """마크다운 기호를 걷어낸 순수 텍스트(중복 판정용)."""
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"[*`>#]", "", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def inline(text):
     t = esc(text)
     t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
@@ -250,6 +258,20 @@ def parse_post(path):
 
     tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
     category = meta.get("category", "건축물 정기점검")
+    summary = meta.get("summary", "")
+    # 요약문이 본문 첫머리와 같은 말이면(수집 원문 그대로인 경우) 상세 화면에서는 한 번만 보여 준다.
+    show_summary = bool(summary) and plain(summary)[:50] not in plain(body)[:800]
+
+    if category == "위반건축물 양성화":
+        disclaimer = (
+            "이 글은 {d} 기준 사전검토 내용을 비식별화해 정리한 것입니다. "
+            "최종 판단은 관할 행정청 협의, 현장 실측, 관련 법령·조례의 개정 여부에 따라 달라질 수 있습니다."
+        )
+    else:
+        disclaimer = (
+            "이 글은 {d} 기준으로 정리한 기록입니다. "
+            "본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요."
+        )
 
     return {
         "title": title,
@@ -259,7 +281,9 @@ def parse_post(path):
         "category": category,
         "cat_key": cat_key(category),
         "tags": tags,
-        "summary": meta.get("summary", ""),
+        "summary": summary,
+        "show_summary": show_summary,
+        "disclaimer": disclaimer,
         "cover": meta.get("cover", ""),
         "cover_alt": meta.get("cover_alt", title),
         "featured": meta.get("featured", "").lower() in ("true", "yes", "1"),
@@ -898,7 +922,7 @@ def page_posts(posts):
           <span class="read-time">약 {post['read_time']}분</span>
         </div>
         <h1 class="post-title">{esc(post['title'])}</h1>
-        <p class="post-summary">{esc(post['summary'])}</p>
+        {f'<p class="post-summary">{esc(post["summary"])}</p>' if post['show_summary'] else ''}
       </header>
     </div>
 
@@ -908,8 +932,7 @@ def page_posts(posts):
       </div>
       {f'<div class="post-tags">{tags}</div>' if tags else ''}
       <p class="disclaimer">
-        이 글은 {post['display_date']} 기준 사전검토 내용을 비식별화해 정리한 것입니다.
-        최종 판단은 관할 행정청 협의, 현장 실측, 관련 법령·조례의 개정 여부에 따라 달라질 수 있습니다.
+        {post['disclaimer'].format(d=post['display_date'])}
       </p>
       <nav class="post-nav" aria-label="다른 글">
         {nav_item(prev_post, '이전 글', '&larr;')}
