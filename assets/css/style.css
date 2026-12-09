@@ -390,6 +390,7 @@ a { color: inherit; text-decoration: none; }
 
 .post-header .card-meta { font-size: 13.5px; margin-bottom: 16px; }
 
+.read-time { white-space: nowrap; }
 .read-time::before { content: "·"; margin-right: 10px; color: var(--line-strong); }
 
 .post-title {
