@@ -67,6 +67,17 @@ def asset_version(path):
 CSS_VER = asset_version(CSS_FILE)
 JS_VER = asset_version(JS_FILE)
 
+# 분류는 (이름, 안내 한 줄) 순서대로 쓰인다. 이름이 곧 글의 category 값이고 칩·필터 문구가 된다.
+# 순서를 바꾸면 목록의 필터 칩과 분류 안내 순서가 함께 바뀐다.
+CATEGORY_ROWS = [
+    ("위반건축물 양성화", "「특별조치법」 요건 사전검토와 양성화 대행 사례"),
+    ("해체계획서", "공장·공작물 등 해체계획서 작성과 검토 사례"),
+    ("공사·해체 감리", "해체공사·허가권자 지정 공사감리 수행 기록"),
+    ("건축물 정기점검", "정기점검·관리계획서 수립 사례"),
+    ("설계 경제성 검토(VE)", "설계 단계 원가·대안 검토"),
+    ("AI 건축·업무 활용", "건축 실무에 쓰는 AI 활용 기록"),
+]
+
 SITE = {
     "url": "https://mgan0320-rgb.github.io",
     "name": "미지안 건축사사무소",
@@ -85,20 +96,14 @@ SITE = {
     "biz_no": "880-07-01549",
     "founded": "2020년 3월 18일",
     "diagnosis_url": "https://naver.me/GVVmRnxT",
-    "categories": [
-        "전체",
-        "위반건축물 양성화",
-        "건축물 정기점검",
-        "공사·해체 감리",
-        "설계 경제성 검토(VE)",
-        "AI 건축·업무 활용",
-    ],
+    "categories": ["전체"] + [name for name, _ in CATEGORY_ROWS],
 }
 
 CAT_KEY = {
     "위반건축물 양성화": "perm",
-    "건축물 정기점검": "check",
+    "해체계획서": "demo",
     "공사·해체 감리": "supervision",
+    "건축물 정기점검": "check",
     "설계 경제성 검토(VE)": "ve",
     "AI 건축·업무 활용": "ai",
 }
@@ -628,6 +633,37 @@ def page_home(posts):
 
 # ---------------------------------------------------------------- 사례·블로그 목록
 
+def cat_guide(posts):
+    """분류 안내 — 분류마다 한 줄 설명과 글 수(빌드 시 계산)를 보여 주고, 누르면 그 분류로 걸러 준다."""
+    counts = {}
+    for post in posts:
+        counts[post["category"]] = counts.get(post["category"], 0) + 1
+
+    items = ""
+    for name, desc in CATEGORY_ROWS:
+        n = counts.get(name, 0)
+        count_html = (f'<span class="cat-guide-count">{n}편</span>' if n
+                      else '<span class="cat-guide-count is-soon">준비 중</span>')
+        items += f"""<li>
+      <button class="cat-guide-item" type="button" data-filter="{esc(name)}" aria-pressed="false">
+        <span class="cat-guide-top">
+          <span class="chip chip-{cat_key(name)}">{esc(name)}</span>
+          {count_html}
+        </span>
+        <span class="cat-guide-desc">{esc(desc)}</span>
+      </button>
+    </li>"""
+
+    return f"""<div class="cat-guide">
+  <div class="cat-guide-head">
+    <h2>분류 안내</h2>
+    <p>분류를 누르면 그 분류의 사례만 모아 봅니다.</p>
+  </div>
+  <ul class="cat-guide-list">{items}
+  </ul>
+</div>"""
+
+
 def page_blog(posts):
     featured = next((p for p in posts if p["featured"]), posts[0] if posts else None)
     rest = [p for p in posts if not featured or p["slug"] != featured["slug"]]
@@ -661,17 +697,18 @@ def page_blog(posts):
     body = header("blog") + page_hero(
         "Case & Blog",
         "사례·블로그",
-        "건축물 정기점검, 위반건축물 양성화, 공사·해체 감리, 설계 경제성 검토(VE), AI 활용 업무 기록을 "
-        "비식별화해 정리합니다. 건축주와 실무자가 같은 상황을 마주쳤을 때 참고할 수 있도록 숫자와 판단의 근거를 함께 남깁니다.",
+        "건축물 정기점검, 위반건축물 양성화, 해체계획서, 공사·해체 감리, 설계 경제성 검토(VE), AI 활용 업무 "
+        "기록을 비식별화해 정리합니다. 건축주와 실무자가 같은 상황을 마주쳤을 때 참고할 수 있도록 숫자와 판단의 근거를 함께 남깁니다.",
     ) + f"""
 <main>
   <section class="wrap section section-top">
+    {cat_guide(posts)}
     <div class="filters" role="group" aria-label="분류 필터">{chips}</div>
     {feat_html}
     <div class="post-grid" id="post-grid">
       {cards}
     </div>
-    <p class="empty" id="filter-empty" hidden>아직 이 분류에 글이 없습니다.</p>
+    <p class="empty" id="filter-empty" hidden>이 분류의 사례는 아직 준비 중입니다.</p>
   </section>
   {cta_band("사례를 보셨다면, 우리 건축물은 어떤지 확인해 보세요.",
             "도면과 대장만으로도 가능성과 방향을 먼저 가늠할 수 있습니다.")}
@@ -683,7 +720,7 @@ def page_blog(posts):
     target.write_text(
         head(
             f"사례·블로그 | {SITE['name']}",
-            "건축물 정기점검·위반건축물 양성화·공사 해체 감리·VE·AI 건축 업무 사례 기록.",
+            "건축물 정기점검·위반건축물 양성화·해체계획서·공사 해체 감리·VE·AI 건축 업무 사례 기록.",
             SITE["url"] + "/blog/",
             (SITE["url"] + "/" + featured["cover"]) if featured and featured["cover"] else None,
         ) + body,

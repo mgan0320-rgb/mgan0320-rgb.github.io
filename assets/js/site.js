@@ -5,6 +5,7 @@
 
   /* ------------------------------------------------ 분류 필터 */
   var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var guideButtons = Array.prototype.slice.call(document.querySelectorAll('.cat-guide-item'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.post-card'));
   var featured = document.querySelector('.featured');
   var emptyNote = document.getElementById('filter-empty');
@@ -29,11 +30,28 @@
     filterButtons.forEach(function (btn) {
       btn.classList.toggle('is-active', btn.getAttribute('data-filter') === value);
     });
+
+    guideButtons.forEach(function (btn) {
+      var on = btn.getAttribute('data-filter') === value;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
   }
 
   filterButtons.forEach(function (btn) {
     btn.addEventListener('click', function () {
       applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  // 분류 안내에서 고르면 칩과 같은 필터를 걸고, 목록 첫머리가 보이도록 살짝 내린다.
+  guideButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      applyFilter(btn.getAttribute('data-filter'));
+      var target = document.querySelector('.filters') || document.getElementById('post-grid');
+      if (!target) return;
+      var top = target.getBoundingClientRect().top + window.pageYOffset - 96;
+      window.scrollTo({ top: top, behavior: 'smooth' });
     });
   });
 
