@@ -38,6 +38,7 @@
     ![이미지 설명](assets/posts/<slug>/slide_01.jpg)
 """
 
+import hashlib
 import html
 import re
 import shutil
@@ -46,6 +47,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 CONTENT_DIR = ROOT / "content" / "posts"
+CSS_FILE = ROOT / "assets" / "css" / "style.css"
+JS_FILE = ROOT / "assets" / "js" / "site.js"
+
+
+def asset_version(path):
+    """파일 내용 해시를 쿼리로 붙여, 브라우저·CDN에 옛 CSS/JS가 남지 않게 한다."""
+    try:
+        return hashlib.sha1(path.read_bytes()).hexdigest()[:10]
+    except OSError:
+        return date.today().strftime("%Y%m%d")
+
+
+CSS_VER = asset_version(CSS_FILE)
+JS_VER = asset_version(JS_FILE)
 
 SITE = {
     "url": "https://mgan0320-rgb.github.io",
@@ -326,7 +341,7 @@ def head(title, description, canonical, og_image=None):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
-<link rel="stylesheet" href="/assets/css/style.css" />
+<link rel="stylesheet" href="/assets/css/style.css?v={CSS_VER}" />
 </head>
 <body>
 """
@@ -383,7 +398,7 @@ def footer():
     </div>
   </div>
 </footer>
-<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/site.js?v={JS_VER}" defer></script>
 </body>
 </html>
 """
@@ -544,7 +559,7 @@ def page_home(posts):
         <p>
           <strong>美</strong>는 오래 보아도 좋은 건축, <strong>知</strong>는 법과 현장을 아는 전문성,
           <strong>安</strong>은 쓰는 사람이 편안한 기능입니다. 여기에 미지(未知) — 아무도 가지 않은 길을
-          먼저 여는 일과, 대표의 딸 이름을 함께 담았습니다.
+          먼저 여는 일까지 함께 담았습니다.
         </p>
         <p>
           반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤 이 원칙을
@@ -693,16 +708,20 @@ def page_about():
     <div class="letter">
       <div class="letter-side">
         <p class="eyebrow">인사말</p>
-        <h2>딸의 이름을 걸고<br />일합니다</h2>
+        <h2>원칙을 지키고<br />공정하게 살핍니다</h2>
         <span class="rule-short"></span>
       </div>
       <div class="letter-body">
-        <p class="letter-lead">'미지안'은 제 딸의 이름입니다. 사무소에 딸의 이름을 붙인 것은,
-          그 이름 앞에 부끄럽지 않은 아빠이자 건축사가 되겠다는 다짐 때문입니다.</p>
+        <p class="letter-lead">안녕하세요. 미지안 건축사사무소 대표 건축사 서재원입니다.</p>
+        <p>미지안(美知安)의 세 글자에는 저의 일 기준이 담겨 있습니다.
+          <strong>美</strong>는 오래 보아도 좋은 건축, <strong>知</strong>는 법과 현장을 아는 전문성,
+          <strong>安</strong>은 쓰는 사람이 편안한 공간입니다. 이름에 담은 이 뜻을 매년의 현장에서
+          다시 확인하며 일해 왔습니다.</p>
         <p>반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤로 건축물 정기점검,
-          학교 시설 석면 설계·감리, 공사·해체 감리, 인허가 업무까지 건축물의 안전과 가치를 지키는 일에
-          이 원칙을 지켜 왔습니다.</p>
-        <p>맡겨 주신 건물 하나하나를 내 가족이 쓰는 건물처럼 살피겠습니다.</p>
+          학교시설 석면 설계·감리, 공사·해체 감리, 위반건축물 양성화와 VE 검토까지 건축물의 안전과
+          가치를 지키는 일에 이 원칙을 지켜 왔습니다.</p>
+        <p>맡겨 주신 건물 하나하나를 내 가족이 쓰는 건물처럼 정직하고 꼼꼼하게 살피겠습니다.
+          작은 의문도 편하게 문의해 주십시오.</p>
         <p class="letter-sign">미지안건축사사무소 대표 건축사 <strong>서재원</strong></p>
       </div>
     </div>
@@ -716,7 +735,7 @@ def page_about():
     <div class="meaning-grid">{meaning_html}</div>
     <div class="meaning-notes">
       <p><strong>미지(未知)</strong> · 아무도 가지 않은 길을 먼저 엽니다</p>
-      <p><strong>딸의 이름</strong> · 반칙 없이, 공정과 원칙으로</p>
+      <p><strong>원칙(原則)</strong> · 반칙 없이, 공정하게 살핍니다</p>
     </div>
   </section>
 
