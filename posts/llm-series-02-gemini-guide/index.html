@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기 | 미지안 건축사사무소</title>
+<meta name="description" content="나노 바나나로 유명해진 제미나이지만, 제가 실제로 쓰는 이유는 NotebookLM입니다. 바드에서 제미나이 4까지의 흐름, 2026년 12월 요금제와 가입 방법, 소스에 근거한 답변·슬라이드·구글 드라이브 5TB·유튜브 요약·시트 매크로까지 제가 붙여 온 '연결'의 기록입니다." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/llm-series-02-gemini-guide/" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기 | 미지안 건축사사무소" />
+<meta property="og:description" content="나노 바나나로 유명해진 제미나이지만, 제가 실제로 쓰는 이유는 NotebookLM입니다. 바드에서 제미나이 4까지의 흐름, 2026년 12월 요금제와 가입 방법, 소스에 근거한 답변·슬라이드·구글 드라이브 5TB·유튜브 요약·시트 매크로까지 제가 붙여 온 '연결'의 기록입니다." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/llm-series-02-gemini-guide/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/llm-series-02-gemini-guide/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="나노 바나나로 유명해진 제미나이지만, 제가 실제로 쓰는 이유는 NotebookLM입니다. 바드에서 제미나이 4까지의 흐름, 2026년 12월 요금제와 가입 방법, 소스에 근거한 답변·슬라이드·구글 드라이브 5TB·유튜브 요약·시트 매크로까지 제가 붙여 온 '연결'의 기록입니다." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/llm-series-02-gemini-guide/cover.jpg" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/style.css?v=e0d30a6bea" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M4 27V5l12 9 12-9v22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M11 27v-7h10v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
+      <span class="brand-text">
+        <strong>미지안 건축사사무소</strong>
+        <span class="brand-en">MIJIAN Architects</span>
+      </span>
+    </a>
+    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a></nav>
+  </div>
+</header>
+<main class="post-main">
+  <article class="post">
+    <div class="wrap wrap-narrow">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
+      <header class="post-header">
+        <div class="card-meta">
+          <span class="chip chip-ai">AI 건축·업무 활용</span>
+          <time datetime="2026-12-09">2026. 12. 9.</time>
+          <span class="read-time">약 18분</span>
+        </div>
+        <h1 class="post-title">[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기</h1>
+        <p class="post-summary">나노 바나나로 유명해진 제미나이지만, 제가 실제로 쓰는 이유는 NotebookLM입니다. 바드에서 제미나이 4까지의 흐름, 2026년 12월 요금제와 가입 방법, 소스에 근거한 답변·슬라이드·구글 드라이브 5TB·유튜브 요약·시트 매크로까지 제가 붙여 온 '연결'의 기록입니다.</p>
+      </header>
+    </div>
+
+    <div class="wrap wrap-narrow">
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>지난 글에서 <strong>챗GPT</strong>를 정리했으니, 이번에는 생성형 AI(LLM) 시리즈의 두 번째 주자, 구글의 <strong>제미나이(Gemini)</strong> 입니다.</p>
+<p>제미나이는 지난 1년 사이에 세상이 가장 많이 떠든 이름 중 하나입니다. <strong>나노 바나나</strong>라는 이미지 기능 하나로 SNS가 들썩였으니까요. 그런데 제 경우에는 이야기가 조금 다릅니다. 저는 제미나이를 <strong>노트북LM(NotebookLM)</strong> 때문에 씁니다. 그리고 <strong>구글 드라이브 5TB</strong>와 <strong>유튜브</strong>가 한 계정 안에서 그대로 이어지기 때문에 씁니다.</p>
+<p>이번 글은 세 갈래로 정리했습니다. ① 2023년의 바드가 2026년 12월의 제미나이 4가 되기까지, ② 2026년 12월 현재 요금제와 가입 방법, ③ 제가 실제로 붙여 쓴 활용기 — 소스에 근거한 답변, 슬라이드, 드라이브와 유튜브의 연결, 그리고 시트 매크로와 바이브 코딩입니다. 마지막에 요즘 제가 자주 꺼내는 두 문장 — 스티브 잡스의 &quot;창의는 연결&quot;과 최진석 교수의 &quot;창의는 단절&quot; — 도 함께 적었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-02-gemini-guide/cover.jpg" alt="표지 — 제미나이, NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기" loading="lazy" decoding="async" /></button><figcaption>표지 — 제미나이, NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기</figcaption></figure>
+<h2>2023년 3월의 바드에서 2026년 12월의 제미나이 4까지</h2>
+<h3>2023년 — 바드로 시작해 제미나이가 되다</h3>
+<ul><li><strong>2023년 3월 21일</strong> 구글은 대화형 AI <strong>바드(Bard)</strong> 를 미국·영국에서 대기자 명단 방식으로 공개했습니다. 오픈AI의 챗GPT가 나온 지 네 달 뒤였습니다.</li><li><strong>2023년 5월 11일(한국 12일)</strong> 구글 I/O에서 대기자 명단을 없애고 180개 국가로 열었습니다. 이때 <strong>한국어</strong>가 두 번째 지원 언어로 들어갔습니다. 영어 다음이 한국어였습니다.</li><li><strong>2023년 12월 6일</strong> 구글은 자체 모델 <strong>제미나이 1.0</strong>을 발표했습니다. 크기에 따라 <strong>울트라·프로·나노</strong> 세 가지로 나뉘었고, 바드는 그중 제미나이 프로를 쓰기 시작했습니다.</li></ul>
+<h3>2024년 — 이름을 갈아입고, 긴 문맥을 갖다</h3>
+<ul><li><strong>2024년 2월 8일</strong> 바드가 <strong>제미나이</strong>로 이름을 바꿨습니다. 같은 날 최상위 모델 울트라 1.0을 쓰는 유료 서비스 <strong>제미나이 어드밴스드(지금의 Google AI Pro)</strong> 와 모바일 앱이 나왔고, 한국도 여기 포함됐습니다. &quot;구글의 AI는 전부 제미나이&quot;로 이름을 통일한 날입니다.</li><li><strong>2024년 2월 15일 제미나이 1.5 프로</strong>가 나왔습니다. 최대 <strong>100만 토큰</strong> 문맥으로, 1시간짜리 영상이나 70만 단어 분량을 한 번에 넣을 수 있었습니다. 지금 우리가 당연하게 쓰는 &quot;자료 통째로 넣고 묻기&quot;가 여기서 시작됐습니다.</li><li><strong>2024년 12월 11일 제미나이 2.0</strong>이 나왔습니다. 첫 모델이 프로가 아니라 플래시였고, 함께 나온 <strong>딥 리서치(Deep Research)</strong> 가 여러 출처를 오가며 보고서를 쓰기 시작했습니다.</li></ul>
+<h3>2025년 — 생각하는 모델, 그리고 제미나이 3</h3>
+<ul><li><strong>2025년 3월 25일 제미나이 2.5</strong>는 답하기 전에 속으로 생각하는 <strong>사고 모델(thinking model)</strong> 이었습니다.</li><li><strong>2025년 11월 18일 제미나이 3 프로</strong>가 공개됐습니다. 같은 날 에이전트형 개발 플랫폼 <strong>구글 안티그래비티(Google Antigravity)</strong> 도 나왔습니다. 구글 스스로 &quot;지금까지 가장 강한 바이브 코딩 모델&quot;이라고 소개한 발표였습니다.</li><li><strong>2025년 11월 20일 나노 바나나 프로</strong>, <strong>12월 3일 제미나이 3 딥 싱크</strong>, <strong>12월 17일 제미나이 3 플래시</strong>가 이어졌습니다.</li></ul>
+<h3>2026년 — 모델이 한 세대 더, 그리고 이름이 또 하나</h3>
+<ul><li>봄에 <strong>3.5 플래시</strong>(5월), <strong>3.6 플래시</strong>(7월), <strong>3.7 플래시</strong>(8월), <strong>3.8 플래시</strong>(9월)가 차례로 나왔습니다. 숫자가 붙는 속도가 빨라졌습니다.</li><li><strong>2026년 5월 19일 구글 I/O</strong>에서 동영상 모델 <strong>제미나이 오니(Omni)</strong>, 안티그래비티 2.0과 CLI, AI 스튜디오 모바일 앱이 발표됐습니다.</li><li>가을에 <strong>제미나이 4</strong> 세대가 왔습니다. <strong>4 아르곤(10월 13일)</strong>, <strong>4 카본(11월 10일)</strong>, <strong>4 하이드로젠(11월 12일)</strong>, <strong>4 네온(11월 18일)</strong> 입니다. 카본은 가장 강한 모델, 하이드로젠은 빠른 일상 작업, 네온은 100만 토큰 문맥에 코딩과 에이전트 작업을 붙인 모델입니다.</li><li><strong>2026년 12월 8일 나노 바나나 3</strong>가 나왔습니다. 물체 하나만 골라 고치고, 배경을 투명하게 빼고, 이미지를 레이어로 나누는 기능이 들어갔습니다.</li></ul>
+<p>정리하면, 3년 반 동안 구글은 <strong>&quot;대화하는 창&quot;에서 &quot;생각하고, 만들고, 실행하는 모델 묶음&quot;</strong> 으로 옮겨 왔습니다. 그리고 그 묶음의 이름이 전부 제미나이입니다. 여기서부터가 실제로 헷갈리는 지점입니다.</p>
+<h2>이름이 셋이라 헷갈립니다 — 앱, 노트북, 모델</h2>
+<p>신문 기사에서 제미나이 이야기를 읽다 보면 서로 다른 것을 같은 이름으로 부르는 경우가 많습니다. 제가 정리해 두는 구분은 이렇습니다.</p>
+<ul><li><strong>제미나이 앱(웹·모바일)</strong> — gemini.google.com과 스마트폰 앱. 우리가 대화하는 창입니다.</li><li><strong>제미나이 노트북(Gemini Notebook)</strong> — 2026년 7월 16일까지 <strong>노트북LM(NotebookLM)</strong> 이라 불리던, 내가 올린 소스 안에서만 답하는 연구 도구입니다. 이번 글의 주인공입니다.</li><li><strong>제미나이 4 카본·네온·하이드로젠</strong> — 앱과 노트북 안에서 실제로 답을 만드는 모델 이름입니다.</li></ul>
+<p>모델 이름은 석 달만 지나도 바뀝니다. 외우실 필요는 없고, <strong>내가 쓰는 화면이 앱인지 노트북인지</strong>만 구분하시면 됩니다.</p>
+<h2>노트북LM — 제가 제미나이를 쓰는 진짜 이유</h2>
+<p>나노 바나나가 세상을 들썩이기 전부터, 저는 제미나이를 <strong>노트북LM</strong>으로 썼습니다. 이유는 하나입니다. <strong>내가 올린 소스에 근거해서만 답하기 때문</strong>입니다.</p>
+<p>챗GPT에 프로젝트 기능이 없던 시절, 자료를 여러 개 붙여 놓고 계속 물어보는 일이 잘 안 됐습니다. 대화가 길어지면 앞의 자료를 잊고, 그럴듯한 답을 새로 지어냈습니다. 노트북LM은 반대였습니다. 도면 설명, 건축물대장, 법령 발췌, 지난 보고서를 소스로 올려 두면, 답마다 <strong>어느 소스의 어느 부분에서 나왔는지</strong>를 붙여 줬습니다. 답이 이상하면 소스를 보면 됐고, 소스가 부실하면 답이 부실했습니다. 원인이 제 손안에 있는 도구라 믿고 쓸 수 있었습니다.</p>
+<h3>노트북LM은 이렇게 자랐습니다</h3>
+<ul><li><strong>2023년 5월 구글 I/O</strong>에서 '프로젝트 테일윈드'라는 이름으로 처음 소개되고, 그해 <strong>7월</strong> 노트북LM으로 나왔습니다.</li><li><strong>2024년 9월 11일 오디오 개요(Audio Overview)</strong> — 소스를 두 진행자의 대화로 바꿔 주는 기능이 나왔고, 이것이 크게 화제가 됐습니다.</li><li><strong>2025년 7월 동영상 개요(Video Overview)</strong> — 소스를 슬라이드 형태의 영상으로 만들어 줍니다. 같은 해 8월에 한국어를 포함한 80여 개 언어로 넓어졌습니다.</li><li><strong>2026년 3월</strong> 슬라이드 자료를 <strong>PPTX로 내보내기</strong>가 추가됐고, <strong>2026년 7월 16일</strong> 이름이 <strong>제미나이 노트북</strong>으로 바뀌었습니다. 이때 구글은 이용자 3,000만 명, 조직 60만 곳이 쓴다고 밝혔습니다.</li><li><strong>2026년 10월 19일</strong> 슬라이드를 만들기 전에 <strong>개요를 먼저 검토</strong>하는 기능이 들어갔습니다. 개요를 고친 다음에 렌더링하는 순서입니다.</li></ul>
+<h3>제가 실제로 쓰는 방식</h3>
+<ul><li><strong>정기점검 보고서 초안</strong> — 대상 건축물의 대장 요약, 도면에서 확인한 사실, 관련 기준 발췌를 소스로 올려 둡니다. 그리고 &quot;이 소스에 근거해 점검 항목별 서술 초안을 만들어 줘. 소스에 없는 내용은 쓰지 말고 '확인 필요'로 남겨 줘&quot;라고 합니다. 소스에 없는 것은 비워 두라고 미리 말해 두는 것이 핵심입니다.</li><li><strong>해체공사 질의응답</strong> — 해체계획서와 관련 기준을 넣고, 현장에서 받은 질문을 그대로 던집니다. 답마다 근거 조항을 달아 주니, 제가 원문을 펴서 확인하는 시간이 줄어듭니다.</li><li><strong>강의 PPT</strong> — 강의안과 참고 자료를 소스로 넣고 슬라이드 자료를 만듭니다. 형식·언어·길이를 지정할 수 있고, 개요를 먼저 받아 목차를 고친 뒤 렌더링합니다. 90분 강의에서 순서가 틀어지면 다시 만드는 일이 반복되는데, 개요 단계에서 잡으면 그 반복이 줄어듭니다.</li><li><strong>오디오 개요로 이동 중 복습</strong> — 보고서나 강의 자료를 소스로 넣고 오디오 개요를 만들어 차에서 듣습니다. 다만 오디오에는 인용이 붙지 않습니다. 기억을 되살리는 용도로만 쓰고, 인용이 필요한 확인은 채팅에서 합니다.</li><li><strong>동영상 개요</strong> — 회의나 교육 자료를 짧은 영상으로 만들어 공유할 때 씁니다.</li></ul>
+<h3>써 보시면 알게 되는 것들</h3>
+<ul><li><strong>노트북 단위가 곧 프로젝트 단위입니다.</strong> 한 노트북에 자료를 다 몰아넣으면 답이 흐려집니다. 저는 건물 하나, 강의 한 과목, 업무 하나로 노트북을 나눕니다.</li><li><strong>소스는 20~30개 안쪽이 다루기 좋습니다.</strong> 그 이상이면 질문할 때 소스를 골라서 물어야 합니다.</li><li><strong>&quot;소스에 없으면 없다고 말해 줘&quot;</strong> 를 습관처럼 붙입니다. 이 한 줄이 환각을 가장 많이 줄였습니다.</li><li>슬라이드 자료는 <strong>만 18세 이상</strong>만 쓸 수 있고, 개요 검토 기능은 요금제에 따라 순차 제공됩니다. 안 보이면 요금제나 출시 순서 문제일 수 있습니다.</li><li><strong>수정(Revise)은 사실을 바꾸지 않습니다.</strong> 표현과 배치를 바꿀 뿐이라, 내용이 틀렸다면 소스나 개요로 돌아가야 합니다.</li><li>올린 자료는 노트북LM의 학습에 쓰지 않는다고 구글이 안내합니다. 그래도 <strong>공유 범위</strong>는 직접 확인하십시오. 링크 공유를 켜 두면 남도 봅니다.</li></ul>
+<h2>연결 — 구글 드라이브 5TB와 유튜브</h2>
+<p>제가 제미나이에서 두 번째로 크게 느낀 것은 <strong>연결</strong>입니다.</p>
+<p>예전에는 네이버 마이박스 같은 별도 스토리지를 썼습니다. 비용도 그렇고, LLM에 자료를 넣으려면 다시 올려야 했습니다. 요즘 LLM은 플러그인이나 커넥터로 밖의 서비스에 붙습니다. 그런데 <strong>구글 드라이브는 애초에 클라우드에 있으니 바로 읽습니다.</strong> 파일을 다시 올리는 단계가 사라집니다. 저는 사무소 문서를 드라이브에 두고, 그 드라이브를 제미나이에 붙여 씁니다.</p>
+<h3>드라이브 연결</h3>
+<ul><li>제미나이 앱에서 대화창에 <strong><code>@</code></strong> 를 치면 연결할 앱 목록이 뜹니다. Gmail, Google Drive, Calendar, Tasks, Keep이 여기 있습니다.</li><li>문서·스프레드시트·프레젠테이션·PDF는 읽습니다. 파일 주소를 붙여 넣기보다 <strong>제목이나 키워드로 가리키는</strong> 편이 잘 됩니다.</li><li>반대로 <strong>드라이브 안의 사진과 동영상은 읽지 못합니다.</strong> 문서 속 댓글과 그림도 못 읽습니다. 폴더를 만들거나 파일을 옮기는 정리도 못 하고, &quot;몇 통이야&quot;, &quot;용량 얼마 남았어&quot; 같은 개수·용량 질문에도 답하지 못합니다.</li><li>그래서 저는 역할을 나눕니다. <strong>드라이브는 원본 보관소</strong>, <strong>노트북LM은 그중 이번에 볼 자료를 골라 올린 작업대</strong>입니다. 도면 이미지처럼 읽지 못하는 자료는 노트북LM 소스로 넣습니다.</li></ul>
+<h3>유튜브 연결</h3>
+<p>유튜브 영상은 주소만 붙여 넣으면 됩니다. &quot;이 영상 요약해 줘&quot;라고 하면 <strong>구간 시각(분:초)을 붙여</strong> 정리해 줍니다. 강의 영상 한 시간을 다 보지 않고 어디를 봐야 할지 고를 때 씁니다.</p>
+<ul><li>조건은 두 가지입니다. 로그인과 <strong>활동 기록 보관 켜기</strong>. 이 설정이 꺼져 있으면 유튜브 기능이 동작하지 않습니다.</li><li>공개 영상만 됩니다. 비공개·일부 공개 영상과 자막·음성이 없는 영상은 안 됩니다.</li><li>자동 자막을 바탕으로 하기 때문에 고유명사와 숫자가 틀릴 수 있습니다. 시각을 받아 원본에서 그 자리를 짚어 확인하십시오.</li><li>내 시청 기록 목록을 보여 주거나 재생목록에 저장하는 일은 하지 못합니다.</li></ul>
+<h3>MCP — 연결의 다음 단계</h3>
+<p>MCP(모델 컨텍스트 프로토콜)는 AI가 밖의 프로그램을 도구처럼 부르는 공통 규격입니다. 제미나이 앱에도 <strong>맞춤 앱</strong>으로 MCP 서버를 붙이는 기능이 있습니다. 다만 지금은 <strong>만 18세 이상, 미국, 영어, 개인 구글 계정</strong>이라는 조건이 붙습니다. 한국 계정으로는 아직 쓸 수 없습니다. 대신 개발자용 표면 — 안티그래비티와 제미나이 CLI — 는 MCP 서버를 지원합니다. 연결이 넓어지는 만큼, 무엇에 어떤 권한을 줬는지 확인하는 일이 함께 늘어납니다.</p>
+<h2>창의는 연결에서 나오고, 단절에서 시작됩니다</h2>
+<p>LLM을 쓰면서 제가 계속 생각하는 문장이 두 개 있습니다.</p>
+<p>첫째는 스티브 잡스의 말입니다. <strong>&quot;창의는 그저 사물을 연결하는 것(Creativity is just connecting things).&quot;</strong> 내 머릿속 지식만으로는 한계가 있습니다. 다른 지식, 클라우드, 유튜브, MCP 같은 외부 도구를 연결할 때 새로운 것이 나옵니다. 제미나이가 잘하는 일이 바로 이 연결입니다. 드라이브의 문서, 유튜브의 영상, 시트의 표가 한 대화 안에서 이어집니다.</p>
+<p>둘째는 서강대 최진석 교수의 말로 제가 기억하는 것입니다. <strong>&quot;창의는 단절에서 나온다.&quot;</strong> 저는 이 말을 이렇게 받아들입니다. 기존 방식 그대로는 안 된다고 먼저 끊어야, 새로운 연결을 받아들일 자리가 생긴다. 연결만 강조하면 쌓기만 하게 되고, 단절만 강조하면 아무것도 남지 않습니다. <strong>단절한 다음 연결</strong>입니다.</p>
+<p>사무소 일로 옮기면 이렇게 됩니다.</p>
+<ul><li><strong>단절</strong> — 파일을 메일에 첨부해 주고받고, 최종본이 몇 개인지 헷갈리던 방식을 끊었습니다. 자료는 드라이브 한 곳에 둡니다.</li><li><strong>연결</strong> — 그 드라이브를 제미나이에 붙이고, 노트북LM에 이번 일의 자료를 올립니다.</li><li><strong>새것</strong> — 그 위에서 매크로를 만들고, 슬라이드를 뽑고, 보고서 초안을 씁니다.</li></ul>
+<p>도구를 하나 더 배우는 것보다, <strong>무엇을 끊고 무엇을 이을지</strong> 정하는 편이 오래 갑니다.</p>
+<h2>코딩이 되면서 생긴 일 — 직접 만든 매크로 네 개</h2>
+<p>최근 모델들, 특히 <strong>제미나이 4 네온</strong>처럼 코딩에 강한 모델이 나오면서 제가 하게 된 일이 있습니다. 남에게 맡기던 반복 작업을 <strong>매크로로 직접 만드는 것</strong>입니다. 구글 스프레드시트와 엑셀에서 돌아가는 매크로를, 코드를 배우지 않고 만들었습니다.</p>
+<ul><li><strong>해체공사 사진첩 자동 정리</strong> — 현장 사진을 날짜와 구분(해체 전·중·후)에 맞춰 폴더와 시트에 정리합니다.</li><li><strong>공사일지 사진 넣기</strong> — 일지 양식의 해당 날짜 칸에 사진을 넣고 크기를 맞춥니다.</li><li><strong>정기점검 매크로</strong> — 점검 항목과 사진, 소견을 표에 맞춰 정리합니다.</li><li><strong>나라장터 조회용 매크로</strong> — 조건에 맞는 공고를 표로 모아 봅니다.</li></ul>
+<p>만드는 순서는 늘 같습니다. ① 하고 싶은 일을 말로 정확히 적습니다(&quot;A열의 날짜별로 B폴더의 사진을 찾아 C열에 넣고, 사진은 셀 크기에 맞춰 줄여 줘&quot;). ② 제미나이나 AI 스튜디오에 코드를 요청합니다. ③ 시트에 붙여 사본에서 먼저 돌려 봅니다. ④ 오류가 나면 <strong>오류 메시지를 그대로 복사해</strong> 붙이고 고칩니다. 이 네 단계면 웬만한 반복 작업은 끝납니다.</p>
+<p>바이브 코딩 환경도 빠르게 좋아졌습니다. <strong>2026년 3월</strong> AI 스튜디오에 안티그래비티 에이전트 기반의 정식 바이브 코딩이 들어와 웹 앱을 만들 수 있게 됐고, <strong>2026년 5월</strong>에는 AI 스튜디오 모바일 앱과 구글 워크스페이스 API 연동, 안드로이드 앱 빌드가 붙었습니다. 매크로로 시작해서, 필요하면 작은 웹 도구까지 같은 방식으로 갑니다.</p>
+<p>매크로를 쓰실 때 지키실 것 네 가지입니다.</p>
+<ul><li><strong>원본을 먼저 백업하고 사본에서 돌립니다.</strong> 매크로는 되돌리기가 안 되는 작업을 순식간에 합니다.</li><li><strong>권한은 필요한 파일에만</strong> 줍니다. 드라이브 전체에 접근하는 코드는 만들지 않습니다.</li><li><strong>파일명에 개인정보를 넣지 않습니다.</strong> 사진과 파일명이 그대로 외부로 나갈 수 있습니다.</li><li>남에게 배포하기 전에 <strong>빈 폴더와 빈 시트에서 여러 번</strong> 돌려 봅니다.</li></ul>
+<h2>이미지와 동영상 — 나노 바나나, 그리고 Veo에서 오니로</h2>
+<p>제미나이가 유명해진 계기는 역시 이미지입니다.</p>
+<ul><li><strong>나노 바나나</strong>(2025년 8월)는 제미나이 2.5 플래시 기반의 이미지 모델입니다. 사진을 미니 피규어로 바꾸는 놀이가 유행했습니다.</li><li><strong>나노 바나나 프로</strong>(2025년 11월 20일)는 제미나이 3 프로 기반으로, 이미지 안의 글자를 정확히 쓰고 4K까지 뽑습니다.</li><li>이후 <strong>2</strong>(2026년 2월), <strong>2 라이트</strong>(6월), <strong>2.1</strong>(10월)을 거쳐 <strong>나노 바나나 3</strong>(2026년 12월 8일)가 나왔습니다. 물체 하나만 떼어 고치고, 배경을 투명하게 빼고, 이미지를 레이어로 나누는 기능이 들어갔습니다. 생성된 이미지에는 눈에 보이지 않는 <strong>SynthID</strong> 워터마크가 들어갑니다.</li></ul>
+<p>동영상 쪽은 이름이 한 번 갈아엎혔습니다. <strong>Veo 3</strong>(2025년 5월)가 소리까지 함께 만드는 모델로 화제가 됐고, 3.1로 이어졌습니다. 그런데 <strong>2026년 5월 I/O</strong>에서 나온 <strong>제미나이 오니(Omni)</strong> 가 제미나이 앱의 영상 모델 자리를 대신했습니다. 지금 영상을 만들 때는 <strong>구글 플로우(Flow)</strong> 에서 <strong>오니 플래시 1.2</strong>나 <strong>Veo 3.1 라이트</strong>를 고르는 구조입니다. 2026년 12월 5일부로 Veo 3.1 Fast·Quality와 오니 플래시 1.1은 종료됐습니다.</p>
+<p>제가 쓰는 범위는 소박합니다. 현장 사진에서 보고서 표지 이미지를 만들거나, 조감 참고 이미지를 뽑거나, 교육 자료에 들어갈 도해를 만드는 정도입니다. <strong>치수와 법규가 걸린 도면은 이미지 생성에 맡기지 않습니다.</strong> 그건 도면과 법령 원문의 일입니다.</p>
+<h2>2026년 12월 요금제 — 스토리지가 함께 오는 구조</h2>
+<p>2026년 12월 현재, 구글 원(Google One)의 Google AI 요금제는 다섯 단계입니다. 원화는 한국 표시 금액, 달러는 미국 표시 금액입니다.</p>
+<ul><li><strong>무료</strong> — 제미나이 앱 기본 기능, 이미지 생성·편집, 딥 리서치, 제미나이 라이브, 캔버스. 구글 계정 기본 15GB. 모델은 자동 선택으로 제미나이 4 하이드로젠이 쓰입니다.</li><li><strong>Google AI Plus — 월 7,500원(미국 4.99달러)</strong> — 무료보다 2배 사용량, 400GB(2TB 구성은 11,900원).</li><li><strong>Google AI Pro — 월 29,000원(미국 19.99달러)</strong> — 무료보다 4배 사용량, <strong>5TB</strong>, 제미나이 4 네온, 딥 리서치 확장, Gmail·Docs·시트 안의 제미나이, 플로우 크레딧 월 1,000.</li><li><strong>Google AI Ultra(5배) — 월 119,000원(미국 99.99달러)</strong> — 프로 대비 5배 사용량, <strong>20TB</strong>, 제미나이 4 카본·네온·하이드로젠, 플로우 크레딧 월 10,000, 구글 클라우드 크레딧.</li><li><strong>Google AI Ultra(20배) — 월 300,000원(미국 199.99달러)</strong> — 프로 대비 20배 사용량, <strong>30TB</strong>, 프로젝트 지니(Genie) 같은 최상위 기능.</li></ul>
+<p>읽어 두실 점입니다.</p>
+<ul><li><strong>AI 기능과 클라우드 용량이 한 요금에 묶여 있습니다.</strong> 저 같은 경우 5TB 용량이 요금제에 함께 들어오는 구조라, 스토리지 요금과 AI 요금을 따로 계산하지 않아도 됐습니다. 문서가 많은 사무소일수록 이 부분이 큽니다.</li><li><strong>가족 공유는 최대 5명</strong>까지 됩니다. 용량은 함께 쓰고, AI 사용량은 각자입니다.</li><li><strong>노트북LM(제미나이 노트북)은 구글 워크스페이스 요금제에도 들어갑니다.</strong> 회사 계정으로 이미 워크스페이스를 쓰신다면 먼저 그쪽을 확인해 보십시오.</li><li>세금 포함 여부는 공식 안내에 없습니다. <strong>결제 직전 화면의 최종 금액</strong>을 보십시오. 앱스토어와 웹의 금액이 다를 수 있습니다.</li><li>요금제와 모델은 석 달이면 바뀝니다. 가입 전에 요금 페이지를 한 번 더 보시는 편이 좋습니다.</li></ul>
+<h2>가입 방법 — 구글 계정이 있으면 5분입니다</h2>
+<ol><li>주소창에 <strong>gemini.google.com</strong> 을 직접 입력합니다. 검색 광고나 메신저 링크는 피하십시오.</li><li><strong>로그인</strong>을 누르고 구글 계정으로 들어갑니다. 없으면 '계정 만들기'로 새로 만듭니다.</li><li>첫 화면에서 바로 대화를 시작할 수 있습니다. 카드 등록은 필요 없습니다.</li><li>유료 기능이 필요하면 왼쪽 아래 설정이나 화면의 <strong>업그레이드</strong> 안내로 Google AI 요금제를 고릅니다. 결제 수단은 국내 카드로 됩니다.</li><li>휴대폰 앱은 App Store와 Google Play에서 개발자가 <strong>Google LLC</strong> 로 표시된 <strong>Gemini</strong> 를 받으십시오. 비슷한 이름의 앱이 많습니다.</li><li>가입 직후 세 가지를 해 두시길 권합니다. ① 2단계 인증 켜기 ② <strong>활동 기록 보관</strong> 설정 확인 ③ 노트북LM에서 새 노트북을 하나 만들어 소스 두 개를 올려 보기.</li></ol>
+<p>가입할 때 알아 두실 점입니다.</p>
+<ul><li><strong>회사·학교 계정</strong>은 관리자가 기능을 잠가 둘 수 있습니다. 활동 기록 보관이 막혀 있으면 유튜브 요약이 안 됩니다. 업무용은 업무 계정으로 따로 쓰시는 편이 안전합니다.</li><li><strong>활동 기록 보관을 켜면</strong> 대화가 계정에 남고 모델 학습에 쓰일 수 있습니다. 편의와 맞바꾸는 설정이니, 민감한 자료를 다룰 때는 껐다가 쓰는 방법도 있습니다.</li><li>만 18세 이상만 되는 기능이 있습니다. 슬라이드 자료, 맞춤 앱(MCP), 일부 이미지 기능이 그렇습니다.</li><li>구글 계정이 여러 개라면 <strong>지메일·드라이브를 쓰는 계정과 같은 계정</strong>으로 로그인했는지 꼭 확인하십시오. 연결이 안 되는 원인의 절반은 여기입니다.</li></ul>
+<h2>한계 — 연결이 많아질수록 확인할 것도 늘어납니다</h2>
+<ul><li><strong>소스가 틀리면 답도 틀립니다.</strong> 노트북LM은 소스에 충실할 뿐, 소스의 진위를 검증하지 않습니다. 인용을 눌러 원문을 보십시오.</li><li><strong>슬라이드·동영상·오디오 개요는 AI가 만든 결과물입니다.</strong> 구글도 시각적·사실적 오류가 있을 수 있다고 안내합니다. 특히 오디오에는 인용이 없으니, 중요한 내용은 채팅에서 근거를 확인하십시오.</li><li><strong>유튜브 요약은 자동 자막에 기댑니다.</strong> 이름과 숫자는 원본에서 확인하십시오.</li><li><strong>연결은 권한입니다.</strong> 무엇을 읽게 했는지 설정에서 주기적으로 확인하고, 안 쓰는 연결은 끊으십시오. 서드파티 MCP 서버는 구글이 통제하거나 보증하지 않습니다. 쓰기 작업은 사람이 확인해야 실행되지만, 확인은 사람이 제대로 해야 합니다.</li><li><strong>개인정보는 넣지 않습니다.</strong> 건축주 성명·연락처·상세 번지, 인허가 원본 도면은 올리지 않습니다. 노트북LM이 개인 데이터를 학습에 쓰지 않는다고 해도, 공유 링크와 계정 권한은 별개입니다.</li><li><strong>틀린 답보다 위험한 것은 그럴듯한 답입니다.</strong> 최종 판단, 법규 해석, 건축주와의 합의는 사람이 합니다. 이 원칙은 챗GPT 편에서 적은 것과 같습니다.</li></ul>
+<h2>그래서 저는 이럴 때 제미나이를 먼저 엽니다</h2>
+<p>두 도구를 같은 비중으로 쓰지는 않습니다. 제 경우 손이 먼저 가는 순간은 이렇습니다.</p>
+<ul><li><strong>자료가 이미 구글 안에 있을 때</strong> — 드라이브의 문서, 지메일의 첨부, 캘린더의 일정이면 복사해 붙이는 단계를 건너뜁니다.</li><li><strong>출처가 중요한 답이 필요할 때</strong> — 노트북LM에 소스를 올리고 인용을 확인하며 묻습니다. 보고서와 질의응답이 여기 해당합니다.</li><li><strong>결과물이 슬라이드나 영상일 때</strong> — 개요를 고치고 렌더링하는 흐름이 있어서, 강의 자료는 처음부터 여기서 만듭니다.</li><li><strong>시트에서 반복하는 일을 매크로로 만들 때</strong> — 표와 사진을 다루는 작업은 구글 시트 쪽이 편합니다.</li></ul>
+<p>반대로 처음 논리를 세우거나 글을 다듬을 때는 다른 도구를 켭니다. 도구를 정해 두고 모든 일을 거기서 하려 하면, 결국 손에 맞는 방식으로 돌아오게 됩니다.</p>
+<h2>건축사무소에서 먼저 붙여 볼 만한 연결</h2>
+<p>값이 오가지 않고 되돌리기 쉬운 것부터 권합니다.</p>
+<ul><li>노트북LM에 <strong>건물 하나 분량의 자료</strong>(대장 요약, 도면 설명, 기준 발췌)를 올려 질의응답 해 보기</li><li>지난 보고서를 소스로 넣고 <strong>목차와 누락 점검</strong> 맡기기</li><li>강의안을 소스로 넣고 <strong>슬라이드 개요</strong> 먼저 받아 보기</li><li>드라이브 연결 후 &quot;지난달 ○○현장 관련 문서 찾아서 요약해 줘&quot;</li><li>유튜브 강의 영상을 요약해 <strong>볼 구간만</strong> 골라 보기</li><li>시트에서 반복하는 정리 작업 하나를 <strong>매크로로</strong> 만들어 보기</li></ul>
+<p>반대로 설계의 최종 판단, 법규 해석의 결론, 건축주와의 협의는 그대로 사람이 합니다. AI는 그 결론에 이르는 과정의 잔일을 줄여 주는 도구입니다.</p>
+<h2>다음 편 — 클로드</h2>
+<p>이번 글은 생성형 AI(LLM) 시리즈의 <strong>② 제미나이</strong> 편입니다. 다음 편에서는 앤트로픽의 <strong>클로드(Claude)</strong> 를 같은 방식으로 — 출시와 발전, 가입과 요금, 실무 활용 — 정리하겠습니다. 세 도구를 나란히 놓고 보면 각자 잘하는 일이 다르다는 것이 보입니다. 저는 지금 셋을 업무에 따라 나눠 쓰고 있는데, 그 비교는 시리즈가 끝난 뒤에 한 번 더 정리해 보겠습니다.</p>
+<p>도구는 늘었는데 일이 줄지 않는다면, 연결이 아니라 수집을 하고 있는 것일 수 있습니다.</p>
+<p>건축주 입장에서 궁금한 점은 <a href="https://naver.me/GVVmRnxT">무료 진단 신청</a>이나 이메일(mabc0320@gmail.com)로 언제든 문의해 주십시오.</p>
+      </div>
+      <div class="post-tags"><span class="tag">#Gemini</span><span class="tag">#제미나이</span><span class="tag">#NotebookLM</span><span class="tag">#바이브코딩</span><span class="tag">#구글드라이브</span><span class="tag">#매크로</span><span class="tag">#건축사AI</span><span class="tag">#생성형AI</span></div>
+      <p class="disclaimer">
+        이 글은 2026. 12. 9. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/pickle-ai-agent-introduction/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 전화부터 KTX 예매까지 대신하는 AI 비서 '피클(Pickle)' 소개와 가입 방법</span></a>
+        <a class="postnav-item" href="/posts/llm-series-01-chatgpt-guide/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; [LLM ①] 챗GPT(ChatGPT) 출시·발전사부터 가입 방법, 건축사 실무 활용기까지</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M4 27V5l12 9 12-9v22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M11 27v-7h10v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
+      <div>
+        <strong>미지안 건축사사무소</strong>
+        <p>원칙으로 짓고, 공정하게 지킵니다</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
+      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
+      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=2b4b85ab7e" defer></script>
+</body>
+</html>
