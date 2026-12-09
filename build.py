@@ -36,6 +36,11 @@
     - 목록
     > 인용
     ![이미지 설명](assets/posts/<slug>/slide_01.jpg)
+
+    ```python
+    # 삼중 백틱 코드 블록 (언어 이름은 선택)
+    print("그대로 <pre><code> 로 변환된다")
+    ```
 """
 
 import hashlib
@@ -144,14 +149,24 @@ def plain(text):
 
 def inline(text):
     t = esc(text)
-    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    # 인라인 코드는 다른 서식보다 먼저 떼어 둔다. 그래야 코드 안의 `**` `[]()` 가 해석되지 않고 그대로 보인다.
+    codes = []
+
+    def stash(m):
+        codes.append(m.group(1))
+        return f"\x00{len(codes) - 1}\x00"
+
+    t = re.sub(r"`([^`]+)`", stash, t)
     t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', t)
     t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", t)
+    t = re.sub(r"\x00(\d+)\x00", lambda m: f"<code>{codes[int(m.group(1))]}</code>", t)
     return t
 
 
 IMG_RE = re.compile(r"^!\[([^\]]*)\]\(([^)\s]+)\)$")
+FENCE_OPEN_RE = re.compile(r"^(```+|~~~+)\s*([\w+#.\-]*)\s*$")
+FENCE_CLOSE_RE = re.compile(r"^(```+|~~~+)\s*$")
 
 
 def render_markdown(body, title=""):
@@ -171,6 +186,31 @@ def render_markdown(body, title=""):
         if not stripped:
             flush()
             i += 1
+            continue
+
+        m = FENCE_OPEN_RE.match(stripped)
+        if m:
+            # 삼중 백틱 코드 블록: 안쪽은 마크다운을 해석하지 않고 그대로 <pre><code> 로 넣는다.
+            flush()
+            fence, lang = m.group(1), m.group(2)
+            code_lines = []
+            i += 1
+            while i < len(lines):
+                close = FENCE_CLOSE_RE.match(lines[i].strip())
+                if close and close.group(1)[0] == fence[0] and len(close.group(1)) >= len(fence):
+                    i += 1
+                    break
+                code_lines.append(lines[i].rstrip("\n"))
+                i += 1
+            code = "\n".join(code_lines).strip("\n")
+            code_cls = f' class="language-{esc(lang)}"' if lang else ""
+            label = f'<span class="code-lang">{esc(lang)}</span>' if lang else ""
+            out.append(
+                '<div class="code-block">'
+                + label
+                + f'<pre><code{code_cls}>{html.escape(code, quote=False)}</code></pre>'
+                + "</div>"
+            )
             continue
 
         m = IMG_RE.match(stripped)

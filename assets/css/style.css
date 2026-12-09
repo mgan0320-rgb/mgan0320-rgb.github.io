@@ -472,6 +472,48 @@ a { color: inherit; text-decoration: none; }
   border-radius: 5px;
 }
 
+/* 삼중 백틱 코드 블록 */
+.post-body .code-block {
+  position: relative;
+  margin: 34px 0 36px;
+}
+
+.post-body .code-block pre {
+  margin: 0;
+  padding: 26px 28px;
+  background: #f5f8fc;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.post-body .code-block code {
+  display: block;
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 17.5px;
+  line-height: 1.72;
+  color: #2b3a4b;
+  white-space: pre;
+  tab-size: 2;
+}
+
+.post-body .code-lang {
+  display: inline-block;
+  margin: 0 0 8px 2px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--soft);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13.5px;
+  letter-spacing: .04em;
+  color: #7c8b9d;
+  text-transform: lowercase;
+}
+
 .post-figure {
   margin: 40px 0;
   padding: 0;
@@ -1021,6 +1063,8 @@ body.lightbox-open { overflow: hidden; }
   .post-body h2 { font-size: 25px; margin-top: 46px; }
   .post-body h3 { font-size: 22px; }
   .post-body blockquote { font-size: 19px; padding: 22px 20px; }
+  .post-body .code-block pre { padding: 20px 18px; border-radius: 10px; }
+  .post-body .code-block code { font-size: 15.5px; line-height: 1.7; }
   .card-title { font-size: 22px; }
   .card-summary { font-size: 18px; }
   .post-figure figcaption { font-size: 15.5px; }
