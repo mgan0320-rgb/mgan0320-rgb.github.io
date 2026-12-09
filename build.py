@@ -571,7 +571,7 @@ def page_blog(posts):
     cards = "\n".join(card(p) for p in rest)
 
     body = header("blog") + page_hero(
-        "Case &amp; Blog",
+        "Case & Blog",
         "사례·블로그",
         "건축물 정기점검, 위반건축물 양성화, 공사·해체 감리, 설계 경제성 검토(VE), AI 활용 업무 기록을 "
         "비식별화해 정리합니다. 건축주와 실무자가 같은 상황을 마주쳤을 때 참고할 수 있도록 숫자와 판단의 근거를 함께 남깁니다.",
