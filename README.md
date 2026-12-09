@@ -7,6 +7,18 @@ GitHub Pages로 서비스되며, 빌드 도구 없이 **순수 정적 HTML/CSS**
 - 주소: https://mgan0320-rgb.github.io/
 - 첫 사례: [`/posts/ansan-ildong-yangseonghwa/`](https://mgan0320-rgb.github.io/posts/ansan-ildong-yangseonghwa/) — 안산시 상록구 일동 다세대주택 양성화 사전검토
 
+## 구성
+
+| 주소 | 내용 |
+|---|---|
+| `/` | 홈 — 슬로건, 주요 실적, 최신 사례, 사업 영역 |
+| `/about/` | 미지안 소개 — 이름의 의미(美知安), 인사말, 실적 숫자, 연혁, 수상·평가, 사무소 개요 |
+| `/blog/` | 사례·블로그 — 5개 분류 필터 + 글 목록 |
+| `/contact/` | 무료 진단·문의 — 네이버 무료 진단 신청 링크, 이메일 |
+| `/posts/<slug>/` | 글 상세 |
+
+사무소 정보(주소·이메일·진단 링크)와 분류 목록은 `build.py` 맨 위 `SITE` 에서 고친다.
+
 ## 새 글 올리는 방법 (3단계)
 
 1. `content/posts/` 에 마크다운 파일을 하나 만든다. (예: `2026-12-10-…​.md`)
@@ -27,7 +39,8 @@ git add -A && git commit -m "새 사례: …" && git push
 ---
 title: 글 제목
 date: 2026-12-10
-category: 위반건축물 양성화        # 전체 / 위반건축물 양성화 / 건축물 정기점검 / 업무 노트
+category: 위반건축물 양성화        # 아래 5개 중 하나
+# 위반건축물 양성화 / 건축물 정기점검 / 공사·해체 감리 / 설계 경제성 검토(VE) / AI 건축·업무 활용
 tags: 위반건축물, 양성화, 이행강제금
 summary: 목록 카드에 보일 한 줄 요약 (2~3문장 권장)
 cover: assets/posts/ansan-ildong-yangseonghwa/cover.jpg   # 목록 대표 이미지
@@ -50,7 +63,7 @@ featured: true                          # 선택: 맨 위 큰 카드로
 
 ### 분류를 늘리려면
 
-`build.py` 맨 위 `SITE["categories"]` 목록에 이름을 추가하고, `assets/css/style.css` 의 `.chip-…` 색을 하나 더 넣으면 된다.
+`build.py` 맨 위 `SITE["categories"]` 와 `CAT_KEY` 에 이름·키를 추가하고, `assets/css/style.css` 의 `.chip-<키>` 색을 하나 더 넣으면 된다.
 
 ## 폴더 구조
 

@@ -5,12 +5,20 @@
 
 사용법
 ------
-    python3 build.py            # index.html, posts/*, sitemap.xml, robots.txt 생성
+    python3 build.py
+
+만들어지는 것
+    index.html               홈
+    blog/index.html          사례·블로그 목록 (분류 필터)
+    about/index.html         미지안 소개
+    contact/index.html       무료 진단·문의
+    posts/<slug>/index.html  글 상세
+    sitemap.xml, robots.txt, 404.html
 
 새 글 추가
 ----------
-    content/posts/<파일명>.md 를 아래 형식으로 하나 더 만든 뒤 build.py 를 돌린다.
-    이미지 파일은 assets/posts/<slug>/ 안에 넣고 본문에서 그 경로로 부른다.
+    content/posts/<파일명>.md 하나를 추가하고 build.py 를 돌린다.
+    이미지는 assets/posts/<slug>/ 에 넣고 본문에서 그 경로로 부른다.
 
     ---
     title: 글 제목
@@ -18,16 +26,16 @@
     category: 위반건축물 양성화
     tags: 위반건축물, 양성화, 안산
     summary: 목록 카드에 보일 한 줄 요약
-    cover: assets/posts/ansan-ildong-yangseonghwa/slide_01.jpg
+    cover: assets/posts/<slug>/cover.jpg
     slug: ansan-ildong-yangseonghwa   (없으면 파일명에서 만든다)
-    featured: true               (선택: 맨 앞 큰 카드로)
+    featured: true                     (선택: 목록 맨 위 큰 카드)
     ---
 
     ## 소제목
-    본문 문단. **굵게**, *기울임*, `코드`, [링크](https://...) 지원.
+    본문. **굵게**, *기울임*, `코드`, [링크](https://...)
     - 목록
     > 인용
-    ![이미지 설명](assets/posts/..../slide_01.jpg)
+    ![이미지 설명](assets/posts/<slug>/slide_01.jpg)
 """
 
 import html
@@ -43,14 +51,53 @@ SITE = {
     "url": "https://mgan0320-rgb.github.io",
     "name": "미지안 건축사사무소",
     "name_en": "MIJIAN Architects",
-    "tagline": "건축물 정기점검 · 위반건축물 양성화 · 건축 업무 노트",
-    "description": "미지안 건축사사무소가 현장에서 정리한 건축물 정기점검, 위반건축물 양성화, "
-                   "설계·감리 업무 노트를 사례집으로 쌓아 두는 공간입니다.",
+    "slogan": "원칙으로 짓고, 공정하게 지킵니다",
+    "tagline": "건축물 정기점검 · 위반건축물 양성화 · VE · 감리",
+    "description": "원칙으로 짓고 공정하게 지킵니다. 미지안 건축사사무소가 건축물 정기점검, 위반건축물 양성화, "
+                   "공사·해체 감리, 설계 경제성 검토(VE) 현장에서 정리한 기록을 사례집으로 쌓아 둡니다.",
     "owner": "서재원",
     "representative": "대표 서재원 건축사",
-    "address": "경기도 성남시 분당구 구미동",
-    "categories": ["전체", "위반건축물 양성화", "건축물 정기점검", "업무 노트"],
+    "address": "경기도 성남시 분당구 탄천상로 164, A동 4층 457호",
+    "address_short": "경기도 성남시 분당구 탄천상로 164, A동 4층",
+    "email": "iconinc@naver.com",
+    "biz_no": "880-07-01549",
+    "founded": "2020년 3월 18일",
+    "diagnosis_url": "https://naver.me/GVVmRnxT",
+    "categories": [
+        "전체",
+        "위반건축물 양성화",
+        "건축물 정기점검",
+        "공사·해체 감리",
+        "설계 경제성 검토(VE)",
+        "AI 건축·업무 활용",
+    ],
 }
+
+CAT_KEY = {
+    "위반건축물 양성화": "perm",
+    "건축물 정기점검": "check",
+    "공사·해체 감리": "supervision",
+    "설계 경제성 검토(VE)": "ve",
+    "AI 건축·업무 활용": "ai",
+}
+
+STATS = [
+    ("133", "건", "건축물 정기점검", "2020.3 ~ 2026.10 누적"),
+    ("41", "건", "학교 석면 설계·감리", "경기도 초·중·고 및 병설유치원"),
+    ("26", "곳", "경기도 점검 수행 시·군", "업무시설·공동주택·의료·교육시설"),
+    ("15", "건", "위반건축물 양성화", "양성화·사전검토 포함"),
+    ("15", "건", "공사·해체 감리", "해체공사·허가권자 지정 감리"),
+    ("15", "건", "건축사 업무대행", "성남시 등"),
+    ("7", "건", "설계 경제성 검토(VE)", "설계 단계 원가·대안 검토"),
+    ("4", "회", "경진대회 최우수상", "2020 이사장상 · 2023 · 2025 · 2026 장관상"),
+]
+
+SERVICES = [
+    ("01", "관리·점검", ["건축물 정기점검", "건축물 관리계획서 수립", "관리자 컨설팅"]),
+    ("02", "학교·공공시설", ["석면 해체·제거 설계", "설계 경제성 검토(VE)", "시설개선 설계"]),
+    ("03", "감리", ["석면해체작업 감리", "건축물 해체공사 감리", "허가권자 지정 공사감리"]),
+    ("04", "인허가·법규", ["건축사 업무대행", "용도변경", "위반건축물 양성화", "해체계획서"]),
+]
 
 
 # ---------------------------------------------------------------- 유틸
@@ -59,20 +106,17 @@ def esc(text):
     return html.escape(text, quote=False)
 
 
-def slugify(text):
-    text = re.sub(r"[^\w가-힣\- ]", "", text).strip().lower()
-    return re.sub(r"[\s_]+", "-", text) or "post"
+def cat_key(category):
+    return CAT_KEY.get(category, "etc")
 
 
 def read_time(body):
     plain = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", body)
     plain = re.sub(r"[#>*`\-]", "", plain)
-    chars = len(re.sub(r"\s", "", plain))
-    return max(2, round(chars / 500))
+    return max(2, round(len(re.sub(r"\s", "", plain)) / 500))
 
 
 def inline(text):
-    """문단 한 줄 안의 인라인 표기 변환."""
     t = esc(text)
     t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
     t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', t)
@@ -85,7 +129,6 @@ IMG_RE = re.compile(r"^!\[([^\]]*)\]\(([^)\s]+)\)$")
 
 
 def render_markdown(body):
-    """아주 작은 마크다운 렌더러 (제목·문단·목록·인용·이미지·구분선)."""
     out, buf = [], []
 
     def flush():
@@ -96,8 +139,7 @@ def render_markdown(body):
     lines = body.split("\n")
     i = 0
     while i < len(lines):
-        raw = lines[i]
-        line = raw.rstrip()
+        line = lines[i].rstrip()
         stripped = line.strip()
 
         if not stripped:
@@ -114,7 +156,7 @@ def render_markdown(body):
             caption = f"<figcaption>{inline(alt)}</figcaption>" if alt else ""
             out.append(
                 '<figure class="post-figure">'
-                f'<button class="figure-zoom" type="button" aria-label="이미지 크게 보기">'
+                '<button class="figure-zoom" type="button" aria-label="이미지 크게 보기">'
                 f'<img src="{src}" alt="{esc(alt)}" loading="lazy" decoding="async" /></button>'
                 f"{caption}</figure>"
             )
@@ -177,8 +219,6 @@ def render_markdown(body):
     return "\n".join(out)
 
 
-# ---------------------------------------------------------------- 글 읽기
-
 def parse_post(path):
     text = path.read_text(encoding="utf-8")
     meta, body = {}, text
@@ -192,7 +232,7 @@ def parse_post(path):
             body = parts[2]
 
     title = meta.get("title", path.stem)
-    slug = meta.get("slug") or slugify(path.stem)
+    slug = meta.get("slug") or re.sub(r"[\s_]+", "-", path.stem.lower())
     dt = meta.get("date") or date.today().isoformat()
     if re.match(r"^\d{4}-\d{2}-\d{2}$", dt):
         y, m, d = dt.split("-")
@@ -201,8 +241,7 @@ def parse_post(path):
         display_date = dt
 
     tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
-    category = meta.get("category", "업무 노트")
-    cover = meta.get("cover", "")
+    category = meta.get("category", "건축물 정기점검")
 
     return {
         "title": title,
@@ -210,9 +249,10 @@ def parse_post(path):
         "date": dt,
         "display_date": display_date,
         "category": category,
+        "cat_key": cat_key(category),
         "tags": tags,
         "summary": meta.get("summary", ""),
-        "cover": cover,
+        "cover": meta.get("cover", ""),
         "cover_alt": meta.get("cover_alt", title),
         "featured": meta.get("featured", "").lower() in ("true", "yes", "1"),
         "body": body.strip(),
@@ -220,12 +260,13 @@ def parse_post(path):
         "read_time": read_time(body),
         "url": f"{SITE['url']}/posts/{slug}/",
         "path": f"posts/{slug}/index.html",
+        "href": f"/posts/{slug}/",
     }
 
 
-# ---------------------------------------------------------------- 템플릿
+# ---------------------------------------------------------------- 공통 템플릿
 
-def head(title, description, canonical, og_image=None, extra=""):
+def head(title, description, canonical, og_image=None):
     image = og_image or f"{SITE['url']}/assets/og-default.png"
     return f"""<!doctype html>
 <html lang="ko">
@@ -254,7 +295,7 @@ def head(title, description, canonical, og_image=None, extra=""):
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
 <link rel="stylesheet" href="/assets/css/style.css" />
-{extra}</head>
+</head>
 <body>
 """
 
@@ -264,16 +305,18 @@ LOGO = """<svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
   <path d="M11 27v-7h10v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
 </svg>"""
 
+NAV = [
+    ("/", "홈", "home"),
+    ("/about/", "미지안 소개", "about"),
+    ("/blog/", "사례·블로그", "blog"),
+    ("/contact/", "무료 진단·문의", "contact"),
+]
+
 
 def header(current=""):
-    nav = [
-        ("/", "사례집"),
-        ("/#about", "사무소 소개"),
-        ("/#posts", "전체 글"),
-    ]
     links = "".join(
-        f'<a href="{href}"{" aria-current=\"page\"" if href == current else ""}>{label}</a>'
-        for href, label in nav
+        f'<a href="{href}"{" aria-current=\"page\"" if key == current else ""}>{label}</a>'
+        for href, label, key in NAV
     )
     return f"""<header class="site-header">
   <div class="wrap header-inner">
@@ -290,18 +333,19 @@ def header(current=""):
 
 
 def footer():
-    return f"""<footer class="site-footer" id="about">
+    return f"""<footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="footer-brand">
       {LOGO}
       <div>
         <strong>{SITE['name']}</strong>
-        <p>{SITE['tagline']}</p>
+        <p>{SITE['slogan']}</p>
       </div>
     </div>
     <div class="footer-meta">
       <p><span class="label">대표</span> 서재원 건축사</p>
       <p><span class="label">소재지</span> {SITE['address']}</p>
+      <p><span class="label">이메일</span> <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
       <p class="copy">&copy; {date.today().year} {SITE['name']}. All rights reserved.</p>
     </div>
   </div>
@@ -315,18 +359,18 @@ def footer():
 def cover_thumb(post, eager=False):
     if post["cover"]:
         loading = "" if eager else ' loading="lazy"'
-        return (f'<img src="{post["cover"]}" alt="{esc(post["cover_alt"])}"'
+        return (f'<img src="/{post["cover"]}" alt="{esc(post["cover_alt"])}"'
                 f'{loading} decoding="async" />')
     return '<div class="thumb-empty" aria-hidden="true"></div>'
 
 
-def card(post, extra_class=""):
-    return f"""<article class="post-card {extra_class}" data-cat="{esc(post['category'])}">
-  <a class="card-link" href="/{post['path'].rsplit('/', 1)[0]}/">
+def card(post):
+    return f"""<article class="post-card" data-cat="{esc(post['category'])}">
+  <a class="card-link" href="{post['href']}">
     <div class="card-thumb">{cover_thumb(post)}</div>
     <div class="card-body">
       <div class="card-meta">
-        <span class="chip chip-{esc(post['category'].replace(' ', '-'))}">{esc(post['category'])}</span>
+        <span class="chip chip-{post['cat_key']}">{esc(post['category'])}</span>
         <time datetime="{post['date']}">{post['display_date']}</time>
       </div>
       <h3 class="card-title">{esc(post['title'])}</h3>
@@ -337,7 +381,166 @@ def card(post, extra_class=""):
 </article>"""
 
 
-def build_index(posts):
+def stats_grid(items):
+    cells = "".join(
+        f'<div class="stat"><div class="stat-value">{num}<span class="stat-unit">{unit}</span></div>'
+        f'<div class="stat-label">{label}</div><div class="stat-note">{note}</div></div>'
+        for num, unit, label, note in items
+    )
+    return f'<div class="stats">{cells}</div>'
+
+
+def services_grid():
+    cards = ""
+    for num, name, items in SERVICES:
+        lis = "".join(f"<li>{esc(x)}</li>" for x in items)
+        cards += f"""<div class="service-card">
+  <span class="service-num">{num}</span>
+  <h3>{esc(name)}</h3>
+  <ul>{lis}</ul>
+</div>"""
+    return f'<div class="services">{cards}</div>'
+
+
+def cta_band(title="귀하의 건축물, 양성화가 가능한지 먼저 확인해 보세요.",
+             text="도면·대장 검토만으로 가능성과 예상 비용의 큰 틀을 먼저 정리해 드립니다."):
+    return f"""<section class="cta-band">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>{esc(title)}</h2>
+      <p>{esc(text)}</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href="{SITE['diagnosis_url']}" target="_blank" rel="noopener">무료 진단 신청</a>
+      <a class="btn btn-ghost" href="mailto:{SITE['email']}">이메일 문의</a>
+    </div>
+  </div>
+</section>"""
+
+
+def page_hero(eyebrow, title, lead):
+    return f"""<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">{esc(eyebrow)}</p>
+    <h1>{title}</h1>
+    <p class="page-lead">{lead}</p>
+  </div>
+</section>"""
+
+
+# ---------------------------------------------------------------- 홈
+
+def page_home(posts):
+    featured = next((p for p in posts if p["featured"]), posts[0] if posts else None)
+    recent = [p for p in posts if not featured or p["slug"] != featured["slug"]][:3]
+
+    feat_html = ""
+    if featured:
+        feat_html = f"""<a class="featured-link" href="{featured['href']}">
+      <div class="featured-thumb">{cover_thumb(featured, eager=True)}</div>
+      <div class="featured-body">
+        <div class="card-meta">
+          <span class="chip chip-{featured['cat_key']}">{esc(featured['category'])}</span>
+          <span class="featured-flag">최신 사례</span>
+        </div>
+        <h2 class="featured-title">{esc(featured['title'])}</h2>
+        <p class="featured-summary">{esc(featured['summary'])}</p>
+        <time datetime="{featured['date']}">{featured['display_date']} · 읽는 시간 약 {featured['read_time']}분</time>
+        <span class="featured-more">사례 자세히 보기 <span aria-hidden="true">&rarr;</span></span>
+      </div>
+    </a>"""
+
+    recent_html = ""
+    if recent:
+        recent_html = f"""
+    <div class="post-grid">
+      {''.join(card(p) for p in recent)}
+    </div>"""
+
+    body = header("home") + f"""
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">{SITE['slogan']}</p>
+      <h1>현장에서 확인한 것들을,<br />하나씩 정리해 쌓아 둡니다.</h1>
+      <p class="hero-lead">
+        미지안 건축사사무소는 2020년 문을 연 뒤 건축물 정기점검, 학교 석면 해체·제거 설계와 감리,
+        공사·해체 감리, 위반건축물 양성화, 설계 경제성 검토(VE)를 해 왔습니다.
+        그 과정에서 남긴 판단의 근거와 숫자를 사례로 정리합니다.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/blog/">사례 보기</a>
+        <a class="btn btn-ghost" href="{SITE['diagnosis_url']}" target="_blank" rel="noopener">무료 진단 신청</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>133</strong><span>건축물 정기점검</span></div>
+        <div><strong>41</strong><span>학교 석면 설계·감리</span></div>
+        <div><strong>15</strong><span>위반건축물 양성화</span></div>
+        <div><strong>4</strong><span>경진대회 최우수상</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>사례·블로그</h2>
+      <p>실제로 맡은 건축물의 검토 기록을 비식별화해 정리했습니다.</p>
+    </div>
+    {f'<div class="featured">{feat_html}</div>' if featured else ''}
+    {recent_html}
+    <div class="section-foot">
+      <a class="link-arrow" href="/blog/">전체 사례 보기 <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>사업 영역</h2>
+      <p>건축물의 생애를 네 갈래로 지킵니다.</p>
+    </div>
+    {services_grid()}
+  </section>
+
+  <section class="wrap section section-last">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>미지안(美知安)</h2>
+      </div>
+      <div class="about-text">
+        <p>
+          <strong>美</strong>는 오래 보아도 좋은 건축, <strong>知</strong>는 법과 현장을 아는 전문성,
+          <strong>安</strong>은 쓰는 사람이 편안한 기능입니다. 여기에 미지(未知) — 아무도 가지 않은 길을
+          먼저 여는 일과, 대표의 딸 이름을 함께 담았습니다.
+        </p>
+        <p>
+          반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤 이 원칙을
+          건축물의 안전과 가치를 지키는 일에 그대로 지켜 왔습니다.
+        </p>
+        <p><a class="link-arrow" href="/about/">미지안 소개 보기 <span aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </div>
+  </section>
+
+  {cta_band()}
+</main>
+""" + footer()
+
+    out = ROOT / "index.html"
+    out.write_text(
+        head(
+            f"{SITE['name']} · 건축물 정기점검·위반건축물 양성화",
+            SITE["description"],
+            SITE["url"] + "/",
+            (SITE["url"] + "/" + featured["cover"]) if featured and featured["cover"] else None,
+        ) + body,
+        encoding="utf-8",
+    )
+
+
+# ---------------------------------------------------------------- 사례·블로그 목록
+
+def page_blog(posts):
     featured = next((p for p in posts if p["featured"]), posts[0] if posts else None)
     rest = [p for p in posts if not featured or p["slug"] != featured["slug"]]
 
@@ -349,48 +552,32 @@ def build_index(posts):
 
     feat_html = ""
     if featured:
-        feat_html = f"""<section class="featured" data-cat="{esc(featured['category'])}">
-  <a class="featured-link" href="/{featured['path'].rsplit('/', 1)[0]}/">
+        feat_html = f"""<div class="featured" data-cat="{esc(featured['category'])}">
+  <a class="featured-link" href="{featured['href']}">
     <div class="featured-thumb">{cover_thumb(featured, eager=True)}</div>
     <div class="featured-body">
       <div class="card-meta">
-        <span class="chip chip-{esc(featured['category'].replace(' ', '-'))}">{esc(featured['category'])}</span>
+        <span class="chip chip-{featured['cat_key']}">{esc(featured['category'])}</span>
         <span class="featured-flag">최신 사례</span>
       </div>
       <h2 class="featured-title">{esc(featured['title'])}</h2>
       <p class="featured-summary">{esc(featured['summary'])}</p>
       <time datetime="{featured['date']}">{featured['display_date']} · 읽는 시간 약 {featured['read_time']}분</time>
-      <span class="featured-more">사례집 펼쳐 보기 <span aria-hidden="true">&rarr;</span></span>
+      <span class="featured-more">사례 자세히 보기 <span aria-hidden="true">&rarr;</span></span>
     </div>
   </a>
-</section>"""
+</div>"""
 
     cards = "\n".join(card(p) for p in rest)
 
-    body = header(current="/") + f"""
+    body = header("blog") + page_hero(
+        "Case &amp; Blog",
+        "사례·블로그",
+        "건축물 정기점검, 위반건축물 양성화, 공사·해체 감리, 설계 경제성 검토(VE), AI 활용 업무 기록을 "
+        "비식별화해 정리합니다. 건축주와 실무자가 같은 상황을 마주쳤을 때 참고할 수 있도록 숫자와 판단의 근거를 함께 남깁니다.",
+    ) + f"""
 <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">{SITE['tagline']}</p>
-      <h1>현장에서 확인한 것들을,<br />하나씩 정리해 쌓아 둡니다.</h1>
-      <p class="hero-lead">
-        {SITE['name']}가 실제로 맡은 건축물 정기점검과 위반건축물 양성화 검토, 그 밖의 업무 기록을
-        비식별화해 사례로 정리합니다. 건축주와 실무자가 같은 상황을 마주쳤을 때 참고할 수 있도록,
-        숫자와 판단의 근거를 함께 남깁니다.
-      </p>
-      <div class="hero-stats">
-        <div><strong>{len(posts)}</strong><span>정리한 사례</span></div>
-        <div><strong>2026</strong><span>기록 시작</span></div>
-        <div><strong>비식별</strong><span>개인정보 처리 원칙</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap section" id="posts">
-    <div class="section-head">
-      <h2>사례집</h2>
-      <p>분류를 눌러 원하는 주제만 골라 볼 수 있습니다.</p>
-    </div>
+  <section class="wrap section section-top">
     <div class="filters" role="group" aria-label="분류 필터">{chips}</div>
     {feat_html}
     <div class="post-grid" id="post-grid">
@@ -398,42 +585,277 @@ def build_index(posts):
     </div>
     <p class="empty" id="filter-empty" hidden>아직 이 분류에 글이 없습니다.</p>
   </section>
-
-  <section class="wrap section about" id="about-info">
-    <div class="about-grid">
-      <div>
-        <p class="eyebrow">About</p>
-        <h2>미지안 건축사사무소</h2>
-      </div>
-      <div class="about-text">
-        <p>
-          미지안 건축사사무소는 경기도 성남시 분당구 구미동에 있는 건축사사무소입니다.
-          건축물 정기점검과 관리계획서, 위반건축물 양성화 검토, 설계·감리, 공공 공모와 입찰 업무를
-          함께 수행합니다.
-        </p>
-        <p>
-          이 사례집은 그 과정에서 남긴 메모를 정리한 것입니다. 사례에 나오는 건축물과 소유자 정보는
-          비식별화했으며, 수치와 규정 해석은 작성 시점(각 글 상단 날짜) 기준입니다.
-          개별 건축물에 대한 최종 판단은 관할 행정청 협의와 현장 실측으로 확정됩니다.
-        </p>
-      </div>
-    </div>
-  </section>
+  {cta_band("사례를 보셨다면, 우리 건축물은 어떤지 확인해 보세요.",
+            "도면과 대장만으로도 가능성과 방향을 먼저 가늠할 수 있습니다.")}
 </main>
 """ + footer()
 
-    (ROOT / "index.html").write_text(
+    target = ROOT / "blog" / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(
         head(
-            f"{SITE['name']} · 블로그·사례집",
-            SITE["description"],
-            SITE["url"] + "/",
+            f"사례·블로그 | {SITE['name']}",
+            "건축물 정기점검·위반건축물 양성화·공사 해체 감리·VE·AI 건축 업무 사례 기록.",
+            SITE["url"] + "/blog/",
             (SITE["url"] + "/" + featured["cover"]) if featured and featured["cover"] else None,
         ) + body,
         encoding="utf-8",
     )
 
 
-def build_posts(posts):
+# ---------------------------------------------------------------- 미지안 소개
+
+TIMELINE = [
+    ("2020", ["3월 사무소 개설신고", "정기점검 첫 수행", "석면 감리 착수", "최우수상 · 이사장상"]),
+    ("2021", ["해체공사 감리 착수", "성남시 건축사 업무 대행", "수리초 설계공모 공동수급"]),
+    ("2022", ["VE 검토 첫 수행", "석면감리인 평가 '양호'", "학교 석면 설계 확대"]),
+    ("2023", ["최우수상 · 국토교통부 장관상", "학교 시설개선 설계"]),
+    ("2024", ["정기점검 연 40건", "석면감리인 공모전 장려"]),
+    ("2025", ["경기도 허가권자 지정 공사감리자 명부 등재", "최우수상 · 국토교통부 장관상"]),
+    ("2026", ["LH 피해주택 위반건축물 양성화", "AI 점검 체계 구축", "건축물관리 경진대회 참가"]),
+]
+
+AWARDS = [
+    ("2020.12", "우수 건축물관리점검기관 경진대회 최우수상", "한국시설안전공단 이사장 (현 국토안전관리원)"),
+    ("2022.12", "석면해체작업 감리인 평가 '양호'", "한국환경공단"),
+    ("2023.11", "우수 건축물관리점검기관 경진대회 최우수상", "국토교통부 장관"),
+    ("2024.12", "석면해체작업 감리인 발전방향 공모전 장려", "한국환경공단"),
+    ("2025.12", "건축물관리제도 이행 우수기관 경진대회 최우수(기술향상)", "국토교통부 장관"),
+    ("2026", "건축물관리제도 이행 우수기관 경진대회 최우수상", "국토교통부 장관"),
+]
+
+
+def page_about():
+    meaning = [
+        ("美", "아름다울 미", "오래 보아도 좋은 건축, 도시에 어울리는 건축"),
+        ("知", "알 지", "법과 현장을 아는 전문성, 미리 살피는 점검"),
+        ("安", "편안할 안", "쓰는 사람이 편안한 기능, 누구나 쓰기 쉬운 공간"),
+    ]
+    meaning_html = "".join(
+        f'<div class="meaning-card"><span class="meaning-hanja">{h}</span>'
+        f'<h3>{esc(s)}</h3><p>{esc(d)}</p></div>'
+        for h, s, d in meaning
+    )
+
+    timeline_html = "".join(
+        f'<div class="tl-item"><div class="tl-year">{y}</div><ul>'
+        + "".join(f"<li>{esc(x)}</li>" for x in items)
+        + "</ul></div>"
+        for y, items in TIMELINE
+    )
+
+    award_rows = "".join(
+        f"<tr><td class=\"mono\">{when}</td><td>{esc(what)}</td><td>{esc(who)}</td></tr>"
+        for when, what, who in AWARDS
+    )
+
+    body = header("about") + page_hero(
+        "About Mijian",
+        "원칙으로 짓고, 공정하게 지킵니다",
+        "미지안(美知安)은 아름다움과 앎, 그리고 편안함을 담은 이름입니다. "
+        "2020년 3월 문을 연 뒤 건축물의 안전과 가치를 지키는 일을 해 왔습니다.",
+    ) + f"""
+<main>
+  <section class="wrap section section-top">
+    <div class="letter">
+      <div class="letter-side">
+        <p class="eyebrow">인사말</p>
+        <h2>딸의 이름을 걸고<br />일합니다</h2>
+        <span class="rule-short"></span>
+      </div>
+      <div class="letter-body">
+        <p class="letter-lead">'미지안'은 제 딸의 이름입니다. 사무소에 딸의 이름을 붙인 것은,
+          그 이름 앞에 부끄럽지 않은 아빠이자 건축사가 되겠다는 다짐 때문입니다.</p>
+        <p>반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤로 건축물 정기점검,
+          학교 시설 석면 설계·감리, 공사·해체 감리, 인허가 업무까지 건축물의 안전과 가치를 지키는 일에
+          이 원칙을 지켜 왔습니다.</p>
+        <p>맡겨 주신 건물 하나하나를 내 가족이 쓰는 건물처럼 살피겠습니다.</p>
+        <p class="letter-sign">미지안건축사사무소 대표 건축사 <strong>서재원</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>이름의 의미</h2>
+      <p>美知安, 건축의 세 가지 요소를 담았습니다.</p>
+    </div>
+    <div class="meaning-grid">{meaning_html}</div>
+    <div class="meaning-notes">
+      <p><strong>미지(未知)</strong> · 아무도 가지 않은 길을 먼저 엽니다</p>
+      <p><strong>딸의 이름</strong> · 반칙 없이, 공정과 원칙으로</p>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>숫자로 보는 미지안</h2>
+      <p>2020년 3월부터 2026년 10월까지 수행(착수) 기준입니다.</p>
+    </div>
+    {stats_grid(STATS)}
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>연혁</h2>
+      <p>2020년부터 한 해씩 넓혀 온 길</p>
+    </div>
+    <div class="timeline">{timeline_html}</div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>수상 · 평가</h2>
+      <p>건축물관리 경진대회 최우수상 4회를 포함한 외부 기관의 평가입니다.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="info-table">
+        <thead><tr><th>시기</th><th>내용</th><th>수여·주관</th></tr></thead>
+        <tbody>{award_rows}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>사업 영역</h2>
+      <p>건축물의 생애를 네 갈래로 지킵니다.</p>
+    </div>
+    {services_grid()}
+  </section>
+
+  <section class="wrap section section-last">
+    <div class="section-head">
+      <h2>사무소 개요</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="info-table info-table-2col">
+        <tbody>
+          <tr><th>상호</th><td>{SITE['name']} ({SITE['name_en']})</td></tr>
+          <tr><th>대표</th><td>건축사 서재원</td></tr>
+          <tr><th>개설신고</th><td>{SITE['founded']} (건축사사무소 개설신고)</td></tr>
+          <tr><th>사업자등록번호</th><td>{SITE['biz_no']}</td></tr>
+          <tr><th>소재지</th><td>{SITE['address']}</td></tr>
+          <tr><th>주요 업무</th><td>건축물 정기점검·관리계획서, 석면 설계·감리, 공사·해체 감리,
+            설계 경제성 검토(VE), 설계, 인허가·업무대행</td></tr>
+          <tr><th>연락처</th><td><a href="mailto:{SITE['email']}">{SITE['email']}</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {cta_band()}
+</main>
+""" + footer()
+
+    target = ROOT / "about" / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(
+        head(
+            f"미지안 소개 | {SITE['name']}",
+            "원칙으로 짓고 공정하게 지킵니다. 미지안건축사사무소의 이름 뜻, 인사말, 연혁, "
+            "건축물관리 경진대회 최우수상 4회와 주요 실적을 소개합니다.",
+            SITE["url"] + "/about/",
+            SITE["url"] + "/assets/og-about.jpg",
+        ) + body,
+        encoding="utf-8",
+    )
+
+
+# ---------------------------------------------------------------- 무료 진단·문의
+
+def page_contact(posts):
+    steps = [
+        ("01", "문의", "무료 진단 신청 링크나 이메일로 건축물 정보를 보내 주세요."),
+        ("02", "자료 검토", "건축물대장·도면·이행강제금 내역 등 기초 자료를 확인합니다."),
+        ("03", "사전검토 의견", "가능성, 예상 절차, 비용의 큰 틀을 정리해 드립니다."),
+        ("04", "관할청 협의", "필요한 경우 관할 행정청 사전협의로 방향을 확정합니다."),
+    ]
+    steps_html = "".join(
+        f'<div class="step"><span class="step-num">{n}</span><h3>{esc(t)}</h3><p>{esc(d)}</p></div>'
+        for n, t, d in steps
+    )
+
+    prep = [
+        "건축물대장(표제부·전유부)과 토지이용계획확인서",
+        "원 건축허가·사용승인 도면 (가능하면 CAD 포함)",
+        "이행강제금 고지서·납부내역 등 과거 부과 기록",
+        "현재 실내·증축부 현황 사진",
+        "소유권 및 공동주택 공용부분 관련 자료",
+    ]
+    prep_html = "".join(f"<li>{esc(x)}</li>" for x in prep)
+
+    body = header("contact") + page_hero(
+        "Free diagnosis",
+        "무료 진단·문의",
+        "위반건축물 양성화, 건축물 정기점검, 해체·석면 절차까지 — 지금 상태에서 무엇이 가능한지 "
+        "먼저 확인해 드립니다. 도면과 대장만 있어도 방향을 가늠할 수 있습니다.",
+    ) + f"""
+<main>
+  <section class="wrap section section-top">
+    <div class="contact-grid">
+      <a class="contact-card contact-card-main" href="{SITE['diagnosis_url']}" target="_blank" rel="noopener">
+        <p class="eyebrow">무료 진단 신청</p>
+        <h2>위반건축물 양성화<br />무료 진단 신청하기</h2>
+        <p>건축물 정보와 궁금한 점을 남겨 주시면 검토 후 연락드립니다.</p>
+        <span class="btn btn-primary">신청 페이지로 이동 <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <div class="contact-side">
+        <div class="contact-card">
+          <p class="eyebrow">이메일</p>
+          <h3><a href="mailto:{SITE['email']}">{SITE['email']}</a></h3>
+          <p>자료를 첨부해 보내 주시면 더 정확하게 검토할 수 있습니다.</p>
+        </div>
+        <div class="contact-card">
+          <p class="eyebrow">사무소</p>
+          <h3>{SITE['address_short']}</h3>
+          <p>방문 상담은 사전에 이메일로 시간을 정해 주세요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>이렇게 진행됩니다</h2>
+      <p>문의부터 사전검토 의견까지, 보통 자료가 갖춰지면 일주일 안에 정리해 드립니다.</p>
+    </div>
+    <div class="steps">{steps_html}</div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>미리 준비해 주시면 좋은 자료</h2>
+      <p>모두 없어도 괜찮습니다. 있는 것부터 확인합니다.</p>
+    </div>
+    <ul class="prep-list">{prep_html}</ul>
+  </section>
+
+  <section class="wrap section section-last">
+    <div class="section-head">
+      <h2>이런 일을 합니다</h2>
+    </div>
+    {services_grid()}
+  </section>
+</main>
+""" + footer()
+
+    target = ROOT / "contact" / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(
+        head(
+            f"무료 진단·문의 | {SITE['name']}",
+            "위반건축물 양성화 무료 진단 신청과 상담 안내. 이메일 "
+            + SITE['email'] + " 로 문의하실 수 있습니다.",
+            SITE["url"] + "/contact/",
+        ) + body,
+        encoding="utf-8",
+    )
+
+
+# ---------------------------------------------------------------- 글 상세
+
+def page_posts(posts):
     ordered = sorted(posts, key=lambda p: p["date"], reverse=True)
     for idx, post in enumerate(ordered):
         prev_post = ordered[idx + 1] if idx + 1 < len(ordered) else None
@@ -442,20 +864,20 @@ def build_posts(posts):
         def nav_item(p, label, arrow):
             if not p:
                 return '<span class="postnav-item is-empty"></span>'
-            return (f'<a class="postnav-item" href="/{p["path"].rsplit("/", 1)[0]}/">'
+            return (f'<a class="postnav-item" href="{p["href"]}">'
                     f'<span class="postnav-label">{label}</span>'
                     f'<span class="postnav-title">{arrow} {esc(p["title"])}</span></a>')
 
         tags = "".join(f'<span class="tag">#{esc(t)}</span>' for t in post["tags"])
 
-        body = header() + f"""
+        body = header("blog") + f"""
 <main class="post-main">
   <article class="post">
     <div class="wrap wrap-narrow">
-      <a class="back-link" href="/#posts"><span aria-hidden="true">&larr;</span> 사례집으로</a>
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
       <header class="post-header">
         <div class="card-meta">
-          <span class="chip chip-{esc(post['category'].replace(' ', '-'))}">{esc(post['category'])}</span>
+          <span class="chip chip-{post['cat_key']}">{esc(post['category'])}</span>
           <time datetime="{post['date']}">{post['display_date']}</time>
           <span class="read-time">약 {post['read_time']}분</span>
         </div>
@@ -495,26 +917,38 @@ def build_posts(posts):
         )
 
 
-def build_misc(posts):
+# ---------------------------------------------------------------- 기타 파일
+
+def page_misc(posts):
     ordered = sorted(posts, key=lambda p: p["date"], reverse=True)
-    urls = "".join(
+    last = ordered[0]["date"] if ordered else date.today().isoformat()
+
+    entries = [
+        (f"{SITE['url']}/", last, "1.0"),
+        (f"{SITE['url']}/blog/", last, "0.9"),
+        (f"{SITE['url']}/about/", last, "0.7"),
+        (f"{SITE['url']}/contact/", last, "0.7"),
+    ]
+    body_urls = "".join(
+        f"  <url><loc>{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>\n"
+        for u, m, pr in entries
+    )
+    post_urls = "".join(
         f"  <url><loc>{p['url']}</loc><lastmod>{p['date']}</lastmod>"
         f"<changefreq>monthly</changefreq><priority>0.8</priority></url>\n"
         for p in ordered
     )
-    sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>{SITE['url']}/</loc><lastmod>{ordered[0]['date'] if ordered else date.today().isoformat()}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-{urls}</urlset>
-"""
-    (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{body_urls}{post_urls}</urlset>\n",
+        encoding="utf-8",
+    )
 
-    robots = f"""User-agent: *
-Allow: /
-
-Sitemap: {SITE['url']}/sitemap.xml
-"""
-    (ROOT / "robots.txt").write_text(robots, encoding="utf-8")
+    (ROOT / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\n\nSitemap: {SITE['url']}/sitemap.xml\n",
+        encoding="utf-8",
+    )
 
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
 
@@ -528,7 +962,7 @@ Sitemap: {SITE['url']}/sitemap.xml
     <p class="eyebrow">404</p>
     <h1>찾으시는 페이지가 없습니다.</h1>
     <p>주소가 바뀌었거나 아직 올리지 않은 글일 수 있습니다.</p>
-    <a class="btn" href="/">사례집 첫 화면으로</a>
+    <a class="btn btn-primary" href="/">홈으로</a>
   </div>
 </main>
 """ + footer()
@@ -539,7 +973,6 @@ def main():
     posts = [parse_post(p) for p in sorted(CONTENT_DIR.glob("*.md"))]
     posts.sort(key=lambda p: p["date"], reverse=True)
 
-    # 이전 빌드에서 만들어진 글 폴더 정리 (slug 가 바뀐 경우 대비)
     posts_dir = ROOT / "posts"
     keep = {p["slug"] for p in posts}
     if posts_dir.exists():
@@ -547,13 +980,16 @@ def main():
             if child.is_dir() and child.name not in keep:
                 shutil.rmtree(child)
 
-    build_index(posts)
-    build_posts(posts)
-    build_misc(posts)
+    page_home(posts)
+    page_blog(posts)
+    page_about()
+    page_contact(posts)
+    page_posts(posts)
+    page_misc(posts)
 
     print(f"빌드 완료: 글 {len(posts)}편")
     for p in posts:
-        print(f"  - {p['date']}  {p['title']}  ->  /{p['path'].rsplit('/', 1)[0]}/")
+        print(f"  - {p['date']}  [{p['category']}]  {p['title']}  ->  {p['href']}")
 
 
 if __name__ == "__main__":
