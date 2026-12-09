@@ -105,7 +105,8 @@ SERVICES = [
 # ---------------------------------------------------------------- 유틸
 
 def esc(text):
-    return html.escape(text, quote=False)
+    # 제목·요약은 content="…" 속성에도 들어가므로 큰따옴표까지 엔티티로 바꾼다.
+    return html.escape(text, quote=False).replace('"', "&quot;")
 
 
 def cat_key(category):
@@ -130,7 +131,7 @@ def inline(text):
 IMG_RE = re.compile(r"^!\[([^\]]*)\]\(([^)\s]+)\)$")
 
 
-def render_markdown(body):
+def render_markdown(body, title=""):
     out, buf = [], []
 
     def flush():
@@ -156,10 +157,15 @@ def render_markdown(body):
             if not re.match(r"^(https?:)?//", src) and not src.startswith("/"):
                 src = "/" + src.lstrip("./")
             caption = f"<figcaption>{inline(alt)}</figcaption>" if alt else ""
+            img_alt = esc(alt)
+            # 수집 이미지의 기본 대체문구("이미지 01")는 캡션을 붙이지 않고 글 제목으로 설명한다.
+            if re.fullmatch(r"이미지\s*\d+", alt.strip()):
+                caption = ""
+                img_alt = esc(f"{title} 본문 이미지 {alt.strip().split()[-1]}")
             out.append(
                 '<figure class="post-figure">'
                 '<button class="figure-zoom" type="button" aria-label="이미지 크게 보기">'
-                f'<img src="{src}" alt="{esc(alt)}" loading="lazy" decoding="async" /></button>'
+                f'<img src="{src}" alt="{img_alt}" loading="lazy" decoding="async" /></button>'
                 f"{caption}</figure>"
             )
             i += 1
@@ -258,7 +264,7 @@ def parse_post(path):
         "cover_alt": meta.get("cover_alt", title),
         "featured": meta.get("featured", "").lower() in ("true", "yes", "1"),
         "body": body.strip(),
-        "html": render_markdown(body.strip()),
+        "html": render_markdown(body.strip(), title),
         "read_time": read_time(body),
         "url": f"{SITE['url']}/posts/{slug}/",
         "path": f"posts/{slug}/index.html",
