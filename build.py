@@ -365,8 +365,7 @@ def build_index(posts):
   </a>
 </section>"""
 
-    cards = "\n".join(card(p) for p in rest) if rest else (
-        '<p class="empty">아직 이 분류에 글이 없습니다.</p>')
+    cards = "\n".join(card(p) for p in rest)
 
     body = header(current="/") + f"""
 <main>
