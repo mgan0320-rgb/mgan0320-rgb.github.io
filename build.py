@@ -59,7 +59,9 @@ SITE = {
     "representative": "대표 서재원 건축사",
     "address": "경기도 성남시 분당구 탄천상로 164, A동 4층 457호",
     "address_short": "경기도 성남시 분당구 탄천상로 164, A동 4층",
-    "email": "iconinc@naver.com",
+    "email": "mabc0320@gmail.com",
+    "tel": "070-8211-0324",
+    "fax": "050-4492-0175",
     "biz_no": "880-07-01549",
     "founded": "2020년 3월 18일",
     "diagnosis_url": "https://naver.me/GVVmRnxT",
@@ -344,6 +346,7 @@ def footer():
     </div>
     <div class="footer-meta">
       <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:{SITE['tel']}">{SITE['tel']}</a></p>
       <p><span class="label">소재지</span> {SITE['address']}</p>
       <p><span class="label">이메일</span> <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
       <p class="copy">&copy; {date.today().year} {SITE['name']}. All rights reserved.</p>
@@ -738,7 +741,9 @@ def page_about():
           <tr><th>소재지</th><td>{SITE['address']}</td></tr>
           <tr><th>주요 업무</th><td>건축물 정기점검·관리계획서, 석면 설계·감리, 공사·해체 감리,
             설계 경제성 검토(VE), 설계, 인허가·업무대행</td></tr>
-          <tr><th>연락처</th><td><a href="mailto:{SITE['email']}">{SITE['email']}</a></td></tr>
+          <tr><th>대표전화</th><td><a href="tel:{SITE['tel']}">{SITE['tel']}</a></td></tr>
+          <tr><th>팩스</th><td>{SITE['fax']}</td></tr>
+          <tr><th>이메일</th><td><a href="mailto:{SITE['email']}">{SITE['email']}</a></td></tr>
         </tbody>
       </table>
     </div>
@@ -802,6 +807,11 @@ def page_contact(posts):
       </a>
       <div class="contact-side">
         <div class="contact-card">
+          <p class="eyebrow">전화</p>
+          <h3><a href="tel:{SITE['tel']}">{SITE['tel']}</a></h3>
+          <p>평일 09:00~18:00. 통화가 어려우면 문자나 이메일로 남겨 주세요.</p>
+        </div>
+        <div class="contact-card">
           <p class="eyebrow">이메일</p>
           <h3><a href="mailto:{SITE['email']}">{SITE['email']}</a></h3>
           <p>자료를 첨부해 보내 주시면 더 정확하게 검토할 수 있습니다.</p>
@@ -845,8 +855,8 @@ def page_contact(posts):
     target.write_text(
         head(
             f"무료 진단·문의 | {SITE['name']}",
-            "위반건축물 양성화 무료 진단 신청과 상담 안내. 이메일 "
-            + SITE['email'] + " 로 문의하실 수 있습니다.",
+            "위반건축물 양성화 무료 진단 신청과 상담 안내. 대표전화 "
+            + SITE['tel'] + ", 이메일 " + SITE['email'] + " 로 문의하실 수 있습니다.",
             SITE["url"] + "/contact/",
         ) + body,
         encoding="utf-8",
