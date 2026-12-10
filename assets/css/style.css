@@ -979,6 +979,8 @@ body.lightbox-open { overflow: hidden; }
 /* ---------------------------------------------------------------- info table */
 
 .table-wrap { overflow-x: auto; }
+.post-table { min-width: 640px; }
+.post-table td { vertical-align: top; }
 .info-table {
   width: 100%;
   border-collapse: collapse;

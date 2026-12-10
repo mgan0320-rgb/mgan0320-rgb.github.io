@@ -218,6 +218,37 @@ def render_markdown(body, title=""):
             )
             continue
 
+        # 마크다운 표(| a | b | / | --- | --- |) → 표 블록
+        if stripped.startswith("|") and i + 1 < len(lines):
+            sep = lines[i + 1].strip()
+            if re.match(r"^\|[\s:|-]+\|$", sep) and "-" in sep:
+                flush()
+
+                def _cells(row):
+                    row = row.strip()
+                    if row.startswith("|"):
+                        row = row[1:]
+                    if row.endswith("|"):
+                        row = row[:-1]
+                    return [c.strip() for c in row.split("|")]
+
+                head = _cells(stripped)
+                i += 2
+                rows = []
+                while i < len(lines) and lines[i].strip().startswith("|"):
+                    rows.append(_cells(lines[i]))
+                    i += 1
+                thead = "".join(f"<th>{inline(c)}</th>" for c in head)
+                tbody = "".join(
+                    "<tr>" + "".join(f"<td>{inline(c)}</td>" for c in row) + "</tr>"
+                    for row in rows
+                )
+                out.append(
+                    '<div class="table-wrap"><table class="info-table post-table">'
+                    f"<thead><tr>{thead}</tr></thead><tbody>{tbody}</tbody></table></div>"
+                )
+                continue
+
         m = IMG_RE.match(stripped)
         if m:
             flush()
