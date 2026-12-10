@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot; | 미지안 건축사사무소</title>
+<meta name="description" content="입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화면을 열어 건축사사무소가 단독으로 참가할 수 있는지 판단한 뒤, 입찰서 제출 시작 시각에 맞춰 노션 일정을 만드는 방식을 정리했습니다." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/bid-auto-02-g2b/" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot; | 미지안 건축사사무소" />
+<meta property="og:description" content="입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화면을 열어 건축사사무소가 단독으로 참가할 수 있는지 판단한 뒤, 입찰서 제출 시작 시각에 맞춰 노션 일정을 만드는 방식을 정리했습니다." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/bid-auto-02-g2b/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/bid-auto-02-g2b/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot; | 미지안 건축사사무소" />
+<meta name="twitter:description" content="입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화면을 열어 건축사사무소가 단독으로 참가할 수 있는지 판단한 뒤, 입찰서 제출 시작 시각에 맞춰 노션 일정을 만드는 방식을 정리했습니다." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/bid-auto-02-g2b/cover.jpg" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/style.css?v=55873f7128" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M4 27V5l12 9 12-9v22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M11 27v-7h10v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
+      <span class="brand-text">
+        <strong>미지안 건축사사무소</strong>
+        <span class="brand-en">MIGIAN Architects</span>
+      </span>
+    </a>
+    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a></nav>
+  </div>
+</header>
+<main class="post-main">
+  <article class="post">
+    <div class="wrap wrap-narrow">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
+      <header class="post-header">
+        <div class="card-meta">
+          <span class="chip chip-ai">AI 건축·업무 활용</span>
+          <time datetime="2026-12-10">2026. 12. 10.</time>
+          <span class="read-time">약 3분</span>
+        </div>
+        <h1 class="post-title">&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot;</h1>
+        <p class="post-summary">입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화면을 열어 건축사사무소가 단독으로 참가할 수 있는지 판단한 뒤, 입찰서 제출 시작 시각에 맞춰 노션 일정을 만드는 방식을 정리했습니다.</p>
+      </header>
+    </div>
+
+    <div class="wrap wrap-narrow">
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p><a href="/posts/bid-auto-01-excel-macro/">① 엑셀 매크로</a>는 나라장터 검색 화면까지 열어 주었습니다. 하지만 정작 하루 중 가장 시간이 드는 일은 그다음, <strong>&quot;이 중에 우리가 들어갈 수 있는 공고가 있나&quot;</strong>를 하나씩 열어 보는 일이었습니다. 이번 편은 그 판단까지 AI에게 맡긴 나라장터 편입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/cover.jpg" alt="표지 — 나라장터 입찰 공고" loading="lazy" decoding="async" /></button><figcaption>표지 — 나라장터 입찰 공고</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/fig-01.jpg" alt="그림 1 — 시리즈 지도" loading="lazy" decoding="async" /></button><figcaption>그림 1 — 시리즈 지도</figcaption></figure>
+<h2>같은 검색, 다른 결과</h2>
+<p>매크로의 기본값이었던 공고명 '설계', 공고기관 '성남'으로 오늘 검색해 보면 8건이 나옵니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/screen-g2b-result.jpg" alt="나라장터 검색 결과 실제 화면 — 설계, 공고기관 성남" loading="lazy" decoding="async" /></button><figcaption>나라장터 검색 결과 실제 화면 — 설계, 공고기관 성남</figcaption></figure>
+<p>학교 급식실, 광역BRT 실시설계, 정수장 보강, 하천 정비… 같은 '설계'라도 성격이 다 다릅니다. 이 중에는 건축사사무소가 참가할 수 없는 전기·통신·소방 설계나 엔지니어링 용역도 섞여 있습니다. 목록만 보고는 알 수 없고, 공고마다 상세 화면을 열어 업종·면허 조건을 봐야 합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/capture-01.jpg" alt="캡처 1 — 검색 결과를 보는 AI의 기준" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 검색 결과를 보는 AI의 기준</figcaption></figure>
+<h2>두 갈래로 찾는다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/fig-02.jpg" alt="그림 2 — VE와 설계 두 갈래 검색 조건" loading="lazy" decoding="async" /></button><figcaption>그림 2 — VE와 설계 두 갈래 검색 조건</figcaption></figure>
+<p>검색은 두 갈래입니다. 기간은 최근 1개월, 실공고, 입찰마감 제외, 업무 전체입니다.</p>
+<ul><li><strong>VE</strong>: 공고명에 대문자 'VE', 공고기관에 '경기'</li><li><strong>설계</strong>: 공고명에 '설계', 공고기관에 '성남' — 엑셀 매크로의 기본값 그대로</li></ul>
+<p>두 검색 모두 <strong>마지막 페이지까지</strong> 확인하고, 같은 공고는 공고번호와 차수로 한 건으로 합칩니다.</p>
+<h2>건축사사무소가 단독으로 들어갈 수 있나</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/fig-03.jpg" alt="그림 3 — 참가자격에 따른 세 갈래 판단" loading="lazy" decoding="async" /></button><figcaption>그림 3 — 참가자격에 따른 세 갈래 판단</figcaption></figure>
+<p>AI가 공고마다 상세 화면을 열어 업종·면허 조건을 보고 세 갈래로 나눕니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>판단</th><th>기준</th><th>처리</th></tr></thead><tbody><tr><td>일정 생성</td><td>건축사사무소가 단독으로 참가할 수 있는 면허 그룹에 포함</td><td>노션 일정 만들기</td></tr><tr><td>확인 필요</td><td>공동수급 필수, 업종이 확인되지 않음</td><td>브리핑에 올려 사람이 판단</td></tr><tr><td>제외</td><td>건설엔지니어링·전기·통신·소방 전용</td><td>기록만</td></tr></tbody></table></div>
+<p>저희 사무소는 건축사사무소 면허로 참가할 수 있는 공고에만 입찰합니다. 그래서 이 판단이 검색보다 중요했습니다. 애매한 것은 AI가 '제외'로 넘기지 않고 '확인 필요'로 올리게 했습니다. 놓치는 것보다 한 번 더 보는 쪽이 낫기 때문입니다.</p>
+<h2>공고 1건 = 일정 1개, 입찰이 열리는 순간에</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/fig-04.jpg" alt="그림 4 — 나라장터 일정 규칙과 핵심 요약" loading="lazy" decoding="async" /></button><figcaption>그림 4 — 나라장터 일정 규칙과 핵심 요약</figcaption></figure>
+<p>참가할 수 있는 공고는 노션 '나라장터(입찰)' 프로젝트에 일정으로 들어갑니다.</p>
+<ul><li><strong>날짜</strong>는 실제 <strong>입찰서 제출이 시작되는 시각</strong>입니다. 확인하지 못하면 만들지 않고 보류합니다.</li><li><strong>제목</strong>은 <code>{공고명} 설계 입찰 시작</code> 또는 <code>… VE 입찰 시작</code>입니다.</li><li>저장하기 전에 공고 <strong>직접 링크를 열어 제목과 번호를 대조</strong>합니다.</li><li>본문 맨 앞에는 <strong>📌 핵심 요약</strong>을 둡니다. 입찰서 제출 시작·마감, 개찰, 자격등록 마감, 참가 지역, 낙찰하한율, 낙찰방법, 기초금액입니다.</li></ul>
+<p>핵심 요약에는 <strong>검토용 투찰 금액</strong>도 들어갑니다. 공개된 기초금액과 공고의 낙찰하한율로 계산하되, 조건이 단순할 때만 계산하고 복잡한 조건이 붙으면 보류합니다. 추첨번호 후보도 함께 적지만, AI는 &quot;어느 번호가 유리하다는 근거는 없고 최종 결정은 담당자&quot;라고 반드시 함께 씁니다. 금액과 번호는 어디까지나 <strong>검토용 가정</strong>입니다.</p>
+<h2>처음엔 따로, 지금은 함께</h2>
+<p>나라장터 검색은 처음에 별도의 예약 작업으로 돌렸습니다. 그런데 같은 시각에 다른 작업들도 돌다 보니 같은 공고가 두 번 등록될 위험이 보였습니다. 지금은 ③ 설계공모, ④ K아파트와 함께 <strong>매일 오전 8시 하나의 통합 작업</strong>으로 돕니다. 그 이야기는 <a href="/posts/bid-auto-04-kapt-briefing/">④편</a>에서 이어집니다.</p>
+<h2>마치며</h2>
+<p>엑셀 매크로가 &quot;화면까지 데려다주는&quot; 도구였다면, 지금의 AI는 <strong>&quot;들어갈 수 있는 공고만 골라 달력에 꽂아 주는&quot;</strong> 동료입니다. 입찰 담당 직원은 아침에 달력을 열어, 입찰이 열리는 시각과 핵심 요약만 보고 움직입니다.</p>
+      </div>
+      <div class="post-tags"><span class="tag">#업무 자동화</span><span class="tag">#나라장터</span><span class="tag">#입찰 공고</span><span class="tag">#참가자격</span><span class="tag">#건축사사무소</span><span class="tag">#노션</span><span class="tag">#예약 작업</span><span class="tag">#AI 활용</span></div>
+      <p class="disclaimer">
+        이 글은 2026. 12. 10. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/bid-auto-03-design-competition/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; &quot;[입찰 공고 자동화 ③] 건축 설계공모 — 다섯 곳에서 찾고, 한 줄로 모은다&quot;</span></a>
+        <a class="postnav-item" href="/posts/bid-auto-01-excel-macro/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; &quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot;</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M4 27V5l12 9 12-9v22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M11 27v-7h10v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
+      <div>
+        <strong>미지안 건축사사무소</strong>
+        <p>원칙으로 짓고, 공정하게 지킵니다</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
+      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
+      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=a7bf69b085" defer></script>
+</body>
+</html>

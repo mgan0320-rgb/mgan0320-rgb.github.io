@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot; | 미지안 건축사사무소</title>
+<meta name="description" content="입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/bid-auto-01-excel-macro/" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot; | 미지안 건축사사무소" />
+<meta property="og:description" content="입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/bid-auto-01-excel-macro/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/bid-auto-01-excel-macro/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot; | 미지안 건축사사무소" />
+<meta name="twitter:description" content="입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/bid-auto-01-excel-macro/cover.jpg" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/style.css?v=55873f7128" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M4 27V5l12 9 12-9v22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M11 27v-7h10v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
+      <span class="brand-text">
+        <strong>미지안 건축사사무소</strong>
+        <span class="brand-en">MIGIAN Architects</span>
+      </span>
+    </a>
+    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a></nav>
+  </div>
+</header>
+<main class="post-main">
+  <article class="post">
+    <div class="wrap wrap-narrow">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
+      <header class="post-header">
+        <div class="card-meta">
+          <span class="chip chip-ai">AI 건축·업무 활용</span>
+          <time datetime="2026-12-10">2026. 12. 10.</time>
+          <span class="read-time">약 4분</span>
+        </div>
+        <h1 class="post-title">&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot;</h1>
+        <p class="post-summary">입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다.</p>
+      </header>
+    </div>
+
+    <div class="wrap wrap-narrow">
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>건축사사무소에도 매일 아침 하는 일이 있습니다. <strong>입찰 공고 확인</strong>입니다. 나라장터에 우리 사무소가 참가할 수 있는 설계 용역이 올라왔는지, 공동주택(K-apt)에 외벽보수 설계·감리 입찰이 나왔는지, 설계공모는 어디에 새로 떴는지. 사이트를 돌며 같은 검색어를 넣는 일이 매일 반복됩니다.</p>
+<p>저희는 이 일을 네 단계로 바꿔 왔고, 그 과정을 네 편으로 정리합니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>편</th><th>내용</th></tr></thead><tbody><tr><td><strong>① 엑셀 매크로</strong> (이 글)</td><td>VBA가 크롬을 열어 나라장터 검색까지</td></tr><tr><td><a href="/posts/bid-auto-02-g2b/">② 나라장터</a></td><td>AI가 검색하고 참가자격까지 판단해 노션 달력에</td></tr><tr><td><a href="/posts/bid-auto-03-design-competition/">③ 설계공모</a></td><td>다섯 곳의 공모를 한 장의 표로</td></tr><tr><td><a href="/posts/bid-auto-04-kapt-briefing/">④ K아파트 + 통합 브리핑</a></td><td>세 갈래를 매일 오전 8시 한 장의 브리핑으로</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/cover.jpg" alt="표지 — 엑셀 매크로로 시작했다" loading="lazy" decoding="async" /></button><figcaption>표지 — 엑셀 매크로로 시작했다</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/fig-01.jpg" alt="그림 1 — 시리즈 지도" loading="lazy" decoding="async" /></button><figcaption>그림 1 — 시리즈 지도</figcaption></figure>
+<h2>시트 한 장이 '설정 화면'이었다</h2>
+<p>첫 도구는 2026년 6월에 만든 엑셀 파일 <code>260629-나라장터_매크로.xlsm</code>입니다. 시트를 열면 이렇게 생겼습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/capture-01.jpg" alt="캡처 1 — 나라장터 매크로 엑셀 시트" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 나라장터 매크로 엑셀 시트</figcaption></figure>
+<ul><li><strong>B5</strong>: 사이트 주소 (나라장터)</li><li><strong>B12, B13 (노란 칸)</strong>: 검색어 — 공고명 '설계', 기관명 '성남'</li><li><strong>D8~D15</strong>: 나라장터 화면에서 눌러야 할 버튼과 입력칸의 위치(XPath)</li></ul>
+<p>사용법은 시트 위에 적혀 있는 두 줄이 전부였습니다. &quot;노란색 칸을 변경하고, ALT + F8을 누르면 크롬으로 자동 실행됩니다.&quot; 맨 위의 빨간 칸은 &quot;이동 금지&quot; 표시입니다. 코드가 셀 주소로 값을 읽기 때문에, 행을 끼워 넣거나 칸을 옮기면 매크로가 엉뚱한 값을 읽습니다.</p>
+<h2>VBA 코드는 다섯 단계였다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/fig-02.jpg" alt="그림 2 — VBA 코드의 다섯 단계" loading="lazy" decoding="async" /></button><figcaption>그림 2 — VBA 코드의 다섯 단계</figcaption></figure>
+<p>코드는 SeleniumBasic(엑셀에서 크롬 드라이버를 부리는 라이브러리)을 씁니다. 사람이 누르던 순서를 그대로 옮겼습니다.</p>
+<ol><li>시트에서 주소·검색어·XPath를 읽는다</li><li>크롬을 열고 나라장터에 접속한다</li><li>입찰 → 입찰공고목록 → 상세조건을 차례로 누른다</li><li>공고명과 기관명을 입력하고 '공고기관'을 체크한다</li><li>검색을 누르고 &quot;완료&quot; 메시지를 띄운다</li></ol>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/capture-02.jpg" alt="캡처 2 — 매크로가 채우던 나라장터 상세조건 화면" loading="lazy" decoding="async" /></button><figcaption>캡처 2 — 매크로가 채우던 나라장터 상세조건 화면</figcaption></figure>
+<p>지금 같은 화면을 열어 공고명 '설계', 공고기관 '성남'을 넣어 보면 위와 같습니다. 매크로는 이 화면을 사람 대신 채웠습니다.</p>
+<h2>AI를 어떻게 썼나 — 말로 설명하고, 막히면 다시</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/fig-03.jpg" alt="그림 3 — 말로 시키고 고쳐 가며 만든 과정" loading="lazy" decoding="async" /></button><figcaption>그림 3 — 말로 시키고 고쳐 가며 만든 과정</figcaption></figure>
+<p>저는 VBA를 따로 배우지 않았습니다. &quot;나라장터에서 공고명 '설계', 기관 '성남'으로 검색하는 매크로를 만들어 줘&quot;라고 말하고, AI가 쓴 코드를 붙여 넣어 실행했습니다. 막히면 그 상황을 그대로 다시 물었습니다.</p>
+<p>두 번 크게 막혔습니다.</p>
+<ul><li><strong>기관명이 입력되지 않았다.</strong> 나라장터의 기관명 칸은 키보드로 친 글자만 인식하도록 만들어져 있어서, 값을 그냥 넣으면 검색에 반영되지 않았습니다. AI가 값을 넣은 뒤 '입력했다'는 신호(input·change 이벤트)를 직접 일으키는 방법으로 고쳤습니다.</li><li><strong>검색 결과가 0건이었다.</strong> 엑셀 칸에 실수로 들어간 앞뒤 띄어쓰기 때문이었습니다. 코드에 <code>Trim</code>이 추가됐고, 그 흔적이 주석으로 남아 있습니다.</li></ul>
+<div class="code-block"><span class="code-lang">vb</span><pre><code class="language-vb">' ★수정됨: Trim 함수를 추가하여 엑셀 셀에 잘못 들어간 앞뒤 띄어쓰기를 자동 삭제합니다.
+val_NoticeName = Trim(.Range("B12").Value)   ' 공고명 (B12 셀)
+val_Institution = Trim(.Range("B13").Value)  ' 기관명 (B13 셀 - 이곳의 단어를 바꿉니다)</code></pre></div>
+<p>XPath는 크롬 개발자 도구에서 해당 버튼을 찍고 '전체 XPath 복사'로 가져와 D열에 붙였습니다. 코드 안에 주소를 박아 두지 않고 시트에 꺼내 둔 덕분에, 화면이 조금 바뀌면 코드를 열지 않고 D열만 고치면 됐습니다.</p>
+<h2>매크로는 '검색까지'였다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/fig-04.jpg" alt="그림 4 — 매크로의 네 가지 한계" loading="lazy" decoding="async" /></button><figcaption>그림 4 — 매크로의 네 가지 한계</figcaption></figure>
+<p>매크로는 손을 덜어 줬지만, 하루 일을 끝내 주지는 못했습니다.</p>
+<ul><li><strong>화면이 바뀌면 멈춘다.</strong> XPath는 화면 구조의 주소라, 나라장터가 바뀌면 다시 따야 합니다.</li><li><strong>사람이 실행해야 한다.</strong> 매일 엑셀을 열고 ALT+F8을 눌러야 했습니다.</li><li><strong>판단은 못 한다.</strong> 검색 결과 중 건축사사무소가 참가할 수 있는 공고가 무엇인지는 결국 사람이 하나씩 열어 봤습니다.</li><li><strong>기록이 남지 않는다.</strong> 결과는 화면에만 있고, 일정 등록과 공유는 따로 손으로 했습니다.</li></ul>
+<p>중간에는 같은 일을 파이썬으로도 만들어 썼습니다. 그리고 지금은 이 네 가지를 AI가 맡습니다. 매일 아침 정해진 시각에 스스로 검색하고, 공고를 열어 참가자격을 판단하고, 노션 달력에 일정을 넣습니다. 다음 편에서 나라장터부터 보겠습니다.</p>
+<h2>마치며</h2>
+<p>이 엑셀 파일은 지금 쓰지 않습니다. 그래도 시작점으로서 의미가 있었습니다. <strong>&quot;무엇을, 어떤 순서로 누르는가&quot;</strong>를 처음으로 글로 적어 본 것이 이 시트였고, 그 순서가 그대로 지금 AI에게 주는 지침의 뼈대가 되었습니다.</p>
+      </div>
+      <div class="post-tags"><span class="tag">#업무 자동화</span><span class="tag">#엑셀 매크로</span><span class="tag">#VBA</span><span class="tag">#SeleniumBasic</span><span class="tag">#나라장터</span><span class="tag">#XPath</span><span class="tag">#AI 활용</span><span class="tag">#입찰 공고</span></div>
+      <p class="disclaimer">
+        이 글은 2026. 12. 10. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/bid-auto-02-g2b/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; &quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot;</span></a>
+        <a class="postnav-item" href="/posts/ai-haeche-cost-review-case/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; 통화 한 통에서 개략내역서까지 — AI와 함께 한 해체공사비·감리비 검토 (○○ 공공기관 자동차 검사소 5개 동)</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M4 27V5l12 9 12-9v22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M11 27v-7h10v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
+      <div>
+        <strong>미지안 건축사사무소</strong>
+        <p>원칙으로 짓고, 공정하게 지킵니다</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
+      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
+      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=a7bf69b085" defer></script>
+</body>
+</html>
