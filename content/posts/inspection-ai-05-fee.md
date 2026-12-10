@@ -9,7 +9,7 @@ cover_alt: 정기점검 AI 착수 시리즈 5편 업무대가 산출 표지
 slug: inspection-ai-05-fee
 ---
 
-안녕하세요, 미지안 건축사사무소입니다.
+안녕하세요, 미지안 건축사사무소입니다. 이 글은 정기점검 AI 착수 시리즈의 한 편이고, 시리즈 전체 흐름은 [개요 편](/posts/inspection-ai-00-overview/)에 정리했습니다.
 
 정기점검 착수자료 시리즈 다섯 번째는 **⑤ 업무대가**입니다. 앞의 [③ 건축물대장](/posts/inspection-ai-03-building-register/)과 [④ 배치도](/posts/inspection-ai-04-site-plan/)가 "받아 오는" 일이었다면, 업무대가는 **판단이 들어가는** 첫 단계입니다.
 
