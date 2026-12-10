@@ -61,7 +61,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .brand { display: flex; align-items: center; gap: 12px; color: var(--navy); }
-.logo-mark { width: 34px; height: 34px; flex: 0 0 auto; color: var(--navy); }
+.logo-mark { width: 42px; height: 44px; flex: 0 0 auto; color: var(--navy); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
 .brand-text strong { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; }
 .brand-en {
@@ -1101,7 +1101,7 @@ body.lightbox-open { overflow: hidden; }
   .wrap { padding: 0 20px; }
   body { font-size: 19px; line-height: 1.8; }
   .header-inner { min-height: 68px; gap: 12px; }
-  .logo-mark { width: 28px; height: 28px; }
+  .logo-mark { width: 34px; height: 36px; }
   .brand-text strong { font-size: 18px; }
   .brand-en { display: none; }
   .site-nav { gap: 14px; font-size: 15.5px; }
