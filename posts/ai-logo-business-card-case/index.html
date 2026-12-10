@@ -4,19 +4,19 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원을 보여 주고 받은 로고 4안에서 '□△○가 뚫린 큐브'를 고르고, 5mm 모눈의 도면 같은 명함을 만든 뒤, 젠스파크에서 1:1로 뽑아 보니 글자가 너무 작아 다시 Claude에게 보편적 기준을 묻고 고친 이야기를 버전별로 정리했습니다." />
+<meta name="description" content="미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원으로 시작한 로고 시안이 '나이키처럼' 10안을 거쳐 결국 예전에 쓰던 연필 큐브로 돌아오고, 도면 같은 명함이 되기까지. 젠스파크 v1~v8과 Claude를 오가며, 특히 '2포인트 키워 달라'가 실제로는 1pt였다는 걸 알아챈 순간까지 버전별로 정리했습니다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-logo-business-card-case/" />
 <meta name="theme-color" content="#0f2a4a" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원을 보여 주고 받은 로고 4안에서 '□△○가 뚫린 큐브'를 고르고, 5mm 모눈의 도면 같은 명함을 만든 뒤, 젠스파크에서 1:1로 뽑아 보니 글자가 너무 작아 다시 Claude에게 보편적 기준을 묻고 고친 이야기를 버전별로 정리했습니다." />
+<meta property="og:description" content="미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원으로 시작한 로고 시안이 '나이키처럼' 10안을 거쳐 결국 예전에 쓰던 연필 큐브로 돌아오고, 도면 같은 명함이 되기까지. 젠스파크 v1~v8과 Claude를 오가며, 특히 '2포인트 키워 달라'가 실제로는 1pt였다는 걸 알아챈 순간까지 버전별로 정리했습니다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-logo-business-card-case/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-logo-business-card-case/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원을 보여 주고 받은 로고 4안에서 '□△○가 뚫린 큐브'를 고르고, 5mm 모눈의 도면 같은 명함을 만든 뒤, 젠스파크에서 1:1로 뽑아 보니 글자가 너무 작아 다시 Claude에게 보편적 기준을 묻고 고친 이야기를 버전별로 정리했습니다." />
+<meta name="twitter:description" content="미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원으로 시작한 로고 시안이 '나이키처럼' 10안을 거쳐 결국 예전에 쓰던 연필 큐브로 돌아오고, 도면 같은 명함이 되기까지. 젠스파크 v1~v8과 Claude를 오가며, 특히 '2포인트 키워 달라'가 실제로는 1pt였다는 걸 알아챈 순간까지 버전별로 정리했습니다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-logo-business-card-case/cover.jpg" />
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" />
@@ -47,60 +47,70 @@
         <div class="card-meta">
           <span class="chip chip-ai">AI 건축·업무 활용</span>
           <time datetime="2026-12-10">2026. 12. 10.</time>
-          <span class="read-time">약 5분</span>
+          <span class="read-time">약 6분</span>
         </div>
         <h1 class="post-title">&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot;</h1>
-        <p class="post-summary">미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원을 보여 주고 받은 로고 4안에서 '□△○가 뚫린 큐브'를 고르고, 5mm 모눈의 도면 같은 명함을 만든 뒤, 젠스파크에서 1:1로 뽑아 보니 글자가 너무 작아 다시 Claude에게 보편적 기준을 묻고 고친 이야기를 버전별로 정리했습니다.</p>
+        <p class="post-summary">미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원으로 시작한 로고 시안이 '나이키처럼' 10안을 거쳐 결국 예전에 쓰던 연필 큐브로 돌아오고, 도면 같은 명함이 되기까지. 젠스파크 v1~v8과 Claude를 오가며, 특히 '2포인트 키워 달라'가 실제로는 1pt였다는 걸 알아챈 순간까지 버전별로 정리했습니다.</p>
       </header>
     </div>
 
     <div class="wrap wrap-narrow">
       <div class="post-body">
         <p>안녕하세요, 미지안 건축사사무소입니다.</p>
-<p>사무소 로고를 새로 만들고 명함을 다시 찍었습니다. 디자이너에게 맡기지 않고 AI와 함께 만들었습니다. 그런데 한 번에 &quot;짜잔&quot; 하고 나온 것이 아닙니다. Claude, 젠스파크, ChatGPT를 오가며 아홉 번쯤 고쳤습니다. 이번 글은 그 오간 기록입니다.</p>
+<p>사무소 로고를 새로 다듬고 명함을 다시 만들었습니다. 디자이너에게 맡기지 않고 AI와 함께 만들었습니다. 그런데 한 번에 &quot;짜잔&quot; 하고 나온 것이 아닙니다. Claude, 젠스파크, ChatGPT를 오가며 열 번쯤 고쳤습니다. 이번 글은 그 오간 기록입니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/cover.jpg" alt="표지 — 로고 하나, 명함 넉 장" loading="lazy" decoding="async" /></button><figcaption>표지 — 로고 하나, 명함 넉 장</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-01.jpg" alt="그림 1 — 로고와 명함을 만든 전체 흐름" loading="lazy" decoding="async" /></button><figcaption>그림 1 — 로고와 명함을 만든 전체 흐름</figcaption></figure>
-<h2>1. 지명원을 보여 주고 &quot;뜻을 담은 로고 4가지&quot;</h2>
-<p>시작은 10월 말이었습니다. 사무소 지명원(소개 자료)을 Claude에게 보여 주고 이렇게 물었습니다.</p>
+<h2>1. 같은 질문을 두 AI에게</h2>
+<p>시작은 10월 말, 사무소 지명원(소개 자료)이었습니다. 지명원을 올리고 이렇게 물었습니다.</p>
 <blockquote><p>미지안 건축사사무소의 지명원인데, 이 지명원을 보고 로고를 좀 만들려고 해. 이 뜻을 지닌 로고를 한 네 가지 정도 제안을 한번 해 줘 봐.</p></blockquote>
-<p>Claude는 지명원의 색(네이비·크림·테라코타)을 그대로 써서 네 가지 안을 한 화면에 그려 왔습니다.</p>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-02.jpg" alt="그림 2 — Claude가 처음 제안한 로고 4안" loading="lazy" decoding="async" /></button><figcaption>그림 2 — Claude가 처음 제안한 로고 4안</figcaption></figure>
-<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>안</th><th>이름</th><th>담은 뜻</th></tr></thead><tbody><tr><td>A</td><td>美知安 인장</td><td>사무소 이름 세 글자를 도장처럼 세로로</td></tr><tr><td>B</td><td>세 요소의 집</td><td>지붕·기둥·기단을 美·安·知로</td></tr><tr><td>C</td><td>미지(未知)로 열린 문</td><td>한 모서리가 열린 사각형, 아무도 가지 않은 길</td></tr><tr><td>D</td><td>ㅁㅈㅇ 모노그램</td><td>'미지안' 초성을 기하 도형으로</td></tr></tbody></table></div>
-<p>같은 질문을 ChatGPT에도 던져 봤습니다. 한 AI의 답만 보면 그 AI의 취향에 갇히기 때문입니다. 여러 안을 놓고 고민한 끝에 <strong>B안의 방향</strong>, 건축의 기본 요소로 이름을 풀어내는 쪽을 골랐습니다.</p>
-<h2>2. 큐브가 되다 — 그런데 스티커 같았다</h2>
-<p>B안은 다듬어지면서 '집'에서 <strong>□△○가 세 면에 뚫린 상자(큐브)</strong>로 바뀌었습니다. 그런데 그려 놓고 보니 이상했습니다. 상자는 입체인데, 면 위의 도형은 그냥 붙여 놓은 스티커처럼 보였습니다.</p>
-<p>이걸 그대로 말했더니, Claude가 세 가지 해법을 그려 왔습니다.</p>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-03.jpg" alt="그림 3 — 큐브 입체감 수정 제안 세 가지" loading="lazy" decoding="async" /></button><figcaption>그림 3 — 큐브 입체감 수정 제안 세 가지</figcaption></figure>
-<ul><li><strong>① 깊이 있는 구멍</strong> — 상자를 두께 있는 벽으로 보고 도형을 파낸 구멍으로</li><li><strong>② 숨은선 관통</strong> — 도면의 점선으로 반대편까지 뚫린 것을 표시</li><li><strong>③ 세 입체</strong> — 육면체·삼각기둥·원기둥을 나란히</li></ul>
-<p>②는 가장 도면다웠지만 작은 크기에서 선이 너무 많았고, ③은 '하나의 상자'라는 형태가 사라졌습니다. 그래서 <strong>①을 골랐고, 이것이 지금의 로고</strong>입니다. 작은 크기에서는 선을 굵게 한 버전을 따로 씁니다.</p>
-<h2>3. 로고에 담은 이야기</h2>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-04.jpg" alt="그림 4 — 로고와 명함이 함께 쓰는 네 가지 약속" loading="lazy" decoding="async" /></button><figcaption>그림 4 — 로고와 명함이 함께 쓰는 네 가지 약속</figcaption></figure>
-<ul><li><strong>美·知·安</strong> — 미지안의 '지'는 땅 지(地)가 아니라 알 지(知)입니다. 아름다움, 앎, 안전.</li><li><strong>□△○</strong> — 건축의 기본 도형 셋. 서로 다른 모양이 한 상자 안에서 하나의 입체가 됩니다.</li><li><strong>뚫린 상자</strong> — 건축은 벽을 세우는 일이지만, 결국 만드는 것은 그 안의 빈 공간입니다. 구멍에 깊이를 주어 안이 보이게 했습니다.</li><li><strong>A-01 · SCALE 1:1</strong> — 건축사가 매일 보는 도면의 언어. 파란 도면, 5mm 모눈, 표제란.</li></ul>
-<p>이 과정에서 영문 표기도 바로잡았습니다. 처음 시안에는 MIJIAN으로 적혀 있었지만, 사무소의 영문 표기는 <strong>MIGIAN</strong>입니다.</p>
-<h2>4. 명함 정리안 — 모든 것을 5mm 모눈에</h2>
-<p>로고가 정해지자 Claude에게 명함 구성을 맡겼습니다. 명함 한 장을 도면 한 장처럼 만들자는 생각이었습니다.</p>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-05.jpg" alt="그림 5 — 5mm 모눈에 맞춘 명함 정리안" loading="lazy" decoding="async" /></button><figcaption>그림 5 — 5mm 모눈에 맞춘 명함 정리안</figcaption></figure>
-<ul><li>앞면 오른쪽 위에 도면 번호처럼 <code>A-01 / SCALE 1:1</code></li><li>이름·직함·휴대폰은 도면의 <strong>표제란</strong>처럼 칸을 나눠서</li><li>가장자리에는 실제 cm 눈금자</li><li>뒷면은 파란 도면 바탕에 경력과 주소</li></ul>
-<h2>5. 젠스파크로 — 그리고 1:1로 뽑아 보니</h2>
-<p>이 구성안을 들고 <strong>젠스파크</strong>로 갔습니다. 젠스파크에서 명함 시안을 돌려 보고 확인했습니다. 화면에서는 그럴듯했습니다.</p>
-<p>문제는 <strong>실제 크기로 출력했을 때</strong> 드러났습니다. 화면에서는 확대해서 보니 다 읽혔는데, 50×90mm 종이 위에서는 칸 이름, 주소, 전화번호가 깨알 같았습니다. 젠스파크 안에서는 글자 크기가 몇 pt인지 확인하기도 어려웠습니다.</p>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-06.jpg" alt="그림 6 — 같은 명함의 변경 전과 변경 후" loading="lazy" decoding="async" /></button><figcaption>그림 6 — 같은 명함의 변경 전과 변경 후</figcaption></figure>
-<h2>6. &quot;명함 글자, 보편적인 기준이 뭐야?&quot;</h2>
-<p>그래서 다시 Claude로 돌아와 물었습니다. 명함 글자 크기는 보통 어느 정도로 하느냐고. Claude는 지금 시안의 글자 크기를 하나하나 재서 표로 보여 주고, 무엇을 얼마나 키울지 제안했습니다. 변경 전·후를 나란히 놓은 비교 슬라이드도 함께 만들어 왔습니다.</p>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-07.jpg" alt="그림 7 — 항목별 글자 크기 변경 전후" loading="lazy" decoding="async" /></button><figcaption>그림 7 — 항목별 글자 크기 변경 전후</figcaption></figure>
-<p>원칙은 단순했습니다. <strong>큰 글자는 조금, 작은 글자는 많이.</strong> 휴대폰 번호는 1.2배였지만 칸 이름이나 '개인·회사' 구분 글자는 1.7배를 키웠습니다. 그리고 <strong>정보가 담긴 한글은 모두 7pt 이상</strong>으로 맞췄습니다. 키운 만큼 자리가 모자라서, 번호 칸을 한 칸 늘리고 로고와 사무소명을 위로 당겼습니다. 그래도 모든 요소는 5mm 모눈에 그대로 맞췄습니다.</p>
-<h2>7. 말로 고치고, 글로 고치고</h2>
-<p>그다음부터는 대화로 다듬었습니다. &quot;경력이 한 줄에 안 들어가면 두 줄로&quot;, &quot;주소는 '분당구' 뒤에서 끊어 줘&quot;, &quot;전화와 팩스는 한 줄씩&quot;, &quot;직원 뒷면은 경력이 없으니 주소를 더 크게&quot;. 이렇게 말로 지시하고, 다시 출력해 보고, 또 고쳤습니다.</p>
+<p>같은 질문을 Claude와 젠스파크에 각각 던졌습니다. ChatGPT에도 물어봤습니다. 한 AI의 답만 보면 그 AI의 취향에 갇히기 때문입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-02.jpg" alt="그림 2 — Claude와 젠스파크가 각각 제안한 로고 4안" loading="lazy" decoding="async" /></button><figcaption>그림 2 — Claude와 젠스파크가 각각 제안한 로고 4안</figcaption></figure>
+<p>두 AI 모두 지명원에서 같은 뜻을 읽어 냈습니다. 美(아름다움)·知(앎)·安(안전), 그리고 미지(未知), 아무도 가지 않은 길을 먼저 연다는 태도입니다. 그래서 둘 다 초성 ㅁㅈㅇ을 도형으로 바꾼 안, 한자 인장, 문(門) 모양을 내놓았습니다. 표현은 달랐지만 출발점은 같았습니다.</p>
+<h2>2. &quot;나이키처럼&quot; — 10안에서 4안으로 (젠스파크 v2)</h2>
+<p>마음에 쏙 드는 안이 없어서 방식을 바꿨습니다.</p>
+<blockquote><p>나이키 디자인처럼, 디자인 사례를 10개 제안하고 거기서 4개를 정한 다음에 발전해 보자.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-03.jpg" alt="그림 3 — 스우시처럼 형태 하나로 기억되는 심볼 10안" loading="lazy" decoding="async" /></button><figcaption>그림 3 — 스우시처럼 형태 하나로 기억되는 심볼 10안</figcaption></figure>
+<p>체크 루프, 생애주기 고리, 단면 기호, 불 켜진 창… 지명원 슬로건 '건축·안전·관리·가치'에 맞춘 4안까지 나왔습니다. 하나같이 깔끔했지만, 어딘가 &quot;우리 것&quot;이라는 느낌이 들지 않았습니다.</p>
+<h2>3. &quot;전에는 이렇게 만들었거든&quot; (젠스파크 v3)</h2>
+<p>그래서 예전에 쓰던 명함을 보여 줬습니다. 연필로 그린 큐브에 □△○가 뚫려 있고, 사무소 이름은 붓글씨로 쓴 명함입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-04.jpg" alt="그림 4 — 옛 명함에 대한 AI의 진단" loading="lazy" decoding="async" /></button><figcaption>그림 4 — 옛 명함에 대한 AI의 진단</figcaption></figure>
+<p>AI의 첫마디가 인상적이었습니다. <strong>&quot;아이디어는 이미 좋습니다. 그리는 방식만 바꾸면 됩니다.&quot;</strong></p>
+<ul><li><strong>지킬 것</strong>: 美知安을 □△○로 담은 큐브 아이디어, 그리고 붓글씨</li><li><strong>고칠 것</strong>: 연필 질감은 작게 줄이면 뭉개진다. 사실적인 그림과 붓글씨와 고딕 숫자가 한 장에서 서로 다른 목소리를 낸다. 뒷면 직함 7줄이 모두 같은 크기다.</li></ul>
+<p>열 개의 새 심볼을 돌아 결국 <strong>원래 우리 큐브로 돌아온 것</strong>입니다. AI는 이 큐브를 네 가지 방식으로 다시 그렸습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-05.jpg" alt="그림 5 — 옛 연필 큐브에서 이어받은 네 가지 대안" loading="lazy" decoding="async" /></button><figcaption>그림 5 — 옛 연필 큐브에서 이어받은 네 가지 대안</figcaption></figure>
+<p>그중 <strong>B 라인 큐브</strong>를 골랐습니다. 도면처럼 한 굵기 선으로 그린 큐브이고, 명함은 도면 표제란처럼 칸을 나누는 안입니다.</p>
+<h2>4. 도면 같은 명함, 그리고 스티커 문제 (젠스파크 v4)</h2>
+<p>B안을 명함으로 만들면서 말로 하나씩 주문했습니다. 녹음하듯 길게 말한 요청 한 번에 이런 것들이 들어 있었습니다.</p>
+<ul><li>오른쪽 위 <code>A-01 / SCALE 1:1</code>은 무슨 뜻이야? → 도면 표제란의 도면 번호와 축척. &quot;이 명함 자체가 실물 크기 도면 한 장&quot;이라는 뜻</li><li>모눈은 5mm 간격으로, 나중에 자로 쓸 수 있게 → 아래 가로 눈금자, 오른쪽 세로 눈금자까지</li><li>영문 MIJIAN은 MIGIAN으로</li><li>휴대폰 번호는 크게 → 010 / ○○○○ / ○○○○ 세 줄</li><li>바뀐 주소와 전화</li></ul>
+<p>그리고 하나가 더 있었습니다. <strong>&quot;로고가 상자는 입체인데, 안에 있는 그림은 면이야. 좀 어색해.&quot;</strong></p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-06.jpg" alt="그림 6 — 입체 상자 안의 평면 도형, 세 가지 해법" loading="lazy" decoding="async" /></button><figcaption>그림 6 — 입체 상자 안의 평면 도형, 세 가지 해법</figcaption></figure>
+<p>① 벽 두께, ② 숨은선 투시, ③ 3면도 중 <strong>① 벽 두께</strong>를 골랐습니다. 참고 이미지를 보여 주며 두께를 키웠습니다. 사각형·삼각형 구멍에는 입체가 보이는 모서리선을 하나씩 더하고, 선을 세 단계 위계로 나눴습니다. 상자 바깥선이 가장 굵고, 구멍 테두리는 한 단계, 안쪽 벽선은 또 한 단계 얇게 했습니다.</p>
+<h2>5. 로고에 담긴 이야기</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-07.jpg" alt="그림 7 — 로고와 명함이 함께 쓰는 약속" loading="lazy" decoding="async" /></button><figcaption>그림 7 — 로고와 명함이 함께 쓰는 약속</figcaption></figure>
+<ul><li><strong>美·知·安</strong> — 미지안의 '지'는 땅 지(地)가 아니라 알 지(知)입니다. 이 세 글자를 □△○에 담은 것은 옛 큐브에서 이어받았습니다.</li><li><strong>뚫린 상자</strong> — 건축은 벽을 세우는 일이지만, 결국 만드는 것은 그 안의 빈 공간입니다.</li><li><strong>선의 위계</strong> — 도면에서 외곽선과 숨은선의 굵기가 다르듯이 선마다 굵기를 달리했습니다.</li><li><strong>A-01 · SCALE 1:1</strong> — 건축사가 매일 보는 도면의 언어입니다.</li></ul>
+<h2>6. &quot;공학박사 글자, 몇 포인트야?&quot;</h2>
+<p>글자를 &quot;2포인트씩 키워 달라&quot;고 하고, 직원 명함까지 만들고, 인쇄소 기준(CMYK, 글자 아웃라인, 재단 여백)에 맞춘 PDF까지 받았습니다. 거의 끝났다고 생각했습니다. 그런데 뒷면 경력 글자가 영 작아 보였습니다. 그래서 숫자로 물었습니다. &quot;뒷페이지에 공학박사 글자 포인트는?&quot;</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-08.jpg" alt="그림 8 — 젠스파크가 '바로잡을 점이 있어요'라고 답한 실제 화면" loading="lazy" decoding="async" /></button><figcaption>그림 8 — 젠스파크가 '바로잡을 점이 있어요'라고 답한 실제 화면</figcaption></figure>
+<p>답은 4.3pt였습니다. 명함에서 편하게 읽히는 최소 크기는 보통 6pt입니다. 그리고 AI가 먼저 털어놓았습니다. <strong>&quot;그동안 '2포인트 키워 달라'고 하신 부분은 화면 시안 단위로 2씩 키웠어요. 실제 인쇄 크기로는 약 1pt씩만 커졌습니다.&quot;</strong></p>
+<p>화면에서는 확대해서 보니 다 읽혔습니다. 사람도 AI도 화면을 보고 있었던 겁니다. <strong>실제 크기의 숫자를 물어보지 않았다면 그대로 인쇄됐을 것</strong>입니다.</p>
+<h2>7. Claude에게 &quot;보편적인 기준이 뭐야?&quot;</h2>
+<p>여기서 다시 Claude로 갔습니다. 명함 글자 크기는 보통 어느 정도로 하는지, 50×90mm에 무엇을 어디에 얼마나 크게 두면 좋은지 물었습니다. Claude는 항목별 변경 전·후 크기와 함께 <strong>5mm 칸 단위의 배치표</strong>를 만들어 줬고, 그 표를 젠스파크에 그대로 붙여 넣었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-09.jpg" alt="그림 9 — 항목별 글자 크기와 5mm 칸 배치" loading="lazy" decoding="async" /></button><figcaption>그림 9 — 항목별 글자 크기와 5mm 칸 배치</figcaption></figure>
+<p>원칙은 단순했습니다. <strong>큰 글자는 조금, 작은 글자는 많이.</strong> 휴대폰 번호는 1.2배였지만 칸 이름이나 '개인·회사' 구분 글자는 1.7배를 키웠고, 정보가 담긴 한글은 모두 7pt 이상으로 맞췄습니다. 키운 만큼 자리가 모자라서 번호 칸을 한 칸 늘리고 로고와 사무소명을 위로 당겼습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-10.jpg" alt="그림 10 — 같은 명함의 변경 전, 변경 후, 최종" loading="lazy" decoding="async" /></button><figcaption>그림 10 — 같은 명함의 변경 전, 변경 후, 최종</figcaption></figure>
+<p>그다음은 다시 말로 다듬었습니다. &quot;이메일이 너무 딱 붙어 있어 답답해, 사무소명부터 한 칸 내려줘&quot;(v6), &quot;경력 순서를 이렇게 바꿔줘&quot;(v7), &quot;과장 한 분 추가&quot;(v8).</p>
 <h2>8. 결과 — 명함 네 장</h2>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-08.jpg" alt="그림 8 — 최종 명함 네 장과 뒷면" loading="lazy" decoding="async" /></button><figcaption>그림 8 — 최종 명함 네 장과 뒷면</figcaption></figure>
-<p>최종 원고는 재단 크기 50×90mm에 사방 도련 1mm를 더한 <strong>52×92mm PDF</strong> 네 장입니다. 대표 명함 뒷면에는 경력을, 직원 명함 뒷면에는 큰 로고와 사무소 정보를 넣었습니다. (공개용 그림에서는 이름·휴대폰·개인 메일을 가렸습니다.)</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-11.jpg" alt="그림 11 — 최종 명함 네 장과 뒷면" loading="lazy" decoding="async" /></button><figcaption>그림 11 — 최종 명함 네 장과 뒷면</figcaption></figure>
+<p>최종 인쇄 원고는 재단 50×90mm에 사방 도련 1mm를 더한 <strong>52×92mm PDF</strong> 네 장입니다. CMYK 색상이고, 글자는 모두 아웃라인으로 바꿨고, 검정은 K100입니다. 대표 명함 뒷면에는 경력을, 직원 명함 뒷면에는 로고와 사무소 정보를 넣었습니다. (공개용 그림에서는 직원 이름, 휴대폰 번호, 개인 메일을 가렸습니다.)</p>
 <h2>9. 홈페이지에도 같은 큐브를</h2>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-09.jpg" alt="그림 9 — 홈페이지 머리글에 적용한 큐브 로고" loading="lazy" decoding="async" /></button><figcaption>그림 9 — 홈페이지 머리글에 적용한 큐브 로고</figcaption></figure>
-<p>명함에 찍은 로고를 이 홈페이지에도 적용했습니다. 상단 머리글과 하단, 그리고 브라우저 탭의 작은 아이콘까지 같은 큐브입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-logo-business-card-case/fig-12.jpg" alt="그림 12 — 홈페이지 머리글에 적용한 큐브 로고" loading="lazy" decoding="async" /></button><figcaption>그림 12 — 홈페이지 머리글에 적용한 큐브 로고</figcaption></figure>
+<p>명함의 로고를 이 홈페이지에도 적용했습니다. 상단 머리글과 하단, 그리고 브라우저 탭의 작은 아이콘까지 같은 큐브입니다.</p>
 <h2>정리 — AI 셋을 오가며 배운 것</h2>
-<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>누가</th><th>한 일</th></tr></thead><tbody><tr><td>로고 시안</td><td>Claude, ChatGPT</td><td>이름의 뜻을 듣고 여러 방향을 그려 봄</td></tr><tr><td>고르기·지적</td><td>사람</td><td>B안 선택, &quot;스티커 같다&quot;</td></tr><tr><td>입체감 수정·명함 구성</td><td>Claude</td><td>세 해법 제안, 5mm 모눈 명함 정리안</td></tr><tr><td>시안 확인</td><td>젠스파크</td><td>명함 시안 돌려 보기</td></tr><tr><td>1:1 출력 확인</td><td>사람</td><td>&quot;글자가 너무 작다&quot;</td></tr><tr><td>기준 제시·수정</td><td>Claude</td><td>pt 표, 전후 비교, 배치 조정</td></tr><tr><td>최종 확인</td><td>사람</td><td>인쇄 원고(52×92mm PDF) 확정</td></tr></tbody></table></div>
-<p>AI는 시안을 빠르게, 여러 개 그려 줍니다. 하지만 <strong>&quot;스티커 같다&quot;</strong>, <strong>&quot;종이에서 안 읽힌다&quot;</strong>는 판단은 결국 사람이 출력해 보고 내렸습니다. 그리고 그 판단을 다시 AI에게 말로 돌려주는 것, 그게 이번 작업의 전부였습니다.</p>
-<blockquote><p>화면에서 보는 것과 종이 위에서 보는 것은 다릅니다. 명함이든 도면이든, 마지막에는 꼭 1:1로 뽑아 보세요.</p></blockquote>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>도구</th><th>한 일</th></tr></thead><tbody><tr><td>로고 시안</td><td>Claude, 젠스파크, ChatGPT</td><td>지명원에서 뜻을 읽고 여러 방향을 그림</td></tr><tr><td>10안 → 4안</td><td>젠스파크</td><td>'나이키처럼' 형태 하나로 기억되는 심볼</td></tr><tr><td>옛 큐브로 복귀</td><td>사람 → 젠스파크</td><td>&quot;전에는 이렇게 만들었거든&quot;, 큐브 계승 4안</td></tr><tr><td>도면 명함·입체감</td><td>젠스파크</td><td>A-01 표제란, 5mm 모눈, 벽 두께</td></tr><tr><td>실제 크기 확인</td><td>사람</td><td>&quot;공학박사 글자 몇 pt?&quot;</td></tr><tr><td>보편 기준</td><td>Claude</td><td>항목별 pt 표, 5mm 칸 배치표</td></tr><tr><td>인쇄 원고</td><td>젠스파크</td><td>CMYK·아웃라인 PDF, 4인분</td></tr></tbody></table></div>
+<p>AI는 시안을 빠르게, 여러 개 그려 줍니다. 하지만 이번 작업에서 결정적이었던 순간은 모두 사람이 만들었습니다.</p>
+<ul><li>열 개의 새 심볼보다 <strong>옛 명함을 꺼내 보인 것</strong></li><li><strong>&quot;스티커 같다&quot;</strong>는 어색함을 짚은 것</li><li>화면이 아니라 <strong>종이 위의 실제 pt를 물어본 것</strong></li></ul>
+<p>그리고 한 AI에서 막히면 다른 AI에게 물었습니다. 도구를 하나로 정하지 않고 오가는 것도 방법이었습니다.</p>
+<blockquote><p>화면에서 보는 것과 종이 위에서 보는 것은 다릅니다. 명함이든 도면이든, 마지막에는 꼭 1:1로 뽑아 보고, 숫자로 물어보세요.</p></blockquote>
       </div>
       <div class="post-tags"><span class="tag">#AI 활용</span><span class="tag">#로고 디자인</span><span class="tag">#명함</span><span class="tag">#Claude</span><span class="tag">#젠스파크</span><span class="tag">#ChatGPT</span><span class="tag">#브랜딩</span><span class="tag">#인쇄</span></div>
       <p class="disclaimer">
