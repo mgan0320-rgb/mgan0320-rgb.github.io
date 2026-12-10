@@ -81,7 +81,7 @@ CATEGORY_ROWS = [
 SITE = {
     "url": "https://mgan0320-rgb.github.io",
     "name": "미지안 건축사사무소",
-    "name_en": "MIJIAN Architects",
+    "name_en": "MIGIAN Architects",
     "slogan": "원칙으로 짓고, 공정하게 지킵니다",
     "tagline": "건축물 정기점검 · 위반건축물 양성화 · VE · 감리",
     "description": "원칙으로 짓고 공정하게 지킵니다. 미지안 건축사사무소가 건축물 정기점검, 위반건축물 양성화, "
@@ -806,7 +806,7 @@ def page_about():
     )
 
     body = header("about") + page_hero(
-        "About Mijian",
+        "About Migian",
         "원칙으로 짓고, 공정하게 지킵니다",
         "미지안(美知安)은 아름다움과 앎, 그리고 편안함을 담은 이름입니다. "
         "2020년 3월 문을 연 뒤 건축물의 안전과 가치를 지키는 일을 해 왔습니다.",

@@ -47,7 +47,7 @@ slug: ai-markdown-github-website-guide
 관리자 페이지도, 데이터베이스도, 로그인도 넣지 않았습니다. 순수 HTML과 CSS, 그리고 **파이썬 표준 라이브러리만 쓰는 빌드 스크립트 하나**(`build.py`, 약 1,050줄)입니다. 이 스크립트가 `content/posts/` 폴더의 마크다운 파일을 읽어 목록·상세 페이지·사이트맵·404 페이지를 만들어 냅니다.
 
 ```
-mijian-site/
+migian-site/
 ├── build.py                     # md → html 생성기 (표준 라이브러리만)
 ├── content/posts/*.md           # 글 원본 (여기만 고친다)
 ├── assets/
