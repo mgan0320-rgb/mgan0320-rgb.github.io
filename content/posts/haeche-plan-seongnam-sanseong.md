@@ -15,7 +15,7 @@ slug: haeche-plan-seongnam-sanseong
 
 > 이 글에 나오는 상세 지번·상호·성명·연락처·도장은 비식별 처리했습니다. 수치는 원본 해체계획서에서 실제로 읽은 값만 썼고, 제가 표에서 직접 합산한 값은 그렇게 밝혔습니다.
 
-![슬라이드 1 — 표지: "67개 동을 한 문서에 담는 법" — 67동, 19,612㎡, 3일/동](assets/posts/haeche-plan-seongnam-sanseong/slide-01.jpg)
+![슬라이드 1 — 표지: "해체계획서 핵심 분석 리포트 — 산성구역 A구역" — 1차 67동, 133쪽](assets/posts/haeche-plan-seongnam-sanseong/slide-01.jpg)
 
 ## 1. 규모가 세 번 다르게 적힌 문서
 
@@ -31,7 +31,7 @@ slug: haeche-plan-seongnam-sanseong
 
 구역 전체로 보면 이렇습니다. 허가 212동 + 신고 1,310동 + 무허가 18동 = 1,540동, 그중 98%가 이주를 마쳤습니다. **1,310동이 신고 대상**이라는 사실이 이 사업의 성격을 말해 줍니다. 대부분은 연면적 500㎡ 미만·12m 미만·3층 이하의 소규모 주택이고, 허가로 올라가는 212동이 그 문턱을 넘는 건물입니다.
 
-![슬라이드 2 — 요약: 67동, 구역 152,767.1㎡, 석면 2,853.27㎡, 19명](assets/posts/haeche-plan-seongnam-sanseong/slide-02.jpg)
+![슬라이드 2 — 요약: 1차 67동, 총 연면적 19,612㎡, 최고 해체 높이 18m, 석면 함유 2,853㎡](assets/posts/haeche-plan-seongnam-sanseong/slide-02.jpg)
 
 ## 2. 67동의 명세표가 문서의 뼈대다
 
@@ -67,7 +67,7 @@ slug: haeche-plan-seongnam-sanseong
 
 67동 가운데 상당수는 3층·연면적 500㎡ 미만입니다. 그런데도 A구역은 67동 전부를 **허가**로 올렸습니다. 2022년 2월, 법 시행 초기에 구역 단위로 한꺼번에 정리한 결과로 보입니다. 실무적으로는 신고 대상과 허가 대상을 한 문서에 섞으면 심의 절차가 두 갈래로 갈라지므로, **공구 단위로 허가분을 먼저 떼어 올리는 방식**이 흔합니다.
 
-![슬라이드 4 — 인허가: 허가 212동, 신고 1,310동, 무허가 18동, 이 문서 67동](assets/posts/haeche-plan-seongnam-sanseong/slide-04.jpg)
+![슬라이드 4 — 인허가: 500㎡·12m·3개층 기준을 모두 넘어 이 문서 67동 전부 허가 대상](assets/posts/haeche-plan-seongnam-sanseong/slide-04.jpg)
 
 ## 4. 14개 장이 아니라 6개 대분류
 
@@ -84,7 +84,7 @@ slug: haeche-plan-seongnam-sanseong
 
 담긴 항목은 지금의 14개 장과 거의 같습니다. 순서만 다릅니다. 그래서 14개 장에 익숙한 사람이 이 문서를 읽으면 **5장(지하매설물 조치)과 10장(구조안전)이 어디로 갔는지**부터 찾게 됩니다. 답은 "3장과 4장 안에 있고, 둘 다 해당없음"입니다.
 
-![슬라이드 5 — 문서 구조: 6개 대분류, 133쪽, 구조안전계획 0건](assets/posts/haeche-plan-seongnam-sanseong/slide-05.jpg)
+![슬라이드 5 — 문서 구조: 14개 장을 6개 대분류로 재편, 예상 전체 공정 6개월](assets/posts/haeche-plan-seongnam-sanseong/slide-05.jpg)
 
 ## 5. 주변조사 — 학교가 셋인 현장
 
@@ -104,7 +104,7 @@ slug: haeche-plan-seongnam-sanseong
 
 주변 도로는 수정로 8.0m, 수정로366번길 8.2m, 수정로356번길 6.1m, 수정남로305번길 6.0m입니다. 25.5톤 덤프가 드나들 폭이고, 그래서 세륜기와 유도원 배치가 도면에 같이 그려집니다.
 
-![슬라이드 6 — 사전조사: 인접 7개 지점, 최근접 5m, 도로 6.0~8.2m](assets/posts/haeche-plan-seongnam-sanseong/slide-06.jpg)
+![슬라이드 6 — 사전조사: 인접 시설 7개소, 반경 5~15m, 지하매설물 4종](assets/posts/haeche-plan-seongnam-sanseong/slide-06.jpg)
 
 ## 6. 가시설 — 3m 벽은 공사가 끝나도 남는다
 
@@ -112,7 +112,7 @@ slug: haeche-plan-seongnam-sanseong
 
 특기할 문장이 하나 있습니다. **"구조물 해체 후 EGI 3m 존치"**, 그리고 **"EGI: 가설방음벽 역할"**입니다. 한 동을 내린 뒤에도 3m 벽은 남겨 둡니다. 구역 전체가 6개월짜리 공사장인 동안, 남은 동과 바깥을 나누는 선이기 때문입니다.
 
-![슬라이드 7 — 구조·가시설: EGI 3.0m, 항공마대 건물 높이까지, 구조안전계획 해당없음](assets/posts/haeche-plan-seongnam-sanseong/slide-07.jpg)
+![슬라이드 7 — 가시설: 외곽 EGI 펜스 3.0m, 철거 후 3.0m 존치, 외줄비계·항공마대 100% 적용](assets/posts/haeche-plan-seongnam-sanseong/slide-07.jpg)
 
 ## 7. 공법과 장비 — 지상에서, 위에서 아래로
 
@@ -128,7 +128,7 @@ slug: haeche-plan-seongnam-sanseong
 
 해체높이가 장비높이보다 높으면(18m > 17m) 장비는 위층을 직접 물지 못합니다. 그래서 **"성토를 지상층 바닥 레벨에 위치한 후, 상부층에서 하부층 순서로 해체"**합니다. 건물을 낮추는 것이 아니라, 장비가 딛고 설 바닥을 높이는 방식입니다.
 
-![슬라이드 8 — 공법·장비: 18m, 17m/15.44m, 장비 8종, 19명](assets/posts/haeche-plan-seongnam-sanseong/slide-08.jpg)
+![슬라이드 8 — 공법·장비: 성토 후 지상 압쇄, 장비 도달 17m·성토 최고 18m, 장비 8종·인원 19명](assets/posts/haeche-plan-seongnam-sanseong/slide-08.jpg)
 
 ## 8. 철거 순서 — 한 동에 3일
 
@@ -154,7 +154,7 @@ slug: haeche-plan-seongnam-sanseong
 
 환경 기준은 조석(05~08시) 60dB(A), 주간(08~18시) 65dB(A)입니다(p.120). 살수기는 장비 1대당 2대, 현장 도로는 1일 2회 청소, 차량은 시속 20km 이하입니다. 압쇄기를 쓰는 선택 자체를 저소음·저진동 대책으로 적었습니다.
 
-![슬라이드 10 — 폐기물·환경: 처리장 1곳, 조석 60·주간 65dB, 장비당 살수기 2대](assets/posts/haeche-plan-seongnam-sanseong/slide-10.jpg)
+![슬라이드 10 — 폐기물·환경: 조석 시간대 60dB 제한, 장비 1대당 살수기 2대, 현장 제한속도 20km/h](assets/posts/haeche-plan-seongnam-sanseong/slide-10.jpg)
 
 ## 10. 감리자가 서명하는 네 개의 시점
 
@@ -164,7 +164,7 @@ slug: haeche-plan-seongnam-sanseong
 
 신호수는 채용 절차가 따로 있습니다. 안전교육 → 자격시험 → 임명 → 현장 투입, 불량 1회 교육·2회 7일 자격정지·3회 영구 박탈입니다(p.111). 67동을 6개월 도는 현장에서는 한 사람의 신호수가 오래 일하므로, 인력 관리가 곧 안전 관리가 됩니다.
 
-![슬라이드 11 — 안전·감리: 4개 시점, 신호수 3회 영구 박탈, 점검일자 2021.06](assets/posts/haeche-plan-seongnam-sanseong/slide-11.jpg)
+![슬라이드 11 — 안전·감리: 공정별 필수 안전점검 4회, 신호수 3회 영구 퇴출·2회 적발 시 7일 정지](assets/posts/haeche-plan-seongnam-sanseong/slide-11.jpg)
 
 ## 11. 이 원본에서 실제로 걸린 자리
 
