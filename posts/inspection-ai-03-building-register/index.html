@@ -50,7 +50,7 @@
         <div class="card-meta">
           <span class="chip chip-check">건축물 정기점검</span>
           <time datetime="2026-12-10">2026. 12. 10.</time>
-          <span class="read-time">약 6분</span>
+          <span class="read-time">약 7분</span>
         </div>
         <h1 class="post-title">&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot;</h1>
         <p class="post-summary">정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5단계로 나누고, 로그인·신청 승인은 사람이, 검색·발급·검증은 AI가 맡는 방식과 점검책임자가 확인할 것, 주의사항을 실제 화면과 함께 정리했습니다.</p>
@@ -115,8 +115,12 @@
 <h2>점검책임자가 확인할 것, 주의사항</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-03-building-register/fig-05.jpg" alt="그림 5 — 점검책임자 확인 사항과 주의사항" loading="lazy" decoding="async" /></button><figcaption>그림 5 — 점검책임자 확인 사항과 주의사항</figcaption></figure>
 <p>AI가 &quot;완료&quot;라고 보고해도 점검책임자가 마지막으로 봅니다.</p>
-<ol><li>소재지·건축물명이 <strong>통보현황과 같은 건물</strong>인가</li><li>대장 종류가 맞는가 (집합/일반, 총괄표제부)</li><li>쪽수 누락이 없는가</li><li>연면적·사용승인일이 <strong>업무대가 계산기 값과 같은가</strong></li><li>위반건축물 등재 같은 특이사항을 현장 메모로 넘겼는가</li></ol>
+<ol><li>소재지·건축물명이 <strong>통보현황과 같은 건물</strong>인가</li><li>대장 종류가 맞는가 (집합/일반, 총괄표제부)</li><li>쪽수 누락이 없는가</li><li>연면적·사용승인일이 <strong>업무대가 계산기 값과 같은가</strong></li><li>위반건축물 등재 같은 특이사항을 현장 메모로 넘겼는가</li><li>제출·보관용이면 <strong>발급확인번호</strong>가 찍힌 정식 출력본인가</li></ol>
 <p>예시 건에서는 위반건축물이 2건 등재되어 있었습니다. 대장 발급 자체와는 상관없지만, 현장에서 꼭 확인해야 할 사항이라 메모로 넘겼습니다.</p>
+<h3>실제 보완 사례 — 발급확인번호가 빠졌다</h3>
+<p>AI가 받은 대장과 사람이 정식으로 출력한 원본을 나란히 놓고 대조해 보니, 내용은 같았지만 <strong>원본에만 있는 것</strong>이 두 가지 있었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-03-building-register/fig-06-compare.jpg" alt="그림 6 — AI가 받은 건축물대장과 원본 비교 (내용은 흐림 처리)" loading="lazy" decoding="async" /></button><figcaption>그림 6 — AI가 받은 건축물대장과 원본 비교 (내용은 흐림 처리)</figcaption></figure>
+<p>AI가 출력 화면의 PDF 버튼으로 받은 파일에는 위쪽 <strong>발급확인번호</strong>와 아래쪽 <strong>위변조 방지 바코드</strong>가 없었습니다. 내용 확인과 값 추출에는 문제가 없지만, 제출·보관용으로는 정식 출력본이 맞습니다. 그래서 점검책임자 확인 항목에 <strong>&quot;발급확인번호가 있는가&quot;</strong>를 하나 더 넣었고, 없으면 사람이 정식 출력(인쇄 → PDF)으로 다시 받습니다.</p>
 <h2>자주 묻는 것</h2>
 <p><strong>아이디는 따로 만들어야 하나요?</strong><br />
 아닙니다. 평소 쓰는 사무소 계정으로 <strong>사람이 로그인</strong>하고, AI는 로그인된 화면에서 일합니다. 저희는 점검기관이 여럿이라, AI가 화면 상단의 로그인 계정을 보고 어느 기관 건인지 판별해 저장 폴더를 고릅니다. 비밀번호는 노션이나 메모에 적혀 있어도 AI가 쓰지 않도록 지침에 못 박아 두었습니다.</p>

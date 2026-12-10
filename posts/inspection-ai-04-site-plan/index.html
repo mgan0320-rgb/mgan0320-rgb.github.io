@@ -50,7 +50,7 @@
         <div class="card-meta">
           <span class="chip chip-check">건축물 정기점검</span>
           <time datetime="2026-12-10">2026. 12. 10.</time>
-          <span class="read-time">약 4분</span>
+          <span class="read-time">약 5분</span>
         </div>
         <h1 class="post-title">&quot;[정기점검 AI 착수 ④] 배치도(건축물현황도) 발급 — 한 번뿐인 발급, AI에게 맡기는 법&quot;</h1>
         <p class="post-summary">정기점검 착수자료 시리즈 네 번째, 배치도(건축물현황도) 발급입니다. 같은 신청으로 한 번만 출력되는 배치도를 AI가 어떻게 조심해서 받는지, 처리 대기 1~3분 동안 무엇을 먼저 하는지, 점검책임자가 확인할 것과 주의사항, 그리고 같은 지침을 Claude와 ChatGPT에 모두 쓰는 방법을 정리했습니다.</p>
@@ -102,6 +102,9 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-04-site-plan/fig-05.jpg" alt="그림 5 — 배치도를 받고 점검책임자가 확인하는 다섯 가지" loading="lazy" decoding="async" /></button><figcaption>그림 5 — 배치도를 받고 점검책임자가 확인하는 다섯 가지</figcaption></figure>
 <ol><li>대지 위치·지번이 <strong>통보현황·대장과 같은가</strong></li><li>배치도의 동 수가 <strong>대장의 동 구성과 맞는가</strong></li><li>대지경계·도로·출입구가 읽히는가</li><li>증축부·가설물처럼 <strong>도면에 없는 것</strong>은 현장 확인 목록으로 넘겼는가</li><li>관리단 체크리스트에 넣을 범위를 표시했는가</li></ol>
 <p>건축물현황도는 허가·사용승인 당시의 도면입니다. 그 뒤에 생긴 증축, 용도 변경, 가설물은 도면에 없을 수 있습니다. 배치도는 &quot;현장이 이럴 것이다&quot;가 아니라 <strong>&quot;현장에서 무엇이 달라졌는지 찾기 위한 기준&quot;</strong>으로 봅니다.</p>
+<h3>실제 보완 사례 — 배치도에서도 같은 차이</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-04-site-plan/fig-07-compare.jpg" alt="그림 7 — AI가 받은 배치도와 원본 비교 (내용은 흐림 처리)" loading="lazy" decoding="async" /></button><figcaption>그림 7 — AI가 받은 배치도와 원본 비교 (내용은 흐림 처리)</figcaption></figure>
+<p>저희 노션 체크리스트에는 AI가 받은 파일과 사람이 받은 원본을 나란히 붙여 두는 칸이 있습니다. 배치도도 ③ 건축물대장과 같았습니다. 도면 내용은 같지만 AI가 뷰어 버튼으로 받은 PDF에는 <strong>발급확인번호와 위변조 방지 바코드가 없었습니다.</strong> 배치도는 한 번만 발급되므로 이 차이가 더 중요합니다. 제출·보관용이 필요하면 <strong>처음 출력할 때 정식 출력(인쇄 → PDF)으로 받도록</strong> 사람에게 넘기는 쪽이 안전합니다.</p>
 <h2>Claude로도, ChatGPT로도</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-04-site-plan/fig-06.jpg" alt="그림 6 — 같은 지침을 Claude와 ChatGPT에 모두 쓰는 방식" loading="lazy" decoding="async" /></button><figcaption>그림 6 — 같은 지침을 Claude와 ChatGPT에 모두 쓰는 방식</figcaption></figure>
 <p>저희는 이 착수 절차를 <strong>Claude와 ChatGPT 양쪽으로</strong> 돌려 보고 있습니다. 둘 다 브라우저를 직접 조작해 같은 결과물을 만들어 냅니다.</p>
@@ -115,7 +118,7 @@
         이 글은 2026. 12. 10. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
       </p>
       <nav class="post-nav" aria-label="다른 글">
-        <a class="postnav-item" href="/posts/ansan-ildong-yangseonghwa/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 안산시 상록구 일동 다세대주택 위반건축물 양성화 사전검토 (402·403·501호)</span></a>
+        <a class="postnav-item" href="/posts/inspection-ai-05-fee/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; &quot;[정기점검 AI 착수 ⑤] 업무대가 산출 — 4개 항목은 AI가 묻고, 건축사가 정한다&quot;</span></a>
         <a class="postnav-item" href="/posts/inspection-ai-03-building-register/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; &quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot;</span></a>
       </nav>
     </div>
