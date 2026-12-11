@@ -50,6 +50,9 @@ import shutil
 from datetime import date
 from pathlib import Path
 
+# 같은 날짜 글의 노출 순서(order)를 지정하지 않은 글에 쓰는 값. 정렬 시 맨 뒤로 간다.
+NO_ORDER = 10 ** 6
+
 ROOT = Path(__file__).resolve().parent
 CONTENT_DIR = ROOT / "content" / "posts"
 CSS_FILE = ROOT / "assets" / "css" / "style.css"
@@ -352,6 +355,13 @@ def parse_post(path):
     else:
         display_date = dt
 
+    # order: 같은 날짜 안에서의 노출 순서(①→⑥ 등). 적지 않은 글은 이 값이 없어
+    # 같은 날짜의 order 지정 글들 뒤에 놓인다(기존 파일명 순서 유지).
+    try:
+        order = int(meta["order"]) if meta.get("order") else NO_ORDER
+    except ValueError:
+        order = NO_ORDER
+
     tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
     category = meta.get("category", "건축물 정기점검")
     summary = meta.get("summary", "")
@@ -374,6 +384,7 @@ def parse_post(path):
         "slug": slug,
         "date": dt,
         "display_date": display_date,
+        "order": order,
         "category": category,
         "cat_key": cat_key(category),
         "tags": tags,
@@ -390,6 +401,15 @@ def parse_post(path):
         "path": f"posts/{slug}/index.html",
         "href": f"/posts/{slug}/",
     }
+
+
+def post_sort_key(p):
+    """최신 날짜 우선으로 정렬하되, 같은 날짜 안에서는 order가 작은 글이 먼저 오게 한다.
+
+    order를 적지 않은 글(NO_ORDER)은 같은 날짜의 order 지정 글들 뒤에 놓이고,
+    그 안에서는 기존처럼 파일명 순서를 그대로 지킨다(정렬이 안정 정렬이기 때문).
+    """
+    return (p["date"], -p["order"])
 
 
 # ---------------------------------------------------------------- 공통 템플릿
@@ -1025,7 +1045,7 @@ def page_contact(posts):
 # ---------------------------------------------------------------- 글 상세
 
 def page_posts(posts):
-    ordered = sorted(posts, key=lambda p: p["date"], reverse=True)
+    ordered = sorted(posts, key=post_sort_key, reverse=True)
     for idx, post in enumerate(ordered):
         prev_post = ordered[idx + 1] if idx + 1 < len(ordered) else None
         next_post = ordered[idx - 1] if idx > 0 else None
@@ -1088,7 +1108,7 @@ def page_posts(posts):
 # ---------------------------------------------------------------- 기타 파일
 
 def page_misc(posts):
-    ordered = sorted(posts, key=lambda p: p["date"], reverse=True)
+    ordered = sorted(posts, key=post_sort_key, reverse=True)
     last = ordered[0]["date"] if ordered else date.today().isoformat()
 
     entries = [
@@ -1139,7 +1159,7 @@ def page_misc(posts):
 
 def main():
     posts = [parse_post(p) for p in sorted(CONTENT_DIR.glob("*.md"))]
-    posts.sort(key=lambda p: p["date"], reverse=True)
+    posts.sort(key=post_sort_key, reverse=True)
 
     posts_dir = ROOT / "posts"
     keep = {p["slug"] for p in posts}
