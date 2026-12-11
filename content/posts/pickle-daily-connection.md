@@ -18,21 +18,33 @@ slug: pickle-daily-connection
 
 ![표지 — ① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다](assets/posts/pickle-daily-connection/cover.jpg)
 
+![슬라이드 1 — 표지: 메일함 5개 + 브리핑 07:00 → 한 통](assets/posts/pickle-daily-connection/slide-01.jpg)
+
 ## 단절
 
 예전의 아침은 창 열기로 시작했습니다.
 
 지메일 네 개, 네이버 메일, 문자, 캘린더, 노션. 창을 여섯 개 띄워 놓고 오늘 뭐가 있는지 손으로 훑었습니다. 마감은 머리로 외웠고, 놓친 메일은 사흘 뒤에 발견했습니다. 일을 시작하기도 전에 확인하는 데 아침이 다 갔습니다.
 
+![슬라이드 2 — 단절: 모니터 위에 흩어진 메일·문자·일정 창 여섯 개](assets/posts/pickle-daily-connection/slide-02.jpg)
+
 AI에게 물어보면 달라질 것 같았습니다. 그런데 대부분은 "아이디를 입력하세요"에서 멈췄습니다. 물어볼 때마다 로그인을 다시 하고, 다시 물어보면 또 처음부터였습니다. 연결되지 않으면 자동화도 없습니다.
+
+![슬라이드 3 — 멈춤: 질문과 로그인이 되풀이되는 순환, 그 끝의 벽](assets/posts/pickle-daily-connection/slide-03.jpg)
 
 ## 연결
 
 다섯 개의 메일함을 이었습니다. 지메일 네 개와 네이버 메일 하나입니다. 캘린더와 드라이브, 노션도 같은 자리에 두었습니다.
 
+![슬라이드 4 — 연결: 메일함 5개와 도구 3개가 한자리로 모이는 개념도](assets/posts/pickle-daily-connection/slide-04.jpg)
+
 그다음부터 아침이 바뀌었습니다.
 
+![슬라이드 5 — 한 통: 창 5개가 07:00 한 통으로 바뀌는 도식](assets/posts/pickle-daily-connection/slide-05.jpg)
+
 매일 7시, 한 통이 옵니다. 오늘의 일정, 새로 온 메일 중 결정이 필요한 것, 다가오는 마감, 날씨, 오늘 도착하는 배송. 다섯 개 창을 열지 않아도 오늘 하루의 지도가 먼저 손에 들어옵니다.
+
+![슬라이드 7 — 5갈래: 한 통에서 일정·마감·메일·배송·날씨로 갈라지는 개념도](assets/posts/pickle-daily-connection/slide-07.jpg)
 
 ## 실제로 온 한 통
 
@@ -44,12 +56,24 @@ AI에게 물어보면 달라질 것 같았습니다. 그런데 대부분은 "아
 - 인터넷전화 약정이 이번 달로 끝난다는 청구서 안내
 - 예약 발송해 둔 메일 두 통의 발송 일정
 
+![슬라이드 6 — 오늘 브리핑: 일정 5건, 배송 1건, 마감 1건, 예약 메일 2통](assets/posts/pickle-daily-connection/slide-06.jpg)
+
 확인해야 했던 것을 확인해 주는 게 아니라, 오늘 무엇을 결정해야 하는지를 먼저 알려 줍니다.
+
+![슬라이드 8 — 겹침 발견: 12/14 13시 교육과 14시 현장이 겹치는 타임라인](assets/posts/pickle-daily-connection/slide-08.jpg)
 
 ## 무엇이 달라졌나
 
 아침이 '확인'이 아니라 '결정'으로 시작됩니다. 창을 여는 대신, 한 통을 읽고 하루의 순서를 정합니다.
 
+![슬라이드 9 — 변화: 확인(흩어짐)에서 결정(순서 정하기)으로](assets/posts/pickle-daily-connection/slide-09.jpg)
+
 그리고 이 연결은 혼자 서 있지 않습니다. 메일이 일정이 되고(①), 통화 녹취가 서류 폴더가 되고(②), 노션에 쓴 한 줄이 캘린더가 됩니다(③). 하나를 이으면 다음이 이어지고, 이어진 것들이 쌓이면 상상할 수 있게 됩니다.
 
+![슬라이드 10 — 연쇄: ① 메일→일정, ② 녹취→서류, ③ 노션→캘린더](assets/posts/pickle-daily-connection/slide-10.jpg)
+
 창의는 연결입니다. 그리고 연결은 경험에서 나옵니다.
+
+![슬라이드 11 — 창의는 연결이다: 점들이 선으로 이어져 하나의 형태를 만드는 그림](assets/posts/pickle-daily-connection/slide-11.jpg)
+
+![슬라이드 12 — 마무리: 결정하는 아침, 새로운 시작](assets/posts/pickle-daily-connection/slide-12.jpg)
