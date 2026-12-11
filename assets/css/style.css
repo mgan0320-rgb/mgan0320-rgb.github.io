@@ -1179,3 +1179,256 @@ body.lightbox-open { overflow: hidden; }
   .info-table .mono { font-size: 16px; }
   .meaning-hanja { font-size: 44px; }
 }
+
+/* ---------------------------------------------------------------- 글 하단 조회수·좋아요 */
+
+.post-react {
+  margin: 40px 0 8px;
+  padding: 22px 26px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--soft);
+}
+
+.post-react-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.post-react-views,
+.post-react-heart {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  color: var(--muted);
+}
+
+.post-react-num {
+  font-weight: 700;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+  min-width: 1.6em;
+  text-align: right;
+}
+
+.post-react-lbl {
+  font-size: 18px;
+}
+
+.post-react-heart {
+  appearance: none;
+  border: 1px solid var(--line-strong);
+  background: var(--white);
+  border-radius: 999px;
+  padding: 10px 22px;
+  cursor: pointer;
+  transition: border-color .18s ease, transform .18s ease, background .18s ease;
+}
+
+.post-react-heart:hover { border-color: var(--navy-soft); transform: translateY(-1px); }
+.post-react-heart:focus-visible { outline: 3px solid rgba(44, 95, 138, .45); outline-offset: 2px; }
+
+.post-react-heart.is-on {
+  border-color: #d9534f;
+  background: #fff5f5;
+  color: #b23a37;
+  cursor: default;
+}
+
+.post-react-heart.is-on .post-react-num { color: #b23a37; }
+
+.post-react-heart.is-bump { transform: scale(1.08); }
+
+@media (max-width: 640px) {
+  .post-react { padding: 18px 18px; }
+  .post-react-inner { justify-content: center; gap: 14px; }
+  .post-react-views, .post-react-heart { font-size: 18px; }
+  .post-react-lbl { font-size: 17px; }
+}
+
+/* ---------------------------------------------------------------- 관리자 대시보드 (/admin/) */
+
+.admin-body {
+  margin: 0;
+  background: #f2f5f9;
+  color: var(--ink);
+}
+
+.admin-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 22px 80px;
+}
+
+.admin-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 26px;
+}
+
+.admin-title {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+}
+
+.admin-title small {
+  display: block;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.admin-tools { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+
+.admin-btn {
+  appearance: none;
+  border: 1px solid var(--line-strong);
+  background: var(--white);
+  color: var(--navy);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 11px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.admin-btn:hover { border-color: var(--navy-soft); }
+.admin-btn.is-primary { background: var(--navy); border-color: var(--navy); color: var(--white); }
+
+/* 잠금 화면 */
+.admin-gate {
+  max-width: 520px;
+  margin: 12vh auto 0;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 44px 36px;
+  text-align: center;
+}
+
+.admin-gate h1 { font-size: 30px; margin: 0 0 8px; color: var(--navy); }
+.admin-gate p { margin: 0 0 28px; color: var(--muted); font-size: 18px; }
+
+.admin-gate input {
+  width: 100%;
+  font: inherit;
+  font-size: 34px;
+  letter-spacing: .5em;
+  text-align: center;
+  padding: 14px 10px 14px 22px;
+  border: 2px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--soft);
+  color: var(--navy);
+}
+
+.admin-gate input:focus { outline: none; border-color: var(--accent); background: var(--white); }
+.admin-gate .admin-btn { margin-top: 20px; width: 100%; font-size: 21px; padding: 15px; }
+
+.admin-error {
+  margin-top: 16px;
+  min-height: 26px;
+  font-size: 17px;
+  color: #b23a37;
+}
+
+/* 요약 카드 */
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.admin-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+}
+
+.admin-card span { display: block; font-size: 17px; color: var(--muted); margin-bottom: 8px; }
+.admin-card strong { font-size: 38px; line-height: 1.1; color: var(--navy); font-variant-numeric: tabular-nums; }
+
+/* 섹션 */
+.admin-section {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px 26px 30px;
+  margin-bottom: 22px;
+}
+
+.admin-section h2 {
+  font-size: 23px;
+  margin: 0 0 6px;
+  color: var(--navy);
+}
+
+.admin-section .admin-note { margin: 0 0 18px; font-size: 16px; color: var(--muted); }
+
+.admin-table-wrap { overflow-x: auto; }
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.admin-table th { font-size: 16px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+.admin-table td.num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.admin-table tbody tr:hover { background: var(--soft); }
+.admin-table .slug { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: var(--muted); }
+
+.admin-tag {
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--navy-soft);
+  white-space: nowrap;
+}
+
+.admin-tag.is-heart { background: #fff1f0; color: #b23a37; }
+
+.admin-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.admin-bar > i { display: block; height: 100%; background: var(--accent); }
+.admin-bar.is-heart > i { background: #d9534f; }
+
+.admin-empty { padding: 26px 0; color: var(--muted); font-size: 18px; }
+
+@media (max-width: 640px) {
+  .admin-shell { padding: 20px 14px 60px; }
+  .admin-title { font-size: 24px; }
+  .admin-table { font-size: 16px; }
+  .admin-card strong { font-size: 30px; }
+}

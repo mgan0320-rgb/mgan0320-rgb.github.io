@@ -128,3 +128,184 @@
     else if (event.key === 'ArrowRight') show(current + 1);
   });
 })();
+
+/* ------------------------------------------------ 조회수 · 좋아요 (Google Apps Script) */
+/*
+  글 하단의 <section class="post-react" data-api data-slug data-title> 위젯을 채운다.
+  - 조회수: 브라우저 세션마다 그 글을 한 번만 기록한다(sessionStorage). 서버도 session_id 로 한 번 더 막는다.
+  - 좋아요: 기기(localStorage)마다 한 번. 이미 누른 글은 눌린 상태로 보이고 다시 세지 않는다.
+  - data-api 가 비어 있거나 배포 주소가 아니면 아무 것도 하지 않는다(배포 전 사이트가 조용해야 한다).
+  - Apps Script 는 교차 출처라 POST 응답을 읽지 않는다(mode:'no-cors'). 숫자는 JSONP GET 으로 다시 읽어 맞춘다.
+*/
+(function () {
+  'use strict';
+
+  var box = document.querySelector('.post-react');
+  if (!box) return;
+
+  var api = (box.getAttribute('data-api') || '').trim();
+  if (!api || api.indexOf('script.google.com') === -1) return;
+
+  var slug = box.getAttribute('data-slug') || '';
+  if (!slug) return;
+
+  var title = box.getAttribute('data-title') || document.title;
+  var viewsEl = box.querySelector('[data-role="views"]');
+  var heartsEl = box.querySelector('[data-role="hearts"]');
+  var heartBtn = box.querySelector('[data-role="heart"]');
+
+  var VIEW_KEY = 'mijian:view:' + slug;
+  var HEART_KEY = 'mijian:heart:' + slug;
+  var SID_KEY = 'mijian:sid';
+
+  function store(kind) {
+    try { return kind === 'local' ? window.localStorage : window.sessionStorage; } catch (e) { return null; }
+  }
+
+  function read(kind, key) {
+    var s = store(kind);
+    try { return s ? s.getItem(key) : null; } catch (e) { return null; }
+  }
+
+  function write(kind, key, value) {
+    var s = store(kind);
+    try { if (s) s.setItem(key, value); } catch (e) {}
+  }
+
+  function sessionId() {
+    var id = read('session', SID_KEY);
+    if (!id) {
+      id = 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+      write('session', SID_KEY, id);
+    }
+    return id;
+  }
+
+  function deviceKind() {
+    var ua = navigator.userAgent || '';
+    if (/Mobi|Android|iPhone|iPod|iPad/i.test(ua)) return 'mobile';
+    if (window.matchMedia && window.matchMedia('(max-width: 760px)').matches) return 'mobile';
+    return 'desktop';
+  }
+
+  function referrer() {
+    var ref = document.referrer || '';
+    return ref.length > 300 ? ref.slice(0, 300) : ref;
+  }
+
+  function number(value) {
+    var n = Number(value);
+    if (!isFinite(n) || n < 0) n = 0;
+    return n.toLocaleString('ko-KR');
+  }
+
+  function paint(views, hearts) {
+    if (viewsEl && typeof views !== 'undefined') viewsEl.textContent = number(views);
+    if (heartsEl && typeof hearts !== 'undefined') heartsEl.textContent = number(hearts);
+  }
+
+  function jsonp(url, done) {
+    var name = 'mijianCb' + Math.floor(Math.random() * 1e9);
+    var script = document.createElement('script');
+    var finished = false;
+
+    function finish(data) {
+      if (finished) return;
+      finished = true;
+      try { delete window[name]; } catch (e) { window[name] = undefined; }
+      if (script.parentNode) script.parentNode.removeChild(script);
+      done(data || null);
+    }
+
+    window[name] = finish;
+    script.onerror = function () { finish(null); };
+    window.setTimeout(function () { finish(null); }, 8000);
+    script.src = url + (url.indexOf('?') === -1 ? '?' : '&') + 'callback=' + name;
+    document.head.appendChild(script);
+  }
+
+  function send(payload) {
+    try {
+      if (window.fetch && window.URLSearchParams) {
+        var body = new URLSearchParams();
+        Object.keys(payload).forEach(function (k) { body.set(k, payload[k] == null ? '' : String(payload[k])); });
+        window.fetch(api, { method: 'POST', mode: 'no-cors', body: body, keepalive: true })
+          .catch(function () { beacon(payload); });
+        return;
+      }
+    } catch (e) {}
+    beacon(payload);
+  }
+
+  // fetch 가 막힌 브라우저를 위한 대비책: 1×1 이미지 요청(GET)으로도 같은 기록을 남긴다.
+  function beacon(payload) {
+    var qs = Object.keys(payload).map(function (k) {
+      return encodeURIComponent(k) + '=' + encodeURIComponent(payload[k] == null ? '' : String(payload[k]));
+    }).join('&');
+    var img = new Image();
+    img.src = api + '?action=hit&' + qs;
+  }
+
+  function refresh() {
+    jsonp(api + '?action=stats&slug=' + encodeURIComponent(slug), function (data) {
+      if (!data || !data.ok) return;
+      paint(data.views, data.hearts);
+    });
+  }
+
+  function payload(eventType) {
+    return {
+      slug: slug,
+      title: title,
+      event_type: eventType,
+      referrer: referrer(),
+      device: deviceKind(),
+      session_id: sessionId()
+    };
+  }
+
+  function label(node, value) {
+    var el = node ? node.querySelector('.post-react-lbl') : null;
+    if (el) el.textContent = value;
+  }
+
+  // 이미 좋아요를 눌러 둔 기기면 눌린 상태로 보여 준다.
+  if (read('local', HEART_KEY)) {
+    if (heartBtn) {
+      heartBtn.setAttribute('aria-pressed', 'true');
+      heartBtn.classList.add('is-on');
+      label(heartBtn, '좋아요 했어요');
+    }
+  }
+
+  // 조회수는 세션마다 한 번. 방금 보낸 기록이 반영된 뒤 숫자를 읽도록 잠깐 기다렸다가 갱신한다.
+  var sentView = false;
+  if (!read('session', VIEW_KEY)) {
+    write('session', VIEW_KEY, String(Date.now()));
+    send(payload('view'));
+    sentView = true;
+  }
+
+  if (heartBtn) {
+    heartBtn.addEventListener('click', function () {
+      if (read('local', HEART_KEY)) return;
+      write('local', HEART_KEY, String(Date.now()));
+      heartBtn.setAttribute('aria-pressed', 'true');
+      heartBtn.classList.add('is-on');
+      label(heartBtn, '좋아요 했어요');
+      heartBtn.classList.add('is-bump');
+      window.setTimeout(function () { heartBtn.classList.remove('is-bump'); }, 420);
+
+      var shown = heartsEl ? Number(heartsEl.textContent.replace(/[^0-9]/g, '')) : 0;
+      if (heartsEl && shown >= 0) heartsEl.textContent = number(shown + 1);
+
+      send(payload('heart'));
+      window.setTimeout(refresh, 1500);
+    });
+  }
+  if (sentView) {
+    window.setTimeout(refresh, 1800);
+  } else {
+    refresh();
+  }
+})();

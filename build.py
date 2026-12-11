@@ -103,6 +103,53 @@ SITE = {
     "categories": ["전체"] + [name for name, _ in CATEGORY_ROWS],
 }
 
+# ---- analytics (홈페이지 조회수·좋아요 · Google Apps Script) ----
+# 웹앱을 배포한 뒤 아래 api 에 /exec 주소를 넣고 build.py 를 다시 돌리면
+# 글 하단 위젯과 /admin/ 화면이 한꺼번에 켜진다. 비워 두면 둘 다 꺼진 채로 빌드된다.
+ANALYTICS = {
+    "api": "https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec",
+}
+
+
+def analytics_api():
+    return ANALYTICS.get("api", "").strip()
+
+
+def post_widget(post):
+    """글 하단 조회수·좋아요 위젯. 배포 주소가 없으면 아무 것도 넣지 않는다."""
+    api = analytics_api()
+    if not api:
+        return ""
+    return f'''<section class="post-react" data-api="{esc(api)}" data-slug="{esc(post['slug'])}" data-title="{esc(post['title'])}">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>'''
+
+
+def page_admin():
+    """관리자 대시보드(/admin/). content/admin.html 템플릿에 배포 주소만 채워 넣는다."""
+    template = ROOT / "content" / "admin.html"
+    if not template.exists():
+        return
+    page = template.read_text(encoding="utf-8")
+    page = page.replace("__API_URL__", esc(analytics_api()))
+    page = page.replace("__CSS_VER__", CSS_VER)
+    target = ROOT / "admin" / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(page, encoding="utf-8")
+
+
+
 CAT_KEY = {
     "위반건축물 양성화": "perm",
     "해체계획서": "demo",
@@ -1080,6 +1127,7 @@ def page_posts(posts):
         {post['html']}
       </div>
       {f'<div class="post-tags">{tags}</div>' if tags else ''}
+      {post_widget(post)}
       <p class="disclaimer">
         {post['disclaimer'].format(d=post['display_date'])}
       </p>
@@ -1134,7 +1182,7 @@ def page_misc(posts):
     )
 
     (ROOT / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\n\nSitemap: {SITE['url']}/sitemap.xml\n",
+        f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE['url']}/sitemap.xml\n",
         encoding="utf-8",
     )
 
@@ -1174,6 +1222,7 @@ def main():
     page_contact(posts)
     page_posts(posts)
     page_misc(posts)
+    page_admin()
 
     print(f"빌드 완료: 글 {len(posts)}편")
     for p in posts:

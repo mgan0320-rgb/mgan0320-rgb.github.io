@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<title>홈페이지 반응 — 관리자 | 미지안 건축사사무소</title>
+<meta name="theme-color" content="#0f2a4a" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="/assets/css/style.css?v=b31bb5514d" />
+</head>
+<body class="admin-body">
+
+<!-- 잠금 화면 -->
+<section class="admin-gate" id="gate">
+  <h1>관리자 페이지</h1>
+  <p>비밀번호를 입력하시면 조회수와 좋아요 기록을 보실 수 있습니다.</p>
+  <form id="gate-form" autocomplete="off">
+    <input id="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="12"
+           aria-label="비밀번호" placeholder="••••" />
+    <button class="admin-btn is-primary" type="submit">열기</button>
+  </form>
+  <p class="admin-error" id="gate-error" role="alert"></p>
+</section>
+
+<!-- 대시보드 -->
+<div class="admin-shell" id="dash" hidden>
+  <div class="admin-top">
+    <h1 class="admin-title">홈페이지 반응
+      <small>미지안 건축사사무소 · 글별 조회수와 좋아요</small>
+    </h1>
+    <div class="admin-tools">
+      <span class="admin-tag" id="stamp">—</span>
+      <button class="admin-btn" type="button" id="refresh">새로고침</button>
+      <button class="admin-btn" type="button" id="lock">잠그기</button>
+    </div>
+  </div>
+
+  <div class="admin-cards">
+    <div class="admin-card"><span>전체 조회수</span><strong id="total-views">0</strong></div>
+    <div class="admin-card"><span>전체 좋아요</span><strong id="total-hearts">0</strong></div>
+    <div class="admin-card"><span>기록 있는 글</span><strong id="total-posts">0</strong></div>
+    <div class="admin-card"><span>오늘 조회수</span><strong id="today-views">0</strong></div>
+  </div>
+
+  <section class="admin-section">
+    <h2>글별 조회수·좋아요</h2>
+    <p class="admin-note">조회수 순입니다. 막대는 1위 글을 기준으로 한 비율입니다.</p>
+    <div class="admin-table-wrap">
+      <table class="admin-table" id="posts-table">
+        <thead>
+          <tr><th>순위</th><th>글</th><th class="num">조회</th><th class="num">좋아요</th><th>최근 반응</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="admin-empty" id="posts-empty" hidden>아직 기록이 없습니다.</p>
+  </section>
+
+  <section class="admin-section">
+    <h2>최근 방문·좋아요</h2>
+    <p class="admin-note">최근 기록부터 보여 줍니다(최대 100건).</p>
+    <div class="admin-table-wrap">
+      <table class="admin-table" id="recent-table">
+        <thead>
+          <tr><th>시간</th><th>구분</th><th>글</th><th>기기</th><th>유입</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="admin-empty" id="recent-empty" hidden>아직 기록이 없습니다.</p>
+  </section>
+
+  <section class="admin-section">
+    <h2>날짜별</h2>
+    <p class="admin-note" id="daily-note">최근 30일 기록입니다.</p>
+    <div class="admin-table-wrap">
+      <table class="admin-table" id="daily-table">
+        <thead><tr><th>날짜</th><th class="num">조회</th><th class="num">좋아요</th><th>비율</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="admin-section">
+    <h2>기기·유입경로</h2>
+    <p class="admin-note">방문자가 어떤 기기로, 어디서 들어왔는지 봅니다.</p>
+    <div class="admin-table-wrap">
+      <table class="admin-table" id="device-table">
+        <thead><tr><th>기기</th><th class="num">조회</th><th class="num">좋아요</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="admin-table-wrap" style="margin-top:18px">
+      <table class="admin-table" id="referrer-table">
+        <thead><tr><th>유입</th><th class="num">건수</th><th>비율</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var API = 'https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec';                       // build.py 가 배포 주소로 바꾼다.
+  var PIN_KEY = 'mijian:admin:pin';
+  var gate = document.getElementById('gate');
+  var gateForm = document.getElementById('gate-form');
+  var pinInput = document.getElementById('pin');
+  var gateError = document.getElementById('gate-error');
+  var dash = document.getElementById('dash');
+  var stamp = document.getElementById('stamp');
+
+  function fmt(n) { return (Number(n) || 0).toLocaleString('ko-KR'); }
+  function text(id, value) { var el = document.getElementById(id); if (el) el.textContent = value; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
+
+  function jsonp(url, done) {
+    var name = 'mijianAdmin' + Math.floor(Math.random() * 1e9);
+    var script = document.createElement('script');
+    var finished = false;
+    function finish(data) {
+      if (finished) return;
+      finished = true;
+      try { delete window[name]; } catch (e) { window[name] = undefined; }
+      if (script.parentNode) script.parentNode.removeChild(script);
+      done(data || null);
+    }
+    window[name] = finish;
+    script.onerror = function () { finish(null); };
+    window.setTimeout(function () { finish(null); }, 12000);
+    script.src = url + (url.indexOf('?') === -1 ? '?' : '&') + 'callback=' + name;
+    document.head.appendChild(script);
+  }
+
+  function load(pin) {
+    jsonp(API + '?action=summary&pin=' + encodeURIComponent(pin), function (data) {
+      if (!data) { gateError.textContent = '기록을 불러오지 못했습니다. 잠시 뒤 다시 시도해 주세요.'; return; }
+      if (!data.ok) { fail(pin, data); return; }
+      try { sessionStorage.setItem(PIN_KEY, pin); } catch (e) {}
+      show(data);
+    });
+  }
+
+  function fail(pin, data) {
+    try { sessionStorage.removeItem(PIN_KEY); } catch (e) {}
+    gate.hidden = false;
+    dash.hidden = true;
+    gateError.textContent = data && data.error ? data.error : '비밀번호가 올바르지 않습니다.';
+    pinInput.value = '';
+    pinInput.focus();
+  }
+
+  function show(data) {
+    gate.hidden = true;
+    dash.hidden = false;
+    stamp.textContent = data.generated_at || '';
+    document.getElementById('gate-error').textContent = '';
+
+    text('total-views', fmt(data.totals.views));
+    text('total-hearts', fmt(data.totals.hearts));
+    text('total-posts', fmt(data.totals.posts));
+
+    var today = new Date();
+    var ymd = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+    var todayRow = (data.daily || []).filter(function (d) { return d.date === ymd; })[0];
+    text('today-views', fmt(todayRow ? todayRow.views : 0));
+
+    // 글별
+    var posts = data.stats || [];
+    var max = posts.reduce(function (m, p) { return Math.max(m, Number(p.views) || 0); }, 0) || 1;
+    var tbody = document.querySelector('#posts-table tbody');
+    tbody.innerHTML = posts.map(function (p, i) {
+      var pct = Math.round(((Number(p.views) || 0) / max) * 100);
+      return '<tr>' +
+        '<td class="num">' + (i + 1) + '</td>' +
+        '<td><strong>' + esc(p.title || '(제목 없음)') + '</strong>' +
+          '<div class="slug">' + esc(p.slug) + '</div>' +
+          '<div class="admin-bar"><i style="width:' + pct + '%"></i></div></td>' +
+        '<td class="num">' + fmt(p.views) + '</td>' +
+        '<td class="num">' + fmt(p.hearts) + '</td>' +
+        '<td>' + esc(p.updated_at || '') + '</td>' +
+      '</tr>';
+    }).join('');
+    document.getElementById('posts-empty').hidden = posts.length > 0;
+
+    // 최근
+    var recent = data.recent || [];
+    var rbody = document.querySelector('#recent-table tbody');
+    rbody.innerHTML = recent.map(function (r) {
+      var heart = r.event_type === 'heart';
+      return '<tr>' +
+        '<td class="slug">' + esc(r.timestamp) + '</td>' +
+        '<td><span class="admin-tag' + (heart ? ' is-heart' : '') + '">' + (heart ? '❤️ 좋아요' : '👁 조회') + '</span></td>' +
+        '<td>' + esc(r.title || r.slug) + '</td>' +
+        '<td>' + (r.device === 'mobile' ? '모바일' : 'PC') + '</td>' +
+        '<td>' + esc(r.referrer || '직접 방문') + '</td>' +
+      '</tr>';
+    }).join('');
+    document.getElementById('recent-empty').hidden = recent.length > 0;
+
+    // 날짜별
+    var daily = (data.daily || []).slice(-30).reverse();
+    var dmax = daily.reduce(function (m, d) { return Math.max(m, d.views + d.hearts); }, 0) || 1;
+    document.querySelector('#daily-table tbody').innerHTML = daily.map(function (d) {
+      var total = (Number(d.views) || 0) + (Number(d.hearts) || 0);
+      var pct = Math.round((total / dmax) * 100);
+      return '<tr><td>' + esc(d.date) + '</td><td class="num">' + fmt(d.views) + '</td>' +
+        '<td class="num">' + fmt(d.hearts) + '</td>' +
+        '<td><div class="admin-bar"><i style="width:' + pct + '%"></i></div></td></tr>';
+    }).join('') || '<tr><td colspan="4">기록이 없습니다.</td></tr>';
+    document.getElementById('daily-note').textContent =
+      '최근 기록 ' + fmt(data.window ? data.window.rows : 0) + '건을 날짜별로 묶었습니다.';
+
+    // 기기
+    var devTotal = (data.device || []).reduce(function (s, d) { return s + d.views + d.hearts; }, 0) || 1;
+    document.querySelector('#device-table tbody').innerHTML = (data.device || []).map(function (d) {
+      var total = d.views + d.hearts;
+      var pct = Math.round((total / devTotal) * 100);
+      return '<tr><td>' + (d.device === 'mobile' ? '모바일' : 'PC') + '</td>' +
+        '<td class="num">' + fmt(d.views) + '</td><td class="num">' + fmt(d.hearts) + '</td>' +
+        '<td><div class="admin-bar"><i style="width:' + pct + '%"></i></div></td></tr>';
+    }).join('');
+
+    // 유입
+    var refs = data.referrer || [];
+    var rmax = refs.reduce(function (m, r) { return Math.max(m, r.count); }, 0) || 1;
+    document.querySelector('#referrer-table tbody').innerHTML = refs.map(function (r) {
+      var pct = Math.round((r.count / rmax) * 100);
+      return '<tr><td>' + esc(r.referrer) + '</td><td class="num">' + fmt(r.count) + '</td>' +
+        '<td><div class="admin-bar"><i style="width:' + pct + '%"></i></div></td></tr>';
+    }).join('') || '<tr><td colspan="3">기록이 없습니다.</td></tr>';
+  }
+
+  gateForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var pin = pinInput.value.trim();
+    if (!pin) { pinInput.focus(); return; }
+    gateError.textContent = '확인 중…';
+    load(pin);
+  });
+
+  document.getElementById('refresh').addEventListener('click', function () {
+    var pin = '';
+    try { pin = sessionStorage.getItem(PIN_KEY) || ''; } catch (e) {}
+    if (pin) load(pin);
+  });
+
+  document.getElementById('lock').addEventListener('click', function () {
+    try { sessionStorage.removeItem(PIN_KEY); } catch (e) {}
+    dash.hidden = true;
+    gate.hidden = false;
+    pinInput.value = '';
+    pinInput.focus();
+  });
+
+  if (!API || API.indexOf('script.google.com') === -1) {
+    gateError.textContent = '아직 백엔드 주소가 연결되지 않았습니다.';
+  } else {
+    var saved = '';
+    try { saved = sessionStorage.getItem(PIN_KEY) || ''; } catch (e) {}
+    if (saved) load(saved); else pinInput.focus();
+  }
+})();
+</script>
+</body>
+</html>
