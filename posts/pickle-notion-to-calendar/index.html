@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>③ 노션에 쓰면 캘린더에 걸린다 | 미지안 건축사사무소</title>
+<meta name="description" content="노션 일정관리 표에 한 줄을 적거나 날짜를 바꾸면, 5분 안에 구글 캘린더까지 자동으로 따라 움직입니다. 두 곳을 따로 관리하던 번거로움을 없애고, 옮겨진 일정이 다른 일정과 겹치는 것까지 먼저 잡아낸 기록입니다." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/pickle-notion-to-calendar/" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="③ 노션에 쓰면 캘린더에 걸린다 | 미지안 건축사사무소" />
+<meta property="og:description" content="노션 일정관리 표에 한 줄을 적거나 날짜를 바꾸면, 5분 안에 구글 캘린더까지 자동으로 따라 움직입니다. 두 곳을 따로 관리하던 번거로움을 없애고, 옮겨진 일정이 다른 일정과 겹치는 것까지 먼저 잡아낸 기록입니다." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-notion-to-calendar/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/pickle-notion-to-calendar/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="③ 노션에 쓰면 캘린더에 걸린다 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="노션 일정관리 표에 한 줄을 적거나 날짜를 바꾸면, 5분 안에 구글 캘린더까지 자동으로 따라 움직입니다. 두 곳을 따로 관리하던 번거로움을 없애고, 옮겨진 일정이 다른 일정과 겹치는 것까지 먼저 잡아낸 기록입니다." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-notion-to-calendar/cover.jpg" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/style.css?v=cd907a6275" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <span class="brand-text">
+        <strong>미지안 건축사사무소</strong>
+        <span class="brand-en">MIGIAN Architects</span>
+      </span>
+    </a>
+    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a></nav>
+  </div>
+</header>
+<main class="post-main">
+  <article class="post">
+    <div class="wrap wrap-narrow">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
+      <header class="post-header">
+        <div class="card-meta">
+          <span class="chip chip-pickle">피클 활용 사례</span>
+          <time datetime="2026-12-11">2026. 12. 11.</time>
+          <span class="read-time">약 2분</span>
+        </div>
+        <h1 class="post-title">③ 노션에 쓰면 캘린더에 걸린다</h1>
+        <p class="post-summary">노션 일정관리 표에 한 줄을 적거나 날짜를 바꾸면, 5분 안에 구글 캘린더까지 자동으로 따라 움직입니다. 두 곳을 따로 관리하던 번거로움을 없애고, 옮겨진 일정이 다른 일정과 겹치는 것까지 먼저 잡아낸 기록입니다.</p>
+      </header>
+    </div>
+
+    <div class="wrap wrap-narrow">
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p><a href="/posts/pickle-call-to-folder/">2편</a>에서 통화 녹취 하나가 구글 드라이브 폴더와 노션 일정표까지 이어진 이야기를 적었습니다. 이번에는 그다음 단계입니다. <strong>노션 일정표에 한 줄을 적거나 고치면, 5분 안에 구글 캘린더까지 자동으로 따라 움직이는 연결</strong>입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/cover.jpg" alt="표지 — ③ 노션에 쓰면 캘린더에 걸린다" loading="lazy" decoding="async" /></button><figcaption>표지 — ③ 노션에 쓰면 캘린더에 걸린다</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-01.jpg" alt="슬라이드 1 — 표지: 노션 → 캘린더, 5분" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지: 노션 → 캘린더, 5분</figcaption></figure>
+<h2>단절</h2>
+<p>사무실 일정은 노션에 적고, 내 하루 일정은 구글 캘린더로 봅니다.</p>
+<p>예전에는 노션 일정관리 표에 새 일정을 넣거나 날짜를 옮기고 나면, 구글 캘린더를 또 열어 똑같이 적어야 했습니다. 바쁜 날에는 노션만 고치고 캘린더를 못 고칩니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-02.jpg" alt="슬라이드 2 — 단절: 적는 곳 하나, 보는 곳 둘" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 단절: 적는 곳 하나, 보는 곳 둘</figcaption></figure>
+<p>그러면 캘린더에는 옛 날짜가 남아 있고, 정작 중요한 마감이나 현장 일정을 다른 약속과 겹쳐 잡는 일이 생깁니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-03.jpg" alt="슬라이드 3 — 어긋남: 남은 옛 날짜와 겹친 일정" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 어긋남: 남은 옛 날짜와 겹친 일정</figcaption></figure>
+<p>입력하는 곳은 하나인데, 확인하는 곳이 두 개면 늘 한쪽이 어긋납니다.</p>
+<h2>연결</h2>
+<p>&quot;노션 일정표가 바뀌면 바로 구글 캘린더에 업데이트해 달라&quot;고 맡겼습니다.</p>
+<p>12월 2일, 노션「일정관리」데이터베이스와 구글 캘린더를 5분 간격으로 이어 두었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-04.jpg" alt="슬라이드 4 — 연결: 노션 표에서 캘린더로, 5분" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 연결: 노션 표에서 캘린더로, 5분</figcaption></figure>
+<p>규칙은 단순합니다.</p>
+<ul><li>노션에 <strong>새 행</strong>이 들어오면 구글 캘린더에 일정을 만듭니다.</li><li>노션에서 <strong>제목이나 날짜·시각</strong>이 바뀌면 캘린더도 같은 자리로 옮깁니다.</li><li>노션에서 <strong>삭제</strong>되면 캘린더에서도 지웁니다.</li><li>반대로 날짜가 지나가 60일 조회 범위 밖으로 밀린 것뿐이면, 삭제가 아님을 구분해 캘린더를 건드리지 않습니다.</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-05.jpg" alt="슬라이드 5 — 규칙 4가지: 추가 · 수정 · 삭제 · 중복 매칭" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 규칙 4가지: 추가 · 수정 · 삭제 · 중복 매칭</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-06.jpg" alt="슬라이드 6 — 지난 날짜: 60일 범위 밖은 삭제가 아니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 지난 날짜: 60일 범위 밖은 삭제가 아니다</figcaption></figure>
+<h2>오늘 아침 실제로 움직인 5분 동기화</h2>
+<p>이 글을 쓰는 오늘(12월 11일) 오전에도 노션과 캘린더가 알아서 호흡을 맞췄습니다.</p>
+<ol><li><strong>새 일정 추가</strong> — 노션에 입찰 마감, 잔금 입금 예정, 근무지 변경신고, 비품 주문 요청이 올라오자 5분 안에 구글 캘린더에도 그대로 걸렸습니다.</li></ol>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-07.jpg" alt="슬라이드 7 — 오늘 ①: 새 일정 네 줄이 캘린더 네 칸으로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 오늘 ①: 새 일정 네 줄이 캘린더 네 칸으로</figcaption></figure>
+<ol start="2"><li><strong>제목 수정 반영</strong> — 기존에 있던 '명함 발주' 항목에 업체명이 붙어 수정되자, 캘린더 이벤트 제목도 새로 만들기 대신 기존 일정을 찾아 바로 고쳐 놓았습니다.</li></ol>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-08.jpg" alt="슬라이드 8 — 오늘 ②: 새로 만들지 않고 찾아 고친다, 중복 0" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 오늘 ②: 새로 만들지 않고 찾아 고친다, 중복 0</figcaption></figure>
+<ol start="3"><li><strong>일정 이동과 겹침 경고</strong> — 오늘로 잡혀 있던 '보고서 작성 마감'이 다음 주 월요일(12월 14일)로 옮겨지자, 캘린더를 옮기는 동시에 그날 오후에 잡혀 있던 보수교육 시간과 겹친다는 사실까지 함께 알려 주었습니다.</li></ol>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-09.jpg" alt="슬라이드 9 — 오늘 ③: 12/14로 이동, 14시 겹침" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 오늘 ③: 12/14로 이동, 14시 겹침</figcaption></figure>
+<h2>숫자로 보면</h2>
+<ul><li><strong>연결 대상</strong>: 노션「일정관리」DB ↔ 구글 캘린더</li><li><strong>감지 주기</strong>: <strong>5분</strong>마다 자동 점검 (60일 앞까지 추적)</li><li><strong>처리 동작</strong>: 추가 · 수정 · 삭제 · 중복 매칭 <strong>4가지</strong></li><li><strong>사람이 하는 일</strong>: 노션 한 곳에만 적기</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-10.jpg" alt="슬라이드 10 — 숫자로 보면: 5분 · 60일 · 4가지 · 1곳" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 숫자로 보면: 5분 · 60일 · 4가지 · 1곳</figcaption></figure>
+<h2>무엇이 달라졌나</h2>
+<p>이제는 캘린더를 따로 열어 일정을 옮기지 않습니다. 노션에 적고, 고치고, 지우는 것만으로 두 도구가 같은 상태를 유지합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-11.jpg" alt="슬라이드 11 — 변화: 적으면 걸린다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 변화: 적으면 걸린다</figcaption></figure>
+<p>그리고 다음 편(④)은 이런 연결을 가능하게 만드는 출발점 이야기입니다. 여러 서비스의 아이디와 비밀번호를 안전하게 맡기고, 내가 직접 로그인을 반복하지 않게 만든 <strong>금고 연결</strong> 이야기입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-to-calendar/slide-12.jpg" alt="슬라이드 12 — 마무리: 다음 편 ④ 금고 연결" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 마무리: 다음 편 ④ 금고 연결</figcaption></figure>
+      </div>
+      <div class="post-tags"><span class="tag">#피클</span><span class="tag">#Pickle</span><span class="tag">#AI 비서</span><span class="tag">#노션</span><span class="tag">#구글 캘린더</span><span class="tag">#실시간 동기화</span><span class="tag">#일정 관리</span><span class="tag">#업무 자동화</span></div>
+      <p class="disclaimer">
+        이 글은 2026. 12. 11. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/ve-gwangju-elementary/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원</span></a>
+        <a class="postnav-item" href="/posts/pickle-daily-connection/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; ① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <div>
+        <strong>미지안 건축사사무소</strong>
+        <p>원칙으로 짓고, 공정하게 지킵니다</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
+      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
+      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=a7bf69b085" defer></script>
+</body>
+</html>
