@@ -314,11 +314,14 @@ def render_markdown(body, title=""):
         if re.match(r"^\d+\.\s+", stripped):
             flush()
             items = []
+            # 이미지나 다른 목록이 사이에 끼어 번호 목록이 끊겨도 시작 번호를 이어 간다.
+            start_num = int(re.match(r"^(\d+)\.", stripped).group(1))
             while i < len(lines) and re.match(r"^\d+\.\s+", lines[i].strip()):
                 s = re.sub(r"^\d+\.\s+", "", lines[i].strip())
                 items.append("<li>" + inline(s) + "</li>")
                 i += 1
-            out.append("<ol>" + "".join(items) + "</ol>")
+            start_attr = f' start="{start_num}"' if start_num != 1 else ""
+            out.append(f"<ol{start_attr}>" + "".join(items) + "</ol>")
             continue
 
         buf.append(inline(stripped))
