@@ -7,6 +7,7 @@ summary: 건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4
 cover: assets/posts/claude-design-competition-automation/cover.jpg
 cover_alt: 공고에서 서식까지 — 현상설계 준비를 클로드로 자동화한 기록 표지
 slug: claude-design-competition-automation
+order: 1
 ---
 
 안녕하세요, OO 건축사사무소입니다.
