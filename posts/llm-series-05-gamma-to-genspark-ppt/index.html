@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기 | 미지안 건축사사무소</title>
+<meta name="description" content="2~3년 전 감마의 아쉬움부터 제미나이 이미지의 별표 워터마크와 왜곡, 그리고 비주얼에 강한 젠스파크와 맥락·검증에 강한 클로드를 왕복하며 PPT를 완성하는 실무기입니다. 이제 '딸깍'이 아니라 시키는 사람의 경험과 기준이 완성도를 정합니다." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/llm-series-05-gamma-to-genspark-ppt/" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기 | 미지안 건축사사무소" />
+<meta property="og:description" content="2~3년 전 감마의 아쉬움부터 제미나이 이미지의 별표 워터마크와 왜곡, 그리고 비주얼에 강한 젠스파크와 맥락·검증에 강한 클로드를 왕복하며 PPT를 완성하는 실무기입니다. 이제 '딸깍'이 아니라 시키는 사람의 경험과 기준이 완성도를 정합니다." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/llm-series-05-gamma-to-genspark-ppt/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/llm-series-05-gamma-to-genspark-ppt/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="2~3년 전 감마의 아쉬움부터 제미나이 이미지의 별표 워터마크와 왜곡, 그리고 비주얼에 강한 젠스파크와 맥락·검증에 강한 클로드를 왕복하며 PPT를 완성하는 실무기입니다. 이제 '딸깍'이 아니라 시키는 사람의 경험과 기준이 완성도를 정합니다." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/llm-series-05-gamma-to-genspark-ppt/cover.jpg" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/style.css?v=cd907a6275" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <span class="brand-text">
+        <strong>미지안 건축사사무소</strong>
+        <span class="brand-en">MIGIAN Architects</span>
+      </span>
+    </a>
+    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a></nav>
+  </div>
+</header>
+<main class="post-main">
+  <article class="post">
+    <div class="wrap wrap-narrow">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
+      <header class="post-header">
+        <div class="card-meta">
+          <span class="chip chip-ai">AI 건축·업무 활용</span>
+          <time datetime="2026-12-11">2026. 12. 11.</time>
+          <span class="read-time">약 4분</span>
+        </div>
+        <h1 class="post-title">[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기</h1>
+        <p class="post-summary">2~3년 전 감마의 아쉬움부터 제미나이 이미지의 별표 워터마크와 왜곡, 그리고 비주얼에 강한 젠스파크와 맥락·검증에 강한 클로드를 왕복하며 PPT를 완성하는 실무기입니다. 이제 '딸깍'이 아니라 시키는 사람의 경험과 기준이 완성도를 정합니다.</p>
+      </header>
+    </div>
+
+    <div class="wrap wrap-narrow">
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>생성형 AI 시리즈 다섯 번째 글입니다. 지난 ④편까지 챗GPT·제미나이·클로드·퍼플렉시티, 그리고 에이전트 이야기까지 다뤘으니, 이번에는 실무에서 가장 손이 많이 가는 <strong>발표자료(PPT)</strong> 이야기입니다.</p>
+<p>건축사사무소에서 심의 발표자료나 강의안, 제안서를 만들다 보면 늘 부딪히는 벽이 있습니다. 내용은 머릿속에 있는데 <strong>눈에 보이게 정리하는 일</strong>이 만만치 않다는 점입니다. 지난 2~3년 사이 AI로 PPT를 만들어 보려고 겪었던 시행착오와, 지금 자리 잡은 <strong>'왕복 작업법'</strong>을 정리해 봅니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/cover.jpg" alt="표지 — 감마에서 젠스파크까지, 클로드·젠스파크 왕복으로 PPT 완성" loading="lazy" decoding="async" /></button><figcaption>표지 — 감마에서 젠스파크까지, 클로드·젠스파크 왕복으로 PPT 완성</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-01.jpg" alt="슬라이드 1 — 표지: 흩어진 카드가 반듯한 슬라이드 덱으로 정리되는 선화" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지: 흩어진 카드가 반듯한 슬라이드 덱으로 정리되는 선화</figcaption></figure>
+<h2>1. 2~3년 전 감마(Gamma)의 아쉬움, 그리고 제미나이 노트북</h2>
+<p>2~3년 전쯤 &quot;AI가 PPT를 대신 만들어 준다&quot;는 말에 <strong>감마(Gamma)</strong> 를 써 본 적이 있습니다. 하지만 당시 기준으로 실무에 바로 들고 나가기에는 완성도가 아쉬웠습니다. 카드형 웹 문서 느낌은 나는데, 건축 실무에서 요구하는 발표자료의 밀도와 짜임새가 나오지 않았습니다. 결국 얼마 쓰지 못하고 접었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-02.jpg" alt="슬라이드 2 — 2~3년 전: 카드형 웹 문서 더미 옆에 비어 있는 발표 화면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 2~3년 전: 카드형 웹 문서 더미 옆에 비어 있는 발표 화면</figcaption></figure>
+<p>그 뒤로 한동안은 AI를 <strong>자료 찾는 데만</strong> 썼습니다. 챗GPT나 클로드는 논리를 세우고 글을 쓰는 데는 탁월하지만, 정작 슬라이드 파일 자체를 예쁘게 꾸며 주지는 못합니다. 텍스트 몇 줄만 얹어 놓은 슬라이드로는 발표가 되지 않습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-03.jpg" alt="슬라이드 3 — 글만: 긴 글줄을 뽑아내도 슬라이드는 텍스트 두 줄뿐인 빈 화면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 글만: 긴 글줄을 뽑아내도 슬라이드는 텍스트 두 줄뿐인 빈 화면</figcaption></figure>
+<p>이미지 생성도 마찬가지였습니다. 사례에 넣을 그림이 필요해 제미나이나 챗GPT에 그려 달라고 하면, 한쪽 구석에 <strong>별표 워터마크</strong>가 박히거나 도면·상황의 맥락을 제멋대로 <strong>왜곡</strong>해서 그려 내곤 했습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-04.jpg" alt="슬라이드 4 — 별표·왜곡: 그림 구석에 박힌 별표 배지와 삐뚤어진 도면 선" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 별표·왜곡: 그림 구석에 박힌 별표 배지와 삐뚤어진 도면 선</figcaption></figure>
+<p>그래서 최근까지 제게 가장 편했던 대안이 <strong>제미나이 노트북(NotebookLM)</strong> 이었습니다. 소스를 넣어 두면 핵심을 요약해 깔끔한 슬라이드 세트로 뽑아 주니, 이 홈페이지의 사례집에도 잘 쓰고 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-05.jpg" alt="슬라이드 5 — 노트북: 소스 문서 한 장이 깔끔한 슬라이드 세트로 나오는 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 노트북: 소스 문서 한 장이 깔끔한 슬라이드 세트로 나오는 그림</figcaption></figure>
+<h2>2. 프로페셔널한 PPT가 필요해질 때 — 젠스파크(Genspark)</h2>
+<p>그런데 막상 외부 심의나 공식 발표처럼 <strong>조금 더 프로페셔널한 PPT</strong>가 필요해지자, 제미나이 노트북만으로는 한계가 보였습니다. 표지부터 도표, 배치, 편집 가능성까지 '발표용 덱(Deck)'다운 힘이 필요했습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-06.jpg" alt="슬라이드 6 — 발표용 덱: 표지·도표·배치·편집 네 가지 요건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 발표용 덱: 표지·도표·배치·편집 네 가지 요건</figcaption></figure>
+<p>그때 넘어간 도구가 <strong>젠스파크(Genspark)</strong> 입니다.</p>
+<p>젠스파크의 AI 슬라이드는 확실히 <strong>시각화</strong>에 강합니다. 주제를 주면 자료를 조사하고, 큼직한 레이아웃과 도표, 카드 배치를 꽤 그럴듯하게 뽑아 줍니다. 디자인 감각만 놓고 보면 감마 시절과 비교할 수 없을 만큼 좋아졌습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-07.jpg" alt="슬라이드 7 — 시각화: 큼직한 레이아웃과 도표, 카드가 격자에 배치된 화면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 시각화: 큼직한 레이아웃과 도표, 카드가 격자에 배치된 화면</figcaption></figure>
+<p>하지만 써 보면서 금방 알게 된 <strong>분명한 한계</strong>가 있습니다.</p>
+<ul><li><strong>예쁘게만 보여 줄 뿐, 업무 맥락을 잘 모릅니다.</strong> 건축 실무에서 무엇이 핵심 논점이고 무엇을 강조해야 하는지 깊이 이해하지 못한 채 겉모양을 채우는 경우가 많습니다.</li><li><strong>숫자·표 간격 같은 디테일에 약합니다.</strong> 크리에이티브하게 표와 도식을 배치하는 데는 능하지만, 세부 수치가 어긋나거나 표 간격이 미묘하게 틀어지는 일이 잦습니다.</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-08.jpg" alt="슬라이드 8 — 한계: 맥락을 모르는 겉모양 카드와 살짝 틀어진 표 격자" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 한계: 맥락을 모르는 겉모양 카드와 살짝 틀어진 표 격자</figcaption></figure>
+<h2>3. 한 모델로는 안 된다 — 클로드 ↔ 젠스파크 왕복 작업법</h2>
+<p>그래서 제가 찾은 답은 <strong>&quot;한 도구에 끝까지 맡기지 않는다&quot;</strong>입니다. 요즘은 이렇게 네 단계를 오가며 PPT를 만듭니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-09.jpg" alt="슬라이드 9 — 왕복: 클로드 구성 → 젠스파크 시각화 → 클로드 검증 → 수정의 네 단계 순환" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 왕복: 클로드 구성 → 젠스파크 시각화 → 클로드 검증 → 수정의 네 단계 순환</figcaption></figure>
+<ol><li><strong>구성과 리서치는 클로드(또는 챗GPT·제미나이)에서</strong>: 먼저 LLM과 함께 전체 목차, 장별 핵심 메시지, 근거 사례와 수치를 단단하게 짭니다.</li><li><strong>시각화는 젠스파크에서</strong>: 그렇게 정리된 구성안을 젠스파크에 넘겨 비주얼한 슬라이드와 표, 도식으로 뽑습니다.</li><li><strong>검증은 다시 클로드에서</strong>: 젠스파크가 만든 슬라이드를 다시 클로드로 가져옵니다. 내용이 빠지지는 않았는지, 숫자가 틀리지 않았는지, 표 간격과 논리 흐름이 맞는지 꼼꼼히 검증합니다.</li><li><strong>수정과 재확인의 왕복</strong>: 고칠 부분을 잡아 다시 젠스파크에 수정을 시키고, 수정하다 또 맥락이 어긋나면 다시 클로드에서 확인합니다.</li></ol>
+<p>번거로워 보이지만, 비주얼을 잘 만드는 AI와 맥락·숫자를 잘 따지는 AI의 강점이 완전히 다르기 때문에 이 왕복을 거치면 결과물의 수준이 확연히 달라집니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-10.jpg" alt="슬라이드 10 — 합: 비주얼 AI와 맥락 AI 두 원이 겹쳐 완성도 한 점으로 모이는 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 합: 비주얼 AI와 맥락 AI 두 원이 겹쳐 완성도 한 점으로 모이는 그림</figcaption></figure>
+<h2>4. 이제 '딸깍'의 시대는 지났다</h2>
+<p>예전에는 AI를 보며 <strong>&quot;딸깍 한 번 누르면 이 정도까지 만들어 주네?&quot;</strong> 하며 감탄하던 시절이 있었습니다.</p>
+<p>하지만 LLM이 성숙하고 도구가 완성형에 가까워질수록 정반대의 사실이 분명해집니다. <strong>이제 '딸깍' 한 번으로 완성되는 일은 없습니다.</strong></p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-11.jpg" alt="슬라이드 11 — 딸깍 아님: 버튼 하나에 금지 표시, 그 옆에 상상·과정·기준 세 기둥" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 딸깍 아님: 버튼 하나에 금지 표시, 그 옆에 상상·과정·기준 세 기둥</figcaption></figure>
+<p>같은 젠스파크와 클로드를 써도, 결과물은 <strong>내가 얼만큼 상상하느냐</strong>, <strong>과정을 얼마나 충실히 밟고 절차를 따지느냐</strong>, 그리고 <strong>완성도를 위해 시간을 얼마나 투자하고 높은 기준을 시켜 봤느냐</strong>에 따라 완전히 달라집니다.</p>
+<p>결국 AI로 PPT를 만든다는 것도 도구가 대신해 주는 마법이 아니라, <strong>시키는 사람의 경험과 기준을 화면 위에 옮기는 일</strong>입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/slide-12.jpg" alt="슬라이드 12 — 기준: 경험과 기준이 화면 위 슬라이드로 옮겨지는 그림, 시리즈 ①~⑤ 지도" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 기준: 경험과 기준이 화면 위 슬라이드로 옮겨지는 그림, 시리즈 ①~⑤ 지도</figcaption></figure>
+<p>건축주 입장에서 궁금한 점은 <a href="https://naver.me/GVVmRnxT">무료 진단 신청</a>이나 이메일(mabc0320@gmail.com)로 언제든 문의해 주십시오.</p>
+      </div>
+      <div class="post-tags"><span class="tag">#Genspark</span><span class="tag">#젠스파크</span><span class="tag">#Gamma</span><span class="tag">#감마</span><span class="tag">#PPT</span><span class="tag">#발표자료</span><span class="tag">#Claude</span><span class="tag">#NotebookLM</span><span class="tag">#건축사AI</span></div>
+      <p class="disclaimer">
+        이 글은 2026. 12. 11. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/ve-gwangju-elementary/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원</span></a>
+        <a class="postnav-item" href="/posts/llm-series-04-perplexity-to-agents/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; [LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <div>
+        <strong>미지안 건축사사무소</strong>
+        <p>원칙으로 짓고, 공정하게 지킵니다</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
+      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
+      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=a7bf69b085" defer></script>
+</body>
+</html>
