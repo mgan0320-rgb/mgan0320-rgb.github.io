@@ -2,7 +2,7 @@
 title: ⑫ AI끼리 빈틈을 메우는 법 — 다른 AI가 짚은 소식을 바로 내 시스템에 반영하기
 date: 2026-12-11
 order: 12
-category: 피클 활용 사례
+category: AI 건축·업무 활용
 tags: 피클, Pickle, ChatGPT, Dot, 멀티AI, 위반건축물 양성화, 시행령, 업무 자동화
 summary: 한 AI만 쓰지 않습니다. ChatGPT Dot이 먼저 짚어 준 시행령 공포와 지자체 심의 일정을 피클에게 넘겨, 기존 블로그 글을 최신 법령으로 고치고 매일 아침 지자체 공고 감시까지 걸어 둔 이야기입니다.
 cover: assets/posts/pickle-multi-ai-cross-check/cover.jpg

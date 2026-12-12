@@ -2,7 +2,7 @@
 title: ② 통화 녹취 하나가 서류 폴더가 되기까지
 date: 2026-12-11
 order: 2
-category: 피클 활용 사례
+category: AI 건축·업무 활용
 tags: 피클, Pickle, AI 비서, 통화 녹취, 구글 드라이브, 노션, 한글 문서, 업무 자동화
 summary: 담당 주무관과의 통화 녹취 파일 하나를 건넸더니, 드라이브·원드라이브·메일에 흩어진 수료증과 서식 27건을 한 폴더에 모으고 노션 일정표와 한글 신청서 초안 2종까지 30분 만에 완성한 기록입니다.
 cover: assets/posts/pickle-call-to-folder/cover.jpg

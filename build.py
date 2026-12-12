@@ -81,8 +81,7 @@ CATEGORY_ROWS = [
     ("건축물 정기점검", "정기점검·관리계획서 수립 사례"),
     ("설계 경제성 검토(VE)", "설계 단계 원가·대안 검토"),
     ("건축 설계", "학교 석면 해체·시설개선 등 설계용역 수행 기록"),
-    ("AI 건축·업무 활용", "건축 실무에 쓰는 AI 활용 기록"),
-    ("피클 활용 사례", "AI 비서 피클에게 맡긴 업무 자동화 기록"),
+    ("AI 건축·업무 활용", "건축 실무에 쓰는 AI·비서 자동화 활용 기록"),
 ]
 
 SITE = {
@@ -738,7 +737,6 @@ def page_home(posts):
         "설계 경제성 검토(VE)": "ve-agok1-school",
         "건축 설계": None,
         "AI 건축·업무 활용": None,
-        "피클 활용 사례": None,
     }
     hero_by_cat = {}
     for cat in categories:
@@ -834,15 +832,13 @@ def page_home(posts):
         for _, label, items in SERVICES
     )
     office = []
-    for category in ("AI 건축·업무 활용", "피클 활용 사례"):
-        post = next((p for p in posts if p["category"] == category), None)
-        if post:
-            office.append(
-                f'<li><a href="{post["href"]}">'
-                f'<span class="desk-thumb">{thumb_html(post)}</span>'
-                f'<span><small>{esc(category)}</small>{esc(post["title"])}</span>'
-                f'</a></li>'
-            )
+    for post in [p for p in posts if p["category"] == "AI 건축·업무 활용"][:3]:
+        office.append(
+            f'<li><a href="{post["href"]}">'
+            f'<span class="desk-thumb">{thumb_html(post)}</span>'
+            f'<span><small>{esc(post["category"])}</small>{esc(post["title"])}</span>'
+            f'</a></li>'
+        )
     body = Template((ROOT / "content/home.html").read_text(encoding="utf-8")).substitute(
         hero_cat=esc(default_hero["category"]),
         hero_title=esc(default_hero["title"]),
@@ -881,7 +877,7 @@ def page_blog(posts):
     groups = {"현장 사례·점검 자료": [], "사무소 작업 노트": []}
     for post in posts:
         category = post["category"]
-        group = "사무소 작업 노트" if category in ("AI 건축·업무 활용", "피클 활용 사례") else "현장 사례·점검 자료"
+        group = "사무소 작업 노트" if category == "AI 건축·업무 활용" else "현장 사례·점검 자료"
         title = titles.get(post["slug"], post["title"])
         keywords = " ".join([post["title"], post["summary"], *post["tags"]])
         groups[group].append(f"""<article class="library-item" data-category="{esc(category)}" data-keywords="{esc(keywords)}">

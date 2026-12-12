@@ -2,7 +2,7 @@
 title: ⑦ 서류를 뽑는 일 — 보안문자만 넘기면 보고서와 노션까지
 date: 2026-12-11
 order: 7
-category: 피클 활용 사례
+category: AI 건축·업무 활용
 tags: 피클, Pickle, AI 비서, 정부24, 건축물대장, 전유부, 위반건축물, 업무 자동화
 summary: 정부24에서 집합건축물대장 표제부와 전유부 3건을 발급받고, 면적 합산과 14쪽 사전검토 보고서·PPTX·구글 드라이브·노션 정리까지 한 흐름으로 끝낸 이야기입니다.
 cover: assets/posts/pickle-gov24-document-issuance/cover.jpg

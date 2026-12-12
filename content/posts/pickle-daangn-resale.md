@@ -2,7 +2,7 @@
 title: ⑨ 사진 두 장으로 판매글까지 — 중고 거래와 문의 응대
 date: 2026-12-11
 order: 9
-category: 피클 활용 사례
+category: AI 건축·업무 활용
 tags: 피클, Pickle, AI 비서, 당근마켓, 중고 거래, 사무실 이전, 문구 작성, 업무 자동화
 summary: 사무실 집기를 정리할 때 사진 두 장과 가격·조건만 던지면 판매글 초안이 나오고, 상판 흠집 안내나 분리 판매 거절 답장까지 말 한마디로 다듬어 준 이야기입니다.
 cover: assets/posts/pickle-daangn-resale/cover.jpg

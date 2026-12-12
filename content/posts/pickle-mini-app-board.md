@@ -2,7 +2,7 @@
 title: ⑪ 채팅창 밖으로 나온 나만의 앱 — 업무·마감 보드 미니앱
 date: 2026-12-11
 order: 11
-category: 피클 활용 사례
+category: AI 건축·업무 활용
 tags: 피클, Pickle, AI 비서, 미니앱, 업무 보드, 마감 관리, 노션 캘린더 연동, 업무 자동화
 summary: 채팅 메시지는 스크롤하면 흘러갑니다. 매일 확인하고 직접 체크해야 하는 일정과 마감은 휴대폰 속 나만의 미니앱 보드로 꺼내 두고, 바뀐 내용만 버튼 한 번으로 다시 맞추는 이야기입니다.
 cover: assets/posts/pickle-mini-app-board/cover.jpg

@@ -2,7 +2,7 @@
 title: ⑥ 마감을 놓치지 않는 법 — 공고 하나가 캘린더가 될 때
 date: 2026-12-11
 order: 6
-category: 피클 활용 사례
+category: AI 건축·업무 활용
 tags: 피클, Pickle, AI 비서, 입찰, 마감 관리, 나라장터, 노션 캘린더 연동, 업무 자동화
 summary: 노션에 입찰 건을 한 줄 적으면 5분 안에 캘린더에 걸리고, 아침 7시 브리핑에서 다가오는 마감을 다시 확인합니다. 마감일과 다른 일정이 겹치는 것까지 미리 짚어 주는 이야기입니다.
 cover: assets/posts/pickle-bid-deadline-tracking/cover.jpg

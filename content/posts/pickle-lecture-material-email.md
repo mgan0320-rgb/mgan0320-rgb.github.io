@@ -2,7 +2,7 @@
 title: ⑧ 강의 자료를 찾아 보내는 일 — 전화로 메일 확인부터 요약 발송까지
 date: 2026-12-11
 order: 8
-category: 피클 활용 사례
+category: AI 건축·업무 활용
 tags: 피클, Pickle, AI 비서, 대학 강의, 전화 대행, 원드라이브, 메일 발송, 업무 자동화
 summary: 강의 도중 학생에게 주차별 자료를 보내야 할 때, 연락처·재학생 명단 조회부터 전화로 이메일 확인, 원드라이브 자료 요약과 메일 발송까지 한 번에 처리한 사례입니다.
 cover: assets/posts/pickle-lecture-material-email/cover.jpg
