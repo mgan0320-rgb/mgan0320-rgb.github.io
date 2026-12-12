@@ -462,9 +462,10 @@ def post_sort_key(p):
 
 # ---------------------------------------------------------------- 공통 템플릿
 
-# ---- 검색엔진 등록·구조화 데이터 (Google Search Console 소유권 확인 + JSON-LD) ----
+# ---- 검색엔진 등록·구조화 데이터 (Google Search Console + Naver Search Advisor + JSON-LD) ----
 # 확인 메타태그는 소유권 확인이 끝난 뒤에도 지우지 않는다(지우면 확인이 풀린다).
 GOOGLE_SITE_VERIFICATION = "CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I"
+NAVER_SITE_VERIFICATION = "af997c3e3bae9db9b397706ecbfd350166b986b0"
 
 STRUCTURED_DATA = {
     "@context": "https://schema.org",
@@ -529,6 +530,7 @@ def head(title, description, canonical, og_image=None):
 <meta name="description" content="{esc(description)}" />
 <link rel="canonical" href="{canonical}" />
 <meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}" />
+<meta name="naver-site-verification" content="{NAVER_SITE_VERIFICATION}" />
 <meta name="theme-color" content="#0f2a4a" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="{esc(SITE['name'])}" />
