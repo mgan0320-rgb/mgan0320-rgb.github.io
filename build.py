@@ -50,6 +50,7 @@ import re
 import shutil
 from datetime import date
 from pathlib import Path
+from string import Template
 
 # 같은 날짜 글의 노출 순서(order)를 지정하지 않은 글에 쓰는 값. 정렬 시 맨 뒤로 간다.
 NO_ORDER = 10 ** 6
@@ -518,7 +519,8 @@ STRUCTURED_DATA_HTML = (
 )
 
 
-def head(title, description, canonical, og_image=None):
+def head(title, description, canonical, og_image=None, stylesheet="style.css"):
+    css_version = CSS_VER if stylesheet == "style.css" else asset_version(ROOT / "assets/css" / stylesheet)
     image = og_image or f"{SITE['url']}/assets/og-default.png"
     meta_desc = description if len(description) <= 80 else description[:77].rstrip() + "..."
     return f"""<!doctype html>
@@ -550,7 +552,7 @@ def head(title, description, canonical, og_image=None):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
-<link rel="stylesheet" href="/assets/css/style.css?v={CSS_VER}" />
+<link rel="stylesheet" href="/assets/css/{stylesheet}?v={css_version}" />
 </head>
 <body>
 """
@@ -685,209 +687,98 @@ def page_hero(eyebrow, title, lead):
 
 # ---------------------------------------------------------------- 홈
 
+def field_layout(body, home_path=""):
+    header = Template((ROOT / "content/field-header.html").read_text(encoding="utf-8"))
+    footer = Template((ROOT / "content/field-footer.html").read_text(encoding="utf-8"))
+    return header.substitute(home_path=home_path) + body + footer.substitute(
+        email=esc(SITE["email"]), address=esc(SITE["address"]),
+    ) + "</body></html>"
+
+
 def page_home(posts):
-    featured = next((p for p in posts if p["featured"]), posts[0] if posts else None)
-    recent = [p for p in posts if not featured or p["slug"] != featured["slug"]][:3]
-
-    feat_html = ""
-    if featured:
-        feat_html = f"""<a class="featured-link" href="{featured['href']}">
-      <div class="featured-thumb">{cover_thumb(featured, eager=True)}</div>
-      <div class="featured-body">
-        <div class="card-meta">
-          <span class="chip chip-{featured['cat_key']}">{esc(featured['category'])}</span>
-          <span class="featured-flag">최신 사례</span>
-        </div>
-        <h2 class="featured-title">{esc(featured['title'])}</h2>
-        <p class="featured-summary">{esc(featured['summary'])}</p>
-        <time datetime="{featured['date']}">{featured['display_date']} · 읽는 시간 약 {featured['read_time']}분</time>
-        <span class="featured-more">사례 자세히 보기 <span aria-hidden="true">&rarr;</span></span>
-      </div>
-    </a>"""
-
-    recent_html = ""
-    if recent:
-        recent_html = f"""
-    <div class="post-grid">
-      {''.join(card(p) for p in recent)}
-    </div>"""
-
-    body = header("home") + f"""
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">{SITE['slogan']}</p>
-      <h1>현장에서 확인한 것들을,<br />하나씩 정리해 쌓아 둡니다.</h1>
-      <p class="hero-lead">
-        미지안 건축사사무소는 2020년 문을 연 뒤 건축물 정기점검, 학교 석면 해체·제거 설계와 감리,
-        공사·해체 감리, 위반건축물 양성화, 설계 경제성 검토(VE)를 해 왔습니다.
-        그 과정에서 남긴 판단의 근거와 숫자를 사례로 정리합니다.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="/blog/">사례 보기</a>
-        <a class="btn btn-ghost" href="{SITE['diagnosis_url']}" target="_blank" rel="noopener">무료 진단 신청</a>
-      </div>
-      <div class="hero-stats">
-        <div><strong>133</strong><span>건축물 정기점검</span></div>
-        <div><strong>41</strong><span>학교 석면 설계·감리</span></div>
-        <div><strong>15</strong><span>위반건축물 양성화</span></div>
-        <div><strong>4</strong><span>경진대회 최우수상</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>사례·블로그</h2>
-      <p>실제로 맡은 건축물의 검토 기록을 비식별화해 정리했습니다.</p>
-    </div>
-    {f'<div class="featured">{feat_html}</div>' if featured else ''}
-    {recent_html}
-    <div class="section-foot">
-      <a class="link-arrow" href="/blog/">전체 사례 보기 <span aria-hidden="true">&rarr;</span></a>
-    </div>
-  </section>
-
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>사업 영역</h2>
-      <p>건축물의 생애를 네 갈래로 지킵니다.</p>
-    </div>
-    {services_grid()}
-  </section>
-
-  <section class="wrap section section-last">
-    <div class="about-grid">
-      <div>
-        <p class="eyebrow">About</p>
-        <h2>미지안(美知安)</h2>
-      </div>
-      <div class="about-text">
-        <p>
-          <strong>美</strong>는 오래 보아도 좋은 건축, <strong>知</strong>는 법과 현장을 아는 전문성,
-          <strong>安</strong>은 쓰는 사람이 편안한 기능입니다. 여기에 미지(未知) — 아무도 가지 않은 길을
-          먼저 여는 일까지 함께 담았습니다.
-        </p>
-        <p>
-          반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤 이 원칙을
-          건축물의 안전과 가치를 지키는 일에 그대로 지켜 왔습니다.
-        </p>
-        <p><a class="link-arrow" href="/about/">미지안 소개 보기 <span aria-hidden="true">&rarr;</span></a></p>
-      </div>
-    </div>
-  </section>
-
-  {cta_band()}
-</main>
-""" + footer()
-
-    out = ROOT / "index.html"
-    out.write_text(
-        head(
-            f"{SITE['name']} · 건축물 정기점검·위반건축물 양성화",
-            SITE["description"],
-            SITE["url"] + "/",
-            (SITE["url"] + "/" + featured["cover"]) if featured and featured["cover"] else None,
-        ) + body,
-        encoding="utf-8",
+    by_slug = {post["slug"]: post for post in posts}
+    entries = json.loads((ROOT / "content/home-notes.json").read_text(encoding="utf-8"))
+    notes, topics = [], []
+    for entry in entries:
+        post = by_slug.get(entry["slug"])
+        if post is None:
+            continue
+        if entry["topic"] not in topics:
+            topics.append(entry["topic"])
+        e = {key: esc(value) for key, value in entry.items()}
+        notes.append(f"""<details class="note" data-topic="{e['topic']}">
+  <summary>
+    <span class="measure"><span class="number">{e['number']}<small>{e['unit']}</small></span><span class="number-label">{e['measure']}</span></span>
+    <span class="note-heading"><span class="meta">{e['place']} · {e['topic']}</span><strong class="note-title">{e['title']}</strong></span>
+    <span class="disclose" aria-hidden="true"></span>
+  </summary>
+  <div class="note-body">
+    <dl><div><dt>확인 자료</dt><dd>{e['source']}</dd></div><div><dt>검토 결과</dt><dd>{e['finding']}</dd></div></dl>
+    <a class="text-link" href="{post['href']}">{e['topic']} 기록 전문 읽기 <i aria-hidden="true">↗</i></a>
+  </div>
+</details>""")
+    filters = '<button type="button" value="" aria-pressed="true">전체</button>' + "".join(
+        f'<button type="button" value="{esc(topic)}" aria-pressed="false">{esc(topic)}</button>'
+        for topic in topics
     )
+    services = "".join(
+        f'<div><dt>{esc(label)}</dt><dd>{esc(" · ".join(items))}</dd></div>'
+        for _, label, items in SERVICES
+    )
+    office = []
+    for category in ("AI 건축·업무 활용", "피클 활용 사례"):
+        post = next((p for p in posts if p["category"] == category), None)
+        if post:
+            office.append(f'<li><a href="{post["href"]}"><small>{esc(category)}</small>{esc(post["title"])}</a></li>')
+    body = Template((ROOT / "content/home.html").read_text(encoding="utf-8")).substitute(
+        notes="".join(notes), filters=filters, services=services, office="".join(office),
+        diagnosis=esc(SITE["diagnosis_url"]), tel=esc(SITE["tel"]), email=esc(SITE["email"]),
+        address=esc(SITE["address"]),
+    )
+    intro = head(
+        f"{SITE['name']} · 건축물 정기점검과 현장 기록", SITE["description"],
+        SITE["url"] + "/", SITE["url"] + "/assets/field/factory-09.jpg",
+        stylesheet="home.css",
+    )
+    (ROOT / "index.html").write_text(intro + field_layout(body), encoding="utf-8")
+
+
 
 
 # ---------------------------------------------------------------- 사례·블로그 목록
 
-def cat_guide(posts):
-    """분류 안내 — 분류마다 한 줄 설명과 글 수(빌드 시 계산)를 보여 주고, 누르면 그 분류로 걸러 준다."""
-    counts = {}
-    for post in posts:
-        counts[post["category"]] = counts.get(post["category"], 0) + 1
-
-    items = ""
-    for name, desc in CATEGORY_ROWS:
-        n = counts.get(name, 0)
-        count_html = (f'<span class="cat-guide-count">{n}편</span>' if n
-                      else '<span class="cat-guide-count is-soon">준비 중</span>')
-        items += f"""<li>
-      <button class="cat-guide-item" type="button" data-filter="{esc(name)}" aria-pressed="false">
-        <span class="cat-guide-top">
-          <span class="chip chip-{cat_key(name)}">{esc(name)}</span>
-          {count_html}
-        </span>
-        <span class="cat-guide-desc">{esc(desc)}</span>
-      </button>
-    </li>"""
-
-    return f"""<div class="cat-guide">
-  <div class="cat-guide-head">
-    <h2>분류 안내</h2>
-    <p>분류를 누르면 그 분류의 사례만 모아 봅니다.</p>
-  </div>
-  <ul class="cat-guide-list">{items}
-  </ul>
-</div>"""
-
-
 def page_blog(posts):
-    featured = next((p for p in posts if p["featured"]), posts[0] if posts else None)
-    rest = [p for p in posts if not featured or p["slug"] != featured["slug"]]
-
-    chips = "".join(
-        f'<button class="filter{" is-active" if i == 0 else ""}" type="button" '
-        f'data-filter="{esc(c)}">{esc(c)}</button>'
-        for i, c in enumerate(SITE["categories"])
+    entries = json.loads((ROOT / "content/home-notes.json").read_text(encoding="utf-8"))
+    titles = {e["slug"]: e["title"] for e in entries}
+    categories = list(dict.fromkeys(SITE["categories"][1:] + [p["category"] for p in posts]))
+    filters = '<button type="button" value="" aria-pressed="true">전체</button>' + "".join(
+        f'<button type="button" value="{esc(c)}" aria-pressed="false">{esc(c)}</button>' for c in categories
     )
-
-    feat_html = ""
-    if featured:
-        feat_html = f"""<div class="featured" data-cat="{esc(featured['category'])}">
-  <a class="featured-link" href="{featured['href']}">
-    <div class="featured-thumb">{cover_thumb(featured, eager=True)}</div>
-    <div class="featured-body">
-      <div class="card-meta">
-        <span class="chip chip-{featured['cat_key']}">{esc(featured['category'])}</span>
-        <span class="featured-flag">최신 사례</span>
-      </div>
-      <h2 class="featured-title">{esc(featured['title'])}</h2>
-      <p class="featured-summary">{esc(featured['summary'])}</p>
-      <time datetime="{featured['date']}">{featured['display_date']} · 읽는 시간 약 {featured['read_time']}분</time>
-      <span class="featured-more">사례 자세히 보기 <span aria-hidden="true">&rarr;</span></span>
-    </div>
-  </a>
-</div>"""
-
-    cards = "\n".join(card(p) for p in rest)
-
-    body = header("blog") + page_hero(
-        "Case & Blog",
-        "사례·블로그",
-        "건축물 정기점검, 위반건축물 양성화, 해체계획서, 공사·해체 감리, 설계 경제성 검토(VE), AI 활용 업무 "
-        "기록을 비식별화해 정리합니다. 건축주와 실무자가 같은 상황을 마주쳤을 때 참고할 수 있도록 숫자와 판단의 근거를 함께 남깁니다.",
-    ) + f"""
-<main>
-  <section class="wrap section section-top">
-    {cat_guide(posts)}
-    <div class="filters" role="group" aria-label="분류 필터">{chips}</div>
-    {feat_html}
-    <div class="post-grid" id="post-grid">
-      {cards}
-    </div>
-    <p class="empty" id="filter-empty" hidden>이 분류의 사례는 아직 준비 중입니다.</p>
-  </section>
-  {cta_band("사례를 보셨다면, 우리 건축물은 어떤지 확인해 보세요.",
-            "도면과 대장만으로도 가능성과 방향을 먼저 가늠할 수 있습니다.")}
-</main>
-""" + footer()
-
-    target = ROOT / "blog" / "index.html"
+    groups = {"현장 사례·점검 자료": [], "사무소 작업 노트": []}
+    for post in posts:
+        category = post["category"]
+        group = "사무소 작업 노트" if category in ("AI 건축·업무 활용", "피클 활용 사례") else "현장 사례·점검 자료"
+        title = titles.get(post["slug"], post["title"])
+        keywords = " ".join([post["title"], post["summary"], *post["tags"]])
+        groups[group].append(f"""<article class="library-item" data-category="{esc(category)}" data-keywords="{esc(keywords)}">
+  <a href="{post['href']}"><span class="meta">{esc(category)}</span>
+    <strong>{esc(title)}</strong><time datetime="{post['date']}">{post['display_date']}</time></a></article>""")
+    sections = "".join(
+        f'<section class="library-group"><h2>{label}</h2>{"".join(rows)}</section>'
+        for label, rows in groups.items() if rows
+    )
+    body = Template((ROOT / "content/library.html").read_text(encoding="utf-8")).substitute(
+        filters=filters, total=len(posts), groups=sections,
+    )
+    intro = head(
+        f"사례와 작업 노트 | {SITE['name']}", SITE["description"], SITE["url"] + "/blog/",
+        stylesheet="home.css",
+    )
+    target = ROOT / "blog/index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(
-        head(
-            f"사례·블로그 | {SITE['name']}",
-            "건축물 정기점검·위반건축물 양성화·해체계획서·공사 해체 감리·VE·AI 건축 업무 사례 기록.",
-            SITE["url"] + "/blog/",
-            (SITE["url"] + "/" + featured["cover"]) if featured and featured["cover"] else None,
-        ) + body,
-        encoding="utf-8",
-    )
+    target.write_text(intro + field_layout(body, "/"), encoding="utf-8")
+
+
 
 
 # ---------------------------------------------------------------- 미지안 소개
