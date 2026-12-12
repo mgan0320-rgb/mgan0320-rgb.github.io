@@ -55,7 +55,7 @@ order: 34
 | 1. 22. ~ 1. 24. | 석면해체 |
 | 1. 25. ~ 1. 26. | 준공청소 |
 
-![슬라이드 4 — 청소 사흘, 보양 아흘, 해체 사흘](assets/posts/asbestos-supervision-2021-03/slide-04.jpg)
+![슬라이드 4 — 청소 사흘, 보양 사흘, 해체 사흘](assets/posts/asbestos-supervision-2021-03/slide-04.jpg)
 
 ## 3. 보양이 멈춘 엿새
 
@@ -83,7 +83,7 @@ order: 34
 | 농도 측정 | 1. 22. ~ 1. 24. (3일) |
 | 농도 최고 | 0.009개/㎤ |
 
-![슬라이드 7 — 나흘, 스물여섯 지점](assets/posts/asbestos-supervision-2021-03/slide-07.jpg)
+![슬라이드 7 — 나흘, 매일 같은 지점](assets/posts/asbestos-supervision-2021-03/slide-07.jpg)
 
 ![슬라이드 8 — 0.006에서 0.009까지](assets/posts/asbestos-supervision-2021-03/slide-08.jpg)
 
