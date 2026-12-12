@@ -89,8 +89,7 @@ SITE = {
     "name_en": "MIGIAN Architects",
     "slogan": "원칙으로 짓고, 공정하게 지킵니다",
     "tagline": "건축물 정기점검 · 위반건축물 양성화 · VE · 감리",
-    "description": "원칙으로 짓고 공정하게 지킵니다. 미지안 건축사사무소가 건축물 정기점검, 위반건축물 양성화, "
-                   "공사·해체 감리, 설계 경제성 검토(VE) 현장에서 정리한 기록을 사례집으로 쌓아 둡니다.",
+    "description": "미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.",
     "owner": "서재원",
     "representative": "대표 서재원 건축사",
     "address": "경기도 성남시 분당구 탄천상로 164, A동 4층 457호",
@@ -521,13 +520,14 @@ STRUCTURED_DATA_HTML = (
 
 def head(title, description, canonical, og_image=None):
     image = og_image or f"{SITE['url']}/assets/og-default.png"
+    meta_desc = description if len(description) <= 80 else description[:77].rstrip() + "..."
     return f"""<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{esc(title)}</title>
-<meta name="description" content="{esc(description)}" />
+<meta name="description" content="{esc(meta_desc)}" />
 <link rel="canonical" href="{canonical}" />
 <meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}" />
 <meta name="naver-site-verification" content="{NAVER_SITE_VERIFICATION}" />
@@ -535,13 +535,13 @@ def head(title, description, canonical, og_image=None):
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="{esc(SITE['name'])}" />
 <meta property="og:title" content="{esc(title)}" />
-<meta property="og:description" content="{esc(description)}" />
+<meta property="og:description" content="{esc(meta_desc)}" />
 <meta property="og:image" content="{image}" />
 <meta property="og:url" content="{canonical}" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="{esc(title)}" />
-<meta name="twitter:description" content="{esc(description)}" />
+<meta name="twitter:description" content="{esc(meta_desc)}" />
 <meta name="twitter:image" content="{image}" />
 {STRUCTURED_DATA_HTML}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
