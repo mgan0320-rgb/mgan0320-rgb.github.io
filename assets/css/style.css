@@ -1094,8 +1094,8 @@ body.lightbox-open { overflow: hidden; }
 }
 
 @media (max-width: 820px) {
-  .brand-text strong { font-size: 19px; }
-  .site-nav { gap: 20px; font-size: 16.5px; }
+  .brand-text strong { font-size: 18px; }
+  .site-nav { gap: 16px; font-size: 16px; }
 }
 
 @media (max-width: 720px) {
