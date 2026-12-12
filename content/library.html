@@ -1,0 +1,39 @@
+<main class="library shell" id="records">
+  
+  <h1>사례와 작업 노트</h1>
+  <div id="library-tools" hidden>
+    <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명으로 검색" autocomplete="off"></div>
+    <div class="filters" role="group" aria-label="글 분류">$filters</div>
+  </div>
+  <p id="matches" class="meta" role="status">전체 $total편</p>
+  $groups
+  <p id="empty-search" hidden>일치하는 글이 없습니다. 검색어나 분야를 바꿔 보세요.</p>
+</main>
+<script>
+  const controls = document.getElementById('library-tools');
+  const search = document.getElementById('find-record');
+  const articles = [...document.querySelectorAll('.library-item')];
+  const groups = [...document.querySelectorAll('.library-group')];
+  const buttons = [...controls.querySelectorAll('button')];
+  let category = '';
+  const normalize = text => text.toLocaleLowerCase('ko').replace(/\s+/g, '');
+  function update() {
+    const term = normalize(search.value);
+    let visible = 0;
+    for (const article of articles) {
+      article.hidden = Boolean(category && article.dataset.category !== category) ||
+        !normalize(article.textContent + article.dataset.keywords).includes(term);
+      if (!article.hidden) visible++;
+    }
+    for (const group of groups) group.hidden = !group.querySelector('.library-item:not([hidden])');
+    for (const button of buttons) button.setAttribute('aria-pressed', String(category === button.value));
+    document.getElementById('matches').textContent = '전체 $total편 중 ' + visible + '편';
+    document.getElementById('empty-search').hidden = Boolean(visible);
+  }
+  controls.hidden = false;
+  search.addEventListener('input', update);
+  controls.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (button) { category = button.value; update(); }
+  });
+</script>
