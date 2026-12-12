@@ -502,6 +502,7 @@ NAV = [
     ("/about/", "미지안 소개", "about"),
     ("/blog/", "사례·블로그", "blog"),
     ("/contact/", "무료 진단·문의", "contact"),
+    ("/admin/", "관리자", "admin"),
 ]
 
 
