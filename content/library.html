@@ -1,8 +1,14 @@
-<main class="library shell" id="records">
+<main class="library shell" id="records" data-view="grid">
   
   <h1>사례와 작업 노트</h1>
   <div id="library-tools" hidden>
-    <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명으로 검색" autocomplete="off"></div>
+    <div class="library-top-row">
+      <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명으로 검색" autocomplete="off"></div>
+      <div class="view-switch" id="library-view-switch" role="group" aria-label="보기 방식">
+        <button type="button" data-view="grid" aria-pressed="true">바둑판</button>
+        <button type="button" data-view="list" aria-pressed="false">리스트</button>
+      </div>
+    </div>
     <div class="filters" role="group" aria-label="글 분류">$filters</div>
   </div>
   <p id="matches" class="meta" role="status">전체 $total편</p>
@@ -10,13 +16,25 @@
   <p id="empty-search" hidden>일치하는 글이 없습니다. 검색어나 분야를 바꿔 보세요.</p>
 </main>
 <script>
+  const mainEl = document.getElementById('records');
   const controls = document.getElementById('library-tools');
   const search = document.getElementById('find-record');
   const articles = [...document.querySelectorAll('.library-item')];
   const groups = [...document.querySelectorAll('.library-group')];
-  const buttons = [...controls.querySelectorAll('button')];
-  let category = '';
+  const buttons = [...controls.querySelectorAll('.filters button')];
+  const viewSwitch = document.getElementById('library-view-switch');
+  const params = new URLSearchParams(location.search);
+  let category = params.get('cat') || '';
   const normalize = text => text.toLocaleLowerCase('ko').replace(/\s+/g, '');
+
+  function applyView(mode) {
+    mainEl.dataset.view = mode;
+    for (const btn of viewSwitch.querySelectorAll('button')) {
+      btn.setAttribute('aria-pressed', String(btn.dataset.view === mode));
+    }
+    try { localStorage.setItem('mijian_records_view', mode); } catch (_) {}
+  }
+
   function update() {
     const term = normalize(search.value);
     let visible = 0;
@@ -30,10 +48,17 @@
     document.getElementById('matches').textContent = '전체 $total편 중 ' + visible + '편';
     document.getElementById('empty-search').hidden = Boolean(visible);
   }
+
   controls.hidden = false;
+  applyView(localStorage.getItem('mijian_records_view') || 'grid');
+  update();
   search.addEventListener('input', update);
-  controls.addEventListener('click', event => {
+  controls.querySelector('.filters').addEventListener('click', event => {
     const button = event.target.closest('button');
     if (button) { category = button.value; update(); }
+  });
+  viewSwitch.addEventListener('click', event => {
+    const btn = event.target.closest('button');
+    if (btn) applyView(btn.dataset.view);
   });
 </script>

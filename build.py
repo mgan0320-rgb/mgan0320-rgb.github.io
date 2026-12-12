@@ -695,31 +695,92 @@ def field_layout(body, home_path=""):
     ) + "</body></html>"
 
 
+def thumb_for(post):
+    if post["cover"]:
+        return "/" + post["cover"]
+    post_dir = ROOT / "assets/posts" / post["slug"]
+    if post_dir.exists():
+        for name in ("slide_01.jpg", "slide-01.jpg", "slide_01.png"):
+            if (post_dir / name).exists():
+                return f"/assets/posts/{post['slug']}/{name}"
+        imgs = sorted(list(post_dir.glob("*.jpg")) + list(post_dir.glob("*.png")))
+        if imgs:
+            return f"/assets/posts/{post['slug']}/{imgs[0].name}"
+    return None
+
+
+def thumb_html(post, alt=None):
+    src = thumb_for(post)
+    if src:
+        return f'<img src="{src}" alt="{esc(alt or post["title"])}" loading="lazy" decoding="async">'
+    return (
+        '<div class="thumb-fallback" aria-hidden="true">'
+        f'<span>{esc(post["category"])}</span>'
+        f'<strong>{esc(post["title"])}</strong>'
+        '</div>'
+    )
+
+
 def page_home(posts):
     by_slug = {post["slug"]: post for post in posts}
     entries = json.loads((ROOT / "content/home-notes.json").read_text(encoding="utf-8"))
-    notes, topics = [], []
+    topic_map = [
+        ("양성화", ("위반건축물 양성화",)),
+        ("해체", ("해체계획서", "공사·해체 감리")),
+        ("정기점검", ("건축물 정기점검",)),
+        ("설계 VE", ("설계 경제성 검토(VE)",)),
+    ]
+    used = set()
+    home_items = []
     for entry in entries:
         post = by_slug.get(entry["slug"])
         if post is None:
             continue
-        if entry["topic"] not in topics:
-            topics.append(entry["topic"])
-        e = {key: esc(value) for key, value in entry.items()}
-        notes.append(f"""<details class="note" data-topic="{e['topic']}">
-  <summary>
-    <span class="measure"><span class="number">{e['number']}<small>{e['unit']}</small></span><span class="number-label">{e['measure']}</span></span>
-    <span class="note-heading"><span class="meta">{e['place']} · {e['topic']}</span><strong class="note-title">{e['title']}</strong></span>
-    <span class="disclose" aria-hidden="true"></span>
-  </summary>
-  <div class="note-body">
-    <dl><div><dt>확인 자료</dt><dd>{e['source']}</dd></div><div><dt>검토 결과</dt><dd>{e['finding']}</dd></div></dl>
-    <a class="text-link" href="{post['href']}">{e['topic']} 기록 전문 읽기 <i aria-hidden="true">↗</i></a>
-  </div>
-</details>""")
+        used.add(post["slug"])
+        home_items.append({
+            "post": post,
+            "topic": entry["topic"],
+            "place": entry["place"],
+            "title": entry["title"],
+            "summary": entry["finding"],
+            "badge": f'{entry["number"]}{entry["unit"]} · {entry["measure"]}',
+        })
+    per_topic = {t: sum(1 for x in home_items if x["topic"] == t) for t, _ in topic_map}
+    for topic, cats in topic_map:
+        for post in posts:
+            if per_topic[topic] >= 4:
+                break
+            if post["slug"] in used or post["category"] not in cats:
+                continue
+            used.add(post["slug"])
+            per_topic[topic] += 1
+            home_items.append({
+                "post": post,
+                "topic": topic,
+                "place": post["category"],
+                "title": post["title"],
+                "summary": post["summary"] or "",
+                "badge": post["display_date"],
+            })
+
+    cards = []
+    for item in home_items:
+        post = item["post"]
+        cards.append(f"""<article class="record-card" data-topic="{esc(item['topic'])}">
+  <a class="record-link" href="{post['href']}">
+    <div class="record-thumb">{thumb_html(post, item['title'])}</div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">{esc(item['topic'])}</span><span class="record-badge">{esc(item['badge'])}</span></div>
+      <h3 class="record-title">{esc(item['title'])}</h3>
+      <p class="record-place">{esc(item['place'])}</p>
+      <p class="record-summary">{esc(item['summary'])}</p>
+    </div>
+  </a>
+</article>""")
+
     filters = '<button type="button" value="" aria-pressed="true">전체</button>' + "".join(
         f'<button type="button" value="{esc(topic)}" aria-pressed="false">{esc(topic)}</button>'
-        for topic in topics
+        for topic, _ in topic_map
     )
     services = "".join(
         f'<div><dt>{esc(label)}</dt><dd>{esc(" · ".join(items))}</dd></div>'
@@ -729,9 +790,15 @@ def page_home(posts):
     for category in ("AI 건축·업무 활용", "피클 활용 사례"):
         post = next((p for p in posts if p["category"] == category), None)
         if post:
-            office.append(f'<li><a href="{post["href"]}"><small>{esc(category)}</small>{esc(post["title"])}</a></li>')
+            office.append(
+                f'<li><a href="{post["href"]}">'
+                f'<span class="desk-thumb">{thumb_html(post)}</span>'
+                f'<span><small>{esc(category)}</small>{esc(post["title"])}</span>'
+                f'</a></li>'
+            )
     body = Template((ROOT / "content/home.html").read_text(encoding="utf-8")).substitute(
-        notes="".join(notes), filters=filters, services=services, office="".join(office),
+        notes="".join(cards), filters=filters, services=services, office="".join(office),
+        total=len(posts),
         diagnosis=esc(SITE["diagnosis_url"]), tel=esc(SITE["tel"]), email=esc(SITE["email"]),
         address=esc(SITE["address"]),
     )
@@ -761,10 +828,16 @@ def page_blog(posts):
         title = titles.get(post["slug"], post["title"])
         keywords = " ".join([post["title"], post["summary"], *post["tags"]])
         groups[group].append(f"""<article class="library-item" data-category="{esc(category)}" data-keywords="{esc(keywords)}">
-  <a href="{post['href']}"><span class="meta">{esc(category)}</span>
-    <strong>{esc(title)}</strong><time datetime="{post['date']}">{post['display_date']}</time></a></article>""")
+  <a href="{post['href']}">
+    <div class="library-thumb">{thumb_html(post, title)}</div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">{esc(category)}</span><time datetime="{post['date']}">{post['display_date']}</time></div>
+      <strong>{esc(title)}</strong>
+      <p class="library-summary">{esc(post['summary'])}</p>
+    </div>
+  </a></article>""")
     sections = "".join(
-        f'<section class="library-group"><h2>{label}</h2>{"".join(rows)}</section>'
+        f'<section class="library-group"><h2>{label}</h2><div class="library-list">{"".join(rows)}</div></section>'
         for label, rows in groups.items() if rows
     )
     body = Template((ROOT / "content/library.html").read_text(encoding="utf-8")).substitute(

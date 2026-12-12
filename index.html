@@ -27,13 +27,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
-<link rel="stylesheet" href="/assets/css/home.css?v=d336cd73f9" />
+<link rel="stylesheet" href="/assets/css/home.css?v=0bf11361ca" />
 </head>
 <body>
 <a class="skip" href="#records">현장 기록으로 건너뛰기</a>
 <header class="mast shell">
   <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
-  <nav aria-label="주 메뉴"><a href="#records">현장 기록</a><a href="#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+  <nav aria-label="주 메뉴"><a href="/blog/">사례·작업노트</a><a href="#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
 </header>
 <main>
   <section class="cover shell" aria-labelledby="cover-title">
@@ -50,50 +50,179 @@
   </section>
 
   <section class="archive band" id="records" aria-labelledby="records-title"><div class="shell">
-    <div class="section-head"><div><h2 id="records-title">현장에서 확인한 것들</h2></div><a class="text-link" href="/blog/">전체 글 보기 <i aria-hidden="true">↗</i></a></div>
-    <div class="filters" role="group" aria-label="추천 기록 분야" hidden><button type="button" value="" aria-pressed="true">전체</button><button type="button" value="양성화" aria-pressed="false">양성화</button><button type="button" value="해체" aria-pressed="false">해체</button><button type="button" value="정기점검" aria-pressed="false">정기점검</button><button type="button" value="설계 VE" aria-pressed="false">설계 VE</button></div>
+    <div class="section-head">
+      <div><h2 id="records-title"><a href="/blog/">현장에서 확인한 것들 <i aria-hidden="true">↗</i></a></h2></div>
+      <a class="all-link" href="/blog/">전체 93편 보기 <i aria-hidden="true">↗</i></a>
+    </div>
+    <div class="records-toolbar">
+      <div class="filters" role="group" aria-label="추천 기록 분야" hidden><button type="button" value="" aria-pressed="true">전체</button><button type="button" value="양성화" aria-pressed="false">양성화</button><button type="button" value="해체" aria-pressed="false">해체</button><button type="button" value="정기점검" aria-pressed="false">정기점검</button><button type="button" value="설계 VE" aria-pressed="false">설계 VE</button></div>
+      <div class="view-switch" role="group" aria-label="보기 방식" hidden>
+        <button type="button" data-view="grid" aria-pressed="true">바둑판</button>
+        <button type="button" data-view="list" aria-pressed="false">리스트</button>
+      </div>
+    </div>
     <p class="sr" id="result-count" aria-live="polite"></p>
-    <div class="notes"><details class="note" data-topic="양성화">
-  <summary>
-    <span class="measure"><span class="number">10.04<small>㎡</small></span><span class="number-label">501호 초과 면적</span></span>
-    <span class="note-heading"><span class="meta">안산 일동 · 다세대주택 · 양성화</span><strong class="note-title">같은 건물인데 왜 501호만 면적을 넘었을까?</strong></span>
-    <span class="disclose" aria-hidden="true"></span>
-  </summary>
-  <div class="note-body">
-    <dl><div><dt>확인 자료</dt><dd>건축물대장과 제출 도면에서 세 호실의 전유면적과 증축면적을 각각 대조했습니다.</dd></div><div><dt>검토 결과</dt><dd>이 사전검토에서 402호와 403호는 면적 요건을 충족했습니다. 501호는 합계 95.0425㎡로, 부분 정비 후 신청이 가능한지 관할청과 협의할 사항이 남았습니다.</dd></div></dl>
-    <a class="text-link" href="/posts/ansan-ildong-yangseonghwa/">양성화 기록 전문 읽기 <i aria-hidden="true">↗</i></a>
-  </div>
-</details><details class="note" data-topic="해체">
-  <summary>
-    <span class="measure"><span class="number">1.5<small>m</small></span><span class="number-label">인접 건물과의 거리</span></span>
-    <span class="note-heading"><span class="meta">서울 잠실동 · 숙박시설 · 해체</span><strong class="note-title">옆 건물과 1.5m, 도면 없이 어디서 시작했나?</strong></span>
-    <span class="disclose" aria-hidden="true"></span>
-  </summary>
-  <div class="note-body">
-    <dl><div><dt>확인 자료</dt><dd>기존 설계도면이 없어 건물을 실측했습니다. 주변 여섯 곳 중 가장 가까운 건물은 담장 너머 4층 건물이었습니다.</dd></div><div><dt>검토 결과</dt><dd>두 건물 사이의 좁은 구간을 중심으로 가시설을 계획하고, 인접 건물의 기울기와 균열을 살피는 계측 계획을 담았습니다.</dd></div></dl>
-    <a class="text-link" href="/posts/haeche-plan-jamsil/">해체 기록 전문 읽기 <i aria-hidden="true">↗</i></a>
-  </div>
-</details><details class="note" data-topic="정기점검">
-  <summary>
-    <span class="measure"><span class="number">9<small>가지</small></span><span class="number-label">점검 착수자료</span></span>
-    <span class="note-heading"><span class="meta">건축물 정기점검 · 현장 방문 전 · 정기점검</span><strong class="note-title">현장에 나가기 전, 어떤 자료를 챙기나?</strong></span>
-    <span class="disclose" aria-hidden="true"></span>
-  </summary>
-  <div class="note-body">
-    <dl><div><dt>확인 자료</dt><dd>점검 통보현황을 출발점으로 건축물대장, 배치도, 승강기 검사이력 등 아홉 가지 자료를 모았습니다.</dd></div><div><dt>검토 결과</dt><dd>어디에서 무엇을 발급받는지 자료별로 정리했습니다. 원문에서 원하는 자료의 발급 절차와 점검책임자가 대조할 항목을 찾아볼 수 있습니다.</dd></div></dl>
-    <a class="text-link" href="/posts/inspection-ai-00-overview/">정기점검 기록 전문 읽기 <i aria-hidden="true">↗</i></a>
-  </div>
-</details><details class="note" data-topic="설계 VE">
-  <summary>
-    <span class="measure"><span class="number">60<small>건</small></span><span class="number-label">채택한 설계 제안</span></span>
-    <span class="note-heading"><span class="meta">용인 아곡1초중 · 학교 신축 · 설계 VE</span><strong class="note-title">초등과 중등이 한 건물을 쓸 때, 어디를 함께 쓸까?</strong></span>
-    <span class="disclose" aria-hidden="true"></span>
-  </summary>
-  <div class="note-body">
-    <dl><div><dt>확인 자료</dt><dd>초·중 통합학교의 주출입구와 보건실, 교무센터 등에서 학생들의 동선이 어떻게 갈라지고 만나는지 검토했습니다.</dd></div><div><dt>검토 결과</dt><dd>아이디어 176건 가운데 60건을 제안으로 채택했습니다. 그중 27건은 비용이 같거나 늘어도 기능을 개선하는 쪽을 택한 제안입니다.</dd></div></dl>
-    <a class="text-link" href="/posts/ve-agok1-school/">설계 VE 기록 전문 읽기 <i aria-hidden="true">↗</i></a>
-  </div>
-</details></div>
+    <div class="record-collection" data-view="grid"><article class="record-card" data-topic="양성화">
+  <a class="record-link" href="/posts/ansan-ildong-yangseonghwa/">
+    <div class="record-thumb"><img src="/assets/posts/ansan-ildong-yangseonghwa/slide_01.jpg" alt="같은 건물인데 왜 501호만 면적을 넘었을까?" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">양성화</span><span class="record-badge">10.04㎡ · 501호 초과 면적</span></div>
+      <h3 class="record-title">같은 건물인데 왜 501호만 면적을 넘었을까?</h3>
+      <p class="record-place">안산 일동 · 다세대주택</p>
+      <p class="record-summary">이 사전검토에서 402호와 403호는 면적 요건을 충족했습니다. 501호는 합계 95.0425㎡로, 부분 정비 후 신청이 가능한지 관할청과 협의할 사항이 남았습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="해체">
+  <a class="record-link" href="/posts/haeche-plan-jamsil/">
+    <div class="record-thumb"><img src="/assets/posts/haeche-plan-jamsil/slide-01.jpg" alt="옆 건물과 1.5m, 도면 없이 어디서 시작했나?" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">해체</span><span class="record-badge">1.5m · 인접 건물과의 거리</span></div>
+      <h3 class="record-title">옆 건물과 1.5m, 도면 없이 어디서 시작했나?</h3>
+      <p class="record-place">서울 잠실동 · 숙박시설</p>
+      <p class="record-summary">두 건물 사이의 좁은 구간을 중심으로 가시설을 계획하고, 인접 건물의 기울기와 균열을 살피는 계측 계획을 담았습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="정기점검">
+  <a class="record-link" href="/posts/inspection-ai-00-overview/">
+    <div class="record-thumb"><img src="/assets/posts/inspection-ai-00-overview/cover.jpg" alt="현장에 나가기 전, 어떤 자료를 챙기나?" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">정기점검</span><span class="record-badge">9가지 · 점검 착수자료</span></div>
+      <h3 class="record-title">현장에 나가기 전, 어떤 자료를 챙기나?</h3>
+      <p class="record-place">건축물 정기점검 · 현장 방문 전</p>
+      <p class="record-summary">어디에서 무엇을 발급받는지 자료별로 정리했습니다. 원문에서 원하는 자료의 발급 절차와 점검책임자가 대조할 항목을 찾아볼 수 있습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="설계 VE">
+  <a class="record-link" href="/posts/ve-agok1-school/">
+    <div class="record-thumb"><img src="/assets/posts/ve-agok1-school/slide-01.jpg" alt="초등과 중등이 한 건물을 쓸 때, 어디를 함께 쓸까?" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">설계 VE</span><span class="record-badge">60건 · 채택한 설계 제안</span></div>
+      <h3 class="record-title">초등과 중등이 한 건물을 쓸 때, 어디를 함께 쓸까?</h3>
+      <p class="record-place">용인 아곡1초중 · 학교 신축</p>
+      <p class="record-summary">아이디어 176건 가운데 60건을 제안으로 채택했습니다. 그중 27건은 비용이 같거나 늘어도 기능을 개선하는 쪽을 택한 제안입니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="양성화">
+  <a class="record-link" href="/posts/ansan-wadong-yangseonghwa/">
+    <div class="record-thumb"><img src="/assets/posts/ansan-wadong-yangseonghwa/slide_01.jpg" alt="안산시 단원구 와동 다세대주택 501호 위반건축물 양성화 사전검토 — 세 요건 모두 충족" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">양성화</span><span class="record-badge">2026. 12. 8.</span></div>
+      <h3 class="record-title">안산시 단원구 와동 다세대주택 501호 위반건축물 양성화 사전검토 — 세 요건 모두 충족</h3>
+      <p class="record-place">위반건축물 양성화</p>
+      <p class="record-summary">5층에 경량철골조로 7.54㎡를 증축한 501호입니다. 검토면적 41.78㎡로 85㎡ 기준에 43.22㎡ 여유가 있고, 주거용 비율 97.8%, 기준일 입증까지 세 요건이 모두 유리합니다. 남은 변수는 구조검토와 비용입니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="양성화">
+  <a class="record-link" href="/posts/uijeongbu-dong-yangseonghwa/">
+    <div class="record-thumb"><img src="/assets/posts/uijeongbu-dong-yangseonghwa/slide_01.jpg" alt="의정부시 의정부동 근린생활시설·주택 위반건축물 양성화 사전검토 — 미등재 4층과 다가구 660㎡ 기준" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">양성화</span><span class="record-badge">2026. 12. 7.</span></div>
+      <h3 class="record-title">의정부시 의정부동 근린생활시설·주택 위반건축물 양성화 사전검토 — 미등재 4층과 다가구 660㎡ 기준</h3>
+      <p class="record-place">위반건축물 양성화</p>
+      <p class="record-summary">대장에는 3층까지만 있는 건물에 약 20평의 4층 주거공간이 있습니다. 주거용 비율은 54.43%로 넘지만, 연면적 560㎡가 단독주택 상한(330㎡)을 넘어 다가구주택 660㎡ 기준을 적용받을 수 있는지가 성패를 가릅니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="양성화">
+  <a class="record-link" href="/posts/eunpyeong-nokbeon-dong-yangseonghwa/">
+    <div class="record-thumb"><img src="/assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_01.jpg" alt="은평구 녹번동 다세대주택 301호 위반건축물 양성화 사전검토 — 발코니 폐쇄, 면적은 이미 충족" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">양성화</span><span class="record-badge">2026. 12. 6.</span></div>
+      <h3 class="record-title">은평구 녹번동 다세대주택 301호 위반건축물 양성화 사전검토 — 발코니 폐쇄, 면적은 이미 충족</h3>
+      <p class="record-place">위반건축물 양성화</p>
+      <p class="record-summary">발코니를 전면 폐쇄해 실내로 편입한 301호입니다. 검토면적 49.72㎡로 85㎡ 기준에 35.28㎡ 여유가 있고 주거용 비율도 79.78%로 요건을 넘습니다. 승부는 면적이 아니라 설치시점 입증과 공용부분 결의에서 갈립니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="해체">
+  <a class="record-link" href="/posts/haeche-plan-bundang/">
+    <div class="record-thumb"><img src="/assets/posts/haeche-plan-bundang/slide-01.jpg" alt="옥상 60㎡ 무단증축부를 미니굴삭기로 — 분당동 해체계획서 사례" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">해체</span><span class="record-badge">2026. 12. 10.</span></div>
+      <h3 class="record-title">옥상 60㎡ 무단증축부를 미니굴삭기로 — 분당동 해체계획서 사례</h3>
+      <p class="record-place">해체계획서</p>
+      <p class="record-summary">대지 181.3㎡ 다가구주택 위, 대장에 없는 옥상 60㎡. 1톤 미니굴삭기를 지붕에 올리는 공법이라 구조검토가 먼저였습니다. 2024년 재심의 도서와 그 뒤의 심의·감리 지적을 함께 정리했습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="해체">
+  <a class="record-link" href="/posts/haeche-plan-daegu-cgv/">
+    <div class="record-thumb"><img src="/assets/posts/haeche-plan-daegu-cgv/slide-01.jpg" alt="9층 복합상가 37,233㎡를 54m에서 내리는 법 — 대구 중구 사일동 해체계획서 사례" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">해체</span><span class="record-badge">2026. 12. 10.</span></div>
+      <h3 class="record-title">9층 복합상가 37,233㎡를 54m에서 내리는 법 — 대구 중구 사일동 해체계획서 사례</h3>
+      <p class="record-place">해체계획서</p>
+      <p class="record-summary">도심 상업지 한가운데, 지하 3층~지상 9층·연면적 37,233.70㎡·높이 54.30m. 옛 상영관이 들어 있던 복합상가를 압쇄기 7대와 300톤 크레인으로 내린 2021년 대구 중구 사일동 해체계획서를 7개 장 순서로 풀었습니다. 원본에서 실제로 어긋난 17곳도 쪽수와 함께 적었습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="해체">
+  <a class="record-link" href="/posts/haeche-plan-factory-case/">
+    <div class="record-thumb"><img src="/assets/posts/haeche-plan-factory-case/slide-01.jpg" alt="해체계획서는 무엇을 어떤 순서로 쓰는가 — 3층 철골조 공장 2동(연면적 46,353㎡) 작성 사례" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">해체</span><span class="record-badge">2026. 12. 10.</span></div>
+      <h3 class="record-title">해체계획서는 무엇을 어떤 순서로 쓰는가 — 3층 철골조 공장 2동(연면적 46,353㎡) 작성 사례</h3>
+      <p class="record-place">해체계획서</p>
+      <p class="record-summary">연면적 46,353㎡ 규모의 3층 철골조 공장 2동을 해체하며 작성한 해체계획서(2023.01)를 가지고, 심의·신고 기준부터 14개 장의 구성, 공장 해체에서 달라지는 점, 감리자가 보는 자리까지 순서대로 풀었습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="정기점검">
+  <a class="record-link" href="/posts/inspection-ai-01-notice/">
+    <div class="record-thumb"><img src="/assets/posts/inspection-ai-01-notice/cover.jpg" alt="&quot;[정기점검 AI 착수 ①] 통보현황 확인 — 모든 착수자료의 출발점&quot;" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">정기점검</span><span class="record-badge">2026. 12. 10.</span></div>
+      <h3 class="record-title">&quot;[정기점검 AI 착수 ①] 통보현황 확인 — 모든 착수자료의 출발점&quot;</h3>
+      <p class="record-place">건축물 정기점검</p>
+      <p class="record-summary">정기점검 착수자료 시리즈 첫 번째, 통보현황입니다. 건축물 생애이력 관리 시스템의 점검현황 목록에서 대상 건을 고르고, 통보서에서 점검기한·근거·무량판 표기를 읽어 나머지 여덟 가지 자료와 폴더 이름으로 넘기는 과정, 그리고 통보가 오면 AI가 먼저 움직이는 다음 단계를 정리했습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="정기점검">
+  <a class="record-link" href="/posts/inspection-ai-02-management-plan/">
+    <div class="record-thumb"><img src="/assets/posts/inspection-ai-02-management-plan/cover.jpg" alt="&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot;" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">정기점검</span><span class="record-badge">2026. 12. 10.</span></div>
+      <h3 class="record-title">&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot;</h3>
+      <p class="record-place">건축물 정기점검</p>
+      <p class="record-summary">정기점검 착수자료 시리즈 두 번째, 관리계획서 수립 여부입니다. 생애이력 시스템의 수립 대상 화면에서 계획수립 여부를 읽고, '다음' 버튼은 누르지 않으며, 결과를 조회 값으로 재구성한 캡처로 남겨 폴더 이름과 계약 범위에 반영하는 과정을 정리했습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="정기점검">
+  <a class="record-link" href="/posts/inspection-ai-03-building-register/">
+    <div class="record-thumb"><img src="/assets/posts/inspection-ai-03-building-register/cover.jpg" alt="&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot;" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">정기점검</span><span class="record-badge">2026. 12. 10.</span></div>
+      <h3 class="record-title">&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot;</h3>
+      <p class="record-place">건축물 정기점검</p>
+      <p class="record-summary">정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5단계로 나누고, 로그인·신청 승인은 사람이, 검색·발급·검증은 AI가 맡는 방식과 점검책임자가 확인할 것, 주의사항을 실제 화면과 함께 정리했습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="설계 VE">
+  <a class="record-link" href="/posts/ve-gwangju-elementary/">
+    <div class="record-thumb"><img src="/assets/posts/ve-gwangju-elementary/slide-01.jpg" alt="한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">설계 VE</span><span class="record-badge">2026. 12. 11.</span></div>
+      <h3 class="record-title">한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원</h3>
+      <p class="record-place">설계 경제성 검토(VE)</p>
+      <p class="record-summary">경기도광주하남교육지원청이 발주한 광주초 그린스마트 개축 및 리모델링공사(추정공사비 186.36억 원, 본관동 개축 2,918㎡·리모델링 1,509㎡, 후관동 5,374㎡·체육관 2,232㎡ 리모델링)의 설계 VE. 아이디어 132건 중 51건을 제안으로 채택해 초기공사비 4억 519만 원, LCC 6억 1,618만 원을 줄였습니다. 다만 51건 중 17건은 돈을 아끼지 않거나 더 썼고, 절반에 가까운 60건은 대안이 아니라 도면의 오류·누락을 고친 설계보완이었습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="설계 VE">
+  <a class="record-link" href="/posts/ve-tanhyeon-sports-center/">
+    <div class="record-thumb"><img src="/assets/posts/ve-tanhyeon-sports-center/slide-01.jpg" alt="98건의 아이디어, 55건의 제안 — 탄현체육센터 설계 VE가 남긴 7억 1,628만 원" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">설계 VE</span><span class="record-badge">2026. 12. 11.</span></div>
+      <h3 class="record-title">98건의 아이디어, 55건의 제안 — 탄현체육센터 설계 VE가 남긴 7억 1,628만 원</h3>
+      <p class="record-place">설계 경제성 검토(VE)</p>
+      <p class="record-summary">고양시가 발주한 탄현체육센터 건립공사(예정공사비 191억 원, 연면적 3,934.33㎡, 다목적체육관·수영장)의 실시설계 VE. 아이디어 98건 중 55건을 제안으로 채택해 초기공사비 7억 1,628만 원(총공사비 209억 9,459만 원 대비 3.4%)을 줄였습니다. 다만 55건 중 16건은 돈을 아끼지 않거나 더 썼고, 최대 절감 1억 3,500만 원은 설계 아이디어가 아니라 장비일람표와 내역서의 수량 차이에서 나왔습니다.</p>
+    </div>
+  </a>
+</article><article class="record-card" data-topic="설계 VE">
+  <a class="record-link" href="/posts/ve-wangsuk2-middle-school/">
+    <div class="record-thumb"><img src="/assets/posts/ve-wangsuk2-middle-school/slide-01.jpg" alt="108건의 아이디어, 45건의 제안 — 왕숙2중 설계 VE가 남긴 LCC 13억 3,239만 원" loading="lazy" decoding="async"></div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">설계 VE</span><span class="record-badge">2026. 12. 11.</span></div>
+      <h3 class="record-title">108건의 아이디어, 45건의 제안 — 왕숙2중 설계 VE가 남긴 LCC 13억 3,239만 원</h3>
+      <p class="record-place">설계 경제성 검토(VE)</p>
+      <p class="record-summary">경기도구리남양주교육지원청이 발주한 (가칭)왕숙2중 신축공사(대지 14,501㎡, 연면적 14,015.69㎡, 지상 4층, 총공사비 257억 8,823만 원)의 설계 VE. 아이디어 108건 중 45건을 제안으로 채택해 초기공사비 9억 2,522만 원(총공사비의 3.6%), 40년 LCC 13억 3,239만 원을 줄였습니다. 성능은 11.39%, 가치는 17.26% 올랐습니다. 다만 LCC 절감의 60%가 기계설비 한 분야에서 나왔고, 설계보완 46건이 제안 45건보다 많습니다.</p>
+    </div>
+  </a>
+</article></div>
   </div></section>
 
   <section class="practice shell" id="practice" aria-labelledby="practice-title">
@@ -102,8 +231,8 @@
   </section>
 
   <section class="desk band"><div class="shell desk-inner">
-    <div><h2>사무소 작업 노트</h2><p>미지안이 AI와 도구를 쓰는 방법</p></div>
-    <ul><li><a href="/posts/claude-design-competition-automation/"><small>AI 건축·업무 활용</small>건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지</a></li><li><a href="/posts/pickle-daily-connection/"><small>피클 활용 사례</small>① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다</a></li></ul>
+    <div><h2><a href="/blog/?cat=AI+건축·업무+활용">사무소 작업 노트 <i aria-hidden="true">↗</i></a></h2><p>미지안이 AI와 도구를 쓰는 방법</p><a class="text-link" href="/blog/">작업 노트 전체 보기 <i aria-hidden="true">↗</i></a></div>
+    <ul><li><a href="/posts/claude-design-competition-automation/"><span class="desk-thumb"><img src="/assets/posts/claude-design-competition-automation/cover.jpg" alt="건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지" loading="lazy" decoding="async"></span><span><small>AI 건축·업무 활용</small>건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지</span></a></li><li><a href="/posts/pickle-daily-connection/"><span class="desk-thumb"><img src="/assets/posts/pickle-daily-connection/cover.jpg" alt="① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다" loading="lazy" decoding="async"></span><span><small>피클 활용 사례</small>① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다</span></a></li></ul>
   </div></section>
   <section class="contact shell"><div><h2>건축물 검토를 의뢰하려면</h2><p>정기점검과 감리는 사무소로 문의해 주세요.<br>위반건축물 양성화는 무료 사전진단을 신청할 수 있습니다.</p></div>
     <div class="contact-actions"><a class="primary" href="https://naver.me/GVVmRnxT">양성화 무료 진단 신청 <i aria-hidden="true">↗</i></a><a class="text-link" href="tel:070-8211-0324">전화 문의 · 070-8211-0324</a></div>
@@ -112,19 +241,39 @@
 
 <script>
   const filters = document.querySelector('.filters');
-  const notes = [...document.querySelectorAll('.note')];
+  const viewSwitch = document.querySelector('.view-switch');
+  const collection = document.querySelector('.record-collection');
+  const cards = [...document.querySelectorAll('.record-card')];
+  const savedView = localStorage.getItem('mijian_records_view') || 'grid';
+
+  function applyView(mode) {
+    collection.dataset.view = mode;
+    for (const btn of viewSwitch.querySelectorAll('button')) {
+      btn.setAttribute('aria-pressed', String(btn.dataset.view === mode));
+    }
+    try { localStorage.setItem('mijian_records_view', mode); } catch (_) {}
+  }
+
   filters.hidden = false;
+  viewSwitch.hidden = false;
+  applyView(savedView);
+
   filters.addEventListener('click', event => {
     const selected = event.target.closest('button');
     if (!selected) return;
     for (const button of filters.querySelectorAll('button')) {
       button.setAttribute('aria-pressed', String(button === selected));
     }
-    for (const note of notes) {
-      note.hidden = Boolean(selected.value && note.dataset.topic !== selected.value);
+    for (const card of cards) {
+      card.hidden = Boolean(selected.value && card.dataset.topic !== selected.value);
     }
-    document.getElementById('result-count').textContent = '표시한 기록 ' + notes.filter(note => !note.hidden).length + '편';
+    document.getElementById('result-count').textContent = '표시한 기록 ' + cards.filter(c => !c.hidden).length + '편';
+  });
+
+  viewSwitch.addEventListener('click', event => {
+    const btn = event.target.closest('button');
+    if (!btn) return;
+    applyView(btn.dataset.view);
   });
 </script>
-
 <footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>

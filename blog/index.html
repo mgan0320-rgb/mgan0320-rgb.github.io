@@ -27,219 +27,795 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
-<link rel="stylesheet" href="/assets/css/home.css?v=d336cd73f9" />
+<link rel="stylesheet" href="/assets/css/home.css?v=0bf11361ca" />
 </head>
 <body>
 <a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
 <header class="mast shell">
   <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
-  <nav aria-label="주 메뉴"><a href="/#records">현장 기록</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+  <nav aria-label="주 메뉴"><a href="/blog/">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
 </header>
-<main class="library shell" id="records">
+<main class="library shell" id="records" data-view="grid">
   
   <h1>사례와 작업 노트</h1>
   <div id="library-tools" hidden>
-    <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명으로 검색" autocomplete="off"></div>
+    <div class="library-top-row">
+      <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명으로 검색" autocomplete="off"></div>
+      <div class="view-switch" id="library-view-switch" role="group" aria-label="보기 방식">
+        <button type="button" data-view="grid" aria-pressed="true">바둑판</button>
+        <button type="button" data-view="list" aria-pressed="false">리스트</button>
+      </div>
+    </div>
     <div class="filters" role="group" aria-label="글 분류"><button type="button" value="" aria-pressed="true">전체</button><button type="button" value="위반건축물 양성화" aria-pressed="false">위반건축물 양성화</button><button type="button" value="해체계획서" aria-pressed="false">해체계획서</button><button type="button" value="공사·해체 감리" aria-pressed="false">공사·해체 감리</button><button type="button" value="건축물 정기점검" aria-pressed="false">건축물 정기점검</button><button type="button" value="설계 경제성 검토(VE)" aria-pressed="false">설계 경제성 검토(VE)</button><button type="button" value="AI 건축·업무 활용" aria-pressed="false">AI 건축·업무 활용</button><button type="button" value="피클 활용 사례" aria-pressed="false">피클 활용 사례</button></div>
   </div>
   <p id="matches" class="meta" role="status">전체 93편</p>
-  <section class="library-group"><h2>현장 사례·점검 자료</h2><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원 경기도광주하남교육지원청이 발주한 광주초 그린스마트 개축 및 리모델링공사(추정공사비 186.36억 원, 본관동 개축 2,918㎡·리모델링 1,509㎡, 후관동 5,374㎡·체육관 2,232㎡ 리모델링)의 설계 VE. 아이디어 132건 중 51건을 제안으로 채택해 초기공사비 4억 519만 원, LCC 6억 1,618만 원을 줄였습니다. 다만 51건 중 17건은 돈을 아끼지 않거나 더 썼고, 절반에 가까운 60건은 대안이 아니라 도면의 오류·누락을 고친 설계보완이었습니다. VE 설계경제성검토 광주초 그린스마트미래학교 광주하남교육지원청 개축 리모델링 LCC 생애주기비용 원가절감">
-  <a href="/posts/ve-gwangju-elementary/"><span class="meta">설계 경제성 검토(VE)</span>
-    <strong>한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="98건의 아이디어, 55건의 제안 — 탄현체육센터 설계 VE가 남긴 7억 1,628만 원 고양시가 발주한 탄현체육센터 건립공사(예정공사비 191억 원, 연면적 3,934.33㎡, 다목적체육관·수영장)의 실시설계 VE. 아이디어 98건 중 55건을 제안으로 채택해 초기공사비 7억 1,628만 원(총공사비 209억 9,459만 원 대비 3.4%)을 줄였습니다. 다만 55건 중 16건은 돈을 아끼지 않거나 더 썼고, 최대 절감 1억 3,500만 원은 설계 아이디어가 아니라 장비일람표와 내역서의 수량 차이에서 나왔습니다. VE 설계경제성검토 탄현체육센터 고양시 체육센터 수영장 실시설계VE 원가절감 LCC">
-  <a href="/posts/ve-tanhyeon-sports-center/"><span class="meta">설계 경제성 검토(VE)</span>
-    <strong>98건의 아이디어, 55건의 제안 — 탄현체육센터 설계 VE가 남긴 7억 1,628만 원</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="108건의 아이디어, 45건의 제안 — 왕숙2중 설계 VE가 남긴 LCC 13억 3,239만 원 경기도구리남양주교육지원청이 발주한 (가칭)왕숙2중 신축공사(대지 14,501㎡, 연면적 14,015.69㎡, 지상 4층, 총공사비 257억 8,823만 원)의 설계 VE. 아이디어 108건 중 45건을 제안으로 채택해 초기공사비 9억 2,522만 원(총공사비의 3.6%), 40년 LCC 13억 3,239만 원을 줄였습니다. 성능은 11.39%, 가치는 17.26% 올랐습니다. 다만 LCC 절감의 60%가 기계설비 한 분야에서 나왔고, 설계보완 46건이 제안 45건보다 많습니다. VE 설계경제성검토 왕숙2중 구리남양주교육지원청 학교신설 남양주왕숙 LCC 생애주기비용 원가절감 가치향상">
-  <a href="/posts/ve-wangsuk2-middle-school/"><span class="meta">설계 경제성 검토(VE)</span>
-    <strong>108건의 아이디어, 45건의 제안 — 왕숙2중 설계 VE가 남긴 LCC 13억 3,239만 원</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="해체계획서" data-keywords="옥상 60㎡ 무단증축부를 미니굴삭기로 — 분당동 해체계획서 사례 대지 181.3㎡ 다가구주택 위, 대장에 없는 옥상 60㎡. 1톤 미니굴삭기를 지붕에 올리는 공법이라 구조검토가 먼저였습니다. 2024년 재심의 도서와 그 뒤의 심의·감리 지적을 함께 정리했습니다. 해체계획서 옥상해체 장비탑재 구조검토 해체심의 해체감리">
-  <a href="/posts/haeche-plan-bundang/"><span class="meta">해체계획서</span>
-    <strong>옥상 60㎡ 무단증축부를 미니굴삭기로 — 분당동 해체계획서 사례</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="해체계획서" data-keywords="9층 복합상가 37,233㎡를 54m에서 내리는 법 — 대구 중구 사일동 해체계획서 사례 도심 상업지 한가운데, 지하 3층~지상 9층·연면적 37,233.70㎡·높이 54.30m. 옛 상영관이 들어 있던 복합상가를 압쇄기 7대와 300톤 크레인으로 내린 2021년 대구 중구 사일동 해체계획서를 7개 장 순서로 풀었습니다. 원본에서 실제로 어긋난 17곳도 쪽수와 함께 적었습니다. 해체계획서 해체공사 압쇄공법 장비탑재 구조안전진단 도심해체 잭서포트">
-  <a href="/posts/haeche-plan-daegu-cgv/"><span class="meta">해체계획서</span>
-    <strong>9층 복합상가 37,233㎡를 54m에서 내리는 법 — 대구 중구 사일동 해체계획서 사례</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="해체계획서" data-keywords="해체계획서는 무엇을 어떤 순서로 쓰는가 — 3층 철골조 공장 2동(연면적 46,353㎡) 작성 사례 연면적 46,353㎡ 규모의 3층 철골조 공장 2동을 해체하며 작성한 해체계획서(2023.01)를 가지고, 심의·신고 기준부터 14개 장의 구성, 공장 해체에서 달라지는 점, 감리자가 보는 자리까지 순서대로 풀었습니다. 해체계획서 해체공사 해체감리 건축물관리법 철골조 압쇄공법 석면조사">
-  <a href="/posts/haeche-plan-factory-case/"><span class="meta">해체계획서</span>
-    <strong>해체계획서는 무엇을 어떤 순서로 쓰는가 — 3층 철골조 공장 2동(연면적 46,353㎡) 작성 사례</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="해체계획서" data-keywords="5층 숙박시설 918㎡를 압쇄로 내리는 법 — 송파구 잠실동 해체계획서 사례 담장 하나를 두고 1.5m 떨어진 4층 건물 옆, 연면적 918.24㎡ 5층 숙박시설. 설계도면 없이 실측으로 시작해 허가·심의를 통과한 2022년 송파구 잠실동 해체계획서를 14개 장 순서대로 풀었습니다. 해체계획서 해체공사 압쇄공법 장비탑재 석면조사 도심해체">
-  <a href="/posts/haeche-plan-jamsil/"><span class="meta">해체계획서</span>
-    <strong>옆 건물과 1.5m, 도면 없이 어디서 시작했나?</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="해체계획서" data-keywords="67개 동을 한 문서에 담는 법 — 성남 산성구역 A구역 해체계획서 사례 구역면적 152,767㎡, A구역 허가 67동. 3~6층 주택과 근린생활시설이 뒤섞인 재개발 구역을 한 번에 내리는 2022년 해체계획서를, 동별 명세표부터 안전점검표까지 순서대로 풀었습니다. 해체계획서 구역해체 재개발 해체허가 석면조사 해체감리">
-  <a href="/posts/haeche-plan-seongnam-sanseong/"><span class="meta">해체계획서</span>
-    <strong>67개 동을 한 문서에 담는 법 — 성남 산성구역 A구역 해체계획서 사례</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 · 개요] 통보부터 노션까지 — AI와 나눠 하는 아홉 가지 착수자료&quot; 정기점검 착수자료 시리즈 아홉 편을 하나로 묶은 개요입니다. 통보현황 주소 하나에서 시작해 아홉 가지 자료, 보고서 앞장 엑셀, 노션 등록, 클로드/원본 체크리스트 대조까지 이어지는 전체 흐름과, 사람이 화면 앞에 와야 하는 순간, 아홉 편을 쓰며 정리된 여섯 가지 원칙을 담았습니다. 정기점검 착수자료 AI 활용 업무 자동화 스킬 Claude ChatGPT 노션 체크리스트 매뉴얼">
-  <a href="/posts/inspection-ai-00-overview/"><span class="meta">건축물 정기점검</span>
-    <strong>현장에 나가기 전, 어떤 자료를 챙기나?</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ①] 통보현황 확인 — 모든 착수자료의 출발점&quot; 정기점검 착수자료 시리즈 첫 번째, 통보현황입니다. 건축물 생애이력 관리 시스템의 점검현황 목록에서 대상 건을 고르고, 통보서에서 점검기한·근거·무량판 표기를 읽어 나머지 여덟 가지 자료와 폴더 이름으로 넘기는 과정, 그리고 통보가 오면 AI가 먼저 움직이는 다음 단계를 정리했습니다. 정기점검 통보현황 점검현황 생애이력 시스템 점검기한 무량판 AI 활용 착수자료 예약 작업">
-  <a href="/posts/inspection-ai-01-notice/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ①] 통보현황 확인 — 모든 착수자료의 출발점&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot; 정기점검 착수자료 시리즈 두 번째, 관리계획서 수립 여부입니다. 생애이력 시스템의 수립 대상 화면에서 계획수립 여부를 읽고, '다음' 버튼은 누르지 않으며, 결과를 조회 값으로 재구성한 캡처로 남겨 폴더 이름과 계약 범위에 반영하는 과정을 정리했습니다. 정기점검 건축물 관리계획 관리계획서 생애이력 시스템 AI 활용 착수자료">
-  <a href="/posts/inspection-ai-02-management-plan/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot; 정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5단계로 나누고, 로그인·신청 승인은 사람이, 검색·발급·검증은 AI가 맡는 방식과 점검책임자가 확인할 것, 주의사항을 실제 화면과 함께 정리했습니다. 정기점검 건축물대장 세움터 AI 활용 착수자료 업무 자동화 스킬 마크다운">
-  <a href="/posts/inspection-ai-03-building-register/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ④] 배치도(건축물현황도) 발급 — 한 번뿐인 발급, AI에게 맡기는 법&quot; 정기점검 착수자료 시리즈 네 번째, 배치도(건축물현황도) 발급입니다. 같은 신청으로 한 번만 출력되는 배치도를 AI가 어떻게 조심해서 받는지, 처리 대기 1~3분 동안 무엇을 먼저 하는지, 점검책임자가 확인할 것과 주의사항, 그리고 같은 지침을 Claude와 ChatGPT에 모두 쓰는 방법을 정리했습니다. 정기점검 배치도 건축물현황도 세움터 AI 활용 착수자료 Claude ChatGPT">
-  <a href="/posts/inspection-ai-04-site-plan/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ④] 배치도(건축물현황도) 발급 — 한 번뿐인 발급, AI에게 맡기는 법&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑤] 업무대가 산출 — 4개 항목은 AI가 묻고, 건축사가 정한다&quot; 정기점검 착수자료 시리즈 다섯 번째, 업무대가 산출입니다. 생애이력 시스템의 계산기에 대장 값을 대조해 넣고, 구조안전 생략·구조강화점검·급배수 생략·무량판 장비조사 네 가지를 AI가 근거와 함께 묻고 건축사가 정하는 과정, 산출내역서 엑셀 금액을 화면과 대조하는 방법을 정리했습니다. 정기점검 업무대가 대가 계산기 생애이력 시스템 구조안전 구조강화점검 기계설비 성능점검 무량판 AI 활용">
-  <a href="/posts/inspection-ai-05-fee/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ⑤] 업무대가 산출 — 4개 항목은 AI가 묻고, 건축사가 정한다&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑥] 토지이용계획 확인 — 로그인 없이, 기다리는 사이에&quot; 정기점검 착수자료 시리즈 여섯 번째, 토지이용계획입니다. 로그인이 필요 없는 토지이음에서 AI가 필지번호로 바로 열람하고, 지목·면적·공시지가·지역지구를 읽어 출처와 열람일을 붙인 PDF로 남기는 과정을 실제 화면과 함께 정리했습니다. 정기점검 토지이용계획 토지이음 용도지역 지구단위계획 AI 활용 착수자료">
-  <a href="/posts/inspection-ai-06-land-use/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ⑥] 토지이용계획 확인 — 로그인 없이, 기다리는 사이에&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑦] 승강기 검사이력 — 대수와 유효기간을 먼저 본다&quot; 정기점검 착수자료 시리즈 일곱 번째, 승강기 검사이력입니다. 로그인 없이 국가승강기정보센터에서 대장의 도로명주소로 승강기를 찾고, 대수·종류·검사일을 기록한 뒤 호기별 검사이력 PDF를 받는 과정을 저희 사무소 건물의 실제 조회 화면으로 정리했습니다. 정기점검 승강기 국가승강기정보센터 검사이력 AI 활용 착수자료">
-  <a href="/posts/inspection-ai-07-elevator/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ⑦] 승강기 검사이력 — 대수와 유효기간을 먼저 본다&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑧] 시설물 안전관리현황(FMS) — '없다'는 결과도 기록으로 남긴다&quot; 정기점검 착수자료 시리즈 여덟 번째, 시설물 안전관리현황(FMS)입니다. 업무대가의 구조안전 생략 판단을 뒷받침하는 자료로, 로그인을 전기안전여기로와 한 번에 받고 주소와 시설물명으로 조회한 뒤 '해당없음'까지 캡처로 남기는 과정을 정리했습니다. 정기점검 FMS 시설물안전법 시설물통합정보관리시스템 구조안전 생략 AI 활용 착수자료">
-  <a href="/posts/inspection-ai-08-fms/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ⑧] 시설물 안전관리현황(FMS) — '없다'는 결과도 기록으로 남긴다&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot; 정기점검 착수자료 시리즈 아홉 번째, 전기 정기검사 확인입니다. 확인증은 고객번호가 있어야 조회되기 때문에 신청 화면의 '고객설비찾기'로 고객번호부터 찾고, 신청은 하지 않는다는 선을 지키며 확인증을 PDF로 받는 과정, 설비가 조회되지 않을 때의 처리, 중복 로그인 제한에 대한 주의를 정리했습니다. 정기점검 전기안전여기로 전기 정기검사 수전설비 비상용 예비전원 고객번호 AI 활용 착수자료">
-  <a href="/posts/inspection-ai-09-electrical/"><span class="meta">건축물 정기점검</span>
-    <strong>&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="176건의 아이디어, 60건의 제안 — 아곡1초중 교사 설계 VE가 남긴 3억 9,368만 원 경기도용인교육지원청이 발주한 (가칭)아곡1초중 교사 신축공사(추정공사비 210.41억 원, 초등 23학급+중등 10학급+특수 2학급)의 설계 VE. 아이디어 176건 중 60건을 제안으로 채택해 초기공사비 2억 7,784만 원, LCC 3억 9,368만 원을 줄였습니다. 다만 60건 중 27건은 돈을 아끼지 않거나 더 썼고, 176건 중 98건은 대안이 아니라 도면의 불일치를 고친 설계보완이었습니다. VE 설계경제성검토 아곡1초중 용인교육지원청 학교신설 초중통합학교 LCC 원가절감 가치향상">
-  <a href="/posts/ve-agok1-school/"><span class="meta">설계 경제성 검토(VE)</span>
-    <strong>초등과 중등이 한 건물을 쓸 때, 어디를 함께 쓸까?</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="129건을 제안하고 5억 원을 남기다 — 과천지식정보타운 문화체육시설 설계 VE 사례 연면적 3,438㎡ 규모의 과천지식정보타운 문화체육시설. 계약부터 종료까지 2년 5개월 중 1년 9개월이 멈춰 있던 용역에서 기본설계 41건·실시설계 88건, 모두 129건의 VE 제안으로 5억 66만 원을 남겼습니다. 중지·재개 기록, 5단계 수행 절차, 분야별 대표 제안과 함께 원본 문서에서 실제로 어긋난 지점까지 정리했습니다. VE 설계경제성검토 과천지식정보타운 문화체육시설 LCC 원가절감 가치향상">
-  <a href="/posts/ve-gwacheon-culture-sports/"><span class="meta">설계 경제성 검토(VE)</span>
-    <strong>129건을 제안하고 5억 원을 남기다 — 과천지식정보타운 문화체육시설 설계 VE 사례</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="78건의 아이디어에서 43건의 제안으로 — 신창중학교 설계 VE가 남긴 9,719만 원 충청남도아산교육지원청이 발주한 신창중학교 신설 대체 이전공사(사업비 약 479억 원, 44학급+특수 3학급)의 설계 VE. 78건의 아이디어를 43건의 제안으로 좁혀 97,194,010원을 아꼈습니다. 그중 8건이 돈을 남겼고, 28건은 금액을 바꾸지 않았고, 7건은 4,108만 원을 더 썼습니다. 절차와 대표 제안, 그리고 두 판본 사이에서 실제로 어긋난 지점까지 정리했습니다. VE 설계경제성검토 신창중학교 아산교육지원청 학교신설 LCC 원가절감 가치향상">
-  <a href="/posts/ve-shinchang-middle-school/"><span class="meta">설계 경제성 검토(VE)</span>
-    <strong>78건의 아이디어에서 43건의 제안으로 — 신창중학교 설계 VE가 남긴 9,719만 원</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="안산시 상록구 일동 다세대주택 위반건축물 양성화 사전검토 (402·403·501호) 같은 날 같은 건물에 위반 등재된 세 호실인데, 전유면적과 증축면적 차이 때문에 402·403호는 요건을 충족하고 501호만 10.04㎡가 넘습니다. 소수점까지 대장을 대조해 호실별 해법을 나눈 사전검토 기록입니다. 위반건축물 양성화 특정건축물 특별조치법 다세대주택 이행강제금 안산시 상록구">
-  <a href="/posts/ansan-ildong-yangseonghwa/"><span class="meta">위반건축물 양성화</span>
-    <strong>같은 건물인데 왜 501호만 면적을 넘었을까?</strong><time datetime="2026-12-09">2026. 12. 9.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="안산시 단원구 와동 다세대주택 501호 위반건축물 양성화 사전검토 — 세 요건 모두 충족 5층에 경량철골조로 7.54㎡를 증축한 501호입니다. 검토면적 41.78㎡로 85㎡ 기준에 43.22㎡ 여유가 있고, 주거용 비율 97.8%, 기준일 입증까지 세 요건이 모두 유리합니다. 남은 변수는 구조검토와 비용입니다. 위반건축물 양성화 특별조치법 다세대주택 경량철골조 이행강제금 안산시">
-  <a href="/posts/ansan-wadong-yangseonghwa/"><span class="meta">위반건축물 양성화</span>
-    <strong>안산시 단원구 와동 다세대주택 501호 위반건축물 양성화 사전검토 — 세 요건 모두 충족</strong><time datetime="2026-12-08">2026. 12. 8.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="의정부시 의정부동 근린생활시설·주택 위반건축물 양성화 사전검토 — 미등재 4층과 다가구 660㎡ 기준 대장에는 3층까지만 있는 건물에 약 20평의 4층 주거공간이 있습니다. 주거용 비율은 54.43%로 넘지만, 연면적 560㎡가 단독주택 상한(330㎡)을 넘어 다가구주택 660㎡ 기준을 적용받을 수 있는지가 성패를 가릅니다. 위반건축물 양성화 특별조치법 근린생활시설 다가구주택 660제곱미터 의정부시">
-  <a href="/posts/uijeongbu-dong-yangseonghwa/"><span class="meta">위반건축물 양성화</span>
-    <strong>의정부시 의정부동 근린생활시설·주택 위반건축물 양성화 사전검토 — 미등재 4층과 다가구 660㎡ 기준</strong><time datetime="2026-12-07">2026. 12. 7.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="은평구 녹번동 다세대주택 301호 위반건축물 양성화 사전검토 — 발코니 폐쇄, 면적은 이미 충족 발코니를 전면 폐쇄해 실내로 편입한 301호입니다. 검토면적 49.72㎡로 85㎡ 기준에 35.28㎡ 여유가 있고 주거용 비율도 79.78%로 요건을 넘습니다. 승부는 면적이 아니라 설치시점 입증과 공용부분 결의에서 갈립니다. 위반건축물 양성화 특별조치법 다세대주택 발코니확장 공용부분 은평구">
-  <a href="/posts/eunpyeong-nokbeon-dong-yangseonghwa/"><span class="meta">위반건축물 양성화</span>
-    <strong>은평구 녹번동 다세대주택 301호 위반건축물 양성화 사전검토 — 발코니 폐쇄, 면적은 이미 충족</strong><time datetime="2026-12-06">2026. 12. 6.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="성북구 안암동 단독·근린생활시설 위반건축물 양성화 사전검토 — 주거용 비율 45.55%가 관건 4층 판넬 증축 약 10㎡가 위반 등재된 단독주택·근린생활시설입니다. 대장만 보면 주거용 비율이 45.55%로 미달하지만, 2층 사용실태에 따라 76.36%까지 올라갑니다. 결론이 &quot;불가&quot;가 아니라 &quot;조건부 추가검토&quot;인 이유를 정리했습니다. 위반건축물 양성화 특별조치법 단독주택 근린생활시설 판넬증축 성북구">
-  <a href="/posts/seongbuk-anam-dong-yangseonghwa/"><span class="meta">위반건축물 양성화</span>
-    <strong>성북구 안암동 단독·근린생활시설 위반건축물 양성화 사전검토 — 주거용 비율 45.55%가 관건</strong><time datetime="2026-12-05">2026. 12. 5.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="수원 팔달구 화서동 다세대주택 위반건축물 양성화 사전검토 (3개 호실 중 2곳 가능) 같은 건물에서 3개 호실을 함께 검토했는데, 호실별 전용면적 차이 때문에 2곳은 요건을 충족하고 1곳은 11.14㎡가 넘습니다. 0.14㎡ 차이로 판정이 갈리는 경계 사례까지 정리한 사전검토 기록입니다. 위반건축물 양성화 특별조치법 다세대주택 발코니증축 수원시 팔달구">
-  <a href="/posts/suwon-hwaseo-dong-yangseonghwa/"><span class="meta">위반건축물 양성화</span>
-    <strong>수원 팔달구 화서동 다세대주택 위반건축물 양성화 사전검토 (3개 호실 중 2곳 가능)</strong><time datetime="2026-12-04">2026. 12. 4.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="해체안심ON_Rev1 국토안전관리원에서 다운로드 받으신 해체안심ON이 에러가 나면 아래의 파일을 설치하여 사용하세요.">
-  <a href="/posts/haeche-20260826-224390738557/"><span class="meta">공사·해체 감리</span>
-    <strong>해체안심ON_Rev1</strong><time datetime="2026-08-26">2026. 8. 26.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="(주소수정버전)소규모 건축물 해체계획서 작성프로그램(엑셀) 소규모 건축물 해체계획서 작성프로그램(엑셀) 매크로 수정 버전입니다.">
-  <a href="/posts/haeche-20260826-224390790495/"><span class="meta">공사·해체 감리</span>
-    <strong>(주소수정버전)소규모 건축물 해체계획서 작성프로그램(엑셀)</strong><time datetime="2026-08-26">2026. 8. 26.</time></a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="보고서(양식)최종 건축물 정기점검 보고서 작성에 쓰는 구글 스프레드시트 양식입니다. 아래 링크에서 열어 사용하세요.">
-  <a href="/posts/jeomgeom-20260807-224371245579/"><span class="meta">건축물 정기점검</span>
-    <strong>보고서(양식)최종</strong><time datetime="2026-08-07">2026. 8. 7.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="추가 설치 프로그램(구동용 필수 파일) 자동화 프로그램 구동에 필요한 추가 설치 파일을 모아 둔 글입니다. 아래 링크에서 내려받아 사용하세요.">
-  <a href="/posts/yangseonghwa-20260807-224371230946/"><span class="meta">위반건축물 양성화</span>
-    <strong>추가 설치 프로그램(구동용 필수 파일)</strong><time datetime="2026-08-07">2026. 8. 7.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물, 다시 가치있는 자산으로. 🏗️ [2026. 12. 17 시행] 위반건축물, 다시 가치 있는 자산으로! 양성화 무료 진단 안내 안녕하세요. 오늘은 많은 건축주분들의 오랜 골칫거리인 '위반건축물(불법건축물)' 문제를 합법적으로 해결할 수 있는 중요한 소식을 전해드립니다. 오는 2026년 12월 17일, 「특정건축물 정리에 관한 특별조치법」이 시행됩니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
-  <a href="/posts/yangseonghwa-20260804-224367698380/"><span class="meta">위반건축물 양성화</span>
-    <strong>위반건축물, 다시 가치있는 자산으로.</strong><time datetime="2026-08-04">2026. 8. 4.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="소규모 건축물 해체계획서 작성 프로그램 건축물관리지원센터가 배포하는 소규모 건축물 해체계획서 작성 프로그램 안내입니다. 아래 링크에서 내려받으실 수 있습니다. 해체계획서 소규모해체계획서">
-  <a href="/posts/haeche-20260731-224363723100/"><span class="meta">공사·해체 감리</span>
-    <strong>소규모 건축물 해체계획서 작성 프로그램</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="해체계획서 적정성 사전검토 Tool(장비편) 국토안전관리원·건축물관리지원센터가 공개한 해체계획서 적정성 사전검토 Tool(장비편) 안내입니다. 아래 링크에서 확인하세요. 해체계획서 사전검토">
-  <a href="/posts/haeche-20260731-224363724821/"><span class="meta">공사·해체 감리</span>
-    <strong>해체계획서 적정성 사전검토 Tool(장비편)</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="소규모 자립형 가시설물 구조안전성 검토 소규모 자립형 가시설물(가설울타리·외줄비계)의 구조안전성 검토 서식 안내입니다. 아래 링크에서 확인하세요. 소규모 자립형 가시설물 구조안전성">
-  <a href="/posts/haeche-20260731-224363726941/"><span class="meta">공사·해체 감리</span>
-    <strong>소규모 자립형 가시설물 구조안전성 검토</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="해체공사 안전점검표 해체공사 안전점검표 한글 서식입니다. 아래 첨부파일을 내려받아 사용하세요.">
-  <a href="/posts/haeche-20260731-224363977807/"><span class="meta">공사·해체 감리</span>
-    <strong>해체공사 안전점검표</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="건축물 해체 현장 안전점검표 건축물관리법 시행규칙 별지 제6호의11서식, 건축물 해체 현장 안전점검표 한글 파일입니다. 아래 첨부파일을 내려받아 사용하세요. 해체현장 안전점검표">
-  <a href="/posts/haeche-20260731-224364039244/"><span class="meta">공사·해체 감리</span>
-    <strong>건축물 해체 현장 안전점검표</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="(양식)해체감리완료보고서 (양식)해체감리완료보고서 한글 서식입니다. 아래 첨부파일을 내려받아 사용하세요.">
-  <a href="/posts/haeche-20260731-224364043959/"><span class="meta">공사·해체 감리</span>
-    <strong>(양식)해체감리완료보고서</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="건축물 해체계획서 예시집(7종) 건축물 해체계획서 예시집 7종 안내입니다. 아래 링크의 국토안전관리원 자료실에서 내려받으실 수 있습니다.">
-  <a href="/posts/haeche-20260731-224364046643/"><span class="meta">공사·해체 감리</span>
-    <strong>건축물 해체계획서 예시집(7종)</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물 양성화 사전진단서(성북구) 🏢 [실전 사례 분석] 성북구 보문로 옥상층 무단증축(7㎡) 양성화 사전진단 리포트 안녕하세요! 오늘은 성북구에 위치한 다가구주택의 옥상층 조립식패널조 무단증축(7㎡) 양성화 사전진단 사례(CASE 260730)를 공유해 드립니다. 옥상에 소규모 방이나 창고를 설치했다가 '위반건축물'로 적발되어 이행강제금 부과나 재산권 행사의 제약을 받고 계신 분들께 매우 유용한 실전 가이드가 될 것입니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반 260730">
-  <a href="/posts/yangseonghwa-20260731-224364059088/"><span class="meta">위반건축물 양성화</span>
-    <strong>위반건축물 양성화 사전진단서(성북구)</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="2026년 위반건축물 양성화 특별법 완벽 분석 및 대응전략 🚨 [입법 속보] 2026 위반건축물 양성화 특별법 완벽 분석 및 대응 전략 지난 2024년 5월 7일, 국회 본회의에서 무려 12년 만에 '특정건축물정리법(양성화 특별법)'이 가결되었습니다. 국토교통부의 하위 법령 정비를 거쳐 2026년 11월 본격적인 시행을 앞두고 있습니다. 이번 특별법은 과거보다 구제 범위가 대폭 넓어졌지만, 그만큼 치명적인 페널티 규정도 숨어있습니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
-  <a href="/posts/yangseonghwa-20260727-224359006267/"><span class="meta">위반건축물 양성화</span>
-    <strong>2026년 위반건축물 양성화 특별법 완벽 분석 및 대응전략</strong><time datetime="2026-07-27">2026. 7. 27.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="건축주 필수 준비 가이드 🚨 [입법 속보] 12년 만의 골든타임, 2026 위반건축물 양성화 특별법 완벽 가이드 비가 새서 지붕을 조금 덮었을 뿐인데, 매년 날아오는 이행강제금 고지서에 밤잠 설치셨나요? 드디어 불법의 굴레를 벗고 내 건물의 가치를 되찾을 12년 만의 기회가 찾아왔습니다. 10년 차 건축인의 시선으로 분석한 합법화 마스터플랜과 필수 준비 가이드를 지금 바로 확인해 보세요. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
-  <a href="/posts/yangseonghwa-20260727-224359112239/"><span class="meta">위반건축물 양성화</span>
-    <strong>건축주 필수 준비 가이드</strong><time datetime="2026-07-27">2026. 7. 27.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="특정건축물 정리에 관한 특별조치법안 소규모 위반건축물에 다시 사용승인 기회를 주는 특별조치법안의 핵심 내용과 혜택, 절차, 입법 현황을 정리했습니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
-  <a href="/posts/yangseonghwa-20260727-224359195257/"><span class="meta">위반건축물 양성화</span>
-    <strong>특정건축물 정리에 관한 특별조치법안</strong><time datetime="2026-07-27">2026. 7. 27.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물 양성화 특별법: 2026년 건축주 사전 진단 가이드 [2026 특정건축물 특별조치법] 건축주를 위한 양성화 5단계 절차 및 사전 진단 가이드 안녕하세요. 오늘은 약 12년 만에 찾아온 위반건축물 합법화의 기회, '2026 특정건축물 특별조치법'에 대한 실전 대비 가이드를 전해드립니다. 이번 특별법은 항상 짧은 기간만 열리는 '한시법'입니다. 시행 기간에 신청이 폭주하기 전, 지금부터 미리 준비하는 것이 성공적인 양성화의 핵심입니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금">
-  <a href="/posts/yangseonghwa-20260726-224358295805/"><span class="meta">위반건축물 양성화</span>
-    <strong>위반건축물 양성화 특별법: 2026년 건축주 사전 진단 가이드</strong><time datetime="2026-07-26">2026. 7. 26.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="2026 불법건축물 양성화 특별법 완벽 대응 가이드 🏗️ [2026 특별조치법] 불법건축물 양성화, 신청 전 반드시 알아야 할 3가지 리스크와 완벽 대응 가이드 12년 만에 찾아온 불법건축물 합법화의 마지막 기회인 '2026 특정건축물 특별조치법' 시행이 다가오고 있습니다. 국토부의 AI 기반 3차원 항공사진 상시 단속이 가동되면서, 2026년 이후 적발되는 위반건축물은 평균 141만 원의 이행강제금이 시정 완료 시까지 무한 반복 및 가중 부과됩니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
-  <a href="/posts/yangseonghwa-20260726-224358323072/"><span class="meta">위반건축물 양성화</span>
-    <strong>2026 불법건축물 양성화 특별법 완벽 대응 가이드</strong><time datetime="2026-07-26">2026. 7. 26.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물 양성화 예상 비용 안내서 [2026 위반건축물 양성화] 예상 비용 총정리: 대행 수수료부터 부대비용까지 완벽 가이드 위반건축물 양성화를 결심하셨다면, 가장 먼저 궁금해하시는 부분이 바로 '비용'일 것입니다. 양성화(합법화) 과정은 단순히 서류 한 장 제출하고 끝나는 것이 아니라, 현장 조사부터 설계, 세움터 행정 접수, 그리고 구조 및 소방 안전 기준을 충족하는 일련의 전문적인 과정을 거치게 됩니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
-  <a href="/posts/yangseonghwa-20260726-224358374289/"><span class="meta">위반건축물 양성화</span>
-    <strong>위반건축물 양성화 예상 비용 안내서</strong><time datetime="2026-07-26">2026. 7. 26.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="양성화 사례(안산시 상록구) 🏢 [실전 사례 분석] 전세사기 피해주택 양성화 성공 스토리 (안산시 상록구 편) 안녕하세요! 오늘은 '위반건축물 양성화 연구소'에서 진행한 2026년도 안산시 건축소위원회 특정건축물 사전심의 통과 사례를 상세히 리뷰해 드리려고 합니다. 이번 사례는 전세사기 피해로 고통받는 분들에게 실질적인 도움이 되는 'LH 공공매입 조건 충족'을 위한 양성화 실전 가이드가 될 것입니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
-  <a href="/posts/yangseonghwa-20260726-224358383193/"><span class="meta">위반건축물 양성화</span>
-    <strong>양성화 사례(안산시 상록구)</strong><time datetime="2026-07-26">2026. 7. 26.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="특정건축물 양성화 사전심의 보고서 [실전 사례 분석] 전세사기 피해주택 양성화 사전심의 리포트 (화성시 하길리 편) 안녕하세요. 오늘은 '전세사기 피해지원 및 주거안정에 관한 특별법'을 기반으로 진행된 화성시 하길리 대상주택의 특정건축물 양성화 사전심의 사례를 상세히 분석해 드립니다. 이 프로젝트의 궁극적인 목적은 위반건축물 요소를 선제적으로 양성화(합법화)하여, 공공주택사업자가 해당 피해주택을 매입할 수 있는 필수 조건을 갖추는 것입니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
-  <a href="/posts/yangseonghwa-20260726-224358394821/"><span class="meta">위반건축물 양성화</span>
-    <strong>특정건축물 양성화 사전심의 보고서</strong><time datetime="2026-07-26">2026. 7. 26.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="[필독] 위반건축물 양성화 무료 진단 신청 위반건축물 양성화 무료 진단 신청 안내입니다. 아래 링크에서 신청하실 수 있습니다. 위반 건축물 위반건축물 양성화 위반건축물 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
-  <a href="/posts/yangseonghwa-20260725-224357528464/"><span class="meta">위반건축물 양성화</span>
-    <strong>[필독] 위반건축물 양성화 무료 진단 신청</strong><time datetime="2026-07-25">2026. 7. 25.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물 양성화 연구소 소개 및 인사말 🚨 [인사말] 12년 만에 열린 18개월의 골든타임, 평생 부과되는 이행강제금의 굴레를 끊어드리겠습니다. 안녕하세요. 위반건축물 양성화 연구소 [원스톱 진단] 대표 서재원 건축사입니다. 최근 국토지리정보원의 AI 항공사진 탐지 시스템이 본격 가동되면서, 수십 년간 문제없던 건물들도 줄줄이 적발되고 있습니다.">
-  <a href="/posts/yangseonghwa-20260725-224357534482/"><span class="meta">위반건축물 양성화</span>
-    <strong>위반건축물 양성화 연구소 소개 및 인사말</strong><time datetime="2026-07-25">2026. 7. 25.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="[선착순 마감주의] 2026 양성화 특별법, 내 건물도 대상인지 무료로 확인해 드립니다. 지금 이 글을 읽고 계신다면, 매년 날아오는 이행강제금 고지서에 스트레스를 받고 계시거나, 혹시 내 건물도 단속에 걸릴까 봐 매일 불안한 마음으로 지내고 계실 것입니다.">
-  <a href="/posts/yangseonghwa-20260725-224357556184/"><span class="meta">위반건축물 양성화</span>
-    <strong>[선착순 마감주의] 2026 양성화 특별법, 내 건물도 대상인지 무료로 확인해 드립니다.</strong><time datetime="2026-07-25">2026. 7. 25.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="[주의] 면적이 맞아도 '이것' 위반하면 양성화 심의 100% 탈락합니다 (2026 양성화 조건 완벽 정리) 2026년 12월 17일부터 단 18개월간 시행되는 「특정건축물 정리에 관한 특별조치법」 소식이 알려지면서, 많은 건축주분들이 '우리 집도 드디어 벌금을 안 내도 되는구나!'라며 안도하고 계십니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
-  <a href="/posts/yangseonghwa-20260725-224357565797/"><span class="meta">위반건축물 양성화</span>
-    <strong>[주의] 면적이 맞아도 '이것' 위반하면 양성화 심의 100% 탈락합니다 (2026 양성화 조건 완벽 정리)</strong><time datetime="2026-07-25">2026. 7. 25.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="[LH 공식 지정] &quot;국가가 검증했습니다.&quot; 2026 위반건축물 양성화, 건축사일까요? 🏛️ [LH 공식 지정] &quot;국가가 검증했습니다.&quot; 2026 위반건축물 양성화, 왜 미지안 서재원 건축사일까요? 안녕하세요. 위반건축물 양성화 연구소 [미지안건축사사무소] 대표 서재원 건축사입니다. 2026년 양성화 특별법 소식이 전해지면서 &quot;과연 내 건물을 안전하게 합법화해 줄 진짜 전문가는 누구일까?&quot; 고민하시는 분들이 많습니다. 양성화 심의는 단순히 서류 몇 장 대행하는 업무가 아닙니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
-  <a href="/posts/yangseonghwa-20260725-224357580358/"><span class="meta">위반건축물 양성화</span>
-    <strong>[LH 공식 지정] &quot;국가가 검증했습니다.&quot; 2026 위반건축물 양성화, 건축사일까요?</strong><time datetime="2026-07-25">2026. 7. 25.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="2026 위반건축물 양성화 특별법 완벽 가이드 🏗️ [2026 특정건축물 특별조치법] 12년 만에 찾아온 위반건축물 합법화 골든타임 위반건축물(불법건축물) 딱지 때문에 매매도 막히고, 은행 대출도 거절당해 속앓이하시는 분들 많으시죠? 2019년 건축법 개정 이후 시정 완료 시까지 평생 무한 반복 부과되는 이행강제금은 엄청난 금전적 출혈을 강요하고 있습니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
-  <a href="/posts/yangseonghwa-20260725-224357584237/"><span class="meta">위반건축물 양성화</span>
-    <strong>2026 위반건축물 양성화 특별법 완벽 가이드</strong><time datetime="2026-07-25">2026. 7. 25.</time></a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물, 12년 만에 찾아온 합법화의 골든 타임 [2026 특별조치법] 12년 만에 찾아온 위반건축물 합법화 골든타임, 지금 준비해야 하는 이유 위반건축물(불법건축물) 딱지 때문에 매매도 막히고, 은행 대출마저 거절당해 속앓이하시는 건축주분들이 많습니다. 2019년 법 개정 이후 이행강제금은 '시정 완료 시'까지 평생 무한 반복 부과되어, 전국 평균 건당 141만 원의 끝없는 금전적 출혈을 강요하고 있습니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
-  <a href="/posts/yangseonghwa-20260725-224357585505/"><span class="meta">위반건축물 양성화</span>
-    <strong>위반건축물, 12년 만에 찾아온 합법화의 골든 타임</strong><time datetime="2026-07-25">2026. 7. 25.</time></a></article></section><section class="library-group"><h2>사무소 작업 노트</h2><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지 건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4건을 추려내고, 8단 표준 폴더·지침서 분석·스페이스프로그램 시트·아래아한글 서식 8종까지 한 번에 세팅한 과정을 비식별 사례로 정리했습니다. 클로드 인 크롬(엣지)과 컴퓨터 유즈의 역할 차이, HWPX 구역 불일치 해결법까지 담았습니다. 클로드 설계공모 건축HUB 현상설계 업무자동화 한글서식 ClaudeInChrome 컴퓨터유즈">
-  <a href="/posts/claude-design-competition-automation/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지</strong><time datetime="2026-12-12">2026. 12. 12.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[현상설계 ②] 지침서 다운부터 HWPX·도장/서명 날인·건축HUB 자동 입력까지 — 역할 분담과 컴퓨터 세팅 건축HUB에서 공모를 고른 뒤 실제로 서류를 만드는 단계입니다. 지침서 다운로드와 8단 폴더 정리, HWPX·DOCX·PDF 3종 생성, 준비해 둔 도장·서명 이미지 자동 삽입, 그리고 건축HUB 로그인 후 자동 입력까지 클로드 인 크롬과 컴퓨터 유즈의 역할을 나눠 처리한 과정을 정리했습니다. 클로드 설계공모 건축HUB HWPX 도장날인 서명 ClaudeInChrome 컴퓨터유즈 업무자동화">
-  <a href="/posts/claude-design-competition-02-docs-and-hub/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>[현상설계 ②] 지침서 다운부터 HWPX·도장/서명 날인·건축HUB 자동 입력까지 — 역할 분담과 컴퓨터 세팅</strong><time datetime="2026-12-12">2026. 12. 12.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다 지메일 네 개와 네이버 메일, 캘린더·드라이브·노션을 이었더니 매일 아침 7시에 한 통이 옵니다. 다섯 개 창을 오가며 확인하던 아침이, 한 통을 읽고 하루의 순서를 정하는 아침으로 바뀐 기록입니다. 피클 Pickle AI 비서 업무 자동화 메일 연동 아침 브리핑 일정 관리">
-  <a href="/posts/pickle-daily-connection/"><span class="meta">피클 활용 사례</span>
-    <strong>① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="② 통화 녹취 하나가 서류 폴더가 되기까지 담당 주무관과의 통화 녹취 파일 하나를 건넸더니, 드라이브·원드라이브·메일에 흩어진 수료증과 서식 27건을 한 폴더에 모으고 노션 일정표와 한글 신청서 초안 2종까지 30분 만에 완성한 기록입니다. 피클 Pickle AI 비서 통화 녹취 구글 드라이브 노션 한글 문서 업무 자동화">
-  <a href="/posts/pickle-call-to-folder/"><span class="meta">피클 활용 사례</span>
-    <strong>② 통화 녹취 하나가 서류 폴더가 되기까지</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="③ 노션에 쓰면 캘린더에 걸린다 노션 일정관리 표에 한 줄을 적거나 날짜를 바꾸면, 5분 안에 구글 캘린더까지 자동으로 따라 움직입니다. 두 곳을 따로 관리하던 번거로움을 없애고, 옮겨진 일정이 다른 일정과 겹치는 것까지 먼저 잡아낸 기록입니다. 피클 Pickle AI 비서 노션 구글 캘린더 실시간 동기화 일정 관리 업무 자동화">
-  <a href="/posts/pickle-notion-to-calendar/"><span class="meta">피클 활용 사례</span>
-    <strong>③ 노션에 쓰면 캘린더에 걸린다</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="④ 로그인을 저장한다는 것 AI에게 일을 맡기려 할 때마다 &quot;아이디를 입력하세요&quot;에서 멈추던 문제를 해결한 이야기입니다. 비밀번호가 대화창을 거치지 않고 금고로 바로 들어가는 구조 덕분에, 관공서·쇼핑몰부터 여러 AI 도구까지 한 번에 이어 둘 수 있었습니다. 피클 Pickle AI 비서 금고 보안 로그인 ChatGPT 클로드 제미나이 정부24 업무 자동화">
-  <a href="/posts/pickle-vault-connections/"><span class="meta">피클 활용 사례</span>
-    <strong>④ 로그인을 저장한다는 것</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑤ 예약 메일 세 통이 한 통이 되기까지 같은 날 같은 시각에 네이버 메일과 지메일 양쪽에 걸려 있던 예약 발송 메일. 첨부 파일 개수까지 비교해 중복을 막고, 발송 전날 재점검과 당일 발송 확인 예약까지 걸어 둔 이야기입니다. 피클 Pickle AI 비서 예약 메일 지메일 네이버 메일 중복 정리 업무 자동화">
-  <a href="/posts/pickle-scheduled-mail-dedup/"><span class="meta">피클 활용 사례</span>
-    <strong>⑤ 예약 메일 세 통이 한 통이 되기까지</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑥ 마감을 놓치지 않는 법 — 공고 하나가 캘린더가 될 때 노션에 입찰 건을 한 줄 적으면 5분 안에 캘린더에 걸리고, 아침 7시 브리핑에서 다가오는 마감을 다시 확인합니다. 마감일과 다른 일정이 겹치는 것까지 미리 짚어 주는 이야기입니다. 피클 Pickle AI 비서 입찰 마감 관리 나라장터 노션 캘린더 연동 업무 자동화">
-  <a href="/posts/pickle-bid-deadline-tracking/"><span class="meta">피클 활용 사례</span>
-    <strong>⑥ 마감을 놓치지 않는 법 — 공고 하나가 캘린더가 될 때</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑦ 서류를 뽑는 일 — 보안문자만 넘기면 보고서와 노션까지 정부24에서 집합건축물대장 표제부와 전유부 3건을 발급받고, 면적 합산과 14쪽 사전검토 보고서·PPTX·구글 드라이브·노션 정리까지 한 흐름으로 끝낸 이야기입니다. 피클 Pickle AI 비서 정부24 건축물대장 전유부 위반건축물 업무 자동화">
-  <a href="/posts/pickle-gov24-document-issuance/"><span class="meta">피클 활용 사례</span>
-    <strong>⑦ 서류를 뽑는 일 — 보안문자만 넘기면 보고서와 노션까지</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑧ 강의 자료를 찾아 보내는 일 — 전화로 메일 확인부터 요약 발송까지 강의 도중 학생에게 주차별 자료를 보내야 할 때, 연락처·재학생 명단 조회부터 전화로 이메일 확인, 원드라이브 자료 요약과 메일 발송까지 한 번에 처리한 사례입니다. 피클 Pickle AI 비서 대학 강의 전화 대행 원드라이브 메일 발송 업무 자동화">
-  <a href="/posts/pickle-lecture-material-email/"><span class="meta">피클 활용 사례</span>
-    <strong>⑧ 강의 자료를 찾아 보내는 일 — 전화로 메일 확인부터 요약 발송까지</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑨ 사진 두 장으로 판매글까지 — 중고 거래와 문의 응대 사무실 집기를 정리할 때 사진 두 장과 가격·조건만 던지면 판매글 초안이 나오고, 상판 흠집 안내나 분리 판매 거절 답장까지 말 한마디로 다듬어 준 이야기입니다. 피클 Pickle AI 비서 당근마켓 중고 거래 사무실 이전 문구 작성 업무 자동화">
-  <a href="/posts/pickle-daangn-resale/"><span class="meta">피클 활용 사례</span>
-    <strong>⑨ 사진 두 장으로 판매글까지 — 중고 거래와 문의 응대</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑩ 아직 남은 단절 — 네이버 막힘과 보안문자, 연결이 안 되는 벽 모든 것이 한 번에 이어지지는 않습니다. 원격 로그인 차단 때문에 네이버에서 지메일로 옮기려는 고민, 정부24 보안문자의 벽 등 실제로 부딪힌 '아직 남은 단절'을 솔직하게 정리했습니다. 피클 Pickle AI 비서 네이버 지메일 정부24 보안문자 업무 자동화 한계">
-  <a href="/posts/pickle-remaining-disconnections/"><span class="meta">피클 활용 사례</span>
-    <strong>⑩ 아직 남은 단절 — 네이버 막힘과 보안문자, 연결이 안 되는 벽</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑪ 채팅창 밖으로 나온 나만의 앱 — 업무·마감 보드 미니앱 채팅 메시지는 스크롤하면 흘러갑니다. 매일 확인하고 직접 체크해야 하는 일정과 마감은 휴대폰 속 나만의 미니앱 보드로 꺼내 두고, 바뀐 내용만 버튼 한 번으로 다시 맞추는 이야기입니다. 피클 Pickle AI 비서 미니앱 업무 보드 마감 관리 노션 캘린더 연동 업무 자동화">
-  <a href="/posts/pickle-mini-app-board/"><span class="meta">피클 활용 사례</span>
-    <strong>⑪ 채팅창 밖으로 나온 나만의 앱 — 업무·마감 보드 미니앱</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑫ AI끼리 빈틈을 메우는 법 — 다른 AI가 짚은 소식을 바로 내 시스템에 반영하기 한 AI만 쓰지 않습니다. ChatGPT Dot이 먼저 짚어 준 시행령 공포와 지자체 심의 일정을 피클에게 넘겨, 기존 블로그 글을 최신 법령으로 고치고 매일 아침 지자체 공고 감시까지 걸어 둔 이야기입니다. 피클 Pickle ChatGPT Dot 멀티AI 위반건축물 양성화 시행령 업무 자동화">
-  <a href="/posts/pickle-multi-ai-cross-check/"><span class="meta">피클 활용 사례</span>
-    <strong>⑫ AI끼리 빈틈을 메우는 법 — 다른 AI가 짚은 소식을 바로 내 시스템에 반영하기</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI 할루시네이션을 피해 정기점검·해체공사 법령과 매뉴얼, 서식을 찾던 퍼플렉시티의 시대가 지나고, 이제는 묻기 전에 먼저 일하는 에이전트 AI(Claude Duet·OpenAI dots·Meta Muse·피클)의 시대가 열렸습니다. 한국어 뉘앙스를 읽는 비서와의 실무기까지 정리했습니다. Perplexity 퍼플렉시티 에이전트AI ClaudeDuet OpenAIdots MetaMuse 피클 건축사AI">
-  <a href="/posts/llm-series-04-perplexity-to-agents/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기 2~3년 전 감마의 아쉬움부터 제미나이 이미지의 별표 워터마크와 왜곡, 그리고 비주얼에 강한 젠스파크와 맥락·검증에 강한 클로드를 왕복하며 PPT를 완성하는 실무기입니다. 이제 '딸깍'이 아니라 시키는 사람의 경험과 기준이 완성도를 정합니다. Genspark 젠스파크 Gamma 감마 PPT 발표자료 Claude NotebookLM 건축사AI">
-  <a href="/posts/llm-series-05-gamma-to-genspark-ppt/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기</strong><time datetime="2026-12-11">2026. 12. 11.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="통화 한 통에서 개략내역서까지 — AI와 함께 한 해체공사비·감리비 검토 (○○ 공공기관 자동차 검사소 5개 동) ○○ 공공기관 자동차 검사소 5개 동 해체비를 '신축단가의 15%'로 잡은 약 10억 예산을, 통화 녹취와 건축물대장에서 출발해 공사비·폐기물·감리비로 나눠 다시 산정했습니다. AI에 넣은 자료, 검토 지침(스킬), 마크다운 산출물, 18시간 동안 아홉 번 고친 절차와 사람이 바로잡은 지점을 그대로 정리했습니다. AI 활용 해체공사비 해체감리비 개략내역서 실비정액가산방식 표준품셈 마크다운 해체계획서">
-  <a href="/posts/ai-haeche-cost-review-case/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>통화 한 통에서 개략내역서까지 — AI와 함께 한 해체공사비·감리비 검토 (○○ 공공기관 자동차 검사소 5개 동)</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot; 미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원으로 시작한 로고 시안이 '나이키처럼' 10안을 거쳐 결국 예전에 쓰던 연필 큐브로 돌아오고, 도면 같은 명함이 되기까지. 젠스파크 v1~v8과 Claude를 오가며, 특히 '2포인트 키워 달라'가 실제로는 1pt였다는 걸 알아챈 순간까지 버전별로 정리했습니다. AI 활용 로고 디자인 명함 Claude 젠스파크 ChatGPT 브랜딩 인쇄">
-  <a href="/posts/ai-logo-business-card-case/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot; 입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다. 업무 자동화 엑셀 매크로 VBA SeleniumBasic 나라장터 XPath AI 활용 입찰 공고">
-  <a href="/posts/bid-auto-01-excel-macro/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot; 입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화면을 열어 건축사사무소가 단독으로 참가할 수 있는지 판단한 뒤, 입찰서 제출 시작 시각에 맞춰 노션 일정을 만드는 방식을 정리했습니다. 업무 자동화 나라장터 입찰 공고 참가자격 건축사사무소 노션 예약 작업 AI 활용">
-  <a href="/posts/bid-auto-02-g2b/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;[입찰 공고 자동화 ③] 건축 설계공모 — 다섯 곳에서 찾고, 한 줄로 모은다&quot; 입찰 공고 자동화 시리즈 세 번째, 건축 설계공모입니다. 건축HUB·나라장터·프로젝트 서울·대한건축사협회·부산 다섯 출처에서 공모를 찾아 같은 사업은 한 행으로 합치고, 원문으로 검증하고, 참여를 검토하기로 한 것만 참가등록·작품접수 마감 두 일정으로 달력에 올리는 규칙을 정리했습니다. 업무 자동화 설계공모 건축HUB 프로젝트 서울 대한건축사협회 노션 AI 활용">
-  <a href="/posts/bid-auto-03-design-competition/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>&quot;[입찰 공고 자동화 ③] 건축 설계공모 — 다섯 곳에서 찾고, 한 줄로 모은다&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;[입찰 공고 자동화 ④] K아파트, 그리고 통합 브리핑 — 세 갈래를 매일 아침 한 장으로&quot; 입찰 공고 자동화 시리즈 마지막 편입니다. K-apt에서 서울·경기 × 설계·감리 네 조합을 검색해 건축 설계·감리만 남기고 상세 페이지를 열어 현장설명회 일정을 달력에 넣는 방법, 그리고 설계공모·나라장터·K아파트를 매일 오전 8시 한 번에 확인해 노션 통합 브리핑과 개인 달력으로 받는 구조를 정리했습니다. 업무 자동화 K-apt 공동주택 설계감리 일일 브리핑 노션 예약 작업 Claude ChatGPT AI 활용">
-  <a href="/posts/bid-auto-04-kapt-briefing/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>&quot;[입찰 공고 자동화 ④] K아파트, 그리고 통합 브리핑 — 세 갈래를 매일 아침 한 장으로&quot;</strong><time datetime="2026-12-10">2026. 12. 10.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축사가 AI·마크다운·GitHub로 회사 홈페이지와 사례집 직접 만든 과정 6년치 점검·양성화·감리 기록을 한곳에 모으려고, 건축사가 AI와 함께 사이트를 직접 만들었습니다. 회사 소개·실적·사례·문의 네 메뉴와 5개 분류를 정하고, 순수 HTML/CSS와 파이썬 빌드 스크립트 하나로 뼈대를 세워 GitHub Pages에 무료로 올렸습니다. 서버비 0원, 새 글은 마크다운 파일 한 장으로 발행되는 구조까지 실제로 쓴 순서를 정리했습니다. 홈페이지 만들기 마크다운 GitHub Pages AI 활용 정적 사이트 건축사무소">
-  <a href="/posts/ai-markdown-github-website-guide/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>건축사가 AI·마크다운·GitHub로 회사 홈페이지와 사례집 직접 만든 과정</strong><time datetime="2026-12-09">2026. 12. 9.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ①] 챗GPT(ChatGPT) 출시·발전사부터 가입 방법, 건축사 실무 활용기까지 2022년 11월 30일 GPT-3.5로 시작한 챗GPT가 GPT-6까지 오기까지의 발전사와 2026년 12월 현재 요금제·가입 방법, 그리고 나라장터 입찰 공고와 정기점검 보고서, 강의 자료에 써 온 건축사 실무 활용기를 정리했습니다. ChatGPT 챗GPT 생성형AI LLM OpenAI 건축사AI 나라장터 업무자동화">
-  <a href="/posts/llm-series-01-chatgpt-guide/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>[LLM ①] 챗GPT(ChatGPT) 출시·발전사부터 가입 방법, 건축사 실무 활용기까지</strong><time datetime="2026-12-09">2026. 12. 9.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기 나노 바나나로 유명해진 제미나이지만, 제가 실제로 쓰는 이유는 NotebookLM입니다. 바드에서 제미나이 4까지의 흐름, 2026년 12월 요금제와 가입 방법, 소스에 근거한 답변·슬라이드·구글 드라이브 5TB·유튜브 요약·시트 매크로까지 제가 붙여 온 '연결'의 기록입니다. Gemini 제미나이 NotebookLM 바이브코딩 구글드라이브 매크로 건축사AI 생성형AI">
-  <a href="/posts/llm-series-02-gemini-guide/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기</strong><time datetime="2026-12-09">2026. 12. 9.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ③] 클로드(Claude) — 책으로 배운 문과형 AI, 크롬·노션 연결과 멀티 릴레이 실무기 챗GPT도 제미나이도 아닌 클로드를 제가 업무의 중심에 둔 이유는 글에서 나오는 힘입니다. 앤트로픽의 다섯 해와 2026년 12월 요금제·가입 방법, 크롬과 노션·구글 연결, 그리고 해체공사·설계도서·양성화 검토를 한 시간에 돌려놓는 '멀티 릴레이' 방식까지 정리했습니다. Claude 클로드 Anthropic MCP 컴퓨터유즈 건축사AI 업무자동화 생성형AI">
-  <a href="/posts/llm-series-03-claude-guide/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>[LLM ③] 클로드(Claude) — 책으로 배운 문과형 AI, 크롬·노션 연결과 멀티 릴레이 실무기</strong><time datetime="2026-12-09">2026. 12. 9.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="전화부터 KTX 예매까지 대신하는 AI 비서 '피클(Pickle)' 소개와 가입 방법 답만 알려주던 AI에서 직접 전화 걸고, KTX를 예매하고, 메일·일정을 챙겨 주는 행동형 AI 비서 '피클(Pickle)'의 특징과 예시, 가입 방법을 정리했습니다. 피클 Pickle AI 비서 AI 에이전트 업무 자동화 KTX 예매 전화 대행 건축사 AI">
-  <a href="/posts/pickle-ai-agent-introduction/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>전화부터 KTX 예매까지 대신하는 AI 비서 '피클(Pickle)' 소개와 가입 방법</strong><time datetime="2026-12-09">2026. 12. 9.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="AI 실습 사전준비 포털 AI 실습 전에 준비할 내용을 모아 둔 Gemini 공유 페이지입니다. 아래 링크에서 바로 확인하실 수 있습니다.">
-  <a href="/posts/ai-20261014-224441320131/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>AI 실습 사전준비 포털</strong><time datetime="2026-10-14">2026. 10. 14.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축사를 위한 AI 실무 활용법 건축사를 위한 AI 실무 활용법을 정리한 Gemini 공유 페이지입니다. 아래 링크에서 바로 확인하실 수 있습니다.">
-  <a href="/posts/ai-20261014-224441320759/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>건축사를 위한 AI 실무 활용법</strong><time datetime="2026-10-14">2026. 10. 14.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="공사 현황 사진(매크로) 공사 현황 사진을 정리하는 매크로 양식입니다. 아래 첨부파일(zip)을 내려받아 사용하세요.">
-  <a href="/posts/ai-20260928-224424678844/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>공사 현황 사진(매크로)</strong><time datetime="2026-09-28">2026. 9. 28.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축물 정기점검 AI 보고서 만들기 Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.">
-  <a href="/posts/ai-20260807-224371200241/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>건축물 정기점검 AI 보고서 만들기</strong><time datetime="2026-08-07">2026. 8. 7.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="점검사진 AI 분류 Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.">
-  <a href="/posts/ai-20260807-224371201405/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>점검사진 AI 분류</strong><time datetime="2026-08-07">2026. 8. 7.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축물 정기점검 계량평가 AI 시스템 Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.">
-  <a href="/posts/ai-20260807-224371202389/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>건축물 정기점검 계량평가 AI 시스템</strong><time datetime="2026-08-07">2026. 8. 7.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="생애이력 자동화 엑셀 건축물 생애이력을 정리하는 자동화 엑셀 양식입니다. 아래 링크에서 파일을 내려받아 사용하세요.">
-  <a href="/posts/ai-20260807-224371227260/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>생애이력 자동화 엑셀</strong><time datetime="2026-08-07">2026. 8. 7.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="자동화 프로그램(BLCM) 건축물관리 점검에 쓰는 BLCM 자동화 프로그램 파일 안내입니다. 아래 링크에서 내려받아 사용하세요.">
-  <a href="/posts/ai-20260807-224371228026/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>자동화 프로그램(BLCM)</strong><time datetime="2026-08-07">2026. 8. 7.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="사진분류 자동화 엑셀 점검사진을 자동으로 분류하는 엑셀 양식입니다. 아래 링크에서 파일을 내려받아 사용하세요.">
-  <a href="/posts/ai-20260807-224371230281/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>사진분류 자동화 엑셀</strong><time datetime="2026-08-07">2026. 8. 7.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="해체계획서 AI 검토 전문가 Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다. 해체계획서 해체감리">
-  <a href="/posts/ai-20260731-224363530514/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>해체계획서 AI 검토 전문가</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="정기점검 자동화 프로그램 정기점검 업무를 자동화하는 프로그램 안내입니다. 아래 링크의 Notion 페이지에서 바로 시작할 수 있습니다. 정기점검 자동화 프로그램">
-  <a href="/posts/ai-20260731-224363756871/"><span class="meta">AI 건축·업무 활용</span>
-    <strong>정기점검 자동화 프로그램</strong><time datetime="2026-07-31">2026. 7. 31.</time></a></article></section>
+  <section class="library-group"><h2>현장 사례·점검 자료</h2><div class="library-list"><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원 경기도광주하남교육지원청이 발주한 광주초 그린스마트 개축 및 리모델링공사(추정공사비 186.36억 원, 본관동 개축 2,918㎡·리모델링 1,509㎡, 후관동 5,374㎡·체육관 2,232㎡ 리모델링)의 설계 VE. 아이디어 132건 중 51건을 제안으로 채택해 초기공사비 4억 519만 원, LCC 6억 1,618만 원을 줄였습니다. 다만 51건 중 17건은 돈을 아끼지 않거나 더 썼고, 절반에 가까운 60건은 대안이 아니라 도면의 오류·누락을 고친 설계보완이었습니다. VE 설계경제성검토 광주초 그린스마트미래학교 광주하남교육지원청 개축 리모델링 LCC 생애주기비용 원가절감">
+  <a href="/posts/ve-gwangju-elementary/">
+    <div class="library-thumb"><img src="/assets/posts/ve-gwangju-elementary/slide-01.jpg" alt="한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">설계 경제성 검토(VE)</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>한 부지에서 개축과 리모델링을 함께 — 광주초 그린스마트 설계 VE가 남긴 4억 519만 원</strong>
+      <p class="library-summary">경기도광주하남교육지원청이 발주한 광주초 그린스마트 개축 및 리모델링공사(추정공사비 186.36억 원, 본관동 개축 2,918㎡·리모델링 1,509㎡, 후관동 5,374㎡·체육관 2,232㎡ 리모델링)의 설계 VE. 아이디어 132건 중 51건을 제안으로 채택해 초기공사비 4억 519만 원, LCC 6억 1,618만 원을 줄였습니다. 다만 51건 중 17건은 돈을 아끼지 않거나 더 썼고, 절반에 가까운 60건은 대안이 아니라 도면의 오류·누락을 고친 설계보완이었습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="98건의 아이디어, 55건의 제안 — 탄현체육센터 설계 VE가 남긴 7억 1,628만 원 고양시가 발주한 탄현체육센터 건립공사(예정공사비 191억 원, 연면적 3,934.33㎡, 다목적체육관·수영장)의 실시설계 VE. 아이디어 98건 중 55건을 제안으로 채택해 초기공사비 7억 1,628만 원(총공사비 209억 9,459만 원 대비 3.4%)을 줄였습니다. 다만 55건 중 16건은 돈을 아끼지 않거나 더 썼고, 최대 절감 1억 3,500만 원은 설계 아이디어가 아니라 장비일람표와 내역서의 수량 차이에서 나왔습니다. VE 설계경제성검토 탄현체육센터 고양시 체육센터 수영장 실시설계VE 원가절감 LCC">
+  <a href="/posts/ve-tanhyeon-sports-center/">
+    <div class="library-thumb"><img src="/assets/posts/ve-tanhyeon-sports-center/slide-01.jpg" alt="98건의 아이디어, 55건의 제안 — 탄현체육센터 설계 VE가 남긴 7억 1,628만 원" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">설계 경제성 검토(VE)</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>98건의 아이디어, 55건의 제안 — 탄현체육센터 설계 VE가 남긴 7억 1,628만 원</strong>
+      <p class="library-summary">고양시가 발주한 탄현체육센터 건립공사(예정공사비 191억 원, 연면적 3,934.33㎡, 다목적체육관·수영장)의 실시설계 VE. 아이디어 98건 중 55건을 제안으로 채택해 초기공사비 7억 1,628만 원(총공사비 209억 9,459만 원 대비 3.4%)을 줄였습니다. 다만 55건 중 16건은 돈을 아끼지 않거나 더 썼고, 최대 절감 1억 3,500만 원은 설계 아이디어가 아니라 장비일람표와 내역서의 수량 차이에서 나왔습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="108건의 아이디어, 45건의 제안 — 왕숙2중 설계 VE가 남긴 LCC 13억 3,239만 원 경기도구리남양주교육지원청이 발주한 (가칭)왕숙2중 신축공사(대지 14,501㎡, 연면적 14,015.69㎡, 지상 4층, 총공사비 257억 8,823만 원)의 설계 VE. 아이디어 108건 중 45건을 제안으로 채택해 초기공사비 9억 2,522만 원(총공사비의 3.6%), 40년 LCC 13억 3,239만 원을 줄였습니다. 성능은 11.39%, 가치는 17.26% 올랐습니다. 다만 LCC 절감의 60%가 기계설비 한 분야에서 나왔고, 설계보완 46건이 제안 45건보다 많습니다. VE 설계경제성검토 왕숙2중 구리남양주교육지원청 학교신설 남양주왕숙 LCC 생애주기비용 원가절감 가치향상">
+  <a href="/posts/ve-wangsuk2-middle-school/">
+    <div class="library-thumb"><img src="/assets/posts/ve-wangsuk2-middle-school/slide-01.jpg" alt="108건의 아이디어, 45건의 제안 — 왕숙2중 설계 VE가 남긴 LCC 13억 3,239만 원" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">설계 경제성 검토(VE)</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>108건의 아이디어, 45건의 제안 — 왕숙2중 설계 VE가 남긴 LCC 13억 3,239만 원</strong>
+      <p class="library-summary">경기도구리남양주교육지원청이 발주한 (가칭)왕숙2중 신축공사(대지 14,501㎡, 연면적 14,015.69㎡, 지상 4층, 총공사비 257억 8,823만 원)의 설계 VE. 아이디어 108건 중 45건을 제안으로 채택해 초기공사비 9억 2,522만 원(총공사비의 3.6%), 40년 LCC 13억 3,239만 원을 줄였습니다. 성능은 11.39%, 가치는 17.26% 올랐습니다. 다만 LCC 절감의 60%가 기계설비 한 분야에서 나왔고, 설계보완 46건이 제안 45건보다 많습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="해체계획서" data-keywords="옥상 60㎡ 무단증축부를 미니굴삭기로 — 분당동 해체계획서 사례 대지 181.3㎡ 다가구주택 위, 대장에 없는 옥상 60㎡. 1톤 미니굴삭기를 지붕에 올리는 공법이라 구조검토가 먼저였습니다. 2024년 재심의 도서와 그 뒤의 심의·감리 지적을 함께 정리했습니다. 해체계획서 옥상해체 장비탑재 구조검토 해체심의 해체감리">
+  <a href="/posts/haeche-plan-bundang/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-plan-bundang/slide-01.jpg" alt="옥상 60㎡ 무단증축부를 미니굴삭기로 — 분당동 해체계획서 사례" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">해체계획서</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>옥상 60㎡ 무단증축부를 미니굴삭기로 — 분당동 해체계획서 사례</strong>
+      <p class="library-summary">대지 181.3㎡ 다가구주택 위, 대장에 없는 옥상 60㎡. 1톤 미니굴삭기를 지붕에 올리는 공법이라 구조검토가 먼저였습니다. 2024년 재심의 도서와 그 뒤의 심의·감리 지적을 함께 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="해체계획서" data-keywords="9층 복합상가 37,233㎡를 54m에서 내리는 법 — 대구 중구 사일동 해체계획서 사례 도심 상업지 한가운데, 지하 3층~지상 9층·연면적 37,233.70㎡·높이 54.30m. 옛 상영관이 들어 있던 복합상가를 압쇄기 7대와 300톤 크레인으로 내린 2021년 대구 중구 사일동 해체계획서를 7개 장 순서로 풀었습니다. 원본에서 실제로 어긋난 17곳도 쪽수와 함께 적었습니다. 해체계획서 해체공사 압쇄공법 장비탑재 구조안전진단 도심해체 잭서포트">
+  <a href="/posts/haeche-plan-daegu-cgv/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-plan-daegu-cgv/slide-01.jpg" alt="9층 복합상가 37,233㎡를 54m에서 내리는 법 — 대구 중구 사일동 해체계획서 사례" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">해체계획서</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>9층 복합상가 37,233㎡를 54m에서 내리는 법 — 대구 중구 사일동 해체계획서 사례</strong>
+      <p class="library-summary">도심 상업지 한가운데, 지하 3층~지상 9층·연면적 37,233.70㎡·높이 54.30m. 옛 상영관이 들어 있던 복합상가를 압쇄기 7대와 300톤 크레인으로 내린 2021년 대구 중구 사일동 해체계획서를 7개 장 순서로 풀었습니다. 원본에서 실제로 어긋난 17곳도 쪽수와 함께 적었습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="해체계획서" data-keywords="해체계획서는 무엇을 어떤 순서로 쓰는가 — 3층 철골조 공장 2동(연면적 46,353㎡) 작성 사례 연면적 46,353㎡ 규모의 3층 철골조 공장 2동을 해체하며 작성한 해체계획서(2023.01)를 가지고, 심의·신고 기준부터 14개 장의 구성, 공장 해체에서 달라지는 점, 감리자가 보는 자리까지 순서대로 풀었습니다. 해체계획서 해체공사 해체감리 건축물관리법 철골조 압쇄공법 석면조사">
+  <a href="/posts/haeche-plan-factory-case/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-plan-factory-case/slide-01.jpg" alt="해체계획서는 무엇을 어떤 순서로 쓰는가 — 3층 철골조 공장 2동(연면적 46,353㎡) 작성 사례" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">해체계획서</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>해체계획서는 무엇을 어떤 순서로 쓰는가 — 3층 철골조 공장 2동(연면적 46,353㎡) 작성 사례</strong>
+      <p class="library-summary">연면적 46,353㎡ 규모의 3층 철골조 공장 2동을 해체하며 작성한 해체계획서(2023.01)를 가지고, 심의·신고 기준부터 14개 장의 구성, 공장 해체에서 달라지는 점, 감리자가 보는 자리까지 순서대로 풀었습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="해체계획서" data-keywords="5층 숙박시설 918㎡를 압쇄로 내리는 법 — 송파구 잠실동 해체계획서 사례 담장 하나를 두고 1.5m 떨어진 4층 건물 옆, 연면적 918.24㎡ 5층 숙박시설. 설계도면 없이 실측으로 시작해 허가·심의를 통과한 2022년 송파구 잠실동 해체계획서를 14개 장 순서대로 풀었습니다. 해체계획서 해체공사 압쇄공법 장비탑재 석면조사 도심해체">
+  <a href="/posts/haeche-plan-jamsil/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-plan-jamsil/slide-01.jpg" alt="옆 건물과 1.5m, 도면 없이 어디서 시작했나?" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">해체계획서</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>옆 건물과 1.5m, 도면 없이 어디서 시작했나?</strong>
+      <p class="library-summary">담장 하나를 두고 1.5m 떨어진 4층 건물 옆, 연면적 918.24㎡ 5층 숙박시설. 설계도면 없이 실측으로 시작해 허가·심의를 통과한 2022년 송파구 잠실동 해체계획서를 14개 장 순서대로 풀었습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="해체계획서" data-keywords="67개 동을 한 문서에 담는 법 — 성남 산성구역 A구역 해체계획서 사례 구역면적 152,767㎡, A구역 허가 67동. 3~6층 주택과 근린생활시설이 뒤섞인 재개발 구역을 한 번에 내리는 2022년 해체계획서를, 동별 명세표부터 안전점검표까지 순서대로 풀었습니다. 해체계획서 구역해체 재개발 해체허가 석면조사 해체감리">
+  <a href="/posts/haeche-plan-seongnam-sanseong/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-plan-seongnam-sanseong/slide-01.jpg" alt="67개 동을 한 문서에 담는 법 — 성남 산성구역 A구역 해체계획서 사례" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">해체계획서</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>67개 동을 한 문서에 담는 법 — 성남 산성구역 A구역 해체계획서 사례</strong>
+      <p class="library-summary">구역면적 152,767㎡, A구역 허가 67동. 3~6층 주택과 근린생활시설이 뒤섞인 재개발 구역을 한 번에 내리는 2022년 해체계획서를, 동별 명세표부터 안전점검표까지 순서대로 풀었습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 · 개요] 통보부터 노션까지 — AI와 나눠 하는 아홉 가지 착수자료&quot; 정기점검 착수자료 시리즈 아홉 편을 하나로 묶은 개요입니다. 통보현황 주소 하나에서 시작해 아홉 가지 자료, 보고서 앞장 엑셀, 노션 등록, 클로드/원본 체크리스트 대조까지 이어지는 전체 흐름과, 사람이 화면 앞에 와야 하는 순간, 아홉 편을 쓰며 정리된 여섯 가지 원칙을 담았습니다. 정기점검 착수자료 AI 활용 업무 자동화 스킬 Claude ChatGPT 노션 체크리스트 매뉴얼">
+  <a href="/posts/inspection-ai-00-overview/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-00-overview/cover.jpg" alt="현장에 나가기 전, 어떤 자료를 챙기나?" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>현장에 나가기 전, 어떤 자료를 챙기나?</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 아홉 편을 하나로 묶은 개요입니다. 통보현황 주소 하나에서 시작해 아홉 가지 자료, 보고서 앞장 엑셀, 노션 등록, 클로드/원본 체크리스트 대조까지 이어지는 전체 흐름과, 사람이 화면 앞에 와야 하는 순간, 아홉 편을 쓰며 정리된 여섯 가지 원칙을 담았습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ①] 통보현황 확인 — 모든 착수자료의 출발점&quot; 정기점검 착수자료 시리즈 첫 번째, 통보현황입니다. 건축물 생애이력 관리 시스템의 점검현황 목록에서 대상 건을 고르고, 통보서에서 점검기한·근거·무량판 표기를 읽어 나머지 여덟 가지 자료와 폴더 이름으로 넘기는 과정, 그리고 통보가 오면 AI가 먼저 움직이는 다음 단계를 정리했습니다. 정기점검 통보현황 점검현황 생애이력 시스템 점검기한 무량판 AI 활용 착수자료 예약 작업">
+  <a href="/posts/inspection-ai-01-notice/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-01-notice/cover.jpg" alt="&quot;[정기점검 AI 착수 ①] 통보현황 확인 — 모든 착수자료의 출발점&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ①] 통보현황 확인 — 모든 착수자료의 출발점&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 첫 번째, 통보현황입니다. 건축물 생애이력 관리 시스템의 점검현황 목록에서 대상 건을 고르고, 통보서에서 점검기한·근거·무량판 표기를 읽어 나머지 여덟 가지 자료와 폴더 이름으로 넘기는 과정, 그리고 통보가 오면 AI가 먼저 움직이는 다음 단계를 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot; 정기점검 착수자료 시리즈 두 번째, 관리계획서 수립 여부입니다. 생애이력 시스템의 수립 대상 화면에서 계획수립 여부를 읽고, '다음' 버튼은 누르지 않으며, 결과를 조회 값으로 재구성한 캡처로 남겨 폴더 이름과 계약 범위에 반영하는 과정을 정리했습니다. 정기점검 건축물 관리계획 관리계획서 생애이력 시스템 AI 활용 착수자료">
+  <a href="/posts/inspection-ai-02-management-plan/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-02-management-plan/cover.jpg" alt="&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 두 번째, 관리계획서 수립 여부입니다. 생애이력 시스템의 수립 대상 화면에서 계획수립 여부를 읽고, '다음' 버튼은 누르지 않으며, 결과를 조회 값으로 재구성한 캡처로 남겨 폴더 이름과 계약 범위에 반영하는 과정을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot; 정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5단계로 나누고, 로그인·신청 승인은 사람이, 검색·발급·검증은 AI가 맡는 방식과 점검책임자가 확인할 것, 주의사항을 실제 화면과 함께 정리했습니다. 정기점검 건축물대장 세움터 AI 활용 착수자료 업무 자동화 스킬 마크다운">
+  <a href="/posts/inspection-ai-03-building-register/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-03-building-register/cover.jpg" alt="&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5단계로 나누고, 로그인·신청 승인은 사람이, 검색·발급·검증은 AI가 맡는 방식과 점검책임자가 확인할 것, 주의사항을 실제 화면과 함께 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ④] 배치도(건축물현황도) 발급 — 한 번뿐인 발급, AI에게 맡기는 법&quot; 정기점검 착수자료 시리즈 네 번째, 배치도(건축물현황도) 발급입니다. 같은 신청으로 한 번만 출력되는 배치도를 AI가 어떻게 조심해서 받는지, 처리 대기 1~3분 동안 무엇을 먼저 하는지, 점검책임자가 확인할 것과 주의사항, 그리고 같은 지침을 Claude와 ChatGPT에 모두 쓰는 방법을 정리했습니다. 정기점검 배치도 건축물현황도 세움터 AI 활용 착수자료 Claude ChatGPT">
+  <a href="/posts/inspection-ai-04-site-plan/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-04-site-plan/cover.jpg" alt="&quot;[정기점검 AI 착수 ④] 배치도(건축물현황도) 발급 — 한 번뿐인 발급, AI에게 맡기는 법&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ④] 배치도(건축물현황도) 발급 — 한 번뿐인 발급, AI에게 맡기는 법&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 네 번째, 배치도(건축물현황도) 발급입니다. 같은 신청으로 한 번만 출력되는 배치도를 AI가 어떻게 조심해서 받는지, 처리 대기 1~3분 동안 무엇을 먼저 하는지, 점검책임자가 확인할 것과 주의사항, 그리고 같은 지침을 Claude와 ChatGPT에 모두 쓰는 방법을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑤] 업무대가 산출 — 4개 항목은 AI가 묻고, 건축사가 정한다&quot; 정기점검 착수자료 시리즈 다섯 번째, 업무대가 산출입니다. 생애이력 시스템의 계산기에 대장 값을 대조해 넣고, 구조안전 생략·구조강화점검·급배수 생략·무량판 장비조사 네 가지를 AI가 근거와 함께 묻고 건축사가 정하는 과정, 산출내역서 엑셀 금액을 화면과 대조하는 방법을 정리했습니다. 정기점검 업무대가 대가 계산기 생애이력 시스템 구조안전 구조강화점검 기계설비 성능점검 무량판 AI 활용">
+  <a href="/posts/inspection-ai-05-fee/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-05-fee/cover.jpg" alt="&quot;[정기점검 AI 착수 ⑤] 업무대가 산출 — 4개 항목은 AI가 묻고, 건축사가 정한다&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ⑤] 업무대가 산출 — 4개 항목은 AI가 묻고, 건축사가 정한다&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 다섯 번째, 업무대가 산출입니다. 생애이력 시스템의 계산기에 대장 값을 대조해 넣고, 구조안전 생략·구조강화점검·급배수 생략·무량판 장비조사 네 가지를 AI가 근거와 함께 묻고 건축사가 정하는 과정, 산출내역서 엑셀 금액을 화면과 대조하는 방법을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑥] 토지이용계획 확인 — 로그인 없이, 기다리는 사이에&quot; 정기점검 착수자료 시리즈 여섯 번째, 토지이용계획입니다. 로그인이 필요 없는 토지이음에서 AI가 필지번호로 바로 열람하고, 지목·면적·공시지가·지역지구를 읽어 출처와 열람일을 붙인 PDF로 남기는 과정을 실제 화면과 함께 정리했습니다. 정기점검 토지이용계획 토지이음 용도지역 지구단위계획 AI 활용 착수자료">
+  <a href="/posts/inspection-ai-06-land-use/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-06-land-use/cover.jpg" alt="&quot;[정기점검 AI 착수 ⑥] 토지이용계획 확인 — 로그인 없이, 기다리는 사이에&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ⑥] 토지이용계획 확인 — 로그인 없이, 기다리는 사이에&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 여섯 번째, 토지이용계획입니다. 로그인이 필요 없는 토지이음에서 AI가 필지번호로 바로 열람하고, 지목·면적·공시지가·지역지구를 읽어 출처와 열람일을 붙인 PDF로 남기는 과정을 실제 화면과 함께 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑦] 승강기 검사이력 — 대수와 유효기간을 먼저 본다&quot; 정기점검 착수자료 시리즈 일곱 번째, 승강기 검사이력입니다. 로그인 없이 국가승강기정보센터에서 대장의 도로명주소로 승강기를 찾고, 대수·종류·검사일을 기록한 뒤 호기별 검사이력 PDF를 받는 과정을 저희 사무소 건물의 실제 조회 화면으로 정리했습니다. 정기점검 승강기 국가승강기정보센터 검사이력 AI 활용 착수자료">
+  <a href="/posts/inspection-ai-07-elevator/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-07-elevator/cover.jpg" alt="&quot;[정기점검 AI 착수 ⑦] 승강기 검사이력 — 대수와 유효기간을 먼저 본다&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ⑦] 승강기 검사이력 — 대수와 유효기간을 먼저 본다&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 일곱 번째, 승강기 검사이력입니다. 로그인 없이 국가승강기정보센터에서 대장의 도로명주소로 승강기를 찾고, 대수·종류·검사일을 기록한 뒤 호기별 검사이력 PDF를 받는 과정을 저희 사무소 건물의 실제 조회 화면으로 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑧] 시설물 안전관리현황(FMS) — '없다'는 결과도 기록으로 남긴다&quot; 정기점검 착수자료 시리즈 여덟 번째, 시설물 안전관리현황(FMS)입니다. 업무대가의 구조안전 생략 판단을 뒷받침하는 자료로, 로그인을 전기안전여기로와 한 번에 받고 주소와 시설물명으로 조회한 뒤 '해당없음'까지 캡처로 남기는 과정을 정리했습니다. 정기점검 FMS 시설물안전법 시설물통합정보관리시스템 구조안전 생략 AI 활용 착수자료">
+  <a href="/posts/inspection-ai-08-fms/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-08-fms/cover.jpg" alt="&quot;[정기점검 AI 착수 ⑧] 시설물 안전관리현황(FMS) — '없다'는 결과도 기록으로 남긴다&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ⑧] 시설물 안전관리현황(FMS) — '없다'는 결과도 기록으로 남긴다&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 여덟 번째, 시설물 안전관리현황(FMS)입니다. 업무대가의 구조안전 생략 판단을 뒷받침하는 자료로, 로그인을 전기안전여기로와 한 번에 받고 주소와 시설물명으로 조회한 뒤 '해당없음'까지 캡처로 남기는 과정을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot; 정기점검 착수자료 시리즈 아홉 번째, 전기 정기검사 확인입니다. 확인증은 고객번호가 있어야 조회되기 때문에 신청 화면의 '고객설비찾기'로 고객번호부터 찾고, 신청은 하지 않는다는 선을 지키며 확인증을 PDF로 받는 과정, 설비가 조회되지 않을 때의 처리, 중복 로그인 제한에 대한 주의를 정리했습니다. 정기점검 전기안전여기로 전기 정기검사 수전설비 비상용 예비전원 고객번호 AI 활용 착수자료">
+  <a href="/posts/inspection-ai-09-electrical/">
+    <div class="library-thumb"><img src="/assets/posts/inspection-ai-09-electrical/cover.jpg" alt="&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot;</strong>
+      <p class="library-summary">정기점검 착수자료 시리즈 아홉 번째, 전기 정기검사 확인입니다. 확인증은 고객번호가 있어야 조회되기 때문에 신청 화면의 '고객설비찾기'로 고객번호부터 찾고, 신청은 하지 않는다는 선을 지키며 확인증을 PDF로 받는 과정, 설비가 조회되지 않을 때의 처리, 중복 로그인 제한에 대한 주의를 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="176건의 아이디어, 60건의 제안 — 아곡1초중 교사 설계 VE가 남긴 3억 9,368만 원 경기도용인교육지원청이 발주한 (가칭)아곡1초중 교사 신축공사(추정공사비 210.41억 원, 초등 23학급+중등 10학급+특수 2학급)의 설계 VE. 아이디어 176건 중 60건을 제안으로 채택해 초기공사비 2억 7,784만 원, LCC 3억 9,368만 원을 줄였습니다. 다만 60건 중 27건은 돈을 아끼지 않거나 더 썼고, 176건 중 98건은 대안이 아니라 도면의 불일치를 고친 설계보완이었습니다. VE 설계경제성검토 아곡1초중 용인교육지원청 학교신설 초중통합학교 LCC 원가절감 가치향상">
+  <a href="/posts/ve-agok1-school/">
+    <div class="library-thumb"><img src="/assets/posts/ve-agok1-school/slide-01.jpg" alt="초등과 중등이 한 건물을 쓸 때, 어디를 함께 쓸까?" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">설계 경제성 검토(VE)</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>초등과 중등이 한 건물을 쓸 때, 어디를 함께 쓸까?</strong>
+      <p class="library-summary">경기도용인교육지원청이 발주한 (가칭)아곡1초중 교사 신축공사(추정공사비 210.41억 원, 초등 23학급+중등 10학급+특수 2학급)의 설계 VE. 아이디어 176건 중 60건을 제안으로 채택해 초기공사비 2억 7,784만 원, LCC 3억 9,368만 원을 줄였습니다. 다만 60건 중 27건은 돈을 아끼지 않거나 더 썼고, 176건 중 98건은 대안이 아니라 도면의 불일치를 고친 설계보완이었습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="129건을 제안하고 5억 원을 남기다 — 과천지식정보타운 문화체육시설 설계 VE 사례 연면적 3,438㎡ 규모의 과천지식정보타운 문화체육시설. 계약부터 종료까지 2년 5개월 중 1년 9개월이 멈춰 있던 용역에서 기본설계 41건·실시설계 88건, 모두 129건의 VE 제안으로 5억 66만 원을 남겼습니다. 중지·재개 기록, 5단계 수행 절차, 분야별 대표 제안과 함께 원본 문서에서 실제로 어긋난 지점까지 정리했습니다. VE 설계경제성검토 과천지식정보타운 문화체육시설 LCC 원가절감 가치향상">
+  <a href="/posts/ve-gwacheon-culture-sports/">
+    <div class="library-thumb"><img src="/assets/posts/ve-gwacheon-culture-sports/slide-01.jpg" alt="129건을 제안하고 5억 원을 남기다 — 과천지식정보타운 문화체육시설 설계 VE 사례" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">설계 경제성 검토(VE)</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>129건을 제안하고 5억 원을 남기다 — 과천지식정보타운 문화체육시설 설계 VE 사례</strong>
+      <p class="library-summary">연면적 3,438㎡ 규모의 과천지식정보타운 문화체육시설. 계약부터 종료까지 2년 5개월 중 1년 9개월이 멈춰 있던 용역에서 기본설계 41건·실시설계 88건, 모두 129건의 VE 제안으로 5억 66만 원을 남겼습니다. 중지·재개 기록, 5단계 수행 절차, 분야별 대표 제안과 함께 원본 문서에서 실제로 어긋난 지점까지 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="설계 경제성 검토(VE)" data-keywords="78건의 아이디어에서 43건의 제안으로 — 신창중학교 설계 VE가 남긴 9,719만 원 충청남도아산교육지원청이 발주한 신창중학교 신설 대체 이전공사(사업비 약 479억 원, 44학급+특수 3학급)의 설계 VE. 78건의 아이디어를 43건의 제안으로 좁혀 97,194,010원을 아꼈습니다. 그중 8건이 돈을 남겼고, 28건은 금액을 바꾸지 않았고, 7건은 4,108만 원을 더 썼습니다. 절차와 대표 제안, 그리고 두 판본 사이에서 실제로 어긋난 지점까지 정리했습니다. VE 설계경제성검토 신창중학교 아산교육지원청 학교신설 LCC 원가절감 가치향상">
+  <a href="/posts/ve-shinchang-middle-school/">
+    <div class="library-thumb"><img src="/assets/posts/ve-shinchang-middle-school/slide-01.jpg" alt="78건의 아이디어에서 43건의 제안으로 — 신창중학교 설계 VE가 남긴 9,719만 원" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">설계 경제성 검토(VE)</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>78건의 아이디어에서 43건의 제안으로 — 신창중학교 설계 VE가 남긴 9,719만 원</strong>
+      <p class="library-summary">충청남도아산교육지원청이 발주한 신창중학교 신설 대체 이전공사(사업비 약 479억 원, 44학급+특수 3학급)의 설계 VE. 78건의 아이디어를 43건의 제안으로 좁혀 97,194,010원을 아꼈습니다. 그중 8건이 돈을 남겼고, 28건은 금액을 바꾸지 않았고, 7건은 4,108만 원을 더 썼습니다. 절차와 대표 제안, 그리고 두 판본 사이에서 실제로 어긋난 지점까지 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="안산시 상록구 일동 다세대주택 위반건축물 양성화 사전검토 (402·403·501호) 같은 날 같은 건물에 위반 등재된 세 호실인데, 전유면적과 증축면적 차이 때문에 402·403호는 요건을 충족하고 501호만 10.04㎡가 넘습니다. 소수점까지 대장을 대조해 호실별 해법을 나눈 사전검토 기록입니다. 위반건축물 양성화 특정건축물 특별조치법 다세대주택 이행강제금 안산시 상록구">
+  <a href="/posts/ansan-ildong-yangseonghwa/">
+    <div class="library-thumb"><img src="/assets/posts/ansan-ildong-yangseonghwa/slide_01.jpg" alt="같은 건물인데 왜 501호만 면적을 넘었을까?" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-12-09">2026. 12. 9.</time></div>
+      <strong>같은 건물인데 왜 501호만 면적을 넘었을까?</strong>
+      <p class="library-summary">같은 날 같은 건물에 위반 등재된 세 호실인데, 전유면적과 증축면적 차이 때문에 402·403호는 요건을 충족하고 501호만 10.04㎡가 넘습니다. 소수점까지 대장을 대조해 호실별 해법을 나눈 사전검토 기록입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="안산시 단원구 와동 다세대주택 501호 위반건축물 양성화 사전검토 — 세 요건 모두 충족 5층에 경량철골조로 7.54㎡를 증축한 501호입니다. 검토면적 41.78㎡로 85㎡ 기준에 43.22㎡ 여유가 있고, 주거용 비율 97.8%, 기준일 입증까지 세 요건이 모두 유리합니다. 남은 변수는 구조검토와 비용입니다. 위반건축물 양성화 특별조치법 다세대주택 경량철골조 이행강제금 안산시">
+  <a href="/posts/ansan-wadong-yangseonghwa/">
+    <div class="library-thumb"><img src="/assets/posts/ansan-wadong-yangseonghwa/slide_01.jpg" alt="안산시 단원구 와동 다세대주택 501호 위반건축물 양성화 사전검토 — 세 요건 모두 충족" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-12-08">2026. 12. 8.</time></div>
+      <strong>안산시 단원구 와동 다세대주택 501호 위반건축물 양성화 사전검토 — 세 요건 모두 충족</strong>
+      <p class="library-summary">5층에 경량철골조로 7.54㎡를 증축한 501호입니다. 검토면적 41.78㎡로 85㎡ 기준에 43.22㎡ 여유가 있고, 주거용 비율 97.8%, 기준일 입증까지 세 요건이 모두 유리합니다. 남은 변수는 구조검토와 비용입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="의정부시 의정부동 근린생활시설·주택 위반건축물 양성화 사전검토 — 미등재 4층과 다가구 660㎡ 기준 대장에는 3층까지만 있는 건물에 약 20평의 4층 주거공간이 있습니다. 주거용 비율은 54.43%로 넘지만, 연면적 560㎡가 단독주택 상한(330㎡)을 넘어 다가구주택 660㎡ 기준을 적용받을 수 있는지가 성패를 가릅니다. 위반건축물 양성화 특별조치법 근린생활시설 다가구주택 660제곱미터 의정부시">
+  <a href="/posts/uijeongbu-dong-yangseonghwa/">
+    <div class="library-thumb"><img src="/assets/posts/uijeongbu-dong-yangseonghwa/slide_01.jpg" alt="의정부시 의정부동 근린생활시설·주택 위반건축물 양성화 사전검토 — 미등재 4층과 다가구 660㎡ 기준" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-12-07">2026. 12. 7.</time></div>
+      <strong>의정부시 의정부동 근린생활시설·주택 위반건축물 양성화 사전검토 — 미등재 4층과 다가구 660㎡ 기준</strong>
+      <p class="library-summary">대장에는 3층까지만 있는 건물에 약 20평의 4층 주거공간이 있습니다. 주거용 비율은 54.43%로 넘지만, 연면적 560㎡가 단독주택 상한(330㎡)을 넘어 다가구주택 660㎡ 기준을 적용받을 수 있는지가 성패를 가릅니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="은평구 녹번동 다세대주택 301호 위반건축물 양성화 사전검토 — 발코니 폐쇄, 면적은 이미 충족 발코니를 전면 폐쇄해 실내로 편입한 301호입니다. 검토면적 49.72㎡로 85㎡ 기준에 35.28㎡ 여유가 있고 주거용 비율도 79.78%로 요건을 넘습니다. 승부는 면적이 아니라 설치시점 입증과 공용부분 결의에서 갈립니다. 위반건축물 양성화 특별조치법 다세대주택 발코니확장 공용부분 은평구">
+  <a href="/posts/eunpyeong-nokbeon-dong-yangseonghwa/">
+    <div class="library-thumb"><img src="/assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_01.jpg" alt="은평구 녹번동 다세대주택 301호 위반건축물 양성화 사전검토 — 발코니 폐쇄, 면적은 이미 충족" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-12-06">2026. 12. 6.</time></div>
+      <strong>은평구 녹번동 다세대주택 301호 위반건축물 양성화 사전검토 — 발코니 폐쇄, 면적은 이미 충족</strong>
+      <p class="library-summary">발코니를 전면 폐쇄해 실내로 편입한 301호입니다. 검토면적 49.72㎡로 85㎡ 기준에 35.28㎡ 여유가 있고 주거용 비율도 79.78%로 요건을 넘습니다. 승부는 면적이 아니라 설치시점 입증과 공용부분 결의에서 갈립니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="성북구 안암동 단독·근린생활시설 위반건축물 양성화 사전검토 — 주거용 비율 45.55%가 관건 4층 판넬 증축 약 10㎡가 위반 등재된 단독주택·근린생활시설입니다. 대장만 보면 주거용 비율이 45.55%로 미달하지만, 2층 사용실태에 따라 76.36%까지 올라갑니다. 결론이 &quot;불가&quot;가 아니라 &quot;조건부 추가검토&quot;인 이유를 정리했습니다. 위반건축물 양성화 특별조치법 단독주택 근린생활시설 판넬증축 성북구">
+  <a href="/posts/seongbuk-anam-dong-yangseonghwa/">
+    <div class="library-thumb"><img src="/assets/posts/seongbuk-anam-dong-yangseonghwa/slide_01.jpg" alt="성북구 안암동 단독·근린생활시설 위반건축물 양성화 사전검토 — 주거용 비율 45.55%가 관건" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-12-05">2026. 12. 5.</time></div>
+      <strong>성북구 안암동 단독·근린생활시설 위반건축물 양성화 사전검토 — 주거용 비율 45.55%가 관건</strong>
+      <p class="library-summary">4층 판넬 증축 약 10㎡가 위반 등재된 단독주택·근린생활시설입니다. 대장만 보면 주거용 비율이 45.55%로 미달하지만, 2층 사용실태에 따라 76.36%까지 올라갑니다. 결론이 &quot;불가&quot;가 아니라 &quot;조건부 추가검토&quot;인 이유를 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="수원 팔달구 화서동 다세대주택 위반건축물 양성화 사전검토 (3개 호실 중 2곳 가능) 같은 건물에서 3개 호실을 함께 검토했는데, 호실별 전용면적 차이 때문에 2곳은 요건을 충족하고 1곳은 11.14㎡가 넘습니다. 0.14㎡ 차이로 판정이 갈리는 경계 사례까지 정리한 사전검토 기록입니다. 위반건축물 양성화 특별조치법 다세대주택 발코니증축 수원시 팔달구">
+  <a href="/posts/suwon-hwaseo-dong-yangseonghwa/">
+    <div class="library-thumb"><img src="/assets/posts/suwon-hwaseo-dong-yangseonghwa/slide_01.jpg" alt="수원 팔달구 화서동 다세대주택 위반건축물 양성화 사전검토 (3개 호실 중 2곳 가능)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-12-04">2026. 12. 4.</time></div>
+      <strong>수원 팔달구 화서동 다세대주택 위반건축물 양성화 사전검토 (3개 호실 중 2곳 가능)</strong>
+      <p class="library-summary">같은 건물에서 3개 호실을 함께 검토했는데, 호실별 전용면적 차이 때문에 2곳은 요건을 충족하고 1곳은 11.14㎡가 넘습니다. 0.14㎡ 차이로 판정이 갈리는 경계 사례까지 정리한 사전검토 기록입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="해체안심ON_Rev1 국토안전관리원에서 다운로드 받으신 해체안심ON이 에러가 나면 아래의 파일을 설치하여 사용하세요.">
+  <a href="/posts/haeche-20260826-224390738557/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260826-224390738557/cover.jpg" alt="해체안심ON_Rev1" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-08-26">2026. 8. 26.</time></div>
+      <strong>해체안심ON_Rev1</strong>
+      <p class="library-summary">국토안전관리원에서 다운로드 받으신 해체안심ON이 에러가 나면 아래의 파일을 설치하여 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="(주소수정버전)소규모 건축물 해체계획서 작성프로그램(엑셀) 소규모 건축물 해체계획서 작성프로그램(엑셀) 매크로 수정 버전입니다.">
+  <a href="/posts/haeche-20260826-224390790495/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260826-224390790495/cover.jpg" alt="(주소수정버전)소규모 건축물 해체계획서 작성프로그램(엑셀)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-08-26">2026. 8. 26.</time></div>
+      <strong>(주소수정버전)소규모 건축물 해체계획서 작성프로그램(엑셀)</strong>
+      <p class="library-summary">소규모 건축물 해체계획서 작성프로그램(엑셀) 매크로 수정 버전입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축물 정기점검" data-keywords="보고서(양식)최종 건축물 정기점검 보고서 작성에 쓰는 구글 스프레드시트 양식입니다. 아래 링크에서 열어 사용하세요.">
+  <a href="/posts/jeomgeom-20260807-224371245579/">
+    <div class="library-thumb"><img src="/assets/posts/jeomgeom-20260807-224371245579/cover.jpg" alt="보고서(양식)최종" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">건축물 정기점검</span><time datetime="2026-08-07">2026. 8. 7.</time></div>
+      <strong>보고서(양식)최종</strong>
+      <p class="library-summary">건축물 정기점검 보고서 작성에 쓰는 구글 스프레드시트 양식입니다. 아래 링크에서 열어 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="추가 설치 프로그램(구동용 필수 파일) 자동화 프로그램 구동에 필요한 추가 설치 파일을 모아 둔 글입니다. 아래 링크에서 내려받아 사용하세요.">
+  <a href="/posts/yangseonghwa-20260807-224371230946/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260807-224371230946/cover.jpg" alt="추가 설치 프로그램(구동용 필수 파일)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-08-07">2026. 8. 7.</time></div>
+      <strong>추가 설치 프로그램(구동용 필수 파일)</strong>
+      <p class="library-summary">자동화 프로그램 구동에 필요한 추가 설치 파일을 모아 둔 글입니다. 아래 링크에서 내려받아 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물, 다시 가치있는 자산으로. 🏗️ [2026. 12. 17 시행] 위반건축물, 다시 가치 있는 자산으로! 양성화 무료 진단 안내 안녕하세요. 오늘은 많은 건축주분들의 오랜 골칫거리인 '위반건축물(불법건축물)' 문제를 합법적으로 해결할 수 있는 중요한 소식을 전해드립니다. 오는 2026년 12월 17일, 「특정건축물 정리에 관한 특별조치법」이 시행됩니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
+  <a href="/posts/yangseonghwa-20260804-224367698380/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260804-224367698380/images/img_01.png" alt="위반건축물, 다시 가치있는 자산으로." loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-08-04">2026. 8. 4.</time></div>
+      <strong>위반건축물, 다시 가치있는 자산으로.</strong>
+      <p class="library-summary">🏗️ [2026. 12. 17 시행] 위반건축물, 다시 가치 있는 자산으로! 양성화 무료 진단 안내 안녕하세요. 오늘은 많은 건축주분들의 오랜 골칫거리인 '위반건축물(불법건축물)' 문제를 합법적으로 해결할 수 있는 중요한 소식을 전해드립니다. 오는 2026년 12월 17일, 「특정건축물 정리에 관한 특별조치법」이 시행됩니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="소규모 건축물 해체계획서 작성 프로그램 건축물관리지원센터가 배포하는 소규모 건축물 해체계획서 작성 프로그램 안내입니다. 아래 링크에서 내려받으실 수 있습니다. 해체계획서 소규모해체계획서">
+  <a href="/posts/haeche-20260731-224363723100/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260731-224363723100/cover.jpg" alt="소규모 건축물 해체계획서 작성 프로그램" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>소규모 건축물 해체계획서 작성 프로그램</strong>
+      <p class="library-summary">건축물관리지원센터가 배포하는 소규모 건축물 해체계획서 작성 프로그램 안내입니다. 아래 링크에서 내려받으실 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="해체계획서 적정성 사전검토 Tool(장비편) 국토안전관리원·건축물관리지원센터가 공개한 해체계획서 적정성 사전검토 Tool(장비편) 안내입니다. 아래 링크에서 확인하세요. 해체계획서 사전검토">
+  <a href="/posts/haeche-20260731-224363724821/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260731-224363724821/cover.jpg" alt="해체계획서 적정성 사전검토 Tool(장비편)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>해체계획서 적정성 사전검토 Tool(장비편)</strong>
+      <p class="library-summary">국토안전관리원·건축물관리지원센터가 공개한 해체계획서 적정성 사전검토 Tool(장비편) 안내입니다. 아래 링크에서 확인하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="소규모 자립형 가시설물 구조안전성 검토 소규모 자립형 가시설물(가설울타리·외줄비계)의 구조안전성 검토 서식 안내입니다. 아래 링크에서 확인하세요. 소규모 자립형 가시설물 구조안전성">
+  <a href="/posts/haeche-20260731-224363726941/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260731-224363726941/cover.jpg" alt="소규모 자립형 가시설물 구조안전성 검토" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>소규모 자립형 가시설물 구조안전성 검토</strong>
+      <p class="library-summary">소규모 자립형 가시설물(가설울타리·외줄비계)의 구조안전성 검토 서식 안내입니다. 아래 링크에서 확인하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="해체공사 안전점검표 해체공사 안전점검표 한글 서식입니다. 아래 첨부파일을 내려받아 사용하세요.">
+  <a href="/posts/haeche-20260731-224363977807/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260731-224363977807/cover.jpg" alt="해체공사 안전점검표" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>해체공사 안전점검표</strong>
+      <p class="library-summary">해체공사 안전점검표 한글 서식입니다. 아래 첨부파일을 내려받아 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="건축물 해체 현장 안전점검표 건축물관리법 시행규칙 별지 제6호의11서식, 건축물 해체 현장 안전점검표 한글 파일입니다. 아래 첨부파일을 내려받아 사용하세요. 해체현장 안전점검표">
+  <a href="/posts/haeche-20260731-224364039244/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260731-224364039244/cover.jpg" alt="건축물 해체 현장 안전점검표" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>건축물 해체 현장 안전점검표</strong>
+      <p class="library-summary">건축물관리법 시행규칙 별지 제6호의11서식, 건축물 해체 현장 안전점검표 한글 파일입니다. 아래 첨부파일을 내려받아 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="(양식)해체감리완료보고서 (양식)해체감리완료보고서 한글 서식입니다. 아래 첨부파일을 내려받아 사용하세요.">
+  <a href="/posts/haeche-20260731-224364043959/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260731-224364043959/cover.jpg" alt="(양식)해체감리완료보고서" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>(양식)해체감리완료보고서</strong>
+      <p class="library-summary">(양식)해체감리완료보고서 한글 서식입니다. 아래 첨부파일을 내려받아 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="공사·해체 감리" data-keywords="건축물 해체계획서 예시집(7종) 건축물 해체계획서 예시집 7종 안내입니다. 아래 링크의 국토안전관리원 자료실에서 내려받으실 수 있습니다.">
+  <a href="/posts/haeche-20260731-224364046643/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-20260731-224364046643/cover.jpg" alt="건축물 해체계획서 예시집(7종)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>건축물 해체계획서 예시집(7종)</strong>
+      <p class="library-summary">건축물 해체계획서 예시집 7종 안내입니다. 아래 링크의 국토안전관리원 자료실에서 내려받으실 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물 양성화 사전진단서(성북구) 🏢 [실전 사례 분석] 성북구 보문로 옥상층 무단증축(7㎡) 양성화 사전진단 리포트 안녕하세요! 오늘은 성북구에 위치한 다가구주택의 옥상층 조립식패널조 무단증축(7㎡) 양성화 사전진단 사례(CASE 260730)를 공유해 드립니다. 옥상에 소규모 방이나 창고를 설치했다가 '위반건축물'로 적발되어 이행강제금 부과나 재산권 행사의 제약을 받고 계신 분들께 매우 유용한 실전 가이드가 될 것입니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반 260730">
+  <a href="/posts/yangseonghwa-20260731-224364059088/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260731-224364059088/images/img_01.jpg" alt="위반건축물 양성화 사전진단서(성북구)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>위반건축물 양성화 사전진단서(성북구)</strong>
+      <p class="library-summary">🏢 [실전 사례 분석] 성북구 보문로 옥상층 무단증축(7㎡) 양성화 사전진단 리포트 안녕하세요! 오늘은 성북구에 위치한 다가구주택의 옥상층 조립식패널조 무단증축(7㎡) 양성화 사전진단 사례(CASE 260730)를 공유해 드립니다. 옥상에 소규모 방이나 창고를 설치했다가 '위반건축물'로 적발되어 이행강제금 부과나 재산권 행사의 제약을 받고 계신 분들께 매우 유용한 실전 가이드가 될 것입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="2026년 위반건축물 양성화 특별법 완벽 분석 및 대응전략 🚨 [입법 속보] 2026 위반건축물 양성화 특별법 완벽 분석 및 대응 전략 지난 2024년 5월 7일, 국회 본회의에서 무려 12년 만에 '특정건축물정리법(양성화 특별법)'이 가결되었습니다. 국토교통부의 하위 법령 정비를 거쳐 2026년 11월 본격적인 시행을 앞두고 있습니다. 이번 특별법은 과거보다 구제 범위가 대폭 넓어졌지만, 그만큼 치명적인 페널티 규정도 숨어있습니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
+  <a href="/posts/yangseonghwa-20260727-224359006267/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260727-224359006267/images/img_01.jpg" alt="2026년 위반건축물 양성화 특별법 완벽 분석 및 대응전략" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-27">2026. 7. 27.</time></div>
+      <strong>2026년 위반건축물 양성화 특별법 완벽 분석 및 대응전략</strong>
+      <p class="library-summary">🚨 [입법 속보] 2026 위반건축물 양성화 특별법 완벽 분석 및 대응 전략 지난 2024년 5월 7일, 국회 본회의에서 무려 12년 만에 '특정건축물정리법(양성화 특별법)'이 가결되었습니다. 국토교통부의 하위 법령 정비를 거쳐 2026년 11월 본격적인 시행을 앞두고 있습니다. 이번 특별법은 과거보다 구제 범위가 대폭 넓어졌지만, 그만큼 치명적인 페널티 규정도 숨어있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="건축주 필수 준비 가이드 🚨 [입법 속보] 12년 만의 골든타임, 2026 위반건축물 양성화 특별법 완벽 가이드 비가 새서 지붕을 조금 덮었을 뿐인데, 매년 날아오는 이행강제금 고지서에 밤잠 설치셨나요? 드디어 불법의 굴레를 벗고 내 건물의 가치를 되찾을 12년 만의 기회가 찾아왔습니다. 10년 차 건축인의 시선으로 분석한 합법화 마스터플랜과 필수 준비 가이드를 지금 바로 확인해 보세요. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
+  <a href="/posts/yangseonghwa-20260727-224359112239/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260727-224359112239/images/img_01.jpg" alt="건축주 필수 준비 가이드" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-27">2026. 7. 27.</time></div>
+      <strong>건축주 필수 준비 가이드</strong>
+      <p class="library-summary">🚨 [입법 속보] 12년 만의 골든타임, 2026 위반건축물 양성화 특별법 완벽 가이드 비가 새서 지붕을 조금 덮었을 뿐인데, 매년 날아오는 이행강제금 고지서에 밤잠 설치셨나요? 드디어 불법의 굴레를 벗고 내 건물의 가치를 되찾을 12년 만의 기회가 찾아왔습니다. 10년 차 건축인의 시선으로 분석한 합법화 마스터플랜과 필수 준비 가이드를 지금 바로 확인해 보세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="특정건축물 정리에 관한 특별조치법안 소규모 위반건축물에 다시 사용승인 기회를 주는 특별조치법안의 핵심 내용과 혜택, 절차, 입법 현황을 정리했습니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
+  <a href="/posts/yangseonghwa-20260727-224359195257/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260727-224359195257/images/img_01.jpg" alt="특정건축물 정리에 관한 특별조치법안" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-27">2026. 7. 27.</time></div>
+      <strong>특정건축물 정리에 관한 특별조치법안</strong>
+      <p class="library-summary">소규모 위반건축물에 다시 사용승인 기회를 주는 특별조치법안의 핵심 내용과 혜택, 절차, 입법 현황을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물 양성화 특별법: 2026년 건축주 사전 진단 가이드 [2026 특정건축물 특별조치법] 건축주를 위한 양성화 5단계 절차 및 사전 진단 가이드 안녕하세요. 오늘은 약 12년 만에 찾아온 위반건축물 합법화의 기회, '2026 특정건축물 특별조치법'에 대한 실전 대비 가이드를 전해드립니다. 이번 특별법은 항상 짧은 기간만 열리는 '한시법'입니다. 시행 기간에 신청이 폭주하기 전, 지금부터 미리 준비하는 것이 성공적인 양성화의 핵심입니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금">
+  <a href="/posts/yangseonghwa-20260726-224358295805/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260726-224358295805/images/img_01.jpg" alt="위반건축물 양성화 특별법: 2026년 건축주 사전 진단 가이드" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-26">2026. 7. 26.</time></div>
+      <strong>위반건축물 양성화 특별법: 2026년 건축주 사전 진단 가이드</strong>
+      <p class="library-summary">[2026 특정건축물 특별조치법] 건축주를 위한 양성화 5단계 절차 및 사전 진단 가이드 안녕하세요. 오늘은 약 12년 만에 찾아온 위반건축물 합법화의 기회, '2026 특정건축물 특별조치법'에 대한 실전 대비 가이드를 전해드립니다. 이번 특별법은 항상 짧은 기간만 열리는 '한시법'입니다. 시행 기간에 신청이 폭주하기 전, 지금부터 미리 준비하는 것이 성공적인 양성화의 핵심입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="2026 불법건축물 양성화 특별법 완벽 대응 가이드 🏗️ [2026 특별조치법] 불법건축물 양성화, 신청 전 반드시 알아야 할 3가지 리스크와 완벽 대응 가이드 12년 만에 찾아온 불법건축물 합법화의 마지막 기회인 '2026 특정건축물 특별조치법' 시행이 다가오고 있습니다. 국토부의 AI 기반 3차원 항공사진 상시 단속이 가동되면서, 2026년 이후 적발되는 위반건축물은 평균 141만 원의 이행강제금이 시정 완료 시까지 무한 반복 및 가중 부과됩니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
+  <a href="/posts/yangseonghwa-20260726-224358323072/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260726-224358323072/images/img_01.jpg" alt="2026 불법건축물 양성화 특별법 완벽 대응 가이드" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-26">2026. 7. 26.</time></div>
+      <strong>2026 불법건축물 양성화 특별법 완벽 대응 가이드</strong>
+      <p class="library-summary">🏗️ [2026 특별조치법] 불법건축물 양성화, 신청 전 반드시 알아야 할 3가지 리스크와 완벽 대응 가이드 12년 만에 찾아온 불법건축물 합법화의 마지막 기회인 '2026 특정건축물 특별조치법' 시행이 다가오고 있습니다. 국토부의 AI 기반 3차원 항공사진 상시 단속이 가동되면서, 2026년 이후 적발되는 위반건축물은 평균 141만 원의 이행강제금이 시정 완료 시까지 무한 반복 및 가중 부과됩니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물 양성화 예상 비용 안내서 [2026 위반건축물 양성화] 예상 비용 총정리: 대행 수수료부터 부대비용까지 완벽 가이드 위반건축물 양성화를 결심하셨다면, 가장 먼저 궁금해하시는 부분이 바로 '비용'일 것입니다. 양성화(합법화) 과정은 단순히 서류 한 장 제출하고 끝나는 것이 아니라, 현장 조사부터 설계, 세움터 행정 접수, 그리고 구조 및 소방 안전 기준을 충족하는 일련의 전문적인 과정을 거치게 됩니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
+  <a href="/posts/yangseonghwa-20260726-224358374289/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260726-224358374289/images/img_01.jpg" alt="위반건축물 양성화 예상 비용 안내서" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-26">2026. 7. 26.</time></div>
+      <strong>위반건축물 양성화 예상 비용 안내서</strong>
+      <p class="library-summary">[2026 위반건축물 양성화] 예상 비용 총정리: 대행 수수료부터 부대비용까지 완벽 가이드 위반건축물 양성화를 결심하셨다면, 가장 먼저 궁금해하시는 부분이 바로 '비용'일 것입니다. 양성화(합법화) 과정은 단순히 서류 한 장 제출하고 끝나는 것이 아니라, 현장 조사부터 설계, 세움터 행정 접수, 그리고 구조 및 소방 안전 기준을 충족하는 일련의 전문적인 과정을 거치게 됩니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="양성화 사례(안산시 상록구) 🏢 [실전 사례 분석] 전세사기 피해주택 양성화 성공 스토리 (안산시 상록구 편) 안녕하세요! 오늘은 '위반건축물 양성화 연구소'에서 진행한 2026년도 안산시 건축소위원회 특정건축물 사전심의 통과 사례를 상세히 리뷰해 드리려고 합니다. 이번 사례는 전세사기 피해로 고통받는 분들에게 실질적인 도움이 되는 'LH 공공매입 조건 충족'을 위한 양성화 실전 가이드가 될 것입니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
+  <a href="/posts/yangseonghwa-20260726-224358383193/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260726-224358383193/images/img_01.jpg" alt="양성화 사례(안산시 상록구)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-26">2026. 7. 26.</time></div>
+      <strong>양성화 사례(안산시 상록구)</strong>
+      <p class="library-summary">🏢 [실전 사례 분석] 전세사기 피해주택 양성화 성공 스토리 (안산시 상록구 편) 안녕하세요! 오늘은 '위반건축물 양성화 연구소'에서 진행한 2026년도 안산시 건축소위원회 특정건축물 사전심의 통과 사례를 상세히 리뷰해 드리려고 합니다. 이번 사례는 전세사기 피해로 고통받는 분들에게 실질적인 도움이 되는 'LH 공공매입 조건 충족'을 위한 양성화 실전 가이드가 될 것입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="특정건축물 양성화 사전심의 보고서 [실전 사례 분석] 전세사기 피해주택 양성화 사전심의 리포트 (화성시 하길리 편) 안녕하세요. 오늘은 '전세사기 피해지원 및 주거안정에 관한 특별법'을 기반으로 진행된 화성시 하길리 대상주택의 특정건축물 양성화 사전심의 사례를 상세히 분석해 드립니다. 이 프로젝트의 궁극적인 목적은 위반건축물 요소를 선제적으로 양성화(합법화)하여, 공공주택사업자가 해당 피해주택을 매입할 수 있는 필수 조건을 갖추는 것입니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
+  <a href="/posts/yangseonghwa-20260726-224358394821/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260726-224358394821/images/img_01.jpg" alt="특정건축물 양성화 사전심의 보고서" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-26">2026. 7. 26.</time></div>
+      <strong>특정건축물 양성화 사전심의 보고서</strong>
+      <p class="library-summary">[실전 사례 분석] 전세사기 피해주택 양성화 사전심의 리포트 (화성시 하길리 편) 안녕하세요. 오늘은 '전세사기 피해지원 및 주거안정에 관한 특별법'을 기반으로 진행된 화성시 하길리 대상주택의 특정건축물 양성화 사전심의 사례를 상세히 분석해 드립니다. 이 프로젝트의 궁극적인 목적은 위반건축물 요소를 선제적으로 양성화(합법화)하여, 공공주택사업자가 해당 피해주택을 매입할 수 있는 필수 조건을 갖추는 것입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="[필독] 위반건축물 양성화 무료 진단 신청 위반건축물 양성화 무료 진단 신청 안내입니다. 아래 링크에서 신청하실 수 있습니다. 위반 건축물 위반건축물 양성화 위반건축물 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
+  <a href="/posts/yangseonghwa-20260725-224357528464/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260725-224357528464/cover.jpg" alt="[필독] 위반건축물 양성화 무료 진단 신청" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-25">2026. 7. 25.</time></div>
+      <strong>[필독] 위반건축물 양성화 무료 진단 신청</strong>
+      <p class="library-summary">위반건축물 양성화 무료 진단 신청 안내입니다. 아래 링크에서 신청하실 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물 양성화 연구소 소개 및 인사말 🚨 [인사말] 12년 만에 열린 18개월의 골든타임, 평생 부과되는 이행강제금의 굴레를 끊어드리겠습니다. 안녕하세요. 위반건축물 양성화 연구소 [원스톱 진단] 대표 서재원 건축사입니다. 최근 국토지리정보원의 AI 항공사진 탐지 시스템이 본격 가동되면서, 수십 년간 문제없던 건물들도 줄줄이 적발되고 있습니다.">
+  <a href="/posts/yangseonghwa-20260725-224357534482/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260725-224357534482/cover.jpg" alt="위반건축물 양성화 연구소 소개 및 인사말" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-25">2026. 7. 25.</time></div>
+      <strong>위반건축물 양성화 연구소 소개 및 인사말</strong>
+      <p class="library-summary">🚨 [인사말] 12년 만에 열린 18개월의 골든타임, 평생 부과되는 이행강제금의 굴레를 끊어드리겠습니다. 안녕하세요. 위반건축물 양성화 연구소 [원스톱 진단] 대표 서재원 건축사입니다. 최근 국토지리정보원의 AI 항공사진 탐지 시스템이 본격 가동되면서, 수십 년간 문제없던 건물들도 줄줄이 적발되고 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="[선착순 마감주의] 2026 양성화 특별법, 내 건물도 대상인지 무료로 확인해 드립니다. 지금 이 글을 읽고 계신다면, 매년 날아오는 이행강제금 고지서에 스트레스를 받고 계시거나, 혹시 내 건물도 단속에 걸릴까 봐 매일 불안한 마음으로 지내고 계실 것입니다.">
+  <a href="/posts/yangseonghwa-20260725-224357556184/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260725-224357556184/cover.jpg" alt="[선착순 마감주의] 2026 양성화 특별법, 내 건물도 대상인지 무료로 확인해 드립니다." loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-25">2026. 7. 25.</time></div>
+      <strong>[선착순 마감주의] 2026 양성화 특별법, 내 건물도 대상인지 무료로 확인해 드립니다.</strong>
+      <p class="library-summary">지금 이 글을 읽고 계신다면, 매년 날아오는 이행강제금 고지서에 스트레스를 받고 계시거나, 혹시 내 건물도 단속에 걸릴까 봐 매일 불안한 마음으로 지내고 계실 것입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="[주의] 면적이 맞아도 '이것' 위반하면 양성화 심의 100% 탈락합니다 (2026 양성화 조건 완벽 정리) 2026년 12월 17일부터 단 18개월간 시행되는 「특정건축물 정리에 관한 특별조치법」 소식이 알려지면서, 많은 건축주분들이 '우리 집도 드디어 벌금을 안 내도 되는구나!'라며 안도하고 계십니다. 위반 건축물 위반건축물 양성화 불법건축물 위반건축물양성화 2026년특별법 특정건축물정리에관한특별조치법 이행강제금 베란다확장 옥탑방 불법증축신고 건축물대장 건축법위반">
+  <a href="/posts/yangseonghwa-20260725-224357565797/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260725-224357565797/images/img_01.jpg" alt="[주의] 면적이 맞아도 '이것' 위반하면 양성화 심의 100% 탈락합니다 (2026 양성화 조건 완벽 정리)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-25">2026. 7. 25.</time></div>
+      <strong>[주의] 면적이 맞아도 '이것' 위반하면 양성화 심의 100% 탈락합니다 (2026 양성화 조건 완벽 정리)</strong>
+      <p class="library-summary">2026년 12월 17일부터 단 18개월간 시행되는 「특정건축물 정리에 관한 특별조치법」 소식이 알려지면서, 많은 건축주분들이 '우리 집도 드디어 벌금을 안 내도 되는구나!'라며 안도하고 계십니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="[LH 공식 지정] &quot;국가가 검증했습니다.&quot; 2026 위반건축물 양성화, 건축사일까요? 🏛️ [LH 공식 지정] &quot;국가가 검증했습니다.&quot; 2026 위반건축물 양성화, 왜 미지안 서재원 건축사일까요? 안녕하세요. 위반건축물 양성화 연구소 [미지안건축사사무소] 대표 서재원 건축사입니다. 2026년 양성화 특별법 소식이 전해지면서 &quot;과연 내 건물을 안전하게 합법화해 줄 진짜 전문가는 누구일까?&quot; 고민하시는 분들이 많습니다. 양성화 심의는 단순히 서류 몇 장 대행하는 업무가 아닙니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
+  <a href="/posts/yangseonghwa-20260725-224357580358/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260725-224357580358/images/img_01.jpg" alt="[LH 공식 지정] &quot;국가가 검증했습니다.&quot; 2026 위반건축물 양성화, 건축사일까요?" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-25">2026. 7. 25.</time></div>
+      <strong>[LH 공식 지정] &quot;국가가 검증했습니다.&quot; 2026 위반건축물 양성화, 건축사일까요?</strong>
+      <p class="library-summary">🏛️ [LH 공식 지정] &quot;국가가 검증했습니다.&quot; 2026 위반건축물 양성화, 왜 미지안 서재원 건축사일까요? 안녕하세요. 위반건축물 양성화 연구소 [미지안건축사사무소] 대표 서재원 건축사입니다. 2026년 양성화 특별법 소식이 전해지면서 &quot;과연 내 건물을 안전하게 합법화해 줄 진짜 전문가는 누구일까?&quot; 고민하시는 분들이 많습니다. 양성화 심의는 단순히 서류 몇 장 대행하는 업무가 아닙니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="2026 위반건축물 양성화 특별법 완벽 가이드 🏗️ [2026 특정건축물 특별조치법] 12년 만에 찾아온 위반건축물 합법화 골든타임 위반건축물(불법건축물) 딱지 때문에 매매도 막히고, 은행 대출도 거절당해 속앓이하시는 분들 많으시죠? 2019년 건축법 개정 이후 시정 완료 시까지 평생 무한 반복 부과되는 이행강제금은 엄청난 금전적 출혈을 강요하고 있습니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
+  <a href="/posts/yangseonghwa-20260725-224357584237/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260725-224357584237/images/img_01.jpg" alt="2026 위반건축물 양성화 특별법 완벽 가이드" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-25">2026. 7. 25.</time></div>
+      <strong>2026 위반건축물 양성화 특별법 완벽 가이드</strong>
+      <p class="library-summary">🏗️ [2026 특정건축물 특별조치법] 12년 만에 찾아온 위반건축물 합법화 골든타임 위반건축물(불법건축물) 딱지 때문에 매매도 막히고, 은행 대출도 거절당해 속앓이하시는 분들 많으시죠? 2019년 건축법 개정 이후 시정 완료 시까지 평생 무한 반복 부과되는 이행강제금은 엄청난 금전적 출혈을 강요하고 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="위반건축물 양성화" data-keywords="위반건축물, 12년 만에 찾아온 합법화의 골든 타임 [2026 특별조치법] 12년 만에 찾아온 위반건축물 합법화 골든타임, 지금 준비해야 하는 이유 위반건축물(불법건축물) 딱지 때문에 매매도 막히고, 은행 대출마저 거절당해 속앓이하시는 건축주분들이 많습니다. 2019년 법 개정 이후 이행강제금은 '시정 완료 시'까지 평생 무한 반복 부과되어, 전국 평균 건당 141만 원의 끝없는 금전적 출혈을 강요하고 있습니다. 위반건축물 불법건축물 위반 양성화 특정건축물정리에관한조치법 이행강제금 베란다확장">
+  <a href="/posts/yangseonghwa-20260725-224357585505/">
+    <div class="library-thumb"><img src="/assets/posts/yangseonghwa-20260725-224357585505/images/img_01.jpg" alt="위반건축물, 12년 만에 찾아온 합법화의 골든 타임" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">위반건축물 양성화</span><time datetime="2026-07-25">2026. 7. 25.</time></div>
+      <strong>위반건축물, 12년 만에 찾아온 합법화의 골든 타임</strong>
+      <p class="library-summary">[2026 특별조치법] 12년 만에 찾아온 위반건축물 합법화 골든타임, 지금 준비해야 하는 이유 위반건축물(불법건축물) 딱지 때문에 매매도 막히고, 은행 대출마저 거절당해 속앓이하시는 건축주분들이 많습니다. 2019년 법 개정 이후 이행강제금은 '시정 완료 시'까지 평생 무한 반복 부과되어, 전국 평균 건당 141만 원의 끝없는 금전적 출혈을 강요하고 있습니다.</p>
+    </div>
+  </a></article></div></section><section class="library-group"><h2>사무소 작업 노트</h2><div class="library-list"><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지 건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4건을 추려내고, 8단 표준 폴더·지침서 분석·스페이스프로그램 시트·아래아한글 서식 8종까지 한 번에 세팅한 과정을 비식별 사례로 정리했습니다. 클로드 인 크롬(엣지)과 컴퓨터 유즈의 역할 차이, HWPX 구역 불일치 해결법까지 담았습니다. 클로드 설계공모 건축HUB 현상설계 업무자동화 한글서식 ClaudeInChrome 컴퓨터유즈">
+  <a href="/posts/claude-design-competition-automation/">
+    <div class="library-thumb"><img src="/assets/posts/claude-design-competition-automation/cover.jpg" alt="건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-12">2026. 12. 12.</time></div>
+      <strong>건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지</strong>
+      <p class="library-summary">건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4건을 추려내고, 8단 표준 폴더·지침서 분석·스페이스프로그램 시트·아래아한글 서식 8종까지 한 번에 세팅한 과정을 비식별 사례로 정리했습니다. 클로드 인 크롬(엣지)과 컴퓨터 유즈의 역할 차이, HWPX 구역 불일치 해결법까지 담았습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[현상설계 ②] 지침서 다운부터 HWPX·도장/서명 날인·건축HUB 자동 입력까지 — 역할 분담과 컴퓨터 세팅 건축HUB에서 공모를 고른 뒤 실제로 서류를 만드는 단계입니다. 지침서 다운로드와 8단 폴더 정리, HWPX·DOCX·PDF 3종 생성, 준비해 둔 도장·서명 이미지 자동 삽입, 그리고 건축HUB 로그인 후 자동 입력까지 클로드 인 크롬과 컴퓨터 유즈의 역할을 나눠 처리한 과정을 정리했습니다. 클로드 설계공모 건축HUB HWPX 도장날인 서명 ClaudeInChrome 컴퓨터유즈 업무자동화">
+  <a href="/posts/claude-design-competition-02-docs-and-hub/">
+    <div class="library-thumb"><img src="/assets/posts/claude-design-competition-02-docs-and-hub/cover.jpg" alt="[현상설계 ②] 지침서 다운부터 HWPX·도장/서명 날인·건축HUB 자동 입력까지 — 역할 분담과 컴퓨터 세팅" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-12">2026. 12. 12.</time></div>
+      <strong>[현상설계 ②] 지침서 다운부터 HWPX·도장/서명 날인·건축HUB 자동 입력까지 — 역할 분담과 컴퓨터 세팅</strong>
+      <p class="library-summary">건축HUB에서 공모를 고른 뒤 실제로 서류를 만드는 단계입니다. 지침서 다운로드와 8단 폴더 정리, HWPX·DOCX·PDF 3종 생성, 준비해 둔 도장·서명 이미지 자동 삽입, 그리고 건축HUB 로그인 후 자동 입력까지 클로드 인 크롬과 컴퓨터 유즈의 역할을 나눠 처리한 과정을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다 지메일 네 개와 네이버 메일, 캘린더·드라이브·노션을 이었더니 매일 아침 7시에 한 통이 옵니다. 다섯 개 창을 오가며 확인하던 아침이, 한 통을 읽고 하루의 순서를 정하는 아침으로 바뀐 기록입니다. 피클 Pickle AI 비서 업무 자동화 메일 연동 아침 브리핑 일정 관리">
+  <a href="/posts/pickle-daily-connection/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-daily-connection/cover.jpg" alt="① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>① 매일 아침 7시, 다섯 개 메일함이 한 통이 된다</strong>
+      <p class="library-summary">지메일 네 개와 네이버 메일, 캘린더·드라이브·노션을 이었더니 매일 아침 7시에 한 통이 옵니다. 다섯 개 창을 오가며 확인하던 아침이, 한 통을 읽고 하루의 순서를 정하는 아침으로 바뀐 기록입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="② 통화 녹취 하나가 서류 폴더가 되기까지 담당 주무관과의 통화 녹취 파일 하나를 건넸더니, 드라이브·원드라이브·메일에 흩어진 수료증과 서식 27건을 한 폴더에 모으고 노션 일정표와 한글 신청서 초안 2종까지 30분 만에 완성한 기록입니다. 피클 Pickle AI 비서 통화 녹취 구글 드라이브 노션 한글 문서 업무 자동화">
+  <a href="/posts/pickle-call-to-folder/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-call-to-folder/cover.jpg" alt="② 통화 녹취 하나가 서류 폴더가 되기까지" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>② 통화 녹취 하나가 서류 폴더가 되기까지</strong>
+      <p class="library-summary">담당 주무관과의 통화 녹취 파일 하나를 건넸더니, 드라이브·원드라이브·메일에 흩어진 수료증과 서식 27건을 한 폴더에 모으고 노션 일정표와 한글 신청서 초안 2종까지 30분 만에 완성한 기록입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="③ 노션에 쓰면 캘린더에 걸린다 노션 일정관리 표에 한 줄을 적거나 날짜를 바꾸면, 5분 안에 구글 캘린더까지 자동으로 따라 움직입니다. 두 곳을 따로 관리하던 번거로움을 없애고, 옮겨진 일정이 다른 일정과 겹치는 것까지 먼저 잡아낸 기록입니다. 피클 Pickle AI 비서 노션 구글 캘린더 실시간 동기화 일정 관리 업무 자동화">
+  <a href="/posts/pickle-notion-to-calendar/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-notion-to-calendar/cover.jpg" alt="③ 노션에 쓰면 캘린더에 걸린다" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>③ 노션에 쓰면 캘린더에 걸린다</strong>
+      <p class="library-summary">노션 일정관리 표에 한 줄을 적거나 날짜를 바꾸면, 5분 안에 구글 캘린더까지 자동으로 따라 움직입니다. 두 곳을 따로 관리하던 번거로움을 없애고, 옮겨진 일정이 다른 일정과 겹치는 것까지 먼저 잡아낸 기록입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="④ 로그인을 저장한다는 것 AI에게 일을 맡기려 할 때마다 &quot;아이디를 입력하세요&quot;에서 멈추던 문제를 해결한 이야기입니다. 비밀번호가 대화창을 거치지 않고 금고로 바로 들어가는 구조 덕분에, 관공서·쇼핑몰부터 여러 AI 도구까지 한 번에 이어 둘 수 있었습니다. 피클 Pickle AI 비서 금고 보안 로그인 ChatGPT 클로드 제미나이 정부24 업무 자동화">
+  <a href="/posts/pickle-vault-connections/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-vault-connections/cover.jpg" alt="④ 로그인을 저장한다는 것" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>④ 로그인을 저장한다는 것</strong>
+      <p class="library-summary">AI에게 일을 맡기려 할 때마다 &quot;아이디를 입력하세요&quot;에서 멈추던 문제를 해결한 이야기입니다. 비밀번호가 대화창을 거치지 않고 금고로 바로 들어가는 구조 덕분에, 관공서·쇼핑몰부터 여러 AI 도구까지 한 번에 이어 둘 수 있었습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑤ 예약 메일 세 통이 한 통이 되기까지 같은 날 같은 시각에 네이버 메일과 지메일 양쪽에 걸려 있던 예약 발송 메일. 첨부 파일 개수까지 비교해 중복을 막고, 발송 전날 재점검과 당일 발송 확인 예약까지 걸어 둔 이야기입니다. 피클 Pickle AI 비서 예약 메일 지메일 네이버 메일 중복 정리 업무 자동화">
+  <a href="/posts/pickle-scheduled-mail-dedup/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-scheduled-mail-dedup/cover.jpg" alt="⑤ 예약 메일 세 통이 한 통이 되기까지" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>⑤ 예약 메일 세 통이 한 통이 되기까지</strong>
+      <p class="library-summary">같은 날 같은 시각에 네이버 메일과 지메일 양쪽에 걸려 있던 예약 발송 메일. 첨부 파일 개수까지 비교해 중복을 막고, 발송 전날 재점검과 당일 발송 확인 예약까지 걸어 둔 이야기입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑥ 마감을 놓치지 않는 법 — 공고 하나가 캘린더가 될 때 노션에 입찰 건을 한 줄 적으면 5분 안에 캘린더에 걸리고, 아침 7시 브리핑에서 다가오는 마감을 다시 확인합니다. 마감일과 다른 일정이 겹치는 것까지 미리 짚어 주는 이야기입니다. 피클 Pickle AI 비서 입찰 마감 관리 나라장터 노션 캘린더 연동 업무 자동화">
+  <a href="/posts/pickle-bid-deadline-tracking/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-bid-deadline-tracking/cover.jpg" alt="⑥ 마감을 놓치지 않는 법 — 공고 하나가 캘린더가 될 때" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>⑥ 마감을 놓치지 않는 법 — 공고 하나가 캘린더가 될 때</strong>
+      <p class="library-summary">노션에 입찰 건을 한 줄 적으면 5분 안에 캘린더에 걸리고, 아침 7시 브리핑에서 다가오는 마감을 다시 확인합니다. 마감일과 다른 일정이 겹치는 것까지 미리 짚어 주는 이야기입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑦ 서류를 뽑는 일 — 보안문자만 넘기면 보고서와 노션까지 정부24에서 집합건축물대장 표제부와 전유부 3건을 발급받고, 면적 합산과 14쪽 사전검토 보고서·PPTX·구글 드라이브·노션 정리까지 한 흐름으로 끝낸 이야기입니다. 피클 Pickle AI 비서 정부24 건축물대장 전유부 위반건축물 업무 자동화">
+  <a href="/posts/pickle-gov24-document-issuance/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-gov24-document-issuance/cover.jpg" alt="⑦ 서류를 뽑는 일 — 보안문자만 넘기면 보고서와 노션까지" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>⑦ 서류를 뽑는 일 — 보안문자만 넘기면 보고서와 노션까지</strong>
+      <p class="library-summary">정부24에서 집합건축물대장 표제부와 전유부 3건을 발급받고, 면적 합산과 14쪽 사전검토 보고서·PPTX·구글 드라이브·노션 정리까지 한 흐름으로 끝낸 이야기입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑧ 강의 자료를 찾아 보내는 일 — 전화로 메일 확인부터 요약 발송까지 강의 도중 학생에게 주차별 자료를 보내야 할 때, 연락처·재학생 명단 조회부터 전화로 이메일 확인, 원드라이브 자료 요약과 메일 발송까지 한 번에 처리한 사례입니다. 피클 Pickle AI 비서 대학 강의 전화 대행 원드라이브 메일 발송 업무 자동화">
+  <a href="/posts/pickle-lecture-material-email/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-lecture-material-email/cover.jpg" alt="⑧ 강의 자료를 찾아 보내는 일 — 전화로 메일 확인부터 요약 발송까지" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>⑧ 강의 자료를 찾아 보내는 일 — 전화로 메일 확인부터 요약 발송까지</strong>
+      <p class="library-summary">강의 도중 학생에게 주차별 자료를 보내야 할 때, 연락처·재학생 명단 조회부터 전화로 이메일 확인, 원드라이브 자료 요약과 메일 발송까지 한 번에 처리한 사례입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑨ 사진 두 장으로 판매글까지 — 중고 거래와 문의 응대 사무실 집기를 정리할 때 사진 두 장과 가격·조건만 던지면 판매글 초안이 나오고, 상판 흠집 안내나 분리 판매 거절 답장까지 말 한마디로 다듬어 준 이야기입니다. 피클 Pickle AI 비서 당근마켓 중고 거래 사무실 이전 문구 작성 업무 자동화">
+  <a href="/posts/pickle-daangn-resale/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-daangn-resale/cover.jpg" alt="⑨ 사진 두 장으로 판매글까지 — 중고 거래와 문의 응대" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>⑨ 사진 두 장으로 판매글까지 — 중고 거래와 문의 응대</strong>
+      <p class="library-summary">사무실 집기를 정리할 때 사진 두 장과 가격·조건만 던지면 판매글 초안이 나오고, 상판 흠집 안내나 분리 판매 거절 답장까지 말 한마디로 다듬어 준 이야기입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑩ 아직 남은 단절 — 네이버 막힘과 보안문자, 연결이 안 되는 벽 모든 것이 한 번에 이어지지는 않습니다. 원격 로그인 차단 때문에 네이버에서 지메일로 옮기려는 고민, 정부24 보안문자의 벽 등 실제로 부딪힌 '아직 남은 단절'을 솔직하게 정리했습니다. 피클 Pickle AI 비서 네이버 지메일 정부24 보안문자 업무 자동화 한계">
+  <a href="/posts/pickle-remaining-disconnections/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-remaining-disconnections/cover.jpg" alt="⑩ 아직 남은 단절 — 네이버 막힘과 보안문자, 연결이 안 되는 벽" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>⑩ 아직 남은 단절 — 네이버 막힘과 보안문자, 연결이 안 되는 벽</strong>
+      <p class="library-summary">모든 것이 한 번에 이어지지는 않습니다. 원격 로그인 차단 때문에 네이버에서 지메일로 옮기려는 고민, 정부24 보안문자의 벽 등 실제로 부딪힌 '아직 남은 단절'을 솔직하게 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑪ 채팅창 밖으로 나온 나만의 앱 — 업무·마감 보드 미니앱 채팅 메시지는 스크롤하면 흘러갑니다. 매일 확인하고 직접 체크해야 하는 일정과 마감은 휴대폰 속 나만의 미니앱 보드로 꺼내 두고, 바뀐 내용만 버튼 한 번으로 다시 맞추는 이야기입니다. 피클 Pickle AI 비서 미니앱 업무 보드 마감 관리 노션 캘린더 연동 업무 자동화">
+  <a href="/posts/pickle-mini-app-board/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-mini-app-board/cover.jpg" alt="⑪ 채팅창 밖으로 나온 나만의 앱 — 업무·마감 보드 미니앱" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>⑪ 채팅창 밖으로 나온 나만의 앱 — 업무·마감 보드 미니앱</strong>
+      <p class="library-summary">채팅 메시지는 스크롤하면 흘러갑니다. 매일 확인하고 직접 체크해야 하는 일정과 마감은 휴대폰 속 나만의 미니앱 보드로 꺼내 두고, 바뀐 내용만 버튼 한 번으로 다시 맞추는 이야기입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="피클 활용 사례" data-keywords="⑫ AI끼리 빈틈을 메우는 법 — 다른 AI가 짚은 소식을 바로 내 시스템에 반영하기 한 AI만 쓰지 않습니다. ChatGPT Dot이 먼저 짚어 준 시행령 공포와 지자체 심의 일정을 피클에게 넘겨, 기존 블로그 글을 최신 법령으로 고치고 매일 아침 지자체 공고 감시까지 걸어 둔 이야기입니다. 피클 Pickle ChatGPT Dot 멀티AI 위반건축물 양성화 시행령 업무 자동화">
+  <a href="/posts/pickle-multi-ai-cross-check/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-multi-ai-cross-check/cover.jpg" alt="⑫ AI끼리 빈틈을 메우는 법 — 다른 AI가 짚은 소식을 바로 내 시스템에 반영하기" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">피클 활용 사례</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>⑫ AI끼리 빈틈을 메우는 법 — 다른 AI가 짚은 소식을 바로 내 시스템에 반영하기</strong>
+      <p class="library-summary">한 AI만 쓰지 않습니다. ChatGPT Dot이 먼저 짚어 준 시행령 공포와 지자체 심의 일정을 피클에게 넘겨, 기존 블로그 글을 최신 법령으로 고치고 매일 아침 지자체 공고 감시까지 걸어 둔 이야기입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI 할루시네이션을 피해 정기점검·해체공사 법령과 매뉴얼, 서식을 찾던 퍼플렉시티의 시대가 지나고, 이제는 묻기 전에 먼저 일하는 에이전트 AI(Claude Duet·OpenAI dots·Meta Muse·피클)의 시대가 열렸습니다. 한국어 뉘앙스를 읽는 비서와의 실무기까지 정리했습니다. Perplexity 퍼플렉시티 에이전트AI ClaudeDuet OpenAIdots MetaMuse 피클 건축사AI">
+  <a href="/posts/llm-series-04-perplexity-to-agents/">
+    <div class="library-thumb"><img src="/assets/posts/llm-series-04-perplexity-to-agents/cover.jpg" alt="[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI</strong>
+      <p class="library-summary">할루시네이션을 피해 정기점검·해체공사 법령과 매뉴얼, 서식을 찾던 퍼플렉시티의 시대가 지나고, 이제는 묻기 전에 먼저 일하는 에이전트 AI(Claude Duet·OpenAI dots·Meta Muse·피클)의 시대가 열렸습니다. 한국어 뉘앙스를 읽는 비서와의 실무기까지 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기 2~3년 전 감마의 아쉬움부터 제미나이 이미지의 별표 워터마크와 왜곡, 그리고 비주얼에 강한 젠스파크와 맥락·검증에 강한 클로드를 왕복하며 PPT를 완성하는 실무기입니다. 이제 '딸깍'이 아니라 시키는 사람의 경험과 기준이 완성도를 정합니다. Genspark 젠스파크 Gamma 감마 PPT 발표자료 Claude NotebookLM 건축사AI">
+  <a href="/posts/llm-series-05-gamma-to-genspark-ppt/">
+    <div class="library-thumb"><img src="/assets/posts/llm-series-05-gamma-to-genspark-ppt/cover.jpg" alt="[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-11">2026. 12. 11.</time></div>
+      <strong>[LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기</strong>
+      <p class="library-summary">2~3년 전 감마의 아쉬움부터 제미나이 이미지의 별표 워터마크와 왜곡, 그리고 비주얼에 강한 젠스파크와 맥락·검증에 강한 클로드를 왕복하며 PPT를 완성하는 실무기입니다. 이제 '딸깍'이 아니라 시키는 사람의 경험과 기준이 완성도를 정합니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="통화 한 통에서 개략내역서까지 — AI와 함께 한 해체공사비·감리비 검토 (○○ 공공기관 자동차 검사소 5개 동) ○○ 공공기관 자동차 검사소 5개 동 해체비를 '신축단가의 15%'로 잡은 약 10억 예산을, 통화 녹취와 건축물대장에서 출발해 공사비·폐기물·감리비로 나눠 다시 산정했습니다. AI에 넣은 자료, 검토 지침(스킬), 마크다운 산출물, 18시간 동안 아홉 번 고친 절차와 사람이 바로잡은 지점을 그대로 정리했습니다. AI 활용 해체공사비 해체감리비 개략내역서 실비정액가산방식 표준품셈 마크다운 해체계획서">
+  <a href="/posts/ai-haeche-cost-review-case/">
+    <div class="library-thumb"><img src="/assets/posts/ai-haeche-cost-review-case/cover.jpg" alt="통화 한 통에서 개략내역서까지 — AI와 함께 한 해체공사비·감리비 검토 (○○ 공공기관 자동차 검사소 5개 동)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>통화 한 통에서 개략내역서까지 — AI와 함께 한 해체공사비·감리비 검토 (○○ 공공기관 자동차 검사소 5개 동)</strong>
+      <p class="library-summary">○○ 공공기관 자동차 검사소 5개 동 해체비를 '신축단가의 15%'로 잡은 약 10억 예산을, 통화 녹취와 건축물대장에서 출발해 공사비·폐기물·감리비로 나눠 다시 산정했습니다. AI에 넣은 자료, 검토 지침(스킬), 마크다운 산출물, 18시간 동안 아홉 번 고친 절차와 사람이 바로잡은 지점을 그대로 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot; 미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원으로 시작한 로고 시안이 '나이키처럼' 10안을 거쳐 결국 예전에 쓰던 연필 큐브로 돌아오고, 도면 같은 명함이 되기까지. 젠스파크 v1~v8과 Claude를 오가며, 특히 '2포인트 키워 달라'가 실제로는 1pt였다는 걸 알아챈 순간까지 버전별로 정리했습니다. AI 활용 로고 디자인 명함 Claude 젠스파크 ChatGPT 브랜딩 인쇄">
+  <a href="/posts/ai-logo-business-card-case/">
+    <div class="library-thumb"><img src="/assets/posts/ai-logo-business-card-case/cover.jpg" alt="&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot;</strong>
+      <p class="library-summary">미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원으로 시작한 로고 시안이 '나이키처럼' 10안을 거쳐 결국 예전에 쓰던 연필 큐브로 돌아오고, 도면 같은 명함이 되기까지. 젠스파크 v1~v8과 Claude를 오가며, 특히 '2포인트 키워 달라'가 실제로는 1pt였다는 걸 알아챈 순간까지 버전별로 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot; 입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다. 업무 자동화 엑셀 매크로 VBA SeleniumBasic 나라장터 XPath AI 활용 입찰 공고">
+  <a href="/posts/bid-auto-01-excel-macro/">
+    <div class="library-thumb"><img src="/assets/posts/bid-auto-01-excel-macro/cover.jpg" alt="&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot;</strong>
+      <p class="library-summary">입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot; 입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화면을 열어 건축사사무소가 단독으로 참가할 수 있는지 판단한 뒤, 입찰서 제출 시작 시각에 맞춰 노션 일정을 만드는 방식을 정리했습니다. 업무 자동화 나라장터 입찰 공고 참가자격 건축사사무소 노션 예약 작업 AI 활용">
+  <a href="/posts/bid-auto-02-g2b/">
+    <div class="library-thumb"><img src="/assets/posts/bid-auto-02-g2b/cover.jpg" alt="&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot;</strong>
+      <p class="library-summary">입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화면을 열어 건축사사무소가 단독으로 참가할 수 있는지 판단한 뒤, 입찰서 제출 시작 시각에 맞춰 노션 일정을 만드는 방식을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;[입찰 공고 자동화 ③] 건축 설계공모 — 다섯 곳에서 찾고, 한 줄로 모은다&quot; 입찰 공고 자동화 시리즈 세 번째, 건축 설계공모입니다. 건축HUB·나라장터·프로젝트 서울·대한건축사협회·부산 다섯 출처에서 공모를 찾아 같은 사업은 한 행으로 합치고, 원문으로 검증하고, 참여를 검토하기로 한 것만 참가등록·작품접수 마감 두 일정으로 달력에 올리는 규칙을 정리했습니다. 업무 자동화 설계공모 건축HUB 프로젝트 서울 대한건축사협회 노션 AI 활용">
+  <a href="/posts/bid-auto-03-design-competition/">
+    <div class="library-thumb"><img src="/assets/posts/bid-auto-03-design-competition/cover.jpg" alt="&quot;[입찰 공고 자동화 ③] 건축 설계공모 — 다섯 곳에서 찾고, 한 줄로 모은다&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[입찰 공고 자동화 ③] 건축 설계공모 — 다섯 곳에서 찾고, 한 줄로 모은다&quot;</strong>
+      <p class="library-summary">입찰 공고 자동화 시리즈 세 번째, 건축 설계공모입니다. 건축HUB·나라장터·프로젝트 서울·대한건축사협회·부산 다섯 출처에서 공모를 찾아 같은 사업은 한 행으로 합치고, 원문으로 검증하고, 참여를 검토하기로 한 것만 참가등록·작품접수 마감 두 일정으로 달력에 올리는 규칙을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="&quot;[입찰 공고 자동화 ④] K아파트, 그리고 통합 브리핑 — 세 갈래를 매일 아침 한 장으로&quot; 입찰 공고 자동화 시리즈 마지막 편입니다. K-apt에서 서울·경기 × 설계·감리 네 조합을 검색해 건축 설계·감리만 남기고 상세 페이지를 열어 현장설명회 일정을 달력에 넣는 방법, 그리고 설계공모·나라장터·K아파트를 매일 오전 8시 한 번에 확인해 노션 통합 브리핑과 개인 달력으로 받는 구조를 정리했습니다. 업무 자동화 K-apt 공동주택 설계감리 일일 브리핑 노션 예약 작업 Claude ChatGPT AI 활용">
+  <a href="/posts/bid-auto-04-kapt-briefing/">
+    <div class="library-thumb"><img src="/assets/posts/bid-auto-04-kapt-briefing/cover.jpg" alt="&quot;[입찰 공고 자동화 ④] K아파트, 그리고 통합 브리핑 — 세 갈래를 매일 아침 한 장으로&quot;" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-10">2026. 12. 10.</time></div>
+      <strong>&quot;[입찰 공고 자동화 ④] K아파트, 그리고 통합 브리핑 — 세 갈래를 매일 아침 한 장으로&quot;</strong>
+      <p class="library-summary">입찰 공고 자동화 시리즈 마지막 편입니다. K-apt에서 서울·경기 × 설계·감리 네 조합을 검색해 건축 설계·감리만 남기고 상세 페이지를 열어 현장설명회 일정을 달력에 넣는 방법, 그리고 설계공모·나라장터·K아파트를 매일 오전 8시 한 번에 확인해 노션 통합 브리핑과 개인 달력으로 받는 구조를 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축사가 AI·마크다운·GitHub로 회사 홈페이지와 사례집 직접 만든 과정 6년치 점검·양성화·감리 기록을 한곳에 모으려고, 건축사가 AI와 함께 사이트를 직접 만들었습니다. 회사 소개·실적·사례·문의 네 메뉴와 5개 분류를 정하고, 순수 HTML/CSS와 파이썬 빌드 스크립트 하나로 뼈대를 세워 GitHub Pages에 무료로 올렸습니다. 서버비 0원, 새 글은 마크다운 파일 한 장으로 발행되는 구조까지 실제로 쓴 순서를 정리했습니다. 홈페이지 만들기 마크다운 GitHub Pages AI 활용 정적 사이트 건축사무소">
+  <a href="/posts/ai-markdown-github-website-guide/">
+    <div class="library-thumb"><img src="/assets/posts/ai-markdown-github-website-guide/cover.jpg" alt="건축사가 AI·마크다운·GitHub로 회사 홈페이지와 사례집 직접 만든 과정" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-09">2026. 12. 9.</time></div>
+      <strong>건축사가 AI·마크다운·GitHub로 회사 홈페이지와 사례집 직접 만든 과정</strong>
+      <p class="library-summary">6년치 점검·양성화·감리 기록을 한곳에 모으려고, 건축사가 AI와 함께 사이트를 직접 만들었습니다. 회사 소개·실적·사례·문의 네 메뉴와 5개 분류를 정하고, 순수 HTML/CSS와 파이썬 빌드 스크립트 하나로 뼈대를 세워 GitHub Pages에 무료로 올렸습니다. 서버비 0원, 새 글은 마크다운 파일 한 장으로 발행되는 구조까지 실제로 쓴 순서를 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ①] 챗GPT(ChatGPT) 출시·발전사부터 가입 방법, 건축사 실무 활용기까지 2022년 11월 30일 GPT-3.5로 시작한 챗GPT가 GPT-6까지 오기까지의 발전사와 2026년 12월 현재 요금제·가입 방법, 그리고 나라장터 입찰 공고와 정기점검 보고서, 강의 자료에 써 온 건축사 실무 활용기를 정리했습니다. ChatGPT 챗GPT 생성형AI LLM OpenAI 건축사AI 나라장터 업무자동화">
+  <a href="/posts/llm-series-01-chatgpt-guide/">
+    <div class="library-thumb"><img src="/assets/posts/llm-series-01-chatgpt-guide/cover.jpg" alt="[LLM ①] 챗GPT(ChatGPT) 출시·발전사부터 가입 방법, 건축사 실무 활용기까지" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-09">2026. 12. 9.</time></div>
+      <strong>[LLM ①] 챗GPT(ChatGPT) 출시·발전사부터 가입 방법, 건축사 실무 활용기까지</strong>
+      <p class="library-summary">2022년 11월 30일 GPT-3.5로 시작한 챗GPT가 GPT-6까지 오기까지의 발전사와 2026년 12월 현재 요금제·가입 방법, 그리고 나라장터 입찰 공고와 정기점검 보고서, 강의 자료에 써 온 건축사 실무 활용기를 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기 나노 바나나로 유명해진 제미나이지만, 제가 실제로 쓰는 이유는 NotebookLM입니다. 바드에서 제미나이 4까지의 흐름, 2026년 12월 요금제와 가입 방법, 소스에 근거한 답변·슬라이드·구글 드라이브 5TB·유튜브 요약·시트 매크로까지 제가 붙여 온 '연결'의 기록입니다. Gemini 제미나이 NotebookLM 바이브코딩 구글드라이브 매크로 건축사AI 생성형AI">
+  <a href="/posts/llm-series-02-gemini-guide/">
+    <div class="library-thumb"><img src="/assets/posts/llm-series-02-gemini-guide/cover.jpg" alt="[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-09">2026. 12. 9.</time></div>
+      <strong>[LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기</strong>
+      <p class="library-summary">나노 바나나로 유명해진 제미나이지만, 제가 실제로 쓰는 이유는 NotebookLM입니다. 바드에서 제미나이 4까지의 흐름, 2026년 12월 요금제와 가입 방법, 소스에 근거한 답변·슬라이드·구글 드라이브 5TB·유튜브 요약·시트 매크로까지 제가 붙여 온 '연결'의 기록입니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="[LLM ③] 클로드(Claude) — 책으로 배운 문과형 AI, 크롬·노션 연결과 멀티 릴레이 실무기 챗GPT도 제미나이도 아닌 클로드를 제가 업무의 중심에 둔 이유는 글에서 나오는 힘입니다. 앤트로픽의 다섯 해와 2026년 12월 요금제·가입 방법, 크롬과 노션·구글 연결, 그리고 해체공사·설계도서·양성화 검토를 한 시간에 돌려놓는 '멀티 릴레이' 방식까지 정리했습니다. Claude 클로드 Anthropic MCP 컴퓨터유즈 건축사AI 업무자동화 생성형AI">
+  <a href="/posts/llm-series-03-claude-guide/">
+    <div class="library-thumb"><img src="/assets/posts/llm-series-03-claude-guide/cover.jpg" alt="[LLM ③] 클로드(Claude) — 책으로 배운 문과형 AI, 크롬·노션 연결과 멀티 릴레이 실무기" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-09">2026. 12. 9.</time></div>
+      <strong>[LLM ③] 클로드(Claude) — 책으로 배운 문과형 AI, 크롬·노션 연결과 멀티 릴레이 실무기</strong>
+      <p class="library-summary">챗GPT도 제미나이도 아닌 클로드를 제가 업무의 중심에 둔 이유는 글에서 나오는 힘입니다. 앤트로픽의 다섯 해와 2026년 12월 요금제·가입 방법, 크롬과 노션·구글 연결, 그리고 해체공사·설계도서·양성화 검토를 한 시간에 돌려놓는 '멀티 릴레이' 방식까지 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="전화부터 KTX 예매까지 대신하는 AI 비서 '피클(Pickle)' 소개와 가입 방법 답만 알려주던 AI에서 직접 전화 걸고, KTX를 예매하고, 메일·일정을 챙겨 주는 행동형 AI 비서 '피클(Pickle)'의 특징과 예시, 가입 방법을 정리했습니다. 피클 Pickle AI 비서 AI 에이전트 업무 자동화 KTX 예매 전화 대행 건축사 AI">
+  <a href="/posts/pickle-ai-agent-introduction/">
+    <div class="library-thumb"><img src="/assets/posts/pickle-ai-agent-introduction/cover.jpg" alt="전화부터 KTX 예매까지 대신하는 AI 비서 '피클(Pickle)' 소개와 가입 방법" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-12-09">2026. 12. 9.</time></div>
+      <strong>전화부터 KTX 예매까지 대신하는 AI 비서 '피클(Pickle)' 소개와 가입 방법</strong>
+      <p class="library-summary">답만 알려주던 AI에서 직접 전화 걸고, KTX를 예매하고, 메일·일정을 챙겨 주는 행동형 AI 비서 '피클(Pickle)'의 특징과 예시, 가입 방법을 정리했습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="AI 실습 사전준비 포털 AI 실습 전에 준비할 내용을 모아 둔 Gemini 공유 페이지입니다. 아래 링크에서 바로 확인하실 수 있습니다.">
+  <a href="/posts/ai-20261014-224441320131/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20261014-224441320131/cover.jpg" alt="AI 실습 사전준비 포털" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-10-14">2026. 10. 14.</time></div>
+      <strong>AI 실습 사전준비 포털</strong>
+      <p class="library-summary">AI 실습 전에 준비할 내용을 모아 둔 Gemini 공유 페이지입니다. 아래 링크에서 바로 확인하실 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축사를 위한 AI 실무 활용법 건축사를 위한 AI 실무 활용법을 정리한 Gemini 공유 페이지입니다. 아래 링크에서 바로 확인하실 수 있습니다.">
+  <a href="/posts/ai-20261014-224441320759/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20261014-224441320759/cover.jpg" alt="건축사를 위한 AI 실무 활용법" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-10-14">2026. 10. 14.</time></div>
+      <strong>건축사를 위한 AI 실무 활용법</strong>
+      <p class="library-summary">건축사를 위한 AI 실무 활용법을 정리한 Gemini 공유 페이지입니다. 아래 링크에서 바로 확인하실 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="공사 현황 사진(매크로) 공사 현황 사진을 정리하는 매크로 양식입니다. 아래 첨부파일(zip)을 내려받아 사용하세요.">
+  <a href="/posts/ai-20260928-224424678844/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260928-224424678844/cover.jpg" alt="공사 현황 사진(매크로)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-09-28">2026. 9. 28.</time></div>
+      <strong>공사 현황 사진(매크로)</strong>
+      <p class="library-summary">공사 현황 사진을 정리하는 매크로 양식입니다. 아래 첨부파일(zip)을 내려받아 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축물 정기점검 AI 보고서 만들기 Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.">
+  <a href="/posts/ai-20260807-224371200241/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260807-224371200241/cover.jpg" alt="건축물 정기점검 AI 보고서 만들기" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-08-07">2026. 8. 7.</time></div>
+      <strong>건축물 정기점검 AI 보고서 만들기</strong>
+      <p class="library-summary">Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="점검사진 AI 분류 Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.">
+  <a href="/posts/ai-20260807-224371201405/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260807-224371201405/cover.jpg" alt="점검사진 AI 분류" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-08-07">2026. 8. 7.</time></div>
+      <strong>점검사진 AI 분류</strong>
+      <p class="library-summary">Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="건축물 정기점검 계량평가 AI 시스템 Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.">
+  <a href="/posts/ai-20260807-224371202389/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260807-224371202389/cover.jpg" alt="건축물 정기점검 계량평가 AI 시스템" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-08-07">2026. 8. 7.</time></div>
+      <strong>건축물 정기점검 계량평가 AI 시스템</strong>
+      <p class="library-summary">Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="생애이력 자동화 엑셀 건축물 생애이력을 정리하는 자동화 엑셀 양식입니다. 아래 링크에서 파일을 내려받아 사용하세요.">
+  <a href="/posts/ai-20260807-224371227260/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260807-224371227260/cover.jpg" alt="생애이력 자동화 엑셀" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-08-07">2026. 8. 7.</time></div>
+      <strong>생애이력 자동화 엑셀</strong>
+      <p class="library-summary">건축물 생애이력을 정리하는 자동화 엑셀 양식입니다. 아래 링크에서 파일을 내려받아 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="자동화 프로그램(BLCM) 건축물관리 점검에 쓰는 BLCM 자동화 프로그램 파일 안내입니다. 아래 링크에서 내려받아 사용하세요.">
+  <a href="/posts/ai-20260807-224371228026/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260807-224371228026/cover.jpg" alt="자동화 프로그램(BLCM)" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-08-07">2026. 8. 7.</time></div>
+      <strong>자동화 프로그램(BLCM)</strong>
+      <p class="library-summary">건축물관리 점검에 쓰는 BLCM 자동화 프로그램 파일 안내입니다. 아래 링크에서 내려받아 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="사진분류 자동화 엑셀 점검사진을 자동으로 분류하는 엑셀 양식입니다. 아래 링크에서 파일을 내려받아 사용하세요.">
+  <a href="/posts/ai-20260807-224371230281/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260807-224371230281/cover.jpg" alt="사진분류 자동화 엑셀" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-08-07">2026. 8. 7.</time></div>
+      <strong>사진분류 자동화 엑셀</strong>
+      <p class="library-summary">점검사진을 자동으로 분류하는 엑셀 양식입니다. 아래 링크에서 파일을 내려받아 사용하세요.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="해체계획서 AI 검토 전문가 Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다. 해체계획서 해체감리">
+  <a href="/posts/ai-20260731-224363530514/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260731-224363530514/cover.jpg" alt="해체계획서 AI 검토 전문가" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>해체계획서 AI 검토 전문가</strong>
+      <p class="library-summary">Google AI Studio의 Vibe Coding 자료를 공유드립니다. 다만, 이 자료는 제 업무를 조금 더 효율적으로 줄이기 위해, 제 업무 방식과 사용 환경에 맞춰 최적화해 둔 내용입니다. 따라서 다른 분들이 그대로 사용하실 경우 일부 기능이 정상적으로 작동하지 않거나, 원하는 결과가 나오지 않을 수 있습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="AI 건축·업무 활용" data-keywords="정기점검 자동화 프로그램 정기점검 업무를 자동화하는 프로그램 안내입니다. 아래 링크의 Notion 페이지에서 바로 시작할 수 있습니다. 정기점검 자동화 프로그램">
+  <a href="/posts/ai-20260731-224363756871/">
+    <div class="library-thumb"><img src="/assets/posts/ai-20260731-224363756871/cover.jpg" alt="정기점검 자동화 프로그램" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">AI 건축·업무 활용</span><time datetime="2026-07-31">2026. 7. 31.</time></div>
+      <strong>정기점검 자동화 프로그램</strong>
+      <p class="library-summary">정기점검 업무를 자동화하는 프로그램 안내입니다. 아래 링크의 Notion 페이지에서 바로 시작할 수 있습니다.</p>
+    </div>
+  </a></article></div></section>
   <p id="empty-search" hidden>일치하는 글이 없습니다. 검색어나 분야를 바꿔 보세요.</p>
 </main>
 <script>
+  const mainEl = document.getElementById('records');
   const controls = document.getElementById('library-tools');
   const search = document.getElementById('find-record');
   const articles = [...document.querySelectorAll('.library-item')];
   const groups = [...document.querySelectorAll('.library-group')];
-  const buttons = [...controls.querySelectorAll('button')];
-  let category = '';
+  const buttons = [...controls.querySelectorAll('.filters button')];
+  const viewSwitch = document.getElementById('library-view-switch');
+  const params = new URLSearchParams(location.search);
+  let category = params.get('cat') || '';
   const normalize = text => text.toLocaleLowerCase('ko').replace(/\s+/g, '');
+
+  function applyView(mode) {
+    mainEl.dataset.view = mode;
+    for (const btn of viewSwitch.querySelectorAll('button')) {
+      btn.setAttribute('aria-pressed', String(btn.dataset.view === mode));
+    }
+    try { localStorage.setItem('mijian_records_view', mode); } catch (_) {}
+  }
+
   function update() {
     const term = normalize(search.value);
     let visible = 0;
@@ -253,11 +829,18 @@
     document.getElementById('matches').textContent = '전체 93편 중 ' + visible + '편';
     document.getElementById('empty-search').hidden = Boolean(visible);
   }
+
   controls.hidden = false;
+  applyView(localStorage.getItem('mijian_records_view') || 'grid');
+  update();
   search.addEventListener('input', update);
-  controls.addEventListener('click', event => {
+  controls.querySelector('.filters').addEventListener('click', event => {
     const button = event.target.closest('button');
     if (button) { category = button.value; update(); }
+  });
+  viewSwitch.addEventListener('click', event => {
+    const btn = event.target.closest('button');
+    if (btn) applyView(btn.dataset.view);
   });
 </script>
 <footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
