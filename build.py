@@ -45,6 +45,7 @@
 
 import hashlib
 import html
+import json
 import re
 import shutil
 from datetime import date
@@ -461,6 +462,62 @@ def post_sort_key(p):
 
 # ---------------------------------------------------------------- 공통 템플릿
 
+# ---- 검색엔진 등록·구조화 데이터 (Google Search Console 소유권 확인 + JSON-LD) ----
+# 확인 메타태그는 소유권 확인이 끝난 뒤에도 지우지 않는다(지우면 확인이 풀린다).
+GOOGLE_SITE_VERIFICATION = "CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I"
+
+STRUCTURED_DATA = {
+    "@context": "https://schema.org",
+    "@type": "ArchitecturalFirm",
+    "@id": f"{SITE['url']}/#organization",
+    "name": SITE["name"],
+    "alternateName": SITE["name_en"],
+    "url": f"{SITE['url']}/",
+    "logo": f"{SITE['url']}/assets/favicon.svg",
+    "image": f"{SITE['url']}/assets/og-default.png",
+    "description": SITE["description"],
+    "telephone": SITE["tel"],
+    "email": SITE["email"],
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "탄천상로 164, A동 4층 457호",
+        "addressLocality": "성남시 분당구",
+        "addressRegion": "경기도",
+        "addressCountry": "KR",
+    },
+    "founder": {"@type": "Person", "name": SITE["owner"], "jobTitle": "건축사"},
+    "foundingDate": "2020-03-18",
+    "areaServed": {"@type": "Country", "name": "대한민국"},
+    "knowsAbout": [
+        "건축물 정기점검",
+        "위반건축물 양성화",
+        "공사·해체 감리",
+        "해체계획서",
+        "설계 경제성 검토(VE)",
+    ],
+    "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "미지안 건축사사무소 서비스",
+        "itemListElement": [
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": name}}
+            for name in [
+                "건축물 정기점검",
+                "위반건축물 양성화",
+                "공사·해체 감리",
+                "해체계획서",
+                "설계 경제성 검토(VE)",
+            ]
+        ],
+    },
+}
+
+STRUCTURED_DATA_HTML = (
+    '<script type="application/ld+json">'
+    + json.dumps(STRUCTURED_DATA, ensure_ascii=False, separators=(",", ":"))
+    + "</script>"
+)
+
+
 def head(title, description, canonical, og_image=None):
     image = og_image or f"{SITE['url']}/assets/og-default.png"
     return f"""<!doctype html>
@@ -471,6 +528,7 @@ def head(title, description, canonical, og_image=None):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}" />
 <link rel="canonical" href="{canonical}" />
+<meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}" />
 <meta name="theme-color" content="#0f2a4a" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="{esc(SITE['name'])}" />
@@ -483,6 +541,7 @@ def head(title, description, canonical, og_image=None):
 <meta name="twitter:title" content="{esc(title)}" />
 <meta name="twitter:description" content="{esc(description)}" />
 <meta name="twitter:image" content="{image}" />
+{STRUCTURED_DATA_HTML}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
