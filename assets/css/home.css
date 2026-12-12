@@ -31,7 +31,7 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
 .rubric { font-weight: 700; gap: 9px; font-size: 14px; }
 .dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; }
 .slash { color: #89949a; font-weight: 400; }
-h1 { font-size: clamp(44px, 4.7vw, 72px); line-height: 1.13; font-weight: 760; letter-spacing: -.055em; margin: 20px 0; }
+h1 { font-size: clamp(34px, 3.8vw, 56px); line-height: 1.18; font-weight: 760; letter-spacing: -.05em; margin: 18px 0; }
 .period { color: var(--accent); }
 .lead { max-width: 26em; font-size: clamp(16px, 1.35vw, 19px); line-height: 1.75; letter-spacing: -.022em; color: var(--muted); }
 .primary { width: fit-content; min-height: 48px; gap: 24px; margin-top: 24px; padding: 11px 18px; color: white; background: var(--ink); font-weight: 650; border-radius: 2px; }

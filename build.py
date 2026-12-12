@@ -724,12 +724,56 @@ def thumb_html(post, alt=None):
 def page_home(posts):
     by_slug = {post["slug"]: post for post in posts}
     entries = json.loads((ROOT / "content/home-notes.json").read_text(encoding="utf-8"))
-    topic_map = [
-        ("양성화", ("위반건축물 양성화",)),
-        ("해체", ("해체계획서", "공사·해체 감리")),
-        ("정기점검", ("건축물 정기점검",)),
-        ("설계 VE", ("설계 경제성 검토(VE)",)),
-    ]
+    entries_by_slug = {e["slug"]: e for e in entries}
+    categories = list(dict.fromkeys(SITE["categories"][1:] + [p["category"] for p in posts]))
+
+    # 대표 현장 기록(분야별 1건씩 — 기본값은 최신 '위반건축물 양성화')
+    preferred_hero = {
+        "위반건축물 양성화": None,  # 항상 최신 양성화 글 사용
+        "해체계획서": "haeche-plan-factory-case",
+        "공사·해체 감리": None,
+        "건축물 정기점검": "inspection-ai-00-overview",
+        "설계 경제성 검토(VE)": "ve-agok1-school",
+        "AI 건축·업무 활용": None,
+        "피클 활용 사례": None,
+    }
+    hero_by_cat = {}
+    for cat in categories:
+        pref_slug = preferred_hero.get(cat)
+        p = by_slug.get(pref_slug) if pref_slug else None
+        if p is None:
+            p = next((x for x in posts if x["category"] == cat and thumb_for(x)), None) or next((x for x in posts if x["category"] == cat), None)
+        if p is None:
+            continue
+        ent = entries_by_slug.get(p["slug"])
+        if cat == "해체계획서" and p["slug"] == "haeche-plan-factory-case":
+            hero_by_cat[cat] = {
+                "category": cat,
+                "title": "철골 공장 두 동, 무엇이 달랐나?",
+                "lead": "9동의 길이는 138m, 16동은 72m였습니다. 같은 부지에서도 건물마다 장비가 들어갈 구역과 순서를 다르게 잡았습니다.",
+                "href": p["href"],
+                "btn": "해체 검토 기록 읽기",
+                "img": "/assets/field/factory-09.jpg",
+                "alt": "철골조 공장 9동의 창 배열과 외벽 높이가 드러나는 현장 조사 사진",
+                "cap_left": "공장 9동 · 해체 전 외관",
+                "cap_right": "해체계획서 원본 p.20 · 2023.01",
+            }
+        else:
+            hero_by_cat[cat] = {
+                "category": cat,
+                "title": ent["title"] if ent else p["title"],
+                "lead": (ent["finding"] if ent else p["summary"]) or p["title"],
+                "href": p["href"],
+                "btn": f"{cat.split('(')[0].strip()} 기록 읽기",
+                "img": thumb_for(p) or "/assets/field/factory-09.jpg",
+                "alt": p["cover_alt"] or p["title"],
+                "cap_left": ent["place"] if ent else cat,
+                "cap_right": f"{p['display_date']} · 대표 사례",
+            }
+
+    default_hero = hero_by_cat.get("위반건축물 양성화") or next(iter(hero_by_cat.values()))
+
+    # 분야별 대표 글 (사례와 작업 노트 7개 분류명 그대로, 분야당 최대 4편)
     used = set()
     home_items = []
     for entry in entries:
@@ -739,25 +783,25 @@ def page_home(posts):
         used.add(post["slug"])
         home_items.append({
             "post": post,
-            "topic": entry["topic"],
+            "topic": post["category"],
             "place": entry["place"],
             "title": entry["title"],
             "summary": entry["finding"],
             "badge": f'{entry["number"]}{entry["unit"]} · {entry["measure"]}',
         })
-    per_topic = {t: sum(1 for x in home_items if x["topic"] == t) for t, _ in topic_map}
-    for topic, cats in topic_map:
+    per_cat = {c: sum(1 for x in home_items if x["topic"] == c) for c in categories}
+    for cat in categories:
         for post in posts:
-            if per_topic[topic] >= 4:
+            if per_cat[cat] >= 4:
                 break
-            if post["slug"] in used or post["category"] not in cats:
+            if post["slug"] in used or post["category"] != cat:
                 continue
             used.add(post["slug"])
-            per_topic[topic] += 1
+            per_cat[cat] += 1
             home_items.append({
                 "post": post,
-                "topic": topic,
-                "place": post["category"],
+                "topic": cat,
+                "place": cat,
                 "title": post["title"],
                 "summary": post["summary"] or "",
                 "badge": post["display_date"],
@@ -779,8 +823,8 @@ def page_home(posts):
 </article>""")
 
     filters = '<button type="button" value="" aria-pressed="true">전체</button>' + "".join(
-        f'<button type="button" value="{esc(topic)}" aria-pressed="false">{esc(topic)}</button>'
-        for topic, _ in topic_map
+        f'<button type="button" value="{esc(cat)}" aria-pressed="false">{esc(cat)}</button>'
+        for cat in categories
     )
     services = "".join(
         f'<div><dt>{esc(label)}</dt><dd>{esc(" · ".join(items))}</dd></div>'
@@ -797,6 +841,16 @@ def page_home(posts):
                 f'</a></li>'
             )
     body = Template((ROOT / "content/home.html").read_text(encoding="utf-8")).substitute(
+        hero_cat=esc(default_hero["category"]),
+        hero_title=esc(default_hero["title"]),
+        hero_lead=esc(default_hero["lead"]),
+        hero_href=esc(default_hero["href"]),
+        hero_btn=esc(default_hero["btn"]),
+        hero_img=esc(default_hero["img"]),
+        hero_alt=esc(default_hero["alt"]),
+        hero_cap_left=esc(default_hero["cap_left"]),
+        hero_cap_right=esc(default_hero["cap_right"]),
+        hero_map_json=json.dumps(hero_by_cat, ensure_ascii=False),
         notes="".join(cards), filters=filters, services=services, office="".join(office),
         total=len(posts),
         diagnosis=esc(SITE["diagnosis_url"]), tel=esc(SITE["tel"]), email=esc(SITE["email"]),
@@ -804,7 +858,7 @@ def page_home(posts):
     )
     intro = head(
         f"{SITE['name']} · 건축물 정기점검과 현장 기록", SITE["description"],
-        SITE["url"] + "/", SITE["url"] + "/assets/field/factory-09.jpg",
+        SITE["url"] + "/", SITE["url"] + default_hero["img"],
         stylesheet="home.css",
     )
     (ROOT / "index.html").write_text(intro + field_layout(body), encoding="utf-8")
@@ -1164,6 +1218,7 @@ def page_posts(posts):
     </div>
   </article>
 </main>
+<script>try{{localStorage.setItem('mijian_interest_cat',{json.dumps(post['category'], ensure_ascii=False)});}}catch(_){{}}</script>
 """ + footer()
 
         target = ROOT / "posts" / post["slug"] / "index.html"
