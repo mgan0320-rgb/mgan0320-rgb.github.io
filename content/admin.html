@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex, nofollow, noarchive" />
-<title>홈페이지 반응 — 관리자 | 미지안 건축사사무소</title>
+<title>홈페이지 반응·댓글 — 관리자 | 미지안 건축사사무소</title>
 <meta name="theme-color" content="#0f2a4a" />
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
@@ -15,7 +15,7 @@
 <!-- 잠금 화면 -->
 <section class="admin-gate" id="gate">
   <h1>관리자 페이지</h1>
-  <p>비밀번호를 입력하시면 조회수와 좋아요 기록을 보실 수 있습니다.</p>
+  <p>비밀번호를 입력하시면 조회수와 좋아요, 글에 남겨진 댓글을 보실 수 있습니다.</p>
   <form id="gate-form" autocomplete="off">
     <input id="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="12"
            aria-label="비밀번호" placeholder="••••" />
@@ -28,7 +28,7 @@
 <div class="admin-shell" id="dash" hidden>
   <div class="admin-top">
     <h1 class="admin-title">홈페이지 반응
-      <small>미지안 건축사사무소 · 글별 조회수와 좋아요</small>
+      <small>미지안 건축사사무소 · 글별 조회수와 좋아요, 댓글 확인</small>
     </h1>
     <div class="admin-tools">
       <span class="admin-tag" id="stamp">—</span>
@@ -42,7 +42,21 @@
     <div class="admin-card"><span>전체 좋아요</span><strong id="total-hearts">0</strong></div>
     <div class="admin-card"><span>기록 있는 글</span><strong id="total-posts">0</strong></div>
     <div class="admin-card"><span>오늘 조회수</span><strong id="today-views">0</strong></div>
+    <div class="admin-card" id="card-comments-unchecked"><span>미확인 댓글</span><strong id="total-comments-unchecked">0</strong></div>
+    <div class="admin-card"><span>전체 댓글</span><strong id="total-comments">0</strong></div>
   </div>
+
+  <section class="admin-section">
+    <h2>댓글 관리</h2>
+    <p class="admin-note">글에 남겨진 댓글입니다. 확인한 댓글은 <b>확인 체크</b>를 눌러 두면 미확인 목록에서 빠집니다.</p>
+    <div class="admin-filters" role="group" aria-label="댓글 필터">
+      <button class="admin-filter is-active" type="button" data-filter="all">전체 <b data-count="all">0</b></button>
+      <button class="admin-filter" type="button" data-filter="unchecked">미확인만 <b data-count="unchecked">0</b></button>
+      <button class="admin-filter" type="button" data-filter="checked">확인 완료 <b data-count="checked">0</b></button>
+    </div>
+    <ul class="admin-comments" id="comment-list"></ul>
+    <p class="admin-empty" id="comments-empty" hidden>아직 댓글이 없습니다.</p>
+  </section>
 
   <section class="admin-section">
     <h2>글별 조회수·좋아요</h2>
@@ -107,6 +121,9 @@
 
   var API = '__API_URL__';                       // build.py 가 배포 주소로 바꾼다.
   var PIN_KEY = 'mijian:admin:pin';
+  var commentsData = [];                         // summary 의 comments 배열
+  var commentFilter = 'all';                     // all | unchecked | checked
+  var currentPin = '';
   var gate = document.getElementById('gate');
   var gateForm = document.getElementById('gate-form');
   var pinInput = document.getElementById('pin');
@@ -142,17 +159,133 @@
       if (!data) { gateError.textContent = '기록을 불러오지 못했습니다. 잠시 뒤 다시 시도해 주세요.'; return; }
       if (!data.ok) { fail(pin, data); return; }
       try { sessionStorage.setItem(PIN_KEY, pin); } catch (e) {}
+      currentPin = pin;
       show(data);
     });
   }
 
   function fail(pin, data) {
     try { sessionStorage.removeItem(PIN_KEY); } catch (e) {}
+    currentPin = '';
     gate.hidden = false;
     dash.hidden = true;
     gateError.textContent = data && data.error ? data.error : '비밀번호가 올바르지 않습니다.';
     pinInput.value = '';
     pinInput.focus();
+  }
+
+  function commentRow(c) {
+    var li = document.createElement('li');
+    li.className = 'admin-comment ' + (c.checked ? 'is-checked' : 'is-unchecked');
+    li.setAttribute('data-id', c.id);
+
+    var head = document.createElement('div');
+    head.className = 'admin-comment-head';
+
+    var tag = document.createElement('span');
+    tag.className = 'admin-tag ' + (c.checked ? 'is-checked' : 'is-unchecked');
+    tag.textContent = c.checked ? '확인 완료' : '미확인';
+    head.appendChild(tag);
+
+    var link = document.createElement('a');
+    link.className = 'admin-comment-title';
+    link.href = '/posts/' + encodeURIComponent(c.slug) + '/';
+    link.textContent = c.title || c.slug || '(글 제목 없음)';
+    head.appendChild(link);
+
+    var when = document.createElement('span');
+    when.className = 'admin-comment-when';
+    when.textContent = c.timestamp || '';
+    head.appendChild(when);
+    li.appendChild(head);
+
+    var body = document.createElement('p');
+    body.className = 'admin-comment-body';
+    var who = document.createElement('b');
+    who.textContent = c.author || '익명';
+    body.appendChild(who);
+    body.appendChild(document.createTextNode(c.content || ''));
+    li.appendChild(body);
+
+    var acts = document.createElement('div');
+    acts.className = 'admin-comment-actions';
+
+    var checkBtn = document.createElement('button');
+    checkBtn.type = 'button';
+    checkBtn.className = 'admin-btn' + (c.checked ? '' : ' is-primary');
+    checkBtn.textContent = c.checked ? '확인 취소' : '확인 체크';
+    checkBtn.addEventListener('click', function () { toggleComment(c.id, !c.checked); });
+    acts.appendChild(checkBtn);
+
+    var delBtn = document.createElement('button');
+    delBtn.type = 'button';
+    delBtn.className = 'admin-btn is-danger';
+    delBtn.textContent = '삭제';
+    delBtn.addEventListener('click', function () { removeComment(c.id, c.title || c.slug || '댓글'); });
+    acts.appendChild(delBtn);
+
+    li.appendChild(acts);
+    return li;
+  }
+
+  function renderComments() {
+    var all = commentsData || [];
+    var unchecked = all.filter(function (c) { return !c.checked; }).length;
+    var checked = all.length - unchecked;
+
+    text('total-comments', fmt(all.length));
+    text('total-comments-unchecked', fmt(unchecked));
+    var alertCard = document.getElementById('card-comments-unchecked');
+    if (alertCard) alertCard.classList.toggle('is-alert', unchecked > 0);
+
+    var counts = { all: all.length, unchecked: unchecked, checked: checked };
+    Array.prototype.forEach.call(document.querySelectorAll('.admin-filter'), function (btn) {
+      var key = btn.getAttribute('data-filter');
+      btn.classList.toggle('is-active', key === commentFilter);
+      btn.setAttribute('aria-pressed', key === commentFilter ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) {
+      el.textContent = fmt(counts[el.getAttribute('data-count')] || 0);
+    });
+
+    var rows = all.filter(function (c) {
+      if (commentFilter === 'unchecked') return !c.checked;
+      if (commentFilter === 'checked') return c.checked;
+      return true;
+    });
+
+    var listEl = document.getElementById('comment-list');
+    if (!listEl) return;
+    while (listEl.firstChild) listEl.removeChild(listEl.firstChild);
+    rows.forEach(function (c) { listEl.appendChild(commentRow(c)); });
+    document.getElementById('comments-empty').hidden = rows.length > 0;
+  }
+
+  function toggleComment(id, checked) {
+    if (!currentPin) return;
+    var row = commentsData.filter(function (c) { return c.id === id; })[0];
+    if (row) { row.checked = checked; renderComments(); }
+    jsonp(API + '?action=comment_check&pin=' + encodeURIComponent(currentPin) +
+      '&id=' + encodeURIComponent(id) + '&checked=' + (checked ? 'true' : 'false') + '&_=' + Date.now(), function (data) {
+      if (!data || !data.ok) {
+        if (row) { row.checked = !checked; renderComments(); }
+        window.alert('체크 상태를 바꾸지 못했습니다. 잠시 뒤 다시 시도해 주세요.');
+        return;
+      }
+      if (row) row.checked = !!data.checked;
+      renderComments();
+    });
+  }
+
+  function removeComment(id, title) {
+    if (!currentPin) return;
+    if (!window.confirm('「' + title + '」 글에 달린 댓글을 숨길까요?\n관리자 화면과 글에서 보이지 않게 되고, 시트에는 삭제 표시로 남습니다.')) return;
+    jsonp(API + '?action=comment_delete&pin=' + encodeURIComponent(currentPin) +
+      '&id=' + encodeURIComponent(id) + '&_=' + Date.now(), function (data) {
+      if (!data || !data.ok) { window.alert('댓글을 숨기지 못했습니다. 잠시 뒤 다시 시도해 주세요.'); return; }
+      commentsData = commentsData.filter(function (c) { return c.id !== id; });
+      renderComments();
+    });
   }
 
   function show(data) {
@@ -164,6 +297,9 @@
     text('total-views', fmt(data.totals.views));
     text('total-hearts', fmt(data.totals.hearts));
     text('total-posts', fmt(data.totals.posts));
+
+    commentsData = data.comments || [];
+    renderComments();
 
     var today = new Date();
     var ymd = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
@@ -235,6 +371,13 @@
         '<td><div class="admin-bar"><i style="width:' + pct + '%"></i></div></td></tr>';
     }).join('') || '<tr><td colspan="3">기록이 없습니다.</td></tr>';
   }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.admin-filter'), function (btn) {
+    btn.addEventListener('click', function () {
+      commentFilter = btn.getAttribute('data-filter') || 'all';
+      renderComments();
+    });
+  });
 
   gateForm.addEventListener('submit', function (event) {
     event.preventDefault();

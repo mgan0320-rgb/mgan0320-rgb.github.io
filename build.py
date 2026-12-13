@@ -137,6 +137,36 @@ def post_widget(post):
 </section>'''
 
 
+def post_comments(post):
+    """글 하단 댓글 영역. 배포 주소가 없으면 아무 것도 넣지 않는다."""
+    api = analytics_api()
+    if not api:
+        return ""
+    uid = post["slug"]
+    return f'''<section class="post-comments" data-api="{esc(api)}" data-slug="{esc(uid)}" data-title="{esc(post['title'])}">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-{uid}">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-{uid}" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-{uid}">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-{uid}" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>'''
+
+
 def page_admin():
     """관리자 대시보드(/admin/). content/admin.html 템플릿에 배포 주소만 채워 넣는다."""
     template = ROOT / "content" / "admin.html"
@@ -1207,6 +1237,7 @@ def page_posts(posts):
       </div>
       {f'<div class="post-tags">{tags}</div>' if tags else ''}
       {post_widget(post)}
+      {post_comments(post)}
       <p class="disclaimer">
         {post['disclaimer'].format(d=post['display_date'])}
       </p>

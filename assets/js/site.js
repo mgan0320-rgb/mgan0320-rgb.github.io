@@ -309,3 +309,187 @@
     refresh();
   }
 })();
+
+/* ------------------------------------------------ 댓글 (Google Apps Script) */
+/*
+  글 하단 <section class="post-comments" data-api data-slug data-title> 영역을 채운다.
+  - 목록: JSONP GET ?action=comments
+  - 등록: 짧은 댓글은 JSONP GET ?action=comment_add 로 응답까지 받아 바로 그리고,
+    URL 이 길어지는 긴 댓글은 POST(no-cors)로 보낸 뒤 목록을 다시 읽는다.
+  - 화면에는 textContent 로만 넣으므로 댓글에 섞인 태그·스크립트가 실행되지 않는다.
+*/
+(function () {
+  'use strict';
+
+  var box = document.querySelector('.post-comments');
+  if (!box) return;
+
+  var api = (box.getAttribute('data-api') || '').trim();
+  if (!api || api.indexOf('script.google.com') === -1) { box.hidden = true; return; }
+
+  var slug = box.getAttribute('data-slug') || '';
+  if (!slug) { box.hidden = true; return; }
+
+  var title = box.getAttribute('data-title') || document.title;
+  var form = box.querySelector('[data-role="form"]');
+  var authorInput = box.querySelector('[data-role="author"]');
+  var contentInput = box.querySelector('[data-role="content"]');
+  var submitBtn = box.querySelector('[data-role="submit"]');
+  var msg = box.querySelector('[data-role="message"]');
+  var list = box.querySelector('[data-role="list"]');
+  var empty = box.querySelector('[data-role="empty"]');
+  var countEl = box.querySelector('[data-role="count"]');
+  var SID_KEY = 'mijian:sid';
+
+  function sessionId() {
+    try {
+      var id = window.sessionStorage.getItem(SID_KEY);
+      if (!id) {
+        id = 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+        window.sessionStorage.setItem(SID_KEY, id);
+      }
+      return id;
+    } catch (e) { return ''; }
+  }
+
+  function deviceKind() {
+    var ua = navigator.userAgent || '';
+    if (/Mobi|Android|iPhone|iPod|iPad/i.test(ua)) return 'mobile';
+    if (window.matchMedia && window.matchMedia('(max-width: 760px)').matches) return 'mobile';
+    return 'desktop';
+  }
+
+  function jsonp(url, done) {
+    var name = 'mijianCmt' + Math.floor(Math.random() * 1e9);
+    var script = document.createElement('script');
+    var finished = false;
+
+    function finish(data) {
+      if (finished) return;
+      finished = true;
+      try { delete window[name]; } catch (e) { window[name] = undefined; }
+      if (script.parentNode) script.parentNode.removeChild(script);
+      done(data || null);
+    }
+
+    window[name] = finish;
+    script.onerror = function () { finish(null); };
+    window.setTimeout(function () { finish(null); }, 9000);
+    script.src = url + (url.indexOf('?') === -1 ? '?' : '&') + 'callback=' + name;
+    document.head.appendChild(script);
+  }
+
+  function message(value, kind) {
+    if (!msg) return;
+    msg.textContent = value || '';
+    msg.className = 'comment-msg' + (kind ? ' is-' + kind : '');
+  }
+
+  function timeText(stamp) {
+    var m = String(stamp || '').match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/);
+    if (!m) return String(stamp || '');
+    return m[2] + '.' + m[3] + ' ' + m[4] + ':' + m[5];
+  }
+
+  function node(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (typeof text === 'string') n.textContent = text;
+    return n;
+  }
+
+  function render(items) {
+    if (!list) return;
+    while (list.firstChild) list.removeChild(list.firstChild);
+    items.forEach(function (c) {
+      var li = node('li', 'comment-item');
+      var head = node('div', 'comment-meta');
+      head.appendChild(node('span', 'comment-author', c.author || '익명'));
+      var time = node('time', 'comment-time', timeText(c.timestamp));
+      if (c.timestamp) time.setAttribute('datetime', String(c.timestamp).replace(' ', 'T') + '+09:00');
+      head.appendChild(time);
+      li.appendChild(head);
+      li.appendChild(node('p', 'comment-text', c.content || ''));
+      list.appendChild(li);
+    });
+    if (empty) empty.hidden = items.length > 0;
+    if (countEl) countEl.textContent = items.length.toLocaleString('ko-KR');
+  }
+
+  function refresh() {
+    jsonp(api + '?action=comments&slug=' + encodeURIComponent(slug) + '&_=' + Date.now(), function (data) {
+      if (!data || !data.ok) {
+        message('댓글을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.', 'error');
+        return;
+      }
+      render(data.comments || []);
+      if (msg && msg.textContent.indexOf('등록 중') === 0) message('');
+    });
+  }
+
+  function sendLong(payload) {
+    try {
+      var body = new URLSearchParams();
+      Object.keys(payload).forEach(function (k) {
+        body.set(k, payload[k] == null ? '' : String(payload[k]));
+      });
+      window.fetch(api, { method: 'POST', mode: 'no-cors', body: body }).catch(function () {});
+    } catch (e) {}
+    window.setTimeout(refresh, 900);
+    window.setTimeout(refresh, 2600);
+  }
+
+  if (form) {
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (submitBtn && submitBtn.disabled) return;
+
+      var content = contentInput ? contentInput.value.trim() : '';
+      if (!content) {
+        message('댓글 내용을 적어 주세요.', 'error');
+        if (contentInput) contentInput.focus();
+        return;
+      }
+      if (content.length > 1000) {
+        message('댓글은 1,000자까지 쓸 수 있습니다.', 'error');
+        return;
+      }
+
+      var payload = {
+        action: 'comment_add',
+        slug: slug,
+        title: title,
+        author: authorInput ? authorInput.value : '',
+        content: content,
+        device: deviceKind(),
+        session_id: sessionId()
+      };
+
+      var query = Object.keys(payload).map(function (k) {
+        return encodeURIComponent(k) + '=' + encodeURIComponent(payload[k] == null ? '' : String(payload[k]));
+      }).join('&');
+      var url = api + '?' + query;
+
+      if (submitBtn) submitBtn.disabled = true;
+      message('등록 중…');
+
+      if (url.length <= 6000) {
+        jsonp(url, function (data) {
+          if (submitBtn) submitBtn.disabled = false;
+          if (!data) { sendLong(payload); return; }
+          if (!data.ok) { message(data.error || '등록하지 못했습니다.', 'error'); return; }
+          if (contentInput) contentInput.value = '';
+          render(data.comments || []);
+          message(data.duplicate ? '이미 남긴 댓글입니다.' : '댓글을 남겼습니다. 감사합니다.', 'ok');
+        });
+      } else {
+        sendLong(payload);
+        if (contentInput) contentInput.value = '';
+        message('등록 중… 잠시 뒤 목록에 나타납니다.');
+        window.setTimeout(function () { if (submitBtn) submitBtn.disabled = false; }, 1200);
+      }
+    });
+  }
+
+  refresh();
+})();

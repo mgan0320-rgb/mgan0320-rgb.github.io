@@ -1440,3 +1440,210 @@ body.lightbox-open { overflow: hidden; }
   .admin-table { font-size: 16px; }
   .admin-card strong { font-size: 30px; }
 }
+
+/* ---------------------------------------------------------------- 글 하단 댓글 */
+
+.post-comments {
+  margin: 18px 0 8px;
+  padding: 26px 28px 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.post-comments-head { margin-bottom: 18px; }
+
+.post-comments-title {
+  margin: 0 0 6px;
+  font-size: 24px;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+}
+
+.post-comments-count {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 1px 10px;
+  margin-left: 4px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  font-size: 17px;
+  color: var(--accent);
+  text-align: center;
+  vertical-align: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+.post-comments-note { margin: 0; font-size: 16px; color: var(--muted); }
+
+.comment-form {
+  margin: 0 0 20px;
+  padding: 18px 20px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--soft);
+}
+
+.comment-field { margin-bottom: 12px; }
+
+.comment-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy-soft);
+}
+
+.comment-label span { font-size: 14px; font-weight: 500; color: var(--muted); }
+
+.comment-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.comment-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(44, 95, 138, .14);
+}
+
+.comment-textarea { min-height: 96px; resize: vertical; }
+
+.comment-form-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.comment-msg { flex: 1 1 200px; min-height: 1.4em; font-size: 16px; color: var(--muted); }
+.comment-msg.is-error { color: #b23a37; }
+.comment-msg.is-ok { color: #1d6b45; }
+
+.comment-submit {
+  appearance: none;
+  border: 1px solid var(--navy);
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--white);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 12px 30px;
+  cursor: pointer;
+  transition: background .18s ease, transform .18s ease;
+}
+
+.comment-submit:hover { background: var(--navy-soft); transform: translateY(-1px); }
+.comment-submit:focus-visible { outline: 3px solid rgba(44, 95, 138, .45); outline-offset: 2px; }
+.comment-submit:disabled { opacity: .6; cursor: default; transform: none; }
+
+.comment-list { list-style: none; margin: 0; padding: 0; }
+
+.comment-item { padding: 16px 2px; border-top: 1px solid var(--line); }
+.comment-item:first-child { border-top: 0; }
+
+.comment-meta { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.comment-author { font-size: 17px; font-weight: 700; color: var(--navy); }
+.comment-time { font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.comment-text {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.72;
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.comment-empty { margin: 14px 0 0; padding: 10px 0; font-size: 17px; color: var(--muted); }
+.comment-empty[hidden] { display: none; }
+
+@media (max-width: 640px) {
+  .post-comments { padding: 20px 18px 22px; }
+  .post-comments-title { font-size: 21px; }
+  .comment-form { padding: 14px 14px 12px; }
+  .comment-input { font-size: 17px; }
+  .comment-form-foot { flex-direction: column; align-items: stretch; }
+  .comment-submit { width: 100%; padding: 13px 20px; }
+  .comment-text { font-size: 17px; }
+  .comment-item { padding: 14px 0; }
+}
+
+/* ---------------------------------------------------------------- 관리자: 댓글 관리 */
+
+.admin-card.is-alert { border-color: #e6b8b4; background: #fff8f7; }
+.admin-card.is-alert strong { color: #b23a37; }
+
+.admin-filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
+
+.admin-filter {
+  appearance: none;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--navy-soft);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-filter b { margin-left: 4px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.admin-filter.is-active { border-color: var(--navy); background: var(--navy); color: var(--white); }
+.admin-filter.is-active b { color: #cfe0f2; }
+
+.admin-comments { list-style: none; margin: 0; padding: 0; }
+
+.admin-comment { padding: 16px 2px; border-top: 1px solid var(--line); }
+.admin-comment:first-child { border-top: 0; }
+.admin-comment.is-unchecked { background: linear-gradient(90deg, rgba(255, 241, 240, .75), rgba(255, 255, 255, 0)); }
+
+.admin-comment-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+
+.admin-tag.is-unchecked { background: #fff1f0; color: #b23a37; }
+.admin-tag.is-checked { background: #eef7f1; color: #1d6b45; }
+
+.admin-comment-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+}
+
+.admin-comment-title:hover { text-decoration-color: var(--accent); }
+
+.admin-comment-when { margin-left: auto; font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.admin-comment-body {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.admin-comment-body b { margin-right: 8px; color: var(--navy); }
+
+.admin-comment-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.admin-comment-actions .admin-btn { font-size: 16px; padding: 7px 16px; }
+.admin-comment-actions .admin-btn.is-danger { border-color: #e6b8b4; color: #b23a37; }
+.admin-comment-actions .admin-btn.is-danger:hover { background: #fff5f4; }
+
+@media (max-width: 640px) {
+  .admin-comment-when { margin-left: 0; }
+  .admin-comment-body { font-size: 17px; }
+}
