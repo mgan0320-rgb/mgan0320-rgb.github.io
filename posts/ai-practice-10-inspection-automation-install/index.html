@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소</title>
+<meta name="description" content="받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, Selen..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-10-inspection-automation-install/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소" />
+<meta property="og:description" content="받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, Selen..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-10-inspection-automation-install/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, Selen..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["건축물 정기점검","위반건축물 양성화","공사·해체 감리","해체계획서","설계 경제성 검토(VE)"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"공사·해체 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}}]}}</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/style.css?v=dfb815aa87" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <span class="brand-text">
+        <strong>미지안 건축사사무소</strong>
+        <span class="brand-en">MIGIAN Architects</span>
+      </span>
+    </a>
+    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a><a href="/admin/">관리자</a></nav>
+  </div>
+</header>
+<main class="post-main">
+  <article class="post">
+    <div class="wrap wrap-narrow">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
+      <header class="post-header">
+        <div class="card-meta">
+          <span class="chip chip-ai">AI 건축·업무 활용</span>
+          <time datetime="2026-12-13">2026. 12. 13.</time>
+          <span class="read-time">약 5분</span>
+        </div>
+        <h1 class="post-title">[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내</h1>
+        <p class="post-summary">받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, SeleniumBasic(필수)과 크롬(선택)을 설치하는 것까지입니다. 압축을 풀면 파일 280개 132MB가 생기고, 그중 실행 파일은 옆의 폴더를 함께 읽습니다. 설치에서 막히는 곳은 대개 셋입니다.</p>
+      </header>
+    </div>
+
+    <div class="wrap wrap-narrow">
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" alt="표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다" loading="lazy" decoding="async" /></button><figcaption>표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-01.jpg" alt="슬라이드 1 — 표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다</figcaption></figure>
+<p>⑨편에서 프로그램이 무엇을 하는지 적었습니다. 이번 편은 그 프로그램을 <strong>내 컴퓨터에 놓는 일</strong>입니다. 설치라고 하면 겁이 나지만, 실제로 하는 일은 세 가지뿐입니다. <strong>다섯 개를 받고, 압축을 풀고, 두 개를 더 설치합니다.</strong></p>
+<p>파일을 받는 곳은 설치 안내 페이지입니다. 이 글에는 내려받기 주소를 넣지 않았습니다. 링크는 그 페이지에서 받으시고, 이 글은 <strong>무엇을 어떤 순서로 하는지</strong>만 적었습니다.</p>
+<h2>1. 다운로드 다섯 개</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-02.jpg" alt="슬라이드 2 — 다운로드 다섯 개" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 다운로드 다섯 개</figcaption></figure>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>순서</th><th>파일</th><th>무엇</th></tr></thead><tbody><tr><td>①</td><td>자동화 프로그램(BLCM)</td><td>압축 파일. 프로그램 본체</td></tr><tr><td>②</td><td>생애이력 자동화 엑셀</td><td>매크로가 든 엑셀. 버튼을 누르면 프로그램이 실행된다</td></tr><tr><td>③</td><td>사진분류 자동화 엑셀</td><td>매크로가 든 엑셀. 사진을 47개 폴더로 나눈다</td></tr><tr><td>④</td><td>보고서 양식</td><td>항목 47개 × 3줄짜리 표</td></tr><tr><td>⑤</td><td>추가 설치 프로그램</td><td>압축 파일. 실행 파일 두 개가 들어 있다</td></tr></tbody></table></div>
+<p>다섯 개를 <strong>한 폴더에</strong> 받아 두십시오. 나중에 ②의 엑셀이 ①의 실행 파일을 부르기 때문에, 어디에 무엇이 있는지 헷갈리지 않게 처음부터 자리를 정해 두는 편이 좋습니다.</p>
+<h2>2. 압축을 풀면 생기는 것</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-03.jpg" alt="슬라이드 3 — 압축을 풀면 생기는 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 압축을 풀면 생기는 것</figcaption></figure>
+<p>①의 압축 파일은 <strong>55MB</strong>입니다. 풀면 <strong>파일 280개, 132MB</strong>가 됩니다. 파일이 많다고 놀라지 마십시오. 대부분은 프로그램이 쓰는 라이브러리입니다.</p>
+<p>풀면 <code>260707-BLCM</code>이라는 폴더가 하나 생기고, 그 안에 이런 것들이 들어 있습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>이름</th><th>무엇</th></tr></thead><tbody><tr><td><code>BLCM.exe</code></td><td>실행 파일. 여기서부터 시작한다</td></tr><tr><td><code>config.json</code></td><td>무엇을 어디에 넣을지 적은 설정</td></tr><tr><td><code>scenario.json</code></td><td>47개 항목을 어떤 순서로, 어떤 값으로 누를지 적은 대본</td></tr><tr><td><code>logs</code> 폴더</td><td>실행할 때마다 기록이 쌓인다</td></tr><tr><td><code>_internal</code> 폴더</td><td>프로그램이 쓰는 파이썬과 라이브러리</td></tr></tbody></table></div>
+<p><code>scenario.json</code>은 이 프로그램에서 가장 중요한 파일입니다. 47개 항목 각각에 대해 &quot;이 칸은 이 값으로&quot;라고 적혀 있는 대본입니다. ⑫편에서 이 파일이 실제로 몇 개의 칸을 지시하는지 세어 보겠습니다.</p>
+<h2>3. 왜 폴더째 풀어야 하나</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-04.jpg" alt="슬라이드 4 — 왜 폴더째 풀어야 하나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 왜 폴더째 풀어야 하나</figcaption></figure>
+<p>여기서 한 번 실수하는 분이 많습니다. 압축을 풀고 <strong><code>BLCM.exe</code>만 바탕화면으로 꺼내서</strong> 실행하는 경우입니다. 이러면 실행되지 않습니다.</p>
+<p>이 프로그램은 실행 파일 하나로 끝나는 프로그램이 아닙니다. 실행 파일이 옆의 <code>_internal</code> 폴더에서 필요한 것들을 읽어 옵니다. 그래서 <strong>실행 파일과 <code>_internal</code> 폴더는 항상 함께 있어야</strong> 합니다.</p>
+<p>폴더를 통째로 다른 곳으로 옮기는 것은 괜찮습니다. 하지만 폴더 안을 나누거나, 실행 파일만 따로 떼어 놓으면 안 됩니다.</p>
+<h2>4. 추가 설치 ① — SeleniumBasic 2.0.9.0 (필수)</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-05.jpg" alt="슬라이드 5 — 추가 설치 ①: SeleniumBasic 2.0.9.0 (필수)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 추가 설치 ①: SeleniumBasic 2.0.9.0 (필수)</figcaption></figure>
+<p>⑤의 압축을 풀면 실행 파일 두 개가 나옵니다. 그중 <strong><code>SeleniumBasic-2.0.9.0.exe</code>는 반드시 설치</strong>해야 합니다.</p>
+<p>이것이 하는 일은 한 줄입니다. <strong>엑셀 매크로가 크롬을 부를 수 있게</strong> 해 줍니다. ②의 엑셀에 있는 「자동입력 / 실행」 버튼은 매크로이고, 그 매크로가 크롬을 열고 프로그램을 띄웁니다. SeleniumBasic이 없으면 매크로가 그 줄에서 멈춥니다.</p>
+<p>설치할 때 특별히 고를 것은 없습니다. 안내대로 다음을 누르면 됩니다.</p>
+<h2>5. 추가 설치 ② — ChromeSetup (선택)</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-06.jpg" alt="슬라이드 6 — 추가 설치 ②: ChromeSetup (선택)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 추가 설치 ②: ChromeSetup (선택)</figcaption></figure>
+<p>둘째는 <strong><code>ChromeSetup.exe</code></strong> 입니다. 크롬 설치 파일입니다. 이미 크롬을 쓰고 있다면 <strong>건너뛰어도 됩니다.</strong></p>
+<p>이 파일이 들어 있는 이유는 7장의 함정과 이어집니다. 크롬이 아예 없거나, 아주 오래된 버전이 깔려 있으면 프로그램이 크롬을 열지 못합니다. 그때 이 파일로 새로 설치하면 해결됩니다.</p>
+<h2>6. 설치 끝을 확인하는 방법</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-07.jpg" alt="슬라이드 7 — 설치 끝을 확인하는 방법" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 설치 끝을 확인하는 방법</figcaption></figure>
+<p>설치가 끝났는지 확인하는 방법은 간단합니다. <strong>② 생애이력 엑셀을 열고, 노란 버튼 「자동입력 / 실행」을 눌러 보십시오.</strong></p>
+<p>실행 파일·보고서 파일·사진 폴더를 고르는 창이 차례로 뜨면 설치가 끝난 것입니다. 이 창에 무엇을 고르는지는 ⑫편에서 이어서 설명합니다. 지금은 <strong>창이 뜨는 것</strong>까지만 확인하면 됩니다.</p>
+<h2>7. 매크로를 허용한다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-08.jpg" alt="슬라이드 8 — 매크로를 허용한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 매크로를 허용한다</figcaption></figure>
+<p>엑셀은 인터넷에서 받은 매크로 파일을 기본으로 막습니다. 노란 경고 띠가 뜨고 버튼이 눌리지 않으면, 파일을 열 때 나오는 안내에서 <strong>매크로를 허용</strong>하십시오. 허용하지 않으면 아무 일도 일어나지 않습니다.</p>
+<h2>8. 함정 ① — 검은 창이 켜졌다 꺼진다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-09.jpg" alt="슬라이드 9 — 함정 ①: 검은 창이 켜졌다 꺼진다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 함정 ①: 검은 창이 켜졌다 꺼진다</figcaption></figure>
+<p>설치를 다 했는데 실행하자마자 <strong>검은 창이 잠깐 떴다가 사라진다면</strong>, 원인은 대개 크롬입니다. 구버전 크롬이 깔려 있을 때 이렇게 됩니다. ⑤의 <code>ChromeSetup.exe</code>로 크롬을 새로 설치하면 해결됩니다.</p>
+<p>이 증상이 헷갈리는 이유는 <strong>오류 메시지가 남지 않기</strong> 때문입니다. 창이 사라지면 무엇이 잘못됐는지 알 수 없습니다. 그래서 프로그램 폴더의 <code>logs</code> 폴더를 열어 보는 습관이 좋습니다. 실행할 때마다 그 안에 기록이 남습니다.</p>
+<h2>9. 함정 ② — 폴더 안을 나눴을 때</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-10.jpg" alt="슬라이드 10 — 함정 ②: 폴더 안을 나눴을 때" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 함정 ②: 폴더 안을 나눴을 때</figcaption></figure>
+<p>3장에서 적은 것과 같은 이야기입니다. <code>_internal</code> 폴더를 다른 곳으로 옮기거나, 실행 파일만 다른 폴더로 복사하면 프로그램이 라이브러리를 찾지 못합니다. <strong>압축을 풀 때도, 옮길 때도 폴더째</strong> 하십시오.</p>
+<h2>10. 설치 점검표</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-11.jpg" alt="슬라이드 11 — 설치 점검표" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 설치 점검표</figcaption></figure>
+<p>다섯 줄로 정리했습니다. 이 다섯 줄이 모두 체크되면 설치가 끝난 것입니다.</p>
+<ul><li>[ ] 다섯 파일을 한 폴더에 받았다</li><li>[ ] 프로그램 압축을 폴더에 그대로 풀었다 (<code>_internal</code> 폴더가 함께 있다)</li><li>[ ] <code>SeleniumBasic-2.0.9.0.exe</code>를 설치했다</li><li>[ ] 엑셀에서 매크로를 허용하고 노란 버튼을 눌러 봤다</li><li>[ ] 실행 파일·보고서·사진 폴더를 고르는 창이 떴다</li></ul>
+<h2>11. 정리 — 설치에서 막히는 곳은 셋</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-12.jpg" alt="슬라이드 12 — 정리: 설치에서 막히는 곳은 셋" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 설치에서 막히는 곳은 셋</figcaption></figure>
+<p>설치 안내를 만들면서, 막히는 지점이 세 곳으로 모인다는 것을 알았습니다.</p>
+<ol><li><strong>압축을 풀지 않고 실행 파일만 꺼냈다</strong> — <code>_internal</code>이 없어서 실행되지 않습니다.</li><li><strong>SeleniumBasic을 건너뛰었다</strong> — 매크로가 크롬을 부르지 못합니다.</li><li><strong>크롬이 구버전이다</strong> — 검은 창이 켜졌다 꺼집니다.</li></ol>
+<p>이 셋만 넘기면 나머지는 어렵지 않습니다. 다음 편은 <strong>엑셀 두 개</strong>입니다. 사진분류 엑셀의 47행과 보고서 양식의 142행이 어떻게 짝을 이루는지, 그 표를 채우는 시간이 왜 곧 보고서의 품질인지 적었습니다.</p>
+<p>읽어 주셔서 감사합니다.</p>
+<hr />
+<p><em>이 글은 내려받은 압축 파일과 엑셀 두 개, 보고서 양식, 프로그램 폴더의 <code>config.json</code>·<code>scenario.json</code>·<code>NOTICE.txt</code>, 그리고 설치 안내 페이지의 순서를 직접 열어 확인하고 적었습니다. 파일 280개·132MB·55MB와 <code>SeleniumBasic-2.0.9.0</code>의 이름은 압축 파일에서, 매크로 이름과 버튼은 엑셀 파일 안에서 확인했습니다. 내려받기 주소는 넣지 않았고, 원문에 없는 수치·날짜는 만들지 않았습니다.</em></p>
+      </div>
+      <div class="post-tags"><span class="tag">#건축물 정기점검</span><span class="tag">#자동화</span><span class="tag">#설치 안내</span><span class="tag">#SeleniumBasic</span><span class="tag">#크롬</span><span class="tag">#엑셀 매크로</span><span class="tag">#PyInstaller</span><span class="tag">#트러블슈팅</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-practice-10-inspection-automation-install" data-title="[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-practice-10-inspection-automation-install" data-title="[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-practice-10-inspection-automation-install">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-practice-10-inspection-automation-install" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-practice-10-inspection-automation-install">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-practice-10-inspection-automation-install" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 13. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/ai-practice-11-two-excels/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [AI 실무 ⑪] 세팅 먼저, 입력 나중 — 자동화를 떠받치는 엑셀 두 개</span></a>
+        <a class="postnav-item" href="/posts/ai-practice-09-inspection-automation-origin/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; [AI 실무 ⑨] 일주일 걸리던 점검보고서 입력이 36분이 되었다 — 정기점검 자동화 프로그램, 왜 만들었나</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <div>
+        <strong>미지안 건축사사무소</strong>
+        <p>원칙으로 짓고, 공정하게 지킵니다</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
+      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
+      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+</body>
+</html>
