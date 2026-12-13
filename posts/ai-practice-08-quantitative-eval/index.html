@@ -133,7 +133,7 @@
 <p>사진을 안 붙였는데 &quot;정상 유지 확인됨&quot;이라고 씁니다. 코드에 그렇게 적혀 있습니다. <strong>빈칸은 '정상'이 아니라 '빈칸'으로 인쇄되어야 합니다.</strong> 다음에 고친다면 붙일 것은 이 한 줄입니다.</p>
 <h2>8. 함정 ③: 시연 버튼이 만든 47건, '지반침하'가 미흡이 된 이유</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-08-quantitative-eval/slide-09.jpg" alt="슬라이드 9 — 시연 버튼이 만든 47건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 시연 버튼이 만든 47건</figcaption></figure>
-<p>「47가지 소항목 전체 일괄 자동 계량 평가」 버튼을 눌러 봤습니다. 0.6초 만에 카드 47장이 생겼습니다.</p>
+<p>「47가지 소항목 전체 일괄 자동 계량 평가」 버튼을 눌러 봤습니다. 0.6초 만에 카드 47장이 생겼습니다. 이 버튼은 원래 <strong>시연용</strong>입니다. 아무 자료 없이 앱을 열었을 때 화면이 어떻게 도는지 보여 주려고 만든 것이지, 실제 점검 결과를 대신하는 기능은 아닙니다. 그런데 이 시연이 6장의 판정 규칙을 그대로 쓰기 때문에, 규칙의 맹점이 여기서 그대로 드러났습니다.</p>
 <p>이 버튼은 <strong>AI를 부르지 않습니다.</strong> 코드가 47개 항목을 돌면서 결과를 지어내고, 사진 자리에는 캔버스로 그린 그림을 넣습니다. 어두운 사각형에 폴더 이름과 &quot;현장 사진 촬영 데이터&quot;, &quot;판정: 양호&quot;라고 적힌 그림입니다. 사진이 아니라 <strong>사진처럼 생긴 칸</strong>입니다.</p>
 <p>값도 지어낸 것입니다. 4-5 구조육안점검은 &quot;지하 1층 보 하단 균열폭 0.25mm, 길이 40cm 측정&quot;에 &quot;&lt;개선사항(위법)&gt; 건식 콘크리트 미세 휨균열 발생 (건축법 제48조)&quot;, 5-1 실내피난성능은 &quot;피난계단 전면 통로 상자 적치 2개 관찰&quot;에 &quot;복도적치물&quot; 체크, 2-1 급수성능은 &quot;화장실 2L 급수시간 14초&quot;. 신뢰도는 96으로 적힙니다.</p>
 <p>그런데 이 버튼으로 만든 47건 가운데 가장 이상한 카드가 4-3이었습니다.</p>
@@ -169,7 +169,7 @@
 <h2>11. 이 편의 실습 세 가지</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-08-quantitative-eval/slide-12.jpg" alt="슬라이드 12 — 실습 세 가지와 정리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 실습 세 가지와 정리</figcaption></figure>
 <ol><li><strong>빈 상태를 먼저 확인하십시오.</strong> 앱을 열고 아무것도 넣지 않은 화면을 보십시오. 100점 A등급이 떠 있다면, 그 앱은 &quot;확인하지 않음&quot;과 &quot;문제없음&quot;을 같은 칸에 넣고 있습니다. 둘을 나누는 것이 첫 번째 수정입니다.</li><li><strong>결함 단어 목록을 항목 이름과 분리하십시오.</strong> 파일 이름과 AI가 쓴 문장에서만 결함을 찾고, 항목 이름·폴더 이름은 빼야 합니다. '지반침하'라는 항목이 '침하' 때문에 미흡이 되는 일은 이름을 읽는 범위를 좁히면 사라집니다.</li><li><strong>실패했을 때 무엇을 돌려줄지 정하십시오.</strong> '양호'가 아니라 '분석 실패'여야 합니다. 신뢰도 85라는 숫자도, 다른 건물의 주소도, 실패한 자리에 들어가면 안 됩니다.</li></ol>
-<p>실습에 쓸 앱은 글 앞에서 링크한 <a href="https://aistudio.google.com/apps/46dafd81-aff0-4e37-adad-494a431c94b8?showPreview=true">건축물 정기점검 계량평가 시스템</a>입니다. 열면 카메라 권한을 묻습니다. 그런데 코드에는 카메라를 쓰는 줄이 없습니다(앱 설정에만 적혀 있습니다). 이런 것도 열어 봐야 아는 부분입니다.</p>
+<p>실습에 쓸 앱은 글 앞에서 링크한 <a href="https://aistudio.google.com/apps/46dafd81-aff0-4e37-adad-494a431c94b8?showPreview=true">건축물 정기점검 계량평가 시스템</a>입니다. 열어서 빈 화면부터 확인해 보십시오.</p>
 <h2>12. 정리 — 판정은 어디에 두는가</h2>
 <p>⑦편의 질문은 &quot;지능을 어디에 둘 것인가&quot;였습니다. 이번 편의 질문은 조금 다릅니다. <strong>판정의 손잡이를 누가 쥐고 있는가.</strong></p>
 <p>이 앱에서 등급을 움직인 것은 사진이 아니라 이름이었습니다. 항목 이름, 파일 이름, 그리고 실패했을 때 대신 들어가는 기본값. 세 가지 모두 사람이 정해 둔 글자입니다. AI는 그 글자를 읽고 등급을 냈습니다. 사진은 그 아래에 있었습니다.</p>
