@@ -1575,6 +1575,7 @@ body.lightbox-open { overflow: hidden; }
   .comment-form { padding: 14px 14px 12px; }
   .comment-input { font-size: 17px; }
   .comment-form-foot { flex-direction: column; align-items: stretch; }
+  .comment-msg { flex: 0 0 auto; }
   .comment-submit { width: 100%; padding: 13px 20px; }
   .comment-text { font-size: 17px; }
   .comment-item { padding: 14px 0; }
