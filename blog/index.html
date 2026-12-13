@@ -48,8 +48,16 @@
     </div>
     <div class="filters" role="group" aria-label="글 분류"><button type="button" value="" aria-pressed="true">전체</button><button type="button" value="위반건축물 양성화" aria-pressed="false">위반건축물 양성화</button><button type="button" value="해체계획서" aria-pressed="false">해체계획서</button><button type="button" value="공사·해체 감리" aria-pressed="false">공사·해체 감리</button><button type="button" value="건축물 정기점검" aria-pressed="false">건축물 정기점검</button><button type="button" value="설계 경제성 검토(VE)" aria-pressed="false">설계 경제성 검토(VE)</button><button type="button" value="건축 설계" aria-pressed="false">건축 설계</button><button type="button" value="AI 건축·업무 활용" aria-pressed="false">AI 건축·업무 활용</button></div>
   </div>
-  <p id="matches" class="meta" role="status">전체 149편</p>
-  <section class="library-group"><h2>현장 사례·점검 자료</h2><div class="library-list"><article class="library-item" data-category="건축 설계" data-keywords="1993년에 지은 학교의 천장 5,276㎡를 걷어내는 설계 — 안양 ○○초등학교 석면 해체·제거 설계용역 안양 ○○초등학교 석면 해체·제거 설계용역(2026.7.28~10.25)을 수행하며 조사보고서 면적을 다시 더해 9.87㎡를 바로잡고, 해체 범위 5,276.23㎡·밀폐 5,540.61㎡·작업장 16개소를 확정하고, 설계 보완 20개 항목과 내역심사 반영(9억 702만 → 8억 2,841만 원)까지 마친 과정을 숫자로 정리했습니다. 석면해체 석면설계 학교석면 기관석면조사 내역심사 설계용역 천장개선 안양 ○○초">
+  <p id="matches" class="meta" role="status">전체 150편</p>
+  <section class="library-group"><h2>현장 사례·점검 자료</h2><div class="library-list"><article class="library-item" data-category="공사·해체 감리" data-keywords="현장 사진 열네 장, 버튼 세 번이면 한 부 — 해체공사 감리 「공사 현황 사진」 매크로 공종 열네 줄과 사진 이름 네 자리만 대장에 적으면, 9행짜리 양식 14개가 만들어지고, 일시·위치·내용이 각 양식으로 옮겨지고, 폴더에서 뒤 네 자리가 맞는 사진이 병합된 칸 가운데에 놓이고, 인쇄영역 A1:D129가 36행마다 끊깁니다. 버튼 세 번, 초기화까지 넷입니다. 코드가 실제로 세는 숫자와 하지 않는 일을 적었습니다. 해체공사 감리 공사 현황 사진 엑셀 매크로 VBA 사진 대장 인쇄영역 감리일지 자동화">
+  <a href="/posts/haeche-supervision-photo-macro/">
+    <div class="library-thumb"><img src="/assets/posts/haeche-supervision-photo-macro/cover.jpg" alt="현장 사진 열네 장, 버튼 세 번이면 한 부 — 해체공사 감리 「공사 현황 사진」 매크로" loading="lazy" decoding="async"></div>
+    <div class="library-info">
+      <div class="library-meta"><span class="meta">공사·해체 감리</span><time datetime="2026-12-13">2026. 12. 13.</time></div>
+      <strong>현장 사진 열네 장, 버튼 세 번이면 한 부 — 해체공사 감리 「공사 현황 사진」 매크로</strong>
+      <p class="library-summary">공종 열네 줄과 사진 이름 네 자리만 대장에 적으면, 9행짜리 양식 14개가 만들어지고, 일시·위치·내용이 각 양식으로 옮겨지고, 폴더에서 뒤 네 자리가 맞는 사진이 병합된 칸 가운데에 놓이고, 인쇄영역 A1:D129가 36행마다 끊깁니다. 버튼 세 번, 초기화까지 넷입니다. 코드가 실제로 세는 숫자와 하지 않는 일을 적었습니다.</p>
+    </div>
+  </a></article><article class="library-item" data-category="건축 설계" data-keywords="1993년에 지은 학교의 천장 5,276㎡를 걷어내는 설계 — 안양 ○○초등학교 석면 해체·제거 설계용역 안양 ○○초등학교 석면 해체·제거 설계용역(2026.7.28~10.25)을 수행하며 조사보고서 면적을 다시 더해 9.87㎡를 바로잡고, 해체 범위 5,276.23㎡·밀폐 5,540.61㎡·작업장 16개소를 확정하고, 설계 보완 20개 항목과 내역심사 반영(9억 702만 → 8억 2,841만 원)까지 마친 과정을 숫자로 정리했습니다. 석면해체 석면설계 학교석면 기관석면조사 내역심사 설계용역 천장개선 안양 ○○초">
   <a href="/posts/anyang-asbestos-design-2026-01/">
     <div class="library-thumb"><img src="/assets/posts/anyang-asbestos-design-2026-01/cover.jpg" alt="1993년에 지은 학교의 천장 5,276㎡를 걷어내는 설계 — 안양 ○○초등학교 석면 해체·제거 설계용역" loading="lazy" decoding="async"></div>
     <div class="library-info">
@@ -1274,7 +1282,7 @@
     }
     for (const group of groups) group.hidden = !group.querySelector('.library-item:not([hidden])');
     for (const button of buttons) button.setAttribute('aria-pressed', String(category === button.value));
-    document.getElementById('matches').textContent = '전체 149편 중 ' + visible + '편';
+    document.getElementById('matches').textContent = '전체 150편 중 ' + visible + '편';
     document.getElementById('empty-search').hidden = Boolean(visible);
   }
 
