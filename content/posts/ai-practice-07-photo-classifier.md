@@ -22,7 +22,7 @@ order: 7
 
 앱은 공개 링크로 열려 있습니다.
 
-> **점검사진 자동 분류** — https://aistudio.google.com/apps/49a0cefb-85f5-4eb5-9eb4-6f803255a2a8?showPreview=true
+> **[점검사진 자동 분류 — Google AI Studio에서 열기](https://aistudio.google.com/apps/49a0cefb-85f5-4eb5-9eb4-6f803255a2a8?showPreview=true)**
 
 여기서 원문의 당부를 그대로 옮깁니다. 이 앱은 제 업무 방식과 사용 환경에 맞춰 둔 것이라, 다른 분이 그대로 쓰시면 일부 기능이 작동하지 않거나 원하는 결과가 나오지 않을 수 있습니다. 또 여러 명이 함께 공유하는 앱이니 **기존 프롬프트는 쓰거나 고치지 마시고, 코딩 구조와 흐름만 참고**해 주십시오. 실제 작업은 각자 새 프롬프트로 따로 만드시는 편이 안전합니다. 이 글도 같은 당부로 시작합니다.
 
@@ -191,7 +191,7 @@ zip 파일 이름은 `classified_photos_` 뒤에 날짜가 붙는 형식입니�
 
 앱은 여전히 공개 링크로 열려 있습니다. 열어 보시고, 직접 만드실 때는 새 프롬프트로 따로 시작하십시오.
 
-> **점검사진 자동 분류** — https://aistudio.google.com/apps/49a0cefb-85f5-4eb5-9eb4-6f803255a2a8?showPreview=true
+> **[점검사진 자동 분류 — Google AI Studio에서 열기](https://aistudio.google.com/apps/49a0cefb-85f5-4eb5-9eb4-6f803255a2a8?showPreview=true)**
 
 읽어 주셔서 감사합니다.
 
