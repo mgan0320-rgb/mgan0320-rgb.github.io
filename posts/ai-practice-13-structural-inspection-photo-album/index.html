@@ -68,10 +68,11 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-02.jpg" alt="슬라이드 2 — 시트 세 개: 리스트, 사진첩, 옛 양식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 시트 세 개: 리스트, 사진첩, 옛 양식</figcaption></figure>
 <p>현장에서 결함을 보면 리스트에 적습니다. 어느 층 어느 실의 어느 부재에, 어떤 결함이, 얼마 크기로 있는지. 그 리스트를 만드는 일은 오래 걸리지만, 끝나면 남습니다.</p>
 <p>문제는 그다음이었습니다. <strong>사진첩</strong>입니다. 리스트의 결함 하나에 사진 한 장을 붙이고, 층과 결함번호를 다시 적고, 실·부재·결함 유형을 한 줄로 합치고, 폭×길이×수량을 괄호 안에 넣고, 사진을 칸에 맞춰 줄이고, 인쇄 범위를 잡는 일. 결함이 스무 건만 넘어도 손으로 하면 오래 걸립니다. 그리고 손으로 하는 동안 한 칸씩 밀립니다.</p>
-<p>그래서 만든 것이 이 파일입니다. 파일 안에는 시트가 셋 있습니다.</p>
-<ul><li><strong>결함정리</strong> — 현장에서 적는 리스트. 26행 × 23열.</li><li><strong>사진첩</strong> — 그 리스트를 출력물로 바꾼 시트. 49행, 4행짜리 블록 12개.</li><li><strong>상태평가(구)</strong> — 예전에 쓰던 양식. 이름만 남아 있습니다.</li></ul>
+<p>그래서 만든 것이 이 파일입니다. 파일명은 <code>260812-구조육안점검</code>이지만 <strong>구조 육안점검뿐 아니라 구조 강화점검(주요 구조부 상태평가)에서도 같이 쓰는 통합 엑셀</strong>입니다. 파일 안에는 시트가 셋 있습니다.</p>
+<ul><li><strong>결함정리</strong> — 현장에서 적는 리스트이자 상태평가 표. 26행 × 23열. 주요 구조부(<code>&quot;구&quot;</code>)를 가려내 등급까지 자동 산출합니다.</li><li><strong>사진첩</strong> — 그 리스트를 출력물로 바꾼 시트. 49행, 4행짜리 블록 12개.</li><li><strong>상태평가(구)</strong> — 예전에 쓰던 양식. 이름만 남아 있습니다.</li></ul>
 <h2>2. 리스트부터 — 두 줄 머리글과 자동 계산 열</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-03.jpg" alt="슬라이드 3 — 결함정리: 26행 23열의 리스트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 결함정리: 26행 23열의 리스트</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/excel-defect-list.png" alt="결함정리 시트 실제 구성 — 주요 구조부 구분과 자동 등급 산출" loading="lazy" decoding="async" /></button><figcaption>결함정리 시트 실제 구성 — 주요 구조부 구분과 자동 등급 산출</figcaption></figure>
 <p><code>결함정리</code> 시트의 머리글은 두 줄입니다. 첫 줄에 큰 항목, 둘째 줄에 세부 항목이 붙습니다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>열</th><th>머리글</th></tr></thead><tbody><tr><td>B·C</td><td>부위 — 층 / 실</td></tr><tr><td>D</td><td>번호</td></tr><tr><td>E</td><td>부재</td></tr><tr><td>F</td><td>결함의 유형 및 형상</td></tr><tr><td>G·H·I</td><td>결함크기(mm) — 폭 × 길이 × 깊이</td></tr><tr><td>K</td><td>원인, 발견시기 추정 등</td></tr><tr><td>L</td><td>진행 여부</td></tr><tr><td>M</td><td>사진 번호</td></tr><tr><td>N</td><td>구조체 구분</td></tr><tr><td>O</td><td>등급</td></tr><tr><td>P</td><td>조사사진 번호</td></tr></tbody></table></div>
 <p>오른쪽 Q~W열은 사람이 적는 칸이 아니라 계산되는 칸입니다. 균열 등급, 면적률 산출, 박리 등급, 박락 등급, 누수 등급, 철근노출 등급, 그리고 다시 면적률 산출. 등급은 a부터 e까지 다섯 단계이고, 기준이 되는 판재면적은 시트 위쪽에 <code>3000 × 2400</code>으로 적혀 있습니다.</p>
@@ -82,8 +83,9 @@
 <p>이 파일은 그 일을 하지 않습니다. M열의 식이 이렇게 되어 있습니다.</p>
 <div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">=IF(ISNUMBER(P4), MATCH(P4, FILTER(P:P, ISNUMBER(P:P)), 0), "-")</code></pre></div>
 <p>읽으면 이렇습니다. <strong>P열(조사사진 번호)이 숫자면, P열에서 숫자인 값만 걸러 그 안에서 몇 번째인지 세어라.</strong> 지금 파일의 조사사진 번호는 <code>1111</code>부터 <code>1133</code>까지 한 줄에 하나씩 있고, 그래서 사진 번호는 1번부터 23번까지 자동으로 매겨집니다. 리스트에 줄을 더 적으면 번호는 따라 밀리고, 사진첩은 그 번호를 읽습니다.</p>
-<h2>4. 사진첩의 모양 — 4행 블록, 좌우 두 칸</h2>
+<h2>4. 사진첩의 모양 — 4행 블록, 좌우 두 칸, 버튼 네 개</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-05.jpg" alt="슬라이드 5 — 사진첩의 모양: 4행 블록, 좌우 두 칸" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 사진첩의 모양: 4행 블록, 좌우 두 칸</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/excel-sheet-buttons.png" alt="사진첩 시트 실제 구성 — 상단 매크로 버튼 4개와 12행 인쇄 구분" loading="lazy" decoding="async" /></button><figcaption>사진첩 시트 실제 구성 — 상단 매크로 버튼 4개와 12행 인쇄 구분</figcaption></figure>
 <p><code>사진첩</code> 시트는 49행입니다. 2행부터 4행씩 묶으면 블록이 정확히 12개 나옵니다.</p>
 <p>한 블록의 구성은 이렇습니다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>행</th><th>왼쪽 (A~D)</th><th>오른쪽 (E~H)</th></tr></thead><tbody><tr><td>1행</td><td>조사층 · 층 · 결함번호 · 번호</td><td>조사층 · 층 · 결함번호 · 번호</td></tr><tr><td>2행</td><td><code>사진&lt;n&gt;</code> · 결함 내용</td><td><code>사진&lt;n&gt;</code> · 결함 내용</td></tr><tr><td>3행</td><td><code>( 폭 × 길이 × EA )</code></td><td><code>( 폭 × 길이 × EA )</code></td></tr><tr><td>4행</td><td>사진 자리 (A:D 병합)</td><td>사진 자리 (E:H 병합)</td></tr></tbody></table></div>
