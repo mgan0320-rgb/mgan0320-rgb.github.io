@@ -67,7 +67,7 @@
 <h2>1. 리스트는 이미 있는데, 사진첩은 손으로 만들었다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-02.jpg" alt="슬라이드 2 — 시트 세 개: 리스트, 사진첩, 옛 양식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 시트 세 개: 리스트, 사진첩, 옛 양식</figcaption></figure>
 <p>현장에서 결함을 보면 리스트에 적습니다. 어느 층 어느 실의 어느 부재에, 어떤 결함이, 얼마 크기로 있는지. 그 리스트를 만드는 일은 오래 걸리지만, 끝나면 남습니다.</p>
-<p>문제는 그다음이었습니다. <strong>사진첩</strong>입니다. 리스트의 결함 하나에 사진 한 장을 붙이고, 층과 결함번호를 다시 적고, 실·부재·결함 유형을 한 줄로 합치고, 폭×길이×수량을 괄호 안에 넣고, 사진을 칸에 맞춰 줄이고, 인쇄 범위를 잡는 일. 결함이 스무 건만 넘어도 이 작업은 반나절입니다. 그리고 손으로 하는 동안 한 칸씩 밀립니다.</p>
+<p>문제는 그다음이었습니다. <strong>사진첩</strong>입니다. 리스트의 결함 하나에 사진 한 장을 붙이고, 층과 결함번호를 다시 적고, 실·부재·결함 유형을 한 줄로 합치고, 폭×길이×수량을 괄호 안에 넣고, 사진을 칸에 맞춰 줄이고, 인쇄 범위를 잡는 일. 결함이 스무 건만 넘어도 손으로 하면 오래 걸립니다. 그리고 손으로 하는 동안 한 칸씩 밀립니다.</p>
 <p>그래서 만든 것이 이 파일입니다. 파일 안에는 시트가 셋 있습니다.</p>
 <ul><li><strong>결함정리</strong> — 현장에서 적는 리스트. 26행 × 23열.</li><li><strong>사진첩</strong> — 그 리스트를 출력물로 바꾼 시트. 49행, 4행짜리 블록 12개.</li><li><strong>상태평가(구)</strong> — 예전에 쓰던 양식. 이름만 남아 있습니다.</li></ul>
 <h2>2. 리스트부터 — 두 줄 머리글과 자동 계산 열</h2>
@@ -114,7 +114,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-10.jpg" alt="슬라이드 10 — 버튼 4: 12행마다 한 장" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 버튼 4: 12행마다 한 장</figcaption></figure>
 <p>마지막은 <code>SetPrint_A2H_By12Rows_LastPlus1()</code>입니다. 이름이 하는 일을 다 말해 줍니다.</p>
 <ul><li>인쇄영역을 먼저 비우고, 남아 있던 페이지 나누기를 모두 지웁니다.</li><li>A~H열에서 마지막으로 쓰인 행을 찾아, <strong><code>A2:H(마지막 행 + 1)</code></strong> 을 인쇄영역으로 잡습니다.</li><li><strong>12행마다</strong> 페이지를 나눕니다.</li><li>A4 세로, 가로 방향은 한 페이지에 맞춤, 세로 방향은 맞추지 않음.</li></ul>
-<p>12행이 왜 하필 12행일까요. 블록이 4행이니 12행은 <strong>블록 세 개</strong>, 사진 <strong>여섯 장</strong>입니다. A4 한 장에 사진 여섯 장이 들어가도록 잡아 둔 것입니다.</p>
+<p>12행이 왜 하필 12행일까요. 블록이 4행이니 12행은 <strong>블록 세 개</strong>, 사진 <strong>여섯 장</strong>입니다. A4 한 장이 사진 여섯 장이 되는 셈입니다.</p>
 <h2>10. 네 버튼이 지나간 자리</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-11.jpg" alt="슬라이드 11 — 네 버튼이 지나간 자리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 네 버튼이 지나간 자리</figcaption></figure>
 <p>숫자만 따라가 보면 이 파일이 하는 일이 한눈에 보입니다.</p>
