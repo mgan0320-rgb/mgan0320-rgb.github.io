@@ -72,7 +72,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-20-hometax-tax-invoice/slide-03.jpg" alt="슬라이드 3 — 사람과 AI의 경계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 사람과 AI의 경계</figcaption></figure>
 <h2>2. 역할을 나눈 방식</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>사람</th><th>AI</th></tr></thead><tbody><tr><td>1</td><td>—</td><td>새 대화를 열고 계약서·사업자등록증 확인</td></tr><tr><td>2</td><td>—</td><td>계약서의 갑·을, 금액, 부가세 확인. 로그인한 사업자가 계약서의 '을'인지 대조</td></tr><tr><td>3</td><td>Chrome 홈택스 탭에서 해당 사업자 공동인증서로 로그인 → &quot;로그인했어&quot;</td><td>건별발급 화면 입력(작성일자·품목·공급받는자), 미리보기까지</td></tr><tr><td>4</td><td>미리보기 확인 → <strong>[발급하기] + 인증서 서명</strong></td><td>미리보기 화면 캡처와 값 대조표 전송</td></tr><tr><td>5</td><td>&quot;발급했어&quot;</td><td>승인번호 확인, 발급 이력 기록, 일정 완료 처리</td></tr></tbody></table></div>
-<p>표에서 눈에 띄는 것이 2단계입니다. <strong>로그인한 사업자가 계약서의 '을'인지</strong>를 봅니다. 사무소는 사업자가 셋입니다. 하나는 개인 사업자, 둘은 법인입니다. 계약서의 을이 법인인데 다른 사업자로 로그인해 발급하면, 세금계산서는 발급되지만 <strong>엉뚱한 사업자의 매출</strong>로 잡힙니다. 나중에 수정발급을 해야 하고, 부가세 신고 때 드러납니다. 그래서 이 대조를 첫 단계에 넣었습니다.</p>
+<p>표에서 눈에 띄는 것이 2단계입니다. <strong>로그인한 사업자가 계약서의 '을'인지</strong>를 봅니다. 사무소는 사업자가 셋입니다. 용도와 이름이 달라서, 계약서의 을과 로그인한 사업자가 다를 수 있습니다. 그 상태로 발급하면 세금계산서는 나오지만 <strong>엉뚱한 사업자의 매출</strong>로 잡힙니다. 나중에 수정발급을 해야 하고, 부가세 신고 때 드러납니다. 그래서 이 대조를 첫 단계에 넣었습니다.</p>
 <h2>3. AI에게 절대 맡기지 않은 것 3가지</h2>
 <p>예약 작업 지침의 '금지' 항목은 짧습니다.</p>
 <ol><li><strong>[발급하기]·[발급보류]를 누르지 않는다</strong></li><li><strong>인증서 비밀번호를 입력하지 않는다</strong></li><li><strong>로그아웃하지 않는다. 기존 발급분을 수정·취소하지 않는다</strong></li></ol>
