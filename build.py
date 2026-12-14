@@ -92,13 +92,6 @@ AI_CATEGORY = "AI 건축·업무 활용"
 AI_SUBCATEGORIES = ["정기점검 AI", "해체·감리 AI", "설계공모·LLM", "피클 실무"]
 AI_SUBCATEGORY_BY_SLUG = {
     # 정기점검 AI
-    "ai-20260731-224363756871": "정기점검 AI",
-    "ai-20260807-224371200241": "정기점검 AI",
-    "ai-20260807-224371201405": "정기점검 AI",
-    "ai-20260807-224371202389": "정기점검 AI",
-    "ai-20260807-224371227260": "정기점검 AI",
-    "ai-20260807-224371228026": "정기점검 AI",
-    "ai-20260807-224371230281": "정기점검 AI",
     "ai-practice-06-inspection-ai-report": "정기점검 AI",
     "ai-practice-07-photo-classifier": "정기점검 AI",
     "ai-practice-08-quantitative-eval": "정기점검 AI",
@@ -109,7 +102,6 @@ AI_SUBCATEGORY_BY_SLUG = {
     "ai-practice-13-structural-inspection-photo-album": "정기점검 AI",
     # 해체·감리 AI
     "ai-20260731-224363530514": "해체·감리 AI",
-    "ai-20260928-224424678844": "해체·감리 AI",
     "ai-haeche-cost-review-case": "해체·감리 AI",
     # 설계공모·LLM
     "ai-20261014-224441320131": "설계공모·LLM",
