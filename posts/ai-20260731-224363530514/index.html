@@ -69,13 +69,13 @@
 <ol><li><strong>해체계획서 업로드</strong> — PDF를 끌어다 놓거나 클릭해서 고릅니다. 화면에 적힌 상한은 50MB입니다.</li><li><strong>점검표 항목 선택</strong> — 22개 항목이 목록으로 있습니다. <code>1. 일반사항</code>부터 <code>22. 부지정리</code>까지입니다.</li><li><strong>버튼 두 개</strong> — <code>선택 항목 검토 시작</code>과 <code>22개 전체 항목 통합 검토</code>.</li></ol>
 <p>결과는 오른쪽에 마크다운으로 쌓이고, 오른쪽 위 <code>PDF 저장</code>을 누르면 A4 보고서로 내려받힙니다.</p>
 <blockquote><p><strong>앱 열어 보기</strong> — <a href="https://ai.studio/apps/97104880-8453-484d-8dff-517c7ec24025">해체계획서 검토 전문가 (Google AI Studio)</a></p></blockquote>
-<p>Google AI Studio에서 말로 시켜 만든 앱입니다(바이브 코딩). 공개 상태라 링크로 열리지만, <strong>원문에 적어 둔 당부는 그대로 유효합니다.</strong> 여러 사람이 같은 앱을 함께 쓰니 기존 프롬프트는 고치지 말고, 구조와 흐름만 참고하고, 실제로 쓰려면 자기 앱으로 복제해 각자 프롬프트를 만들어 쓰라는 것. 앱 화면 위 <code>Remix</code>(복제) 버튼이 그 일을 합니다.</p>
+<p>Google AI Studio에서 말로 시켜 만든 앱입니다(바이브 코딩). 링크로 열립니다. <strong>원문에 적어 둔 당부는 그대로 유효합니다.</strong> 여러 사람이 같은 앱을 함께 쓰니 기존 프롬프트는 고치지 말고, 구조와 흐름만 참고하고, 실제로 쓰려면 자기 앱으로 복제해 각자 프롬프트를 만들어 쓰라는 것. 앱 화면 위 <code>Remix</code>(복제) 버튼이 그 일을 합니다.</p>
 <h2>2. 매뉴얼의 점검표를 데이터로 옮긴다</h2>
 <p>이 앱의 알맹이는 화면이 아니라 <strong>점검표 데이터</strong>입니다. 코드의 <code>constants.ts</code> 한 파일에 22개 묶음과 98개 세부항목이 들어 있습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-20260731-224363530514/slide-03.jpg" alt="슬라이드 3 — 22개 묶음, 98개 항목" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 22개 묶음, 98개 항목</figcaption></figure>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>묶음</th><th>항목 수</th><th>묶음</th><th>항목 수</th></tr></thead><tbody><tr><td>1. 일반사항</td><td>3</td><td>12. 지하건축물 해체</td><td>4</td></tr><tr><td>2. 건축물 주변조사</td><td>3</td><td>13. 대공간 구조물</td><td>4</td></tr><tr><td>3. 해체대상 건축물조사</td><td>8</td><td>14. 해체공법</td><td>4</td></tr><tr><td>4. 유해물질/환경공해</td><td>4</td><td>15. 구조안전계획</td><td>5</td></tr><tr><td>5. 조치계획</td><td>3</td><td>16. 구조보강계획</td><td>3</td></tr><tr><td>6. 이동식 크레인</td><td>6</td><td>17. 해체작업자 안전</td><td>7</td></tr><tr><td>7. 굴착기</td><td>6</td><td>18. 인접건축물 안전</td><td>3</td></tr><tr><td>8. 고소작업차</td><td>5</td><td>19. 주변 통행/보행자 안전</td><td>4</td></tr><tr><td>9. 가시설물</td><td>5</td><td>20. 소음/진동 관리</td><td>4</td></tr><tr><td>10. 장비탑재 해체</td><td>5</td><td>21. 폐기물 관리</td><td>5</td></tr><tr><td>11. 지상 해체</td><td>3</td><td>22. 부지정리</td><td>4</td></tr><tr><td></td><td></td><td><strong>합계</strong></td><td><strong>98</strong></td></tr></tbody></table></div>
 <p>항목은 매뉴얼 표현을 그대로 씁니다. 예를 들어 <code>6. 이동식 크레인</code>은 여섯 줄입니다 — 제원표 첨부, 이동경로 도면화, 인양능력 검토, 줄걸이 안전성, 아웃트리거 지내력 보강, 장비 작업 안전대책. <code>15. 구조안전계획</code>은 다섯 줄입니다 — 관계전문기술자 명단, 해체 시 설계하중표, 장비 하중재하도, 잔재물 적치·하중 관리, <strong>필수확인점(Hold Point)</strong> 지정.</p>
-<p>여기서 제가 처음에 착각한 것이 하나 있습니다. 매뉴얼에는 항목마다 &quot;어떻게 작성하는지&quot;가 붙어 있는데, 앱에는 그 설명이 <strong>일부만</strong> 들어갔습니다.</p>
+<p>여기서 한 가지 짚고 넘어갈 것이 있습니다. 매뉴얼에는 항목마다 &quot;어떻게 작성하는지&quot;가 붙어 있는데, 앱에는 그 설명이 <strong>일부만</strong> 들어갔습니다.</p>
 <h2>3. 작성방법이 붙은 항목은 98개 중 3개뿐</h2>
 <p>98개 항목 중 <code>guide</code>(검토기준·작성방법) 필드가 채워진 것은 <strong>1.1 공사개요, 1.2 관리조직, 1.3 예정공정표 세 개</strong>입니다. 나머지 95개는 점검 문장 한 줄만 있습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-20260731-224363530514/slide-04.jpg" alt="슬라이드 4 — 작성방법이 붙은 항목은 셋" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 작성방법이 붙은 항목은 셋</figcaption></figure>
@@ -99,8 +99,8 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-20260731-224363530514/slide-06.jpg" alt="슬라이드 6 — 규칙 2와 규칙 5가 부딪힌다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 규칙 2와 규칙 5가 부딪힌다</figcaption></figure>
 <h2>5. 규칙 2와 규칙 5는 서로 반대말을 한다</h2>
 <p>규칙 2는 &quot;작성 여부는 '완료'로, 작성자는 '현장대리인'으로 적으라&quot;고 하고, 규칙 5는 &quot;작성 여부와 작성자는 절대 표시하지 말라&quot;고 합니다. <strong>같은 프롬프트 안에서 정반대 지시</strong>입니다.</p>
-<p>이건 제가 만들다가 남긴 흔적입니다. 처음에는 점검표 양식처럼 <code>작성 여부 / 작성자</code> 칸을 채우게 하려 했고, 결과물이 형식만 채운 빈칸이 되자 &quot;그 칸은 빼고 의견만 쓰라&quot;고 고쳤습니다. 새 규칙을 뒤에 붙이면서 앞의 규칙을 지우지 않은 것입니다.</p>
-<p>AI는 이 경우 대개 <strong>뒤에 있는 규칙(5)을 따릅니다.</strong> 그래서 지금 결과에는 작성 여부 칸이 안 나옵니다. 결과만 보면 문제가 없습니다. 문제는 이 앱을 복제해 쓰는 사람이 규칙 2를 살려 두고 &quot;왜 칸이 안 나오지&quot; 하고 헤매는 경우입니다. 프롬프트를 물려줄 때는 <strong>지운 규칙도 같이 지워야</strong> 합니다. 이 글을 쓰면서 그 두 줄을 정리해 두었습니다.</p>
+<p>이건 규칙을 고칠 때 <strong>앞의 규칙을 지우지 않아서</strong> 생기는 모양입니다. 점검표 양식처럼 <code>작성 여부 / 작성자</code> 칸을 채우라고 하던 지시가 규칙 2로 남았고, 그 칸을 빼라는 지시가 규칙 5로 뒤에 붙었습니다.</p>
+<p>AI는 이 경우 대개 <strong>뒤에 있는 규칙(5)을 따릅니다.</strong> 그래서 지금 결과에는 작성 여부 칸이 안 나옵니다. 결과만 보면 문제가 없습니다. 문제는 이 앱을 복제해 쓰는 사람이 규칙 2를 살려 두고 &quot;왜 칸이 안 나오지&quot; 하고 헤매는 경우입니다. 프롬프트를 물려줄 때는 <strong>지운 규칙도 같이 지워야</strong> 합니다. 이 앱에서 제가 다음에 고칠 곳도 결과 문장이 아니라 이 두 줄입니다.</p>
 <h2>6. PDF를 읽는 방식 — 텍스트는 전부, 이미지는 앞 15쪽</h2>
 <p>PDF는 브라우저 안에서 pdf.js로 읽습니다. 페이지마다 텍스트를 뽑아 <code>[Page 1]</code>, <code>[Page 2]</code> 표지를 달아 붙입니다. 그래서 규칙 6의 <code>p.xx</code>가 근거 있는 숫자가 됩니다. 여기까지는 좋습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-20260731-224363530514/slide-07.jpg" alt="슬라이드 7 — 텍스트는 전부, 이미지는 앞 15쪽" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 텍스트는 전부, 이미지는 앞 15쪽</figcaption></figure>
@@ -112,7 +112,7 @@
 ${pdfText.substring(0, 25000)}</code></pre></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-20260731-224363530514/slide-08.jpg" alt="슬라이드 8 — 25,000자 상한" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 25,000자 상한</figcaption></figure>
 <p>이 상한이 실제로 얼마나 빡빡한지 확인해 봤습니다. 손에 있던 <strong>49쪽짜리 해체 관련 서식 문서(1.45MB)</strong>를 같은 방식으로 추출하니 전체가 <strong>24,149자</strong>였습니다. 상한의 <strong>96.6%</strong>입니다. 겨우 들어갑니다.</p>
-<p>쪽수가 60쪽을 넘거나, 표와 문장이 많은 계획서라면 뒤쪽 장이 잘립니다. 잘린 장은 대개 <strong>구조안전계획·폐기물 관리·부지정리</strong>입니다. 점검표 번호로는 15번 뒤입니다. 앞에서 말한 이미지 15쪽 제한과 겹치면, 뒤쪽 항목은 <strong>텍스트도 그림도 없이</strong> 검토되는 셈입니다.</p>
+<p>쪽수가 60쪽을 넘거나, 표와 문장이 많은 계획서라면 뒤쪽 장이 잘립니다. 이 문서의 평균(쪽당 493자)으로 계산하면 <strong>50쪽을 넘는 순간</strong> 걸립니다. 잘린 장은 대개 <strong>구조안전계획·폐기물 관리·부지정리</strong>입니다. 점검표 번호로는 15번 뒤입니다. 앞에서 말한 이미지 15쪽 제한과 겹치면, 뒤쪽 항목은 <strong>텍스트도 그림도 없이</strong> 검토되는 셈입니다.</p>
 <p>이건 모델의 성능 문제가 아니라 제가 정한 값의 문제입니다. 지금은 검토 전에 &quot;이 계획서는 몇 쪽이고, 몇 자인지&quot;를 화면에 띄우고, 25,000자를 넘으면 항목을 나눠 돌리라고 안내하는 쪽이 맞다고 봅니다.</p>
 <h2>8. 22번의 호출 — '통합 검토'는 한 번이 아니다</h2>
 <p><code>22개 전체 항목 통합 검토</code> 버튼은 AI를 한 번 부르지 않습니다. 22개 묶음을 <strong>하나씩 순서대로 22번</strong> 부릅니다. 화면에 <code>전체 검토 중 (5/22)</code>처럼 진행률이 뜨고, <code>[가시설물] 항목을 분석하고 있습니다</code>처럼 지금 무엇을 보는지 나옵니다.</p>
@@ -126,7 +126,7 @@ ${pdfText.substring(0, 25000)}</code></pre></div>
 <p>앱을 처음 열면, <strong>아무것도 올리지 않았는데</strong> 오른쪽에 <code>검토 완료: 일반사항</code>과 세 줄의 검토 결과가 떠 있습니다.</p>
 <blockquote><p>1.1 공사개요 — (검토결과) 대상 건축물의 위치도(p.4)와 해체 범위가 명확하며 시공 업체의 적격 증빙 서류가 완비됨.<br />1.3 예정 공정표 — (검토결과) Bar Chart 형태로 공정 흐름이 시각화되었으며, 실제 철거 소요 기간의 정합성이 우수함.</p></blockquote>
 <p>이건 검토 결과가 아니라 <strong>예시 문장</strong>입니다. 앱 코드에 초기값으로 박아 둔 상수입니다. 파일을 올리면 지워지고, 버튼도 파일 없이는 눌리지 않습니다. 그래도 처음 보는 사람에게는 &quot;이 앱이 이미 뭔가를 판정했다&quot;로 보입니다. 하필 문장이 전부 칭찬이라 더 위험합니다.</p>
-<p>지금은 이 초기값을 빈 화면으로 바꾸고, 대신 <code>예시 결과 보기</code> 버튼을 따로 두었습니다. <strong>판정하는 도구에서 가장 위험한 것은 틀린 판정이 아니라, 판정이 아닌 것을 판정처럼 보이게 두는 일</strong>입니다.</p>
+<p>지금은 이 초기값을 빈 화면으로 바꾸고, 대신 <code>예시 결과 보기</code> 버튼을 따로 두는 쪽이 맞다고 봅니다. <strong>판정하는 도구에서 가장 위험한 것은 틀린 판정이 아니라, 판정이 아닌 것을 판정처럼 보이게 두는 일</strong>입니다.</p>
 <h2>10. 앱이 하지 않는 일</h2>
 <p>앱 하단에 이런 문장이 있습니다.</p>
 <blockquote><p>본 서비스는 국토교통부 '건축물 해체계획서 작성 및 검토 매뉴얼'을 기반으로 AI가 보조하는 도구입니다. 생성된 결과는 법적 효력이 없으며, 실제 인허가 과정에서는 반드시 자격 있는 전문가의 날인이 포함된 계획서를 사용해야 합니다.</p></blockquote>
