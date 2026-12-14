@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[AI 실무 ⑭] 강의안에서 4지선다 기말고사까지 — ○○대학교 시험 출제·검증 프롬프트 | 미지안 건축사사무소</title>
+<meta name="description" content="15주 강의자료를 20문항 4지선다로 바꾸는 일은 문제를 만드는 일이 아니라 근거를 붙이는 일입니다. 세 과목을 실제로 출제하며 남은 기준..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-14-exam-generator/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[AI 실무 ⑭] 강의안에서 4지선다 기말고사까지 — ○○대학교 시험 출제·검증 프롬프트 | 미지안 건축사사무소" />
+<meta property="og:description" content="15주 강의자료를 20문항 4지선다로 바꾸는 일은 문제를 만드는 일이 아니라 근거를 붙이는 일입니다. 세 과목을 실제로 출제하며 남은 기준..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-14-exam-generator/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-14-exam-generator/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[AI 실무 ⑭] 강의안에서 4지선다 기말고사까지 — ○○대학교 시험 출제·검증 프롬프트 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="15주 강의자료를 20문항 4지선다로 바꾸는 일은 문제를 만드는 일이 아니라 근거를 붙이는 일입니다. 세 과목을 실제로 출제하며 남은 기준..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-14-exam-generator/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["건축물 정기점검","위반건축물 양성화","공사·해체 감리","해체계획서","설계 경제성 검토(VE)"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"공사·해체 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}}]}}</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/style.css?v=dfb815aa87" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <span class="brand-text">
+        <strong>미지안 건축사사무소</strong>
+        <span class="brand-en">MIGIAN Architects</span>
+      </span>
+    </a>
+    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a><a href="/admin/">관리자</a></nav>
+  </div>
+</header>
+<main class="post-main">
+  <article class="post">
+    <div class="wrap wrap-narrow">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
+      <header class="post-header">
+        <div class="card-meta">
+          <span class="chip chip-ai">AI 건축·업무 활용</span>
+          <time datetime="2026-12-14">2026. 12. 14.</time>
+          <span class="read-time">약 11분</span>
+        </div>
+        <h1 class="post-title">[AI 실무 ⑭] 강의안에서 4지선다 기말고사까지 — ○○대학교 시험 출제·검증 프롬프트</h1>
+        <p class="post-summary">15주 강의자료를 20문항 4지선다로 바꾸는 일은 문제를 만드는 일이 아니라 근거를 붙이는 일입니다. 세 과목을 실제로 출제하며 남은 기준 — 논문의 주장을 묻는 발문, 오답 보기에도 출처를 두는 설계, 정답 ①~④를 5개씩 나누는 배치, 정답과 오답 80개를 원문과 다시 대조하는 검증 루틴, 그리고 보고서 자체의 오기 다섯 건을 피한 기록까지 프롬프트와 함께 정리했습니다.</p>
+      </header>
+    </div>
+
+    <div class="wrap wrap-narrow">
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/cover.jpg" alt="표지 — 강의안에서 4지선다 기말고사까지" loading="lazy" decoding="async" /></button><figcaption>표지 — 강의안에서 4지선다 기말고사까지</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-01.jpg" alt="슬라이드 1 — 표지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지</figcaption></figure>
+<p>한 학기 15주를 가르치면 마지막에 시험지를 만들어야 합니다. 강의자료는 이미 있습니다. 논문 열네 편, 스무 편이 주차별로 쌓여 있습니다. 그런데 그 더미 앞에 앉으면 막막합니다. <strong>무엇을 물어야 이 한 학기가 한 장으로 남을까.</strong></p>
+<p>이 글은 그 막막함을 AI에게 넘긴 기록입니다. ○○대학교 두 과목과 ○○대학교 한 과목, 세 과목의 기말고사를 실제로 출제했고, 그 과정에서 <strong>문항을 만드는 일보다 검증하는 일이 오래 걸린다</strong>는 것을 알았습니다. 결론부터 적으면 이렇습니다.</p>
+<blockquote><p>AI가 잘하는 것은 20문항을 빠르게 늘어놓는 일입니다. 사람이 해야 하는 것은 <strong>그 20문항의 근거가 어디 있는지 끝까지 따라가서 확인하는 일</strong>입니다. 이 글의 절반은 그 확인에 관한 이야기입니다.</p></blockquote>
+<h2>1. 출제는 세 가지를 먼저 정하는 일이다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-02.jpg" alt="슬라이드 2 — 출제의 세 가지를 먼저 정한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 출제의 세 가지를 먼저 정한다</figcaption></figure>
+<p>AI에게 &quot;기말고사 만들어 줘&quot;라고 하면 대개 쓸 만한 문제가 나옵니다. 문제는 그다음입니다. <strong>그 문제가 내 강의에서 나왔는지 확인할 수 없습니다.</strong> 그래서 출제를 맡기기 전에 세 가지를 먼저 정했습니다.</p>
+<ul><li><strong>범위</strong> — 1주부터 14주까지, 파일 이름에 주차가 붙은 논문만. 15주는 기말고사 주라 자료가 없습니다.</li><li><strong>형식</strong> — 20문항, 4지선다(①~④), 문항당 5점, 100점.</li><li><strong>판단 기준</strong> — 현행 법령이 아니라 <strong>해당 논문의 연구자가 무엇을 주장했는가</strong>. 이 한 줄이 시험의 성격을 정합니다.</li></ul>
+<p>세 번째가 가장 중요합니다. 예를 들어 「소화설비시공」은 1~14주 강의자료가 전부 논문 14편이었습니다. 그러면 시험은 법령 암기 시험이 아니라 <strong>논문 읽기 시험</strong>이 됩니다. 이 기준을 정해 두면 AI가 만든 문항을 채점할 잣대가 생깁니다. &quot;이 발문이 연구자의 주장을 묻고 있는가&quot;만 보면 되니까요.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>과목</th><th>범위</th><th>문항</th><th>배점</th><th>판단 기준</th></tr></thead><tbody><tr><td>○○대학교 소화설비시공</td><td>1~14주 논문 14편</td><td>20문항</td><td>5점 × 20 = 100점</td><td>논문 연구자의 주장</td></tr><tr><td>○○대학교 소방방재세미나</td><td>1~14주 논문 21편(참고 4편 제외)</td><td>20문항</td><td>5점 × 20 = 100점</td><td>논문의 결론·주장</td></tr><tr><td>○○대학교 성능위주 소방설계</td><td>2016년 연구보고서 본문 1~131쪽</td><td>20문항</td><td>5점 × 20 = 100점</td><td>보고서 당시 제도와 제안</td></tr></tbody></table></div>
+<h2>2. 발문에 &quot;연구자가&quot;를 넣으면 문제의 성격이 바뀐다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-03.jpg" alt="슬라이드 3 — 발문에 연구자를 넣으면 문제의 성격이 바뀐다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 발문에 연구자를 넣으면 문제의 성격이 바뀐다</figcaption></figure>
+<p>첫 과목에서 쓴 발문은 대부분 이런 모양이었습니다.</p>
+<blockquote><p>해당 논문에서 연구자가 주장한 내용으로 옳지 <strong>않은</strong> 것은?</p></blockquote>
+<p>&quot;옳지 않은 것&quot;을 묻는 방식은 4지선다에서 가장 만들기 쉽고, 가장 변별력이 있습니다. 정답 하나를 뒤집으면 되니까요. 다만 세 가지를 같이 지켜야 합니다.</p>
+<ol><li><strong>옳은 것을 묻는 문항과 아닌 것을 묻는 문항을 섞는다.</strong> 전부 &quot;아닌 것&quot;이면 학생이 발문을 읽지 않고도 답을 고릅니다.</li><li><strong>판단 기준을 발문 안에 적는다.</strong> &quot;연구자가 주장한&quot;, &quot;보고서가 제안한&quot;, &quot;당시 기준으로&quot; 같은 말이 없으면 현행법으로 푼 답이 정답이 되어 버립니다.</li><li><strong>〈보기〉형은 조합으로 만든다.</strong> ㄱ·ㄴ·ㄷ·ㄹ 네 개 중 옳은 것을 모두 고른 조합을 ①~④에 배치합니다. 한 문항으로 네 가지 사실을 확인할 수 있어서, 같은 20문항이라도 범위가 넓어집니다.</li></ol>
+<p>첫 과목 20문항 중 〈보기〉형은 2·6·11·18번 네 문항이었습니다. 이 네 개는 다른 문항보다 확실히 어렵습니다. 그래서 채점 뒤에 난이도를 조정할 일이 생기면 <strong>이 네 문항을 3점으로 낮추는 것</strong>을 먼저 생각하라고 적어 두었습니다.</p>
+<h2>3. 오답 보기 다섯 가지 — 틀린 보기에는 틀린 이유가 있다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-04.jpg" alt="슬라이드 4 — 오답 보기 다섯 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 오답 보기 다섯 가지</figcaption></figure>
+<p>4지선다의 품질은 정답이 아니라 <strong>오답 보기</strong>가 결정합니다. 오답이 엉뚱하면 학생은 소거법으로 답을 맞히고, 오답이 그럴듯하면 학생은 논문을 읽어야만 답을 고를 수 있습니다.</p>
+<p>세 과목을 만들면서 실제로 쓴 오답 유형은 다섯 가지였습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>유형</th><th>만드는 법</th><th>실제 예</th></tr></thead><tbody><tr><td>반대 방향</td><td>연구자의 결론을 뒤집는다</td><td>소화펌프 누수 원인으로 연구자는 충압펌프 그랜드패킹 마모를 꼽고 입형다단터빈펌프 교체를 제안했는데, 보기를 &quot;웨스코펌프를 그대로 쓰는 것이 바람직하다&quot;로 뒤집음</td></tr><tr><td>숫자 하나 바꾸기</td><td>기준 수치만 바꾼다</td><td>검증 3안의 &quot;3분의 2 이상&quot;을 &quot;과반수&quot;로 바꿔 오답으로</td></tr><tr><td>다른 편의 내용</td><td>같은 주차 다른 논문의 인자를 섞는다</td><td>주택화재 논문의 화재 인자를 산업시설 논문 문항의 오답으로</td></tr><tr><td>원문에 없는 주장</td><td>그럴듯하지만 보고서에 없는 말</td><td>&quot;설계자가 모든 성능위주설계를 직접 수행해야 한다&quot;</td></tr><tr><td>현행법과 제안의 혼동</td><td>보고서가 '제안'한 것을 '현행'으로 적는다</td><td>&quot;50층 이상 또는 200m 이상 아파트&quot;를 현행 대상으로</td></tr></tbody></table></div>
+<p>특히 다섯 번째가 위험합니다. 성능위주 소방설계 과목의 논문은 2016년 보고서였습니다. 그 보고서는 시행령 제15조의3의 대상을 넓히자고 <strong>제안</strong>했습니다. 학생이 현행 법령을 외우고 있으면, 그 제안을 현행으로 착각해 오답을 고릅니다. 그래서 이 과목은 정답표에 <strong>'당시 제안 여부'라는 열을 하나 더</strong> 두었습니다.</p>
+<h2>4. 정답은 ①~④에 다섯 개씩 — 배치도 설계다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-05.jpg" alt="슬라이드 5 — 정답은 ①~④에 다섯 개씩" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 정답은 ①~④에 다섯 개씩</figcaption></figure>
+<p>AI에게 20문항을 만들게 하면 정답이 ②에 몰리는 일이 흔합니다. 학생들은 금방 그 패턴을 읽습니다. 그래서 세 과목 모두 <strong>정답을 ①~④에 5개씩 균등 배치</strong>하는 것을 규칙으로 삼았습니다.</p>
+<div class="code-block"><pre><code>정답 배치 규칙
+- 20문항, 정답 ①~④ 각 5개
+- 같은 번호가 연속 3문항을 넘지 않게
+- 〈보기〉형 4문항의 정답은 서로 다른 번호에
+- 배치를 바꿀 때는 오답 보기의 순서만 바꾸고, 문항 내용은 건드리지 않는다</code></pre></div>
+<p>마지막 줄이 중요합니다. 정답 번호를 맞추려고 보기를 고치면, 검증해 둔 근거가 흔들립니다. <strong>보기 순서만 바꾸는 것</strong>은 안전합니다.</p>
+<h2>5. 검증 — 여기서 시간이 다 갑니다</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-06.jpg" alt="슬라이드 6 — 검증 — 여기서 시간이 다 갑니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 검증 — 여기서 시간이 다 갑니다</figcaption></figure>
+<p>세 과목에서 가장 오래 걸린 일은 출제가 아니라 검증이었습니다. 실제로 한 일을 순서대로 적습니다.</p>
+<p><strong>첫째, 정답이 유일한지 확인합니다.</strong> 20문항의 정답과 오답 보기 80개를 모두 원문과 다시 대조했습니다. 정답이 두 개 성립하는 문항, 오답인데도 논문의 다른 문장으로 옹호되는 문항을 걸러냈습니다.</p>
+<p><strong>둘째, 오답 보기마다 틀린 이유를 말할 수 있게 합니다.</strong> &quot;논문에 없어서&quot;는 이유가 아닙니다. &quot;논문 p.50은 바닥에서 2~2.5m라고 적었는데, 이 보기는 1.5m라고 했으므로 틀렸다&quot;까지 가야 해설이 됩니다.</p>
+<p><strong>셋째, 해설에 주차와 쪽수를 답니다.</strong> 세 과목 모두 해설마다 <code>[3주, p.50]</code>처럼 근거를 달았습니다. 이게 있어야 학생이 이의를 제기할 때 바로 원문을 펼 수 있고, 다음 학기에 같은 문항을 재사용할 때도 안전합니다.</p>
+<p><strong>넷째, 수치를 다시 계산합니다.</strong> 여기서 실제로 오류를 찾았습니다.</p>
+<blockquote><p>10주 논문 p.48은 &quot;1,510건 중 실제 화재 4건, 신뢰도 2.3%&quot;라고 적었습니다. 계산하면 4÷1,510 = 약 0.26%입니다. 2.3%가 아닙니다. 이 수치는 문항에 넣지 않았습니다.</p></blockquote>
+<p><strong>다섯째, 스캔본은 페이지 이미지로 읽습니다.</strong> 소방방재세미나 과목은 10주·11주 논문이 스캔 PDF라 글자가 뽑히지 않았습니다. 그 두 논문의 결론은 페이지 이미지를 직접 읽어 확인했습니다. 14주 논문도 같은 방식이었습니다.</p>
+<p><strong>여섯째, 현행법과 다르게 풀리는 문항을 표시합니다.</strong> 소화설비시공은 1·5·6·17번, 소방방재세미나는 4·6·12·16번이 그런 문항이었습니다. 해설에 &quot;현행 기준과 다를 수 있음&quot;을 따로 적고, 채점은 논문 기준임을 밝혔습니다.</p>
+<h2>6. 보고서 자체가 틀렸을 때 — 오기 다섯 건</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-07.jpg" alt="슬라이드 7 — 보고서 자체의 오기 다섯 건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 보고서 자체의 오기 다섯 건</figcaption></figure>
+<p>성능위주 소방설계 과목은 논문 묶음이 아니라 <strong>보고서 한 권</strong>(2016년 최종보고서(안), 본문 131쪽)이 범위였습니다. 한 권을 끝까지 읽다 보니, 보고서 안의 어긋남이 보였습니다. 이걸 그대로 문제로 내면 학생이 아니라 출제자가 틀린 시험이 됩니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>발견한 것</th><th>내용</th><th>출제에서 한 일</th></tr></thead><tbody><tr><td>서술과 수치 불일치</td><td>55쪽 본문은 &quot;과반수 이상이 확대해야 한다&quot;고 썼지만, 그림 3.1은 현행유지 65%·대상 추가 28%</td><td>수치 기준(그림)으로 출제하고 해설에 밝힘. 이의가 나오면 그림 3.1을 근거로 제시</td></tr><tr><td>도입 시점 혼재</td><td>1쪽은 &quot;2010년 시행, 2011년 기준 제정&quot;, 5쪽은 &quot;2011년 7월 1일 도입&quot;</td><td>도입 연도만 묻는 문항은 만들지 않음. 집계기간만 사용</td></tr><tr><td>문장 오삽입</td><td>11쪽 '연면적 3만㎡ 이상 철도·도시철도' 항목 아래에 영화관 문장이 들어감</td><td>다른 쪽(5쪽) 문장으로 근거를 잡음</td></tr><tr><td>표 번호 중복</td><td>'표 2.3'이 7쪽과 28쪽에, 이어지는 표가 '표 2.5'로</td><td>표 번호 대신 절 번호·쪽수를 근거로</td></tr><tr><td>표 판독 곤란</td><td>84쪽 보행속도 표는 연령·성별 칸 배열이 텍스트로 확실히 읽히지 않음</td><td>수치 문항에서 제외</td></tr></tbody></table></div>
+<p>여기서 배운 것은 <strong>범위를 정하는 일과 근거를 정하는 일은 다르다</strong>는 것입니다. &quot;1장부터 4장까지&quot;가 범위라면, 근거는 &quot;그 문장이 몇 쪽 몇 행에 있는가&quot;입니다. 후자까지 확인하지 않으면 시험지가 흔들립니다.</p>
+<h2>7. 바로 쓰는 프롬프트 세 개</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-08.jpg" alt="슬라이드 8 — 바로 쓰는 프롬프트 세 개" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 바로 쓰는 프롬프트 세 개</figcaption></figure>
+<h3>① 출제 프롬프트</h3>
+<div class="code-block"><pre><code>너는 대학 강의 조교다. 아래 조건으로 기말고사 4지선다 20문항을 출제한다.
+
+[범위]
+- 첨부한 1~14주 강의자료(논문)만 사용한다. 첨부에 없는 내용은 쓰지 않는다.
+
+[형식]
+- 4지선다(①~④), 20문항, 문항당 5점
+- 발문 첫머리에 [주차 · 영역]을 표시한다. 예: [3주 · 지하주차장/소방활동설비]
+- '옳지 않은 것'을 묻는 문항 14개, '옳은 것'을 묻는 문항 2개, 〈보기〉조합 4개
+- 정답은 ①~④에 각 5개씩. 같은 번호가 연속 3문항을 넘지 않게
+
+[판단 기준]
+- 현행 법령이 아니라 해당 논문의 연구자가 주장한 내용을 기준으로 한다.
+- 현행법과 다르게 풀리는 문항은 문항 끝에 (※)를 달고, 해설에 그 사실을 적는다.
+
+[오답 보기]
+- 오답마다 틀린 이유를 한 줄로 적는다.
+  · 연구자 주장의 반대 방향
+  · 수치·조건 하나 바꾸기
+  · 같은 주차 다른 논문의 내용 섞기
+  · 원문에 없는 주장
+- 정답이 두 개 성립하는 문항은 만들지 않는다.
+
+[출력]
+- 문항 → 보기 → 정답 → 해설(근거: 주차, 쪽수)
+- 마지막에 정답표(번호·정답·주제·근거 쪽)를 표로 붙인다.</code></pre></div>
+<h3>② 검증 프롬프트</h3>
+<div class="code-block"><pre><code>아래 20문항을 다시 검증한다. 새로 출제하지 말고, 있는 문항만 심사한다.
+
+1. 문항마다 정답이 하나만 성립하는지 확인한다. 두 개가 성립하면 그 사실을 적는다.
+2. 오답 보기 80개를 하나씩 원문과 대조한다. '논문에 없음'은 근거가 아니다.
+   어느 쪽 어느 문장과 어긋나는지 적는다.
+3. 해설의 쪽수가 실제 원문 쪽수와 맞는지 확인한다.
+4. 수치가 들어간 문항은 직접 계산해 본다. 원문의 비율·합계가 계산과 다르면
+   그 문항은 빼고, 원문의 오류를 따로 적는다.
+5. 현행 법령 기준으로 풀었을 때 정답이 달라지는 문항을 모두 찾아 표시한다.
+6. 출제에서 빼야 할 문항을 이유와 함께 목록으로 만든다.
+
+결과는 (가) 유지 (나) 보기 수정 (다) 문항 교체 (라) 삭제 네 가지로만 판정한다.</code></pre></div>
+<h3>③ 해설·정답표 프롬프트</h3>
+<div class="code-block"><pre><code>확정된 20문항으로 학생용 시험지와 교강사용 정답표를 만든다.
+
+[학생용 시험지]
+- 맨 위에 안내 5줄: 범위, 문항 수, 배점, 판단 기준(현행법이 아니라 논문·보고서 기준),
+  〈보기〉형의 답 방식
+- 정답은 넣지 않는다. 쪽번호를 넣는다. 예: - 3 -
+
+[교강사용 정답표]
+- 표 여섯 열: 번호 / 정답 / 주제 / 유형(옳은 것·아닌 것·보기 조합·짝짓기·이유) /
+  비고(당시 제안 여부, 현행법과 다름) / 근거 쪽
+- 해설은 문항마다 3~5줄. 첫 줄에 근거(주차·쪽수), 마지막 줄에 오답이 틀린 이유.</code></pre></div>
+<h2>8. 시험지 맨 위에 꼭 넣는 다섯 줄</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-09.jpg" alt="슬라이드 9 — 시험지 맨 위에 꼭 넣는 다섯 줄" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 시험지 맨 위에 꼭 넣는 다섯 줄</figcaption></figure>
+<p>AI가 만든 시험지에서 가장 자주 나는 사고는 <strong>기준이 흐려지는 것</strong>입니다. 그래서 시험지 첫 장에 다섯 줄을 고정으로 넣습니다.</p>
+<div class="code-block"><pre><code>1. 범위: 1주 ~ 14주 강의자료 (○○대학교 / 20○○학년도 2학기)
+2. 문항: 4지선다 20문항, 문항당 5점, 총 100점
+3. 판단 기준: 현행 법령이 아니라 강의자료(논문·연구보고서)의 주장과 결론
+4. 〈보기〉형: 옳은 것을 모두 고른 조합을 고를 것
+5. 정답·해설은 채점 후 공개</code></pre></div>
+<p>3번이 없으면, 학생은 아는 법령으로 답을 고르고, 채점자는 해설과 다른 답을 받게 됩니다. 그때 드는 의심은 시험지가 아니라 <strong>자기 강의</strong>로 향합니다. 그 의심을 막는 것이 이 다섯 줄입니다.</p>
+<h2>9. 세 과목을 나란히 놓으면</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-10.jpg" alt="슬라이드 10 — 세 과목을 나란히 놓으면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 세 과목을 나란히 놓으면</figcaption></figure>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th></th><th>소화설비시공</th><th>소방방재세미나</th><th>성능위주 소방설계</th></tr></thead><tbody><tr><td>범위</td><td>논문 14편</td><td>논문 21편(참고 4편 제외)</td><td>보고서 1권(131쪽)</td></tr><tr><td>문항 제목</td><td>주제만</td><td>[주차 · 영역]</td><td>[장 · 주제]</td></tr><tr><td>정답표</td><td>정답·해설</td><td>정답·해설·근거</td><td>6열(유형·당시 제안 여부 포함)</td></tr><tr><td>검증</td><td>정답+오답 80개 대조</td><td>초록·결론 원문 대조</td><td>근거 40개 대조</td></tr><tr><td>특이</td><td>〈보기〉형 4문항, 정답 5개씩</td><td>스캔 2편은 이미지로 확인</td><td>보고서 오기 5건 회피</td></tr></tbody></table></div>
+<p>세 과목의 공통점은 <strong>정답표가 해설집보다 먼저 완성된다</strong>는 것입니다. 정답표가 완성되면 시험지는 그 표를 예쁘게 옮긴 것에 지나지 않습니다. 반대로 정답표가 흔들리면, 시험지를 아무리 잘 꾸며도 채점 뒤에 문제가 됩니다.</p>
+<h2>10. AI에게 맡기고, 사람이 남기는 것</h2>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-11.jpg" alt="슬라이드 11 — AI에게 맡기고, 사람이 남기는 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — AI에게 맡기고, 사람이 남기는 것</figcaption></figure>
+<p>이 작업에서 AI가 빠르게 해 준 것은 세 가지입니다. 논문에서 주장 문장을 뽑아 정리하는 일, 그 주장을 뒤집어 오답 보기를 만드는 일, 해설의 초안을 쓰는 일. 사람이 반드시 해야 하는 것은 세 가지입니다. <strong>범위를 정하는 일, 근거를 확인하는 일, 책임을 지는 일.</strong></p>
+<p>특히 세 번째는 도구의 문제가 아닙니다. 시험지에는 교강사 이름이 올라갑니다. 학생이 이의를 제기하면 답하는 사람도 교강사입니다. 그래서 이 글의 프롬프트에는 &quot;확인하지 않은 수치는 쓰지 않는다&quot;는 줄이 계속 나옵니다. AI는 그 줄을 지킬 수 있지만, 그 줄이 지켜졌는지 확인할 수는 없습니다. 그건 채점표를 들고 원문을 펼치는 사람의 몫입니다.</p>
+<p>15주를 가르친 결과물이 20문항이라면, 그 20문항은 한 학기의 목차이기도 합니다. 어떤 질문을 남겼는지 보면 그 강의가 무엇을 가르쳤는지 보입니다. AI는 그 목차를 빠르게 초안으로 만들어 주지만, 어떤 질문을 남길지는 여전히 강의한 사람이 정합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-14-exam-generator/slide-12.jpg" alt="슬라이드 12 — 사람이 남기는 세 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 사람이 남기는 세 가지</figcaption></figure>
+<p>읽어 주셔서 감사합니다.</p>
+<hr />
+<p><em>이 글은 실제로 출제한 세 과목의 기말고사 출제물을 근거로 썼습니다. 문항 수·배점·정답 배치·검증 항목·제외한 수치는 모두 그 출제물에 적힌 값이며, 새로 만든 수치는 없습니다. 학교 이름은 ○○대학교로, 과목명만 남겼습니다. 학생 이름·학번·연락처는 애초에 들어 있지 않습니다. 출제 범위가 된 논문과 연구보고서는 강의자료로 받은 것이며, 이 글에는 인용 범위 안에서만 내용을 옮겼습니다.</em></p>
+      </div>
+      <div class="post-tags"><span class="tag">#기말고사</span><span class="tag">#시험출제</span><span class="tag">#4지선다</span><span class="tag">#오답보기</span><span class="tag">#프롬프트</span><span class="tag">#검증</span><span class="tag">#강의</span><span class="tag">#AI</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-practice-14-exam-generator" data-title="[AI 실무 ⑭] 강의안에서 4지선다 기말고사까지 — ○○대학교 시험 출제·검증 프롬프트">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-practice-14-exam-generator" data-title="[AI 실무 ⑭] 강의안에서 4지선다 기말고사까지 — ○○대학교 시험 출제·검증 프롬프트">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-practice-14-exam-generator">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-practice-14-exam-generator" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-practice-14-exam-generator">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-practice-14-exam-generator" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 14. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/yangseonghwa-20260725-224357565797/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 면적이 맞아도 떨어지는 자리 — 특별법 심의가 보는 다섯 가지</span></a>
+        <a class="postnav-item" href="/posts/yangseonghwa-20260726-224358295805/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; 신고서류 넷과 30일 — 접수에서 대장 정리까지, 비용은 어디에 붙나</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <div>
+        <strong>미지안 건축사사무소</strong>
+        <p>원칙으로 짓고, 공정하게 지킵니다</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
+      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
+      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+</body>
+</html>
