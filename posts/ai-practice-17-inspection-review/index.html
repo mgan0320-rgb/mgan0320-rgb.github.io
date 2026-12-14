@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기 | 미지안 건축사사무소</title>
+<meta name="description" content="정기점검 보고서는 사람이 쓰고, 같은 내용을 시스템에 또 입력합니다. 그 둘이 어긋나는 것을 매 반복마다 대조하는 작업을 AI에게 맡겼습니..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-17-inspection-review/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기 | 미지안 건축사사무소" />
+<meta property="og:description" content="정기점검 보고서는 사람이 쓰고, 같은 내용을 시스템에 또 입력합니다. 그 둘이 어긋나는 것을 매 반복마다 대조하는 작업을 AI에게 맡겼습니..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-17-inspection-review/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-17-inspection-review/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="정기점검 보고서는 사람이 쓰고, 같은 내용을 시스템에 또 입력합니다. 그 둘이 어긋나는 것을 매 반복마다 대조하는 작업을 AI에게 맡겼습니..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-17-inspection-review/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["건축물 정기점검","위반건축물 양성화","공사·해체 감리","해체계획서","설계 경제성 검토(VE)"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"공사·해체 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}}]}}</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/style.css?v=dfb815aa87" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <span class="brand-text">
+        <strong>미지안 건축사사무소</strong>
+        <span class="brand-en">MIGIAN Architects</span>
+      </span>
+    </a>
+    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a><a href="/admin/">관리자</a></nav>
+  </div>
+</header>
+<main class="post-main">
+  <article class="post">
+    <div class="wrap wrap-narrow">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
+      <header class="post-header">
+        <div class="card-meta">
+          <span class="chip chip-ai">AI 건축·업무 활용</span>
+          <time datetime="2026-12-14">2026. 12. 14.</time>
+          <span class="read-time">약 8분</span>
+        </div>
+        <h1 class="post-title">[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기</h1>
+        <p class="post-summary">정기점검 보고서는 사람이 쓰고, 같은 내용을 시스템에 또 입력합니다. 그 둘이 어긋나는 것을 매 반복마다 대조하는 작업을 AI에게 맡겼습니다. 검토 태그 일곱 개, 사진 137장을 35개 폴더로 나눈 기록, 네 번의 PDF 비교로 판정 다섯 건을 바꾼 과정, 그리고 AI가 비고 문장을 잘못 읽고 &quot;제가 잘못 읽었습니다&quot;라고 물러선 장면까지 정리했습니다.</p>
+      </header>
+    </div>
+
+    <div class="wrap wrap-narrow">
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p><a href="/posts/ai-practice-16-mijian-toolkit-miniapp/">⑯편</a>은 상담 자리에서 쓰는 계산기였습니다. 이번 ⑰편은 결이 또 다릅니다. <strong>남이 쓴 보고서를 읽고, 틀린 곳을 찾아 돌려보내는 일</strong>입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/cover.jpg" alt="표지 — 남이 쓴 정기점검 보고서를 반려하기까지" loading="lazy" decoding="async" /></button><figcaption>표지 — 남이 쓴 정기점검 보고서를 반려하기까지</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-01.jpg" alt="슬라이드 1 — 표지: 보고서와 시스템, 두 곳을 오간다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지: 보고서와 시스템, 두 곳을 오간다</figcaption></figure>
+<h2>1. 같은 보고서가 두 곳에 있다</h2>
+<p>건축물 정기점검은 보고서 한 부로 끝나지 않습니다. 점검자가 A4 보고서를 쓰고, 같은 내용을 생애이력 관리시스템에 항목별로 다시 입력합니다. 보고서에는 서술이 들어가고, 시스템에는 판정과 비고가 들어갑니다. 형식이 다르니 사람이 두 번 씁니다.</p>
+<p>문제는 여기서 생깁니다. <strong>두 곳이 어긋납니다.</strong> 보고서에는 &quot;양호&quot;라고 썼는데 비고에 &quot;미설치&quot;라고 남아 있거나, 항목 점수를 고쳤는데 총괄표 등급이 따라오지 않거나, 요약 세 쪽과 본문 의견란에 같은 문장이 두 번 들어가 있거나. 하나하나는 작은데, 이 상태로 제출하면 접수처에서 되돌아옵니다.</p>
+<p>그래서 검토를 맡겼습니다. 역할은 &quot;대신 써 주기&quot;가 아니라 <strong>매 반복마다 대조해서 어긋남을 잡아 주기</strong>입니다. 대표가 PDF를 올리면, 이전 판과 비교해 &quot;잘 반영된 부분 / 고칠 부분 / 확인만 부탁할 부분&quot;으로 나눠 보고하는 방식입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-02.jpg" alt="슬라이드 2 — 문제: 보고서와 시스템이 따로 논다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 문제: 보고서와 시스템이 따로 논다</figcaption></figure>
+<h2>2. 검토는 무엇을 보는가 — 47개 소항목과 일곱 개의 태그</h2>
+<p>검토 기준은 매뉴얼이 아니라 사무소가 만든 지침입니다. 보고서 작성 AI지침 v1.1에 47개 소항목이 있고, 계량평가 지침에 판정 기준과 배점이 있습니다. 검토는 이 47개를 하나씩 훑는 일입니다.</p>
+<p>지적은 아무렇게나 적지 않습니다. <strong>일곱 가지 태그</strong> 중 하나로 남깁니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>태그</th><th>쓰는 자리</th></tr></thead><tbody><tr><td><code>[자료요청]</code></td><td>판정에 필요한 서류·도면이 없을 때</td></tr><tr><td><code>[추가촬영]</code></td><td>사진으로 판단이 안 될 때</td></tr><tr><td><code>[청문]</code></td><td>관리자에게 물어야만 확인되는 사실</td></tr><tr><td><code>[판단필요]</code></td><td>지침만으로 결론이 안 나, 사람이 정해야 할 때</td></tr><tr><td><code>[1차조사 누락·오류]</code></td><td>조사 단계에서 빠졌거나 잘못 적힌 것</td></tr><tr><td><code>[법령]</code></td><td>근거 조문을 달아야 할 때</td></tr><tr><td><code>[엑셀 정정]</code></td><td>검증 시트·집계표의 값이 틀렸을 때</td></tr></tbody></table></div>
+<p>태그가 왜 필요하냐면, 반려할 때 <strong>누가 무엇을 해야 하는지</strong>가 태그 하나로 정해지기 때문입니다. <code>[청문]</code>은 관리자에게 전화하면 끝나고, <code>[법령]</code>은 제가 조문을 달면 끝나고, <code>[판단필요]</code>는 결정을 해야 하니 시간이 걸립니다. 태그 없이 &quot;확인 바랍니다&quot;라고만 적으면 그 목록은 아무도 처리하지 않습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-03.jpg" alt="슬라이드 3 — 검토의 뼈대: 47개 소항목" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 검토의 뼈대: 47개 소항목</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-04.jpg" alt="슬라이드 4 — 지적은 일곱 가지 태그로 남긴다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 지적은 일곱 가지 태그로 남긴다</figcaption></figure>
+<h2>3. 실측 — 사진 137장, 폴더 35개, 검증 51항목</h2>
+<p>이번 건에서 실제로 오간 숫자입니다.</p>
+<p>생애이력에 올렸던 점검 사진 <strong>137장</strong>을 업로드 기록 순서대로 항목별로 나눠 「정기점검보고서(사진)」 폴더에 정리했습니다. 결과는 <strong>폴더 35개, 실패 0건</strong>. 항목 배분은 이런 식입니다.</p>
+<ul><li>건축 1-1 대지의조경 8장, 1-3 공개공지 7장, 1-8 대지안의공지 5장(도로 4 + 배치도 1)</li><li>설비 2-6 피뢰 2장, 2-7 방송수신 4장, 2-8 수배전·발전 5장, 2-9 승강기 6장</li><li>화재안전 5-1 실내피난 9장, 5-2 옥상광장 5장, 5-4 방화구획 10장, 5-7 마감재 6장, 5-10 지하층 7장</li></ul>
+<p>사진 파일명은 <code>항목번호_순번_설명.jpg</code> 규칙입니다. 설명 부분이 그대로 시스템 캡션이 되기 때문에, 파일명을 잘못 지으면 캡션이 틀린 채로 제출됩니다. 그래서 사진을 옮기는 일은 폴더 정리가 아니라 <strong>캡션 작성</strong>입니다.</p>
+<p>검증 시트는 <strong>51개 항목</strong>입니다. 보고서·점검표·시스템 입력값을 specs 기록과 맞춰 대조하는 표이고, 이 표를 기준으로 판정이 바뀐 항목을 추적합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-05.jpg" alt="슬라이드 5 — 실측: 사진 137장이 35개 폴더로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 실측: 사진 137장이 35개 폴더로</figcaption></figure>
+<h2>4. 네 번의 PDF 비교, 다섯 건의 판정 변경</h2>
+<p>대표가 PDF를 네 번 올렸습니다(네 번째 판까지). 매번 이전 판과 비교해 무엇이 반영되었고 무엇이 그대로인지 표로 보고했습니다. 그 과정에서 <strong>판정이 다섯 건 바뀌었습니다.</strong></p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>처음</th><th>끝</th><th>바뀐 이유</th></tr></thead><tbody><tr><td>3.5.1 실내피난</td><td>양호(비고: 자동폐쇄장치 미설치)</td><td>양호</td><td>판정은 맞았고 비고가 틀렸다</td></tr><tr><td>3.5.2 옥상광장</td><td>보통(&quot;피난용 광장이 협소&quot;)</td><td>보통/보통/양호 18점</td><td>면적을 계산하니 협소가 아니었다</td></tr><tr><td>3.5.4 방화구획</td><td>보통(셔터 적치물)</td><td>양호 34점</td><td>적치물을 치웠고, 층간 방화문은 0개였다</td></tr><tr><td>3.5.7 내화구조</td><td>위법 여부 질문</td><td>성능개선(노후 결함)</td><td>매뉴얼 기준상 기준 위반이 아니다</td></tr><tr><td>총괄표 화재확산</td><td>B</td><td>C(시스템)</td><td>점수 합계로 설명되지 않는다</td></tr></tbody></table></div>
+<p>표만 보면 담담한데, 한 줄씩은 전화 통화 한 번씩이었습니다.</p>
+<p><strong>3.5.2 옥상광장</strong>은 &quot;피난용 광장이 협소함&quot;이라는 문구가 남아 있었습니다. 옥상 면적을 계산해 보니 약 100㎡로, 협소하다고 쓸 근거가 없었습니다. 문구를 지우고 &quot;피난구역 바닥 표시와 안내표지&quot;를 제안하는 쪽으로 바꿨습니다. 지적을 지우는 게 아니라 <strong>할 수 있는 일로 바꾸는</strong> 방식입니다.</p>
+<p><strong>3.5.4 방화구획</strong>은 셔터 앞 적치물이 지적사항으로 남아 있었습니다. 치운 뒤 다시 확인하니 위반 개수가 0이 되어 30점에서 34점으로 올라갔습니다. 여기서 한 가지를 더 봤습니다. 층간 방화문이 3~4개 열려 있다고 적혀 있었는데, 실제로는 0개였습니다. <strong>사진과 판정이 다른 판을 기준으로 섞여 있었던 것</strong>입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-06.jpg" alt="슬라이드 6 — PDF 네 판을 겹쳐 읽는다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — PDF 네 판을 겹쳐 읽는다</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-07.jpg" alt="슬라이드 7 — 판정이 바뀐 다섯 건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 판정이 바뀐 다섯 건</figcaption></figure>
+<h2>5. AI가 틀린 장면 — &quot;제가 비고 문장을 잘못 읽었습니다&quot;</h2>
+<p>이 글에서 가장 정직하게 남겨야 할 부분입니다.</p>
+<p>3.5.1 실내피난 항목의 비고에 &quot;자동폐쇄장치 미설치&quot;라고 적혀 있었습니다. AI는 이 문장과 판정 &quot;양호&quot;가 모순이라고 봤습니다. 자동폐쇄장치가 없는데 어떻게 양호냐는 것입니다. 그래서 판정을 낮추자고 제안했습니다.</p>
+<p>대표가 바로 잡았습니다. &quot;도어체크는 있지, 자동폐쇄장치가 없다는 거지.&quot; 상시 닫힘 방화문에 도어체크가 달려 있으면 그 자체로 요건을 갖춘 것이고, 자동폐쇄장치(화재감지와 연동해 자동으로 닫는 장치)는 별개입니다. 판정은 양호가 맞았습니다.</p>
+<p>AI는 이렇게 답했습니다. <strong>&quot;제가 비고 문장을 잘못 읽었습니다.&quot;</strong> 그리고 원인을 함께 짚었습니다. 문장이 애매했다는 것입니다. &quot;자동폐쇄장치 미설치&quot;만 적으면, 읽는 사람은 도어체크가 있는지 알 수 없습니다. 그래서 비고를 이렇게 다시 썼습니다. &quot;도어체크가 설치된 상시 닫힘 방화문이며, 자동폐쇄장치는 지하층에만 설치되어 있음.&quot;</p>
+<p>이 장면이 이 작업의 성격을 잘 보여 줍니다. AI가 틀린 게 아니라, <strong>사람이 읽어도 헷갈리는 문장을 AI가 다르게 읽은 것</strong>입니다. 그래서 검토 지침에 규칙 하나를 넣었습니다. 비고는 &quot;무엇이 있고 무엇이 없는지&quot;를 한 문장 안에 같이 적는다. 없는다는 말만 적지 않는다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-08.jpg" alt="슬라이드 8 — &quot;제가 비고 문장을 잘못 읽었습니다&quot;" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — &quot;제가 비고 문장을 잘못 읽었습니다&quot;</figcaption></figure>
+<h2>6. 총괄표가 말하지 않는 것 — 84/90에 C가 나올 수 없다</h2>
+<p>가장 조심한 부분입니다. 시스템 총괄표에서 화재확산 등급이 B에서 C로 바뀌었습니다. 그런데 항목 점수를 더하면 3.5.4(34) + 3.5.5(10) + 3.5.6(40) = <strong>84/90</strong>입니다. 84점에 C가 나올 산식은 없습니다.</p>
+<p>여기서 AI가 한 일은 &quot;아마 시스템 오류일 것입니다&quot;라고 단정하는 게 아니었습니다. <strong>모른다고 말한 것</strong>입니다. PDF만으로는 C 등급의 산정 근거를 찾을 수 없다고 명시하고, 시스템에서 다시 저장해 보시고 등급 산식을 확인해 보시라는 권고로 끝냈습니다.</p>
+<p>이게 검토에서 중요한 원칙입니다. 추정으로 채운 문장은 나중에 <strong>누가 책임질지 모르는 문장</strong>이 됩니다. 비어 있는 칸은 비어 있다고 보고하는 편이 낫습니다. 이 건은 그 뒤로도 결론이 나지 않았고, 지금도 &quot;확인 필요&quot;로 남아 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-09.jpg" alt="슬라이드 9 — 84/90에 C는 나오지 않는다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 84/90에 C는 나오지 않는다</figcaption></figure>
+<h2>7. 법령 근거는 허가일 기준으로 단다</h2>
+<p>판정 옆에는 조문을 답니다. 이때 기준일이 중요합니다. <strong>건축허가일 기준</strong>입니다. 허가일 이후에 신설되거나 강화된 기준은 원칙적으로 &quot;해당없음&quot;이고, 현행 기준과 비교해 &quot;개선필요&quot; 의견으로 따로 남깁니다.</p>
+<p>이번에 실제로 인용한 조문입니다.</p>
+<ul><li>「건축물의 피난·방화구조 등의 기준에 관한 규칙」 제14조 — 방화구획의 방화문은 상시 닫힌 상태를 유지</li><li>같은 법 시행령 제41조제1항제6호 — 계단실 출입문은 언제나 닫힌 상태이거나 자동으로 닫히는 구조</li><li>「피난·방화규칙」 제3조 — 내화구조는 부재의 두께로 규정</li></ul>
+<p>마지막 조문이 3.5.7 판단의 근거였습니다. 내화 피복이 일부 탈락한 것은 <strong>기준 위반이 아니라 성능개선(노후 결함)</strong>으로 보는 것이 맞습니다. 위법으로 적으면 건축주에게 이행강제금 이야기가 되고, 그건 사실과 다릅니다.</p>
+<p>조례 조항 번호가 확실하지 않으면 번호를 빼고 내용만 씁니다. 틀린 번호를 다는 것보다 번호 없는 내용이 낫습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-10.jpg" alt="슬라이드 10 — 법령은 허가일 기준, 조문 번호와 함께" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 법령은 허가일 기준, 조문 번호와 함께</figcaption></figure>
+<h2>8. 문서 자체의 어긋남도 잡는다</h2>
+<p>내용 검토만 하는 게 아닙니다. 이번 건에서 나온 것들입니다.</p>
+<ul><li>요약 3쪽과 본문 의견란 <strong>두 군데</strong>에 같은 문장이 중복되어 있었습니다. 문안 통일본을 만들어 네 번째 항목까지 제시했습니다.</li><li>3.5.6과 3.5.7 사이에 <strong>빈 페이지</strong>가 하나 끼어 있었습니다. 내용이 지워진 게 아니라 서식 문제였습니다.</li><li>총괄표와 본문의 등급이 서로 달랐습니다(위의 C 건).</li></ul>
+<p>이런 것은 판정과 무관하지만, 제출본을 받는 사람에게는 &quot;이 보고서를 제대로 읽었나&quot;라는 인상을 줍니다. 검토 목록에 넣어 두면 반려 전에 정리됩니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-11.jpg" alt="슬라이드 11 — 문서 자체의 어긋남: 중복 문장, 빈 페이지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 문서 자체의 어긋남: 중복 문장, 빈 페이지</figcaption></figure>
+<h2>9. 제출 버튼은 사람이 누른다</h2>
+<p>경계는 처음부터 정해 두었습니다.</p>
+<ul><li>로그인과 비밀번호 입력은 <strong>사람</strong>이 합니다.</li><li>시스템 입력은 <strong>저장까지만</strong> 합니다. 제출 버튼은 사람이 누릅니다.</li><li>종합의견과 점검결과 의견등록은 입력 전에 <strong>사람에게 확인</strong>을 받습니다.</li><li>판정이 보류된 항목은 예비값(등급형 '보통', 건수형 '0건')으로 넣고, 비고 첫 줄에 <code>[예비 판정]</code>을 답니다.</li><li>점수표·총괄표·집계표는 만들지 않습니다. 시스템이 만드는 표를 사람이 고치는 쪽이 안전합니다.</li></ul>
+<p>마지막 항목이 특히 중요합니다. AI가 표를 따로 만들면, 시스템 표와 손으로 만든 표가 <strong>두 개</strong> 생깁니다. 어느 쪽이 맞는지 매번 다시 확인해야 하고, 그게 바로 이 작업이 없애려던 일입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-12.jpg" alt="슬라이드 12 — 저장까지는 AI, 제출은 사람" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 저장까지는 AI, 제출은 사람</figcaption></figure>
+<h2>10. 남은 숙제</h2>
+<p>세 가지가 남았습니다.</p>
+<ol><li><strong>총괄표 등급 산식</strong> — 84/90에 C가 나오는 이유를 아직 모릅니다. 시스템 담당자에게 확인해야 합니다.</li><li><strong>비고 문장 규칙</strong> — 애매한 비고는 AI도 사람도 다르게 읽습니다. 지침에 문장 규칙을 넣었지만, 기존 보고서에는 그 규칙 없이 쓰인 문장이 남아 있습니다.</li><li><strong>현장별 대화 하나</strong> — 양식을 복사해 쓰다 보면 다른 건물의 값이 남습니다. 그래서 대화 하나에 현장 하나, 다른 현장 자료는 섞지 않는다는 규칙을 두었습니다.</li></ol>
+<p>이 작업의 성과는 보고서를 대신 쓴 것이 아닙니다. <strong>어긋난 곳을 빠뜨리지 않고 목록으로 남긴 것</strong>입니다. 반려당하면 다시 며칠이 걸리는 일이고, 그 며칠이 건축주에게는 청구서로 갑니다. 목록 한 장이 그 며칠을 줄입니다.</p>
+<p>읽어 주셔서 감사합니다.</p>
+<hr />
+<p><em>이 글은 2026년 12월 14일 사무소 클로드 프로젝트 「정기점검 보고서 검토 및 입력」의 실제 작업 1건(대화 32개 메시지, PDF 비교 4회)과 사무소 지침 v1.1(47개 소항목·계량평가·사진분류), 검증 시트 51개 항목을 근거로 썼습니다. 현장명·건물명·소재지는 ○○으로 가렸고, 수치(사진 137장, 폴더 35개, 84/90, 30→34점, 18점)는 작업 기록에 남은 값을 그대로 옮겼습니다. 총괄표 등급 산식은 확인되지 않은 채 남아 있으며, 이 글도 그 부분을 추정으로 채우지 않았습니다.</em></p>
+      </div>
+      <div class="post-tags"><span class="tag">#정기점검</span><span class="tag">#1차보고서</span><span class="tag">#검토</span><span class="tag">#반려</span><span class="tag">#판정</span><span class="tag">#총괄표</span><span class="tag">#비고</span><span class="tag">#도어체크</span><span class="tag">#방화문</span><span class="tag">#내화구조</span><span class="tag">#생애이력</span><span class="tag">#AI 실무</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-practice-17-inspection-review" data-title="[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-practice-17-inspection-review" data-title="[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-practice-17-inspection-review">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-practice-17-inspection-review" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-practice-17-inspection-review">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-practice-17-inspection-review" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 14. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/ai-practice-18-management-plan/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [AI 실무 ⑱] 표 8개와 HWP 12개 모듈 — 건축물 관리계획서 자동 작성의 뼈대</span></a>
+        <a class="postnav-item" href="/posts/ai-practice-16-mijian-toolkit-miniapp/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; [AI 실무 ⑯] 양성화 사전진단서부터 업무대가 계산기까지 — 휴대폰으로 바로 쓰는 '미지안 진단·대가 계산기' 미니앱</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
+      <div>
+        <strong>미지안 건축사사무소</strong>
+        <p>원칙으로 짓고, 공정하게 지킵니다</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p><span class="label">대표</span> 서재원 건축사</p>
+      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
+      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
+      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+</body>
+</html>
