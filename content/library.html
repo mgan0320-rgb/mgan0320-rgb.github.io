@@ -10,6 +10,7 @@
       </div>
     </div>
     <div class="filters" role="group" aria-label="글 분류">$filters</div>
+    <div class="sub-filters" role="group" aria-label="AI 건축·업무 활용 세부 분야" hidden>$sub_filters</div>
   </div>
   <p id="matches" class="meta" role="status">전체 $total편</p>
   $groups
@@ -21,10 +22,16 @@
   const search = document.getElementById('find-record');
   const articles = [...document.querySelectorAll('.library-item')];
   const groups = [...document.querySelectorAll('.library-group')];
-  const buttons = [...controls.querySelectorAll('.filters button')];
+  const filterBox = controls.querySelector('.filters');
+  const buttons = [...filterBox.querySelectorAll('button')];
+  const subFilters = controls.querySelector('.sub-filters');
+  const subButtons = [...subFilters.querySelectorAll('button')];
   const viewSwitch = document.getElementById('library-view-switch');
+  const AI_CATEGORY = "AI 건축·업무 활용";
   const params = new URLSearchParams(location.search);
   let category = params.get('cat') || '';
+  let subtopic = params.get('sub') || '';
+  if (!subButtons.some(button => button.value === subtopic)) subtopic = '';
   const normalize = text => text.toLocaleLowerCase('ko').replace(/\s+/g, '');
 
   function applyView(mode) {
@@ -35,16 +42,23 @@
     try { localStorage.setItem('mijian_records_view', mode); } catch (_) {}
   }
 
+  // 대분류 + 세부분류 + 검색어 세 조건을 함께 본다.
   function update() {
+    const isAI = category === AI_CATEGORY;
+    if (!isAI) subtopic = '';
+    subFilters.hidden = !isAI;
     const term = normalize(search.value);
     let visible = 0;
     for (const article of articles) {
-      article.hidden = Boolean(category && article.dataset.category !== category) ||
-        !normalize(article.textContent + article.dataset.keywords).includes(term);
+      const termOK = normalize(article.textContent + article.dataset.keywords).includes(term);
+      const catOK = !category || article.dataset.category === category;
+      const subOK = !(isAI && subtopic) || article.dataset.subcat === subtopic;
+      article.hidden = !(termOK && catOK && subOK);
       if (!article.hidden) visible++;
     }
     for (const group of groups) group.hidden = !group.querySelector('.library-item:not([hidden])');
     for (const button of buttons) button.setAttribute('aria-pressed', String(category === button.value));
+    for (const button of subButtons) button.setAttribute('aria-pressed', String((button.value || '') === subtopic));
     document.getElementById('matches').textContent = '전체 $total편 중 ' + visible + '편';
     document.getElementById('empty-search').hidden = Boolean(visible);
   }
@@ -53,9 +67,13 @@
   applyView(localStorage.getItem('mijian_records_view') || 'grid');
   update();
   search.addEventListener('input', update);
-  controls.querySelector('.filters').addEventListener('click', event => {
+  filterBox.addEventListener('click', event => {
     const button = event.target.closest('button');
     if (button) { category = button.value; update(); }
+  });
+  subFilters.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (button) { subtopic = button.value || ''; update(); }
   });
   viewSwitch.addEventListener('click', event => {
     const btn = event.target.closest('button');

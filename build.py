@@ -84,6 +84,109 @@ CATEGORY_ROWS = [
     ("AI 건축·업무 활용", "건축 실무에 쓰는 AI·비서 자동화 활용 기록"),
 ]
 
+# ---- AI 건축·업무 활용 2단 세부 탭 ----
+# 대분류는 그대로 두고 이 분류 안에서만 세부 분야로 한 번 더 나눈다.
+# 글 front matter 에 `sub_category:` 를 적으면 그 값이 우선하고, 없으면 아래 슬러그 표를 쓴다.
+# 새 AI 글을 쓸 때 표에 넣지 않으면 build.py 가 멈춘다(분류 빠뜨림 방지).
+AI_CATEGORY = "AI 건축·업무 활용"
+AI_SUBCATEGORIES = ["정기점검 AI", "해체·감리 AI", "설계공모·LLM", "피클 실무"]
+AI_SUBCATEGORY_BY_SLUG = {
+    # 정기점검 AI
+    "ai-20260731-224363756871": "정기점검 AI",
+    "ai-20260807-224371200241": "정기점검 AI",
+    "ai-20260807-224371201405": "정기점검 AI",
+    "ai-20260807-224371202389": "정기점검 AI",
+    "ai-20260807-224371227260": "정기점검 AI",
+    "ai-20260807-224371228026": "정기점검 AI",
+    "ai-20260807-224371230281": "정기점검 AI",
+    "ai-practice-06-inspection-ai-report": "정기점검 AI",
+    "ai-practice-07-photo-classifier": "정기점검 AI",
+    "ai-practice-08-quantitative-eval": "정기점검 AI",
+    "ai-practice-09-inspection-automation-origin": "정기점검 AI",
+    "ai-practice-10-inspection-automation-install": "정기점검 AI",
+    "ai-practice-11-two-excels": "정기점검 AI",
+    "ai-practice-12-automation-run": "정기점검 AI",
+    "ai-practice-13-structural-inspection-photo-album": "정기점검 AI",
+    # 해체·감리 AI
+    "ai-20260731-224363530514": "해체·감리 AI",
+    "ai-20260928-224424678844": "해체·감리 AI",
+    "ai-haeche-cost-review-case": "해체·감리 AI",
+    # 설계공모·LLM
+    "ai-20261014-224441320131": "설계공모·LLM",
+    "ai-20261014-224441320759": "설계공모·LLM",
+    "ai-logo-business-card-case": "설계공모·LLM",
+    "ai-markdown-github-website-guide": "설계공모·LLM",
+    "ai-practice-01-metaprompt-research-recording": "설계공모·LLM",
+    "ai-practice-02-slides-video-visual": "설계공모·LLM",
+    "ai-practice-03-web-miniapp-calculator": "설계공모·LLM",
+    "ai-practice-04-workshop-prep-toolkit": "설계공모·LLM",
+    "ai-practice-05-reference-cardnews-shorts": "설계공모·LLM",
+    "bid-auto-01-excel-macro": "설계공모·LLM",
+    "bid-auto-02-g2b": "설계공모·LLM",
+    "bid-auto-03-design-competition": "설계공모·LLM",
+    "bid-auto-04-kapt-briefing": "설계공모·LLM",
+    "claude-design-competition-02-docs-and-hub": "설계공모·LLM",
+    "claude-design-competition-automation": "설계공모·LLM",
+    "llm-series-01-chatgpt-guide": "설계공모·LLM",
+    "llm-series-02-gemini-guide": "설계공모·LLM",
+    "llm-series-03-claude-guide": "설계공모·LLM",
+    "llm-series-04-perplexity-to-agents": "설계공모·LLM",
+    "llm-series-05-gamma-to-genspark-ppt": "설계공모·LLM",
+    # 피클 실무
+    "pickle-ai-agent-introduction": "피클 실무",
+    "pickle-bid-deadline-tracking": "피클 실무",
+    "pickle-call-to-folder": "피클 실무",
+    "pickle-daangn-resale": "피클 실무",
+    "pickle-daily-connection": "피클 실무",
+    "pickle-gov24-document-issuance": "피클 실무",
+    "pickle-lecture-material-email": "피클 실무",
+    "pickle-mini-app-board": "피클 실무",
+    "pickle-multi-ai-cross-check": "피클 실무",
+    "pickle-notion-to-calendar": "피클 실무",
+    "pickle-remaining-disconnections": "피클 실무",
+    "pickle-scheduled-mail-dedup": "피클 실무",
+    "pickle-vault-connections": "피클 실무",
+}
+
+
+def ai_sub_filters_html():
+    """2단 세부 탭 버튼 묶음. 홈과 /blog/ 가 같은 문구를 쓴다."""
+    buttons = ['<button type="button" value="" aria-pressed="true">전체</button>']
+    buttons += [
+        f'<button type="button" value="{esc(name)}" aria-pressed="false">{esc(name)}</button>'
+        for name in AI_SUBCATEGORIES
+    ]
+    return '<span class="sub-label" aria-hidden="true">세부 분야</span>' + "".join(buttons)
+
+
+def check_ai_subcategories(posts):
+    """AI 건축·업무 활용 글마다 세부분류가 하나씩 있는지 빌드 때 확인한다."""
+    problems = []
+    for post in posts:
+        if post["category"] != AI_CATEGORY:
+            if post["sub_category"]:
+                problems.append(f'{post["slug"]}: AI 분류가 아닌데 sub_category "{post["sub_category"]}" 가 있습니다.')
+            continue
+        if not post["sub_category"]:
+            problems.append(
+                f'{post["slug"]}: 세부분류가 없습니다. '
+                f'AI_SUBCATEGORY_BY_SLUG 에 넣거나 front matter 에 sub_category 를 적어 주세요.'
+            )
+        elif post["sub_category"] not in AI_SUBCATEGORIES:
+            problems.append(
+                f'{post["slug"]}: sub_category "{post["sub_category"]}" 는 AI_SUBCATEGORIES 에 없습니다.'
+            )
+    if problems:
+        raise SystemExit("AI 건축·업무 활용 세부분류 점검 실패:\n  - " + "\n  - ".join(problems))
+    stale = sorted(set(AI_SUBCATEGORY_BY_SLUG) - {p["slug"] for p in posts})
+    if stale:
+        print(f"안내: AI_SUBCATEGORY_BY_SLUG 에만 있고 글은 없는 슬러그 {len(stale)}건 — {', '.join(stale)}")
+    counts = {name: sum(1 for p in posts if p["sub_category"] == name) for name in AI_SUBCATEGORIES}
+    total = sum(counts.values())
+    detail = " · ".join(f"{name} {n}편" for name, n in counts.items())
+    print(f"AI 건축·업무 활용 세부분류: 전체 {total}편 — {detail}")
+
+
 SITE = {
     "url": "https://mgan0320-rgb.github.io",
     "name": "미지안 건축사사무소",
@@ -450,6 +553,10 @@ def parse_post(path):
 
     tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
     category = meta.get("category", "건축물 정기점검")
+    # 세부분류: front matter 값이 우선, 없으면 슬러그 표에서 찾는다(빌드 때 누락 검사).
+    sub_category = meta.get("sub_category", "").strip()
+    if not sub_category and category == AI_CATEGORY:
+        sub_category = AI_SUBCATEGORY_BY_SLUG.get(slug, "")
     summary = meta.get("summary", "")
     # 요약문이 본문 첫머리와 같은 말이면(수집 원문 그대로인 경우) 상세 화면에서는 한 번만 보여 준다.
     show_summary = bool(summary) and plain(summary)[:50] not in plain(body)[:800]
@@ -477,6 +584,7 @@ def parse_post(path):
         "order": order,
         "category": category,
         "cat_key": cat_key(category),
+        "sub_category": sub_category,
         "tags": tags,
         "summary": summary,
         "show_summary": show_summary,
@@ -763,6 +871,23 @@ def thumb_html(post, alt=None):
     )
 
 
+def record_card(post, topic, title, place, summary, badge, extra=False):
+    """홈 '과거와 현재의 기록' 카드 한 장. extra 는 AI 분류를 골랐을 때만 드러나는 카드다."""
+    extra_attr = ' data-extra="1" hidden' if extra else ""
+    place_html = f'<p class="record-place">{esc(place)}</p>' if place else ""
+    return f"""<article class="record-card" data-topic="{esc(topic)}" data-subtopic="{esc(post['sub_category'])}"{extra_attr}>
+  <a class="record-link" href="{post['href']}">
+    <div class="record-thumb">{thumb_html(post, title)}</div>
+    <div class="record-body">
+      <div class="record-meta"><span class="record-topic">{esc(topic)}</span><span class="record-badge">{esc(badge)}</span></div>
+      <h3 class="record-title">{esc(title)}</h3>
+      {place_html}
+      <p class="record-summary">{esc(summary)}</p>
+    </div>
+  </a>
+</article>"""
+
+
 def page_home(posts):
     by_slug = {post["slug"]: post for post in posts}
     entries = json.loads((ROOT / "content/home-notes.json").read_text(encoding="utf-8"))
@@ -849,20 +974,19 @@ def page_home(posts):
                 "badge": post["display_date"],
             })
 
-    cards = []
-    for item in home_items:
-        post = item["post"]
-        cards.append(f"""<article class="record-card" data-topic="{esc(item['topic'])}">
-  <a class="record-link" href="{post['href']}">
-    <div class="record-thumb">{thumb_html(post, item['title'])}</div>
-    <div class="record-body">
-      <div class="record-meta"><span class="record-topic">{esc(item['topic'])}</span><span class="record-badge">{esc(item['badge'])}</span></div>
-      <h3 class="record-title">{esc(item['title'])}</h3>
-      <p class="record-place">{esc(item['place'])}</p>
-      <p class="record-summary">{esc(item['summary'])}</p>
-    </div>
-  </a>
-</article>""")
+    cards = [
+        record_card(item["post"], item["topic"], item["title"], item["place"], item["summary"], item["badge"])
+        for item in home_items
+    ]
+    # AI 분류를 골랐을 때는 그 분류의 전체 글을 보여 준다. 기본 화면(전체)에는 나오지 않고,
+    # 세부 탭으로 걸러 볼 수 있게 숨김 카드로만 실어 둔다(대분류당 4편인 홈 구성을 그대로 두기 위해서).
+    shown_slugs = {item["post"]["slug"] for item in home_items}
+    for post in posts:
+        if post["category"] != AI_CATEGORY or post["slug"] in shown_slugs:
+            continue
+        cards.append(record_card(
+            post, AI_CATEGORY, post["title"], "", post["summary"], post["display_date"], extra=True,
+        ))
 
     filters = '<button type="button" value="" aria-pressed="true">전체</button>' + "".join(
         f'<button type="button" value="{esc(cat)}" aria-pressed="false">{esc(cat)}</button>'
@@ -891,7 +1015,7 @@ def page_home(posts):
         hero_cap_left=esc(default_hero["cap_left"]),
         hero_cap_right=esc(default_hero["cap_right"]),
         hero_map_json=json.dumps(hero_by_cat, ensure_ascii=False),
-        notes="".join(cards), filters=filters, services=services, office="".join(office),
+        notes="".join(cards), filters=filters, sub_filters=ai_sub_filters_html(), services=services, office="".join(office),
         total=len(posts),
         diagnosis=esc(SITE["diagnosis_url"]), tel=esc(SITE["tel"]), email=esc(SITE["email"]),
         address=esc(SITE["address"]),
@@ -921,7 +1045,7 @@ def page_blog(posts):
         group = "사무소 작업 노트" if category == "AI 건축·업무 활용" else "현장 사례·점검 자료"
         title = titles.get(post["slug"], post["title"])
         keywords = " ".join([post["title"], post["summary"], *post["tags"]])
-        groups[group].append(f"""<article class="library-item" data-category="{esc(category)}" data-keywords="{esc(keywords)}">
+        groups[group].append(f"""<article class="library-item" data-category="{esc(category)}" data-subcat="{esc(post['sub_category'])}" data-keywords="{esc(keywords)}">
   <a href="{post['href']}">
     <div class="library-thumb">{thumb_html(post, title)}</div>
     <div class="library-info">
@@ -935,7 +1059,7 @@ def page_blog(posts):
         for label, rows in groups.items() if rows
     )
     body = Template((ROOT / "content/library.html").read_text(encoding="utf-8")).substitute(
-        filters=filters, total=len(posts), groups=sections,
+        filters=filters, sub_filters=ai_sub_filters_html(), total=len(posts), groups=sections,
     )
     intro = head(
         f"사례와 작업 노트 | {SITE['name']}", SITE["description"], SITE["url"] + "/blog/",
@@ -1330,6 +1454,7 @@ def page_misc(posts):
 def main():
     posts = [parse_post(p) for p in sorted(CONTENT_DIR.glob("*.md"))]
     posts.sort(key=post_sort_key, reverse=True)
+    check_ai_subcategories(posts)
 
     posts_dir = ROOT / "posts"
     keep = {p["slug"] for p in posts}

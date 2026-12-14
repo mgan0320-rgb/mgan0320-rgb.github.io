@@ -54,6 +54,13 @@ h2 { font-size: clamp(29px, 2.8vw, 42px); line-height: 1.22; letter-spacing: -.0
 .filters button { background: transparent; border: 1px solid var(--rule); padding: 7px 15px; min-height: 44px; font-size: 15px; border-radius: 3px; }
 .filters button[aria-pressed="true"] { background: var(--ink); color: white; border-color: var(--ink); }
 .filters button:hover:not([aria-pressed="true"]) { background: var(--paper); }
+
+/* 2단 세부 탭 (AI 건축·업무 활용 안에서만 열린다) */
+.sub-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-block: 0 16px; padding: 8px 10px; border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 3px; background: #eef2f1; }
+.sub-filters .sub-label { margin-right: 4px; font-size: 14px; font-weight: 700; color: var(--muted); letter-spacing: -.01em; white-space: nowrap; }
+.sub-filters button { min-height: 40px; padding: 6px 14px; font-size: 14.5px; font-weight: 600; color: var(--ink); background: #fff; border: 1px solid var(--rule); border-radius: 3px; }
+.sub-filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.sub-filters button:hover:not([aria-pressed="true"]) { background: var(--paper); }
 .view-switch { display: inline-flex; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; flex-shrink: 0; }
 .view-switch button { background: #fff; border: 0; padding: 7px 14px; min-height: 44px; font-size: 14px; font-weight: 650; color: var(--muted); }
 .view-switch button + button { border-left: 1px solid var(--rule); }
@@ -192,6 +199,8 @@ footer { background: var(--ink); color: #f8f8f4; }
   .archive, .practice, .desk, .contact { padding-block: 34px; }
   .filters { gap: 5px; margin-block: 17px 12px; }
   .filters button { padding-inline: 10px; }
+  .sub-filters { gap: 5px; padding: 6px 7px; }
+  .sub-filters button { padding-inline: 10px; font-size: 14px; }
   .note summary { grid-template-columns: 1fr auto; gap: 6px 10px; padding-block: 16px; }
   .measure { grid-column: 1; display: flex; align-items: baseline; gap: 6px; }
   .number { font-size: 23px; }

@@ -24,6 +24,7 @@
         <button type="button" data-view="list" aria-pressed="false">리스트</button>
       </div>
     </div>
+    <div class="sub-filters" role="group" aria-label="AI 건축·업무 활용 세부 분야" hidden>$sub_filters</div>
     <p class="sr" id="result-count" aria-live="polite"></p>
     <div class="record-collection" data-view="grid">$notes</div>
   </div></section>
@@ -82,12 +83,17 @@
   }
 
   const filters = document.querySelector('.filters');
+  const subFilters = document.querySelector('.sub-filters');
+  const subButtons = subFilters ? [...subFilters.querySelectorAll('button')] : [];
   const viewSwitch = document.querySelector('.view-switch');
   const collection = document.querySelector('.record-collection');
   const cards = [...document.querySelectorAll('.record-card')];
+  const resultCount = document.getElementById('result-count');
+  const AI_CATEGORY = "AI 건축·업무 활용";
   const savedView = localStorage.getItem('mijian_records_view') || 'grid';
   const params = new URLSearchParams(location.search);
   const paramTopic = TOPIC_ALIASES[params.get('topic') || params.get('cat') || ''];
+  const paramSub = params.get('sub') || '';
   const savedInterest = TOPIC_ALIASES[localStorage.getItem('mijian_interest_cat') || ''];
   if (paramTopic) {
     applyHero(paramTopic);
@@ -95,6 +101,9 @@
   } else if (savedInterest) {
     applyHero(savedInterest);
   }
+
+  let topic = '';
+  let subtopic = '';
 
   function applyView(mode) {
     collection.dataset.view = mode;
@@ -108,22 +117,60 @@
   viewSwitch.hidden = false;
   applyView(savedView);
 
+  // 대분류 + 세부분류 두 조건을 같이 본다. AI 분류를 고를 때만 세부 탭이 열린다.
+  function render() {
+    const isAI = topic === AI_CATEGORY;
+    subFilters.hidden = !isAI;
+    for (const button of subButtons) button.setAttribute('aria-pressed', String((button.value || '') === subtopic));
+    let shown = 0;
+    for (const card of cards) {
+      const topicOK = !topic || card.dataset.topic === topic;
+      const subOK = !(isAI && subtopic) || card.dataset.subtopic === subtopic;
+      const poolOnly = card.dataset.extra === '1' && !isAI;
+      card.hidden = !topicOK || !subOK || poolOnly;
+      if (!card.hidden) shown++;
+    }
+    return shown;
+  }
+
+  function announce(shown) {
+    resultCount.textContent = '표시한 기록 ' + shown + '편';
+  }
+
+  function selectTopic(value) {
+    topic = value;
+    subtopic = '';
+    for (const button of filters.querySelectorAll('button')) {
+      button.setAttribute('aria-pressed', String(button.value === topic));
+    }
+    applyHero(topic || DEFAULT_HERO_CAT);
+    try {
+      if (topic) localStorage.setItem('mijian_interest_cat', topic);
+      else localStorage.removeItem('mijian_interest_cat');
+    } catch (_) {}
+    announce(render());
+  }
+
+  render();
+  if (paramTopic) {
+    selectTopic(paramTopic);
+    if (paramTopic === AI_CATEGORY && paramSub && subButtons.some(b => b.value === paramSub)) {
+      subtopic = paramSub;
+      announce(render());
+    }
+  }
+
   filters.addEventListener('click', event => {
     const selected = event.target.closest('button');
     if (!selected) return;
-    for (const button of filters.querySelectorAll('button')) {
-      button.setAttribute('aria-pressed', String(button === selected));
-    }
-    for (const card of cards) {
-      card.hidden = Boolean(selected.value && card.dataset.topic !== selected.value);
-    }
-    const targetCat = selected.value || DEFAULT_HERO_CAT;
-    applyHero(targetCat);
-    try {
-      if (selected.value) localStorage.setItem('mijian_interest_cat', selected.value);
-      else localStorage.removeItem('mijian_interest_cat');
-    } catch (_) {}
-    document.getElementById('result-count').textContent = '표시한 기록 ' + cards.filter(c => !c.hidden).length + '편';
+    selectTopic(selected.value || '');
+  });
+
+  subFilters.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    subtopic = button.value || '';
+    announce(render());
   });
 
   viewSwitch.addEventListener('click', event => {
