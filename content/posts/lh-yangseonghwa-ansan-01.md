@@ -4,7 +4,7 @@ date: 2026-12-14
 category: 위반건축물 양성화
 tags: 위반건축물, 양성화, 특정건축물 사전심의, 전세사기피해주택, 다세대주택, LH 매입, 안산시
 summary: LH가 매입한 전세사기 피해주택 가운데 안산시 다세대주택 한 세대. 베란다 확장과 다용도실 14.04㎡가 연면적을 564.60㎡에서 578.64㎡로 밀어 올렸고, 용적률도 214.60%에서 219.93%가 됐습니다. 사전심의 신청서·현장조사서·결정서의 수치를 그대로 놓고 산수를 맞춰 본 기록입니다.
-cover: assets/posts/lh-yangseonghwa-ansan-01/slide-01.jpg
+cover: assets/posts/lh-yangseonghwa-ansan-01/cover.jpg
 cover_alt: 안산시 다세대주택 위반건축물 양성화 사전심의 완료 사례 표지
 slug: lh-yangseonghwa-ansan-01
 order: 1
