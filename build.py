@@ -246,7 +246,14 @@ def inline(text):
         return f"\x00{len(codes) - 1}\x00"
 
     t = re.sub(r"`([^`]+)`", stash, t)
-    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', t)
+    def _link(m):
+        label, href = m.group(1), m.group(2)
+        # 글 주소가 /posts/<slug>/ 이므로 상대 경로(assets/files/…)는 루트 기준으로 바꿔야 열린다.
+        if not re.match(r"^(https?:|mailto:|tel:|#|/)", href):
+            href = "/" + href.lstrip("./")
+        return f'<a href="{href}">{label}</a>'
+
+    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", _link, t)
     t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", t)
     t = re.sub(r"\x00(\d+)\x00", lambda m: f"<code>{codes[int(m.group(1))]}</code>", t)

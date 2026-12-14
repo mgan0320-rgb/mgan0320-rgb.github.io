@@ -50,7 +50,7 @@
         <div class="card-meta">
           <span class="chip chip-ai">AI 건축·업무 활용</span>
           <time datetime="2026-12-13">2026. 12. 13.</time>
-          <span class="read-time">약 9분</span>
+          <span class="read-time">약 10분</span>
         </div>
         <h1 class="post-title">[AI 실무 ⑬] 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다 — 엑셀 매크로로 접는 구조 육안점검 사진첩</h1>
         <p class="post-summary">결함정리 시트에 리스트만 채우면 사진첩 시트가 4행 블록으로 다시 만들어지고, 결함 내용이 좌우 칸에 옮겨지고, 사진 폴더에서 네 자리 번호가 맞는 사진이 8.3 × 6.2cm로 가운데 놓이고, 인쇄영역이 A2:H(마지막+1)로 12행마다 끊깁니다. 버튼 네 번입니다. 그 네 버튼이 실제로 세는 숫자와, 매크로가 하지 않는 일을 적었습니다.</p>
@@ -64,6 +64,8 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-01.jpg" alt="슬라이드 1 — 표지 — 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다</figcaption></figure>
 <p>⑨편부터 ⑫편까지는 웹 화면 이야기였습니다. 셀레니움이 크롬을 열고, 시스템의 칸을 채우고, 저장 알림을 넘겼습니다. 이번 편은 각도가 다릅니다. <strong>크롬도, 파이썬도 없습니다.</strong> 엑셀 파일 하나 안에서 시작하고 끝납니다.</p>
 <p>이 편의 근거는 두 가지입니다. <code>260812-구조육안점검.xlsm</code> 파일의 시트 세 개, 그리고 그 안에 든 VBA 모듈 11개입니다. 시트는 셀 하나까지 열어 봤고, 매크로는 코드를 줄 단위로 읽었습니다. 여기 적는 숫자는 전부 그 안에 있는 값입니다.</p>
+<p>이 파일은 아래에서 내려받으실 수 있습니다. 글에 실린 화면과 같은 파일이고, 사진 자리에 들어 있던 현장 사진은 예시용 그림으로 바꾸어 두었습니다.</p>
+<p><strong><a href="/assets/files/structural-inspection-photo-macro.xlsm">구조 육안·강화점검 사진첩 매크로 양식 내려받기 (XLSM, 96KB)</a></strong> — 결함정리·사진첩·상태평가(구) 세 시트, VBA 모듈 11개, 매크로 단추 네 개가 그대로 들어 있습니다. 받아서 결함정리 시트의 리스트를 본인 현장으로 바꾸면 그대로 쓰실 수 있습니다.</p>
 <h2>1. 리스트는 이미 있는데, 사진첩은 손으로 만들었다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-02.jpg" alt="슬라이드 2 — 시트 세 개: 리스트, 사진첩, 옛 양식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 시트 세 개: 리스트, 사진첩, 옛 양식</figcaption></figure>
 <p>현장에서 결함을 보면 리스트에 적습니다. 어느 층 어느 실의 어느 부재에, 어떤 결함이, 얼마 크기로 있는지. 그 리스트를 만드는 일은 오래 걸리지만, 끝나면 남습니다.</p>
@@ -135,7 +137,7 @@
 <p>사진첩을 만들던 오후가 버튼 네 번이 되었습니다. 그 오후에 하던 일을 없앤 게 아니라, 사진을 고르고 이름을 붙이고 등급을 판단하는 일에 쓸 수 있게 남겨 둔 것입니다.</p>
 <p>읽어 주셔서 감사합니다.</p>
 <hr />
-<p><em>이 글은 <code>260812-구조육안점검.xlsm</code>의 시트 세 개(결함정리·사진첩·상태평가(구))와 그 안의 VBA 모듈 11개를 직접 열어 확인한 내용만 적었습니다. 행·열 수, 판재면적 3000×2400, 사진 23장, 블록 12개, 사진 자리 24칸, 사진 8.3×6.2cm, 사진 자리 높이 180pt, 12행 페이지 구분, A2:H 인쇄영역, 앞/뒤 네 자리 매칭은 파일과 코드에 적힌 값 그대로입니다. 실제 건축물명·주소·현장 사진은 넣지 않았고, 예시는 파일 안의 일반적인 결함 표기(층·실·부재·결함 유형)만 옮겼습니다.</em></p>
+<p><em>이 글은 <code>260812-구조육안점검.xlsm</code>의 시트 세 개(결함정리·사진첩·상태평가(구))와 그 안의 VBA 모듈 11개를 직접 열어 확인한 내용만 적었습니다. 행·열 수, 판재면적 3000×2400, 사진 23장, 블록 12개, 사진 자리 24칸, 사진 8.3×6.2cm, 사진 자리 높이 180pt, 12행 페이지 구분, A2:H 인쇄영역, 앞/뒤 네 자리 매칭은 파일과 코드에 적힌 값 그대로입니다. 실제 건축물명·주소·현장 사진은 넣지 않았고, 내려받기 파일의 사진 자리도 예시용 그림으로 바꾸었습니다. 예시는 파일 안의 일반적인 결함 표기(층·실·부재·결함 유형)만 옮겼습니다.</em></p>
       </div>
       <div class="post-tags"><span class="tag">#구조 육안점검</span><span class="tag">#사진첩</span><span class="tag">#엑셀 매크로</span><span class="tag">#VBA</span><span class="tag">#결함정리</span><span class="tag">#사진 배치</span><span class="tag">#인쇄영역</span><span class="tag">#자동화</span></div>
       <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-practice-13-structural-inspection-photo-album" data-title="[AI 실무 ⑬] 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다 — 엑셀 매크로로 접는 구조 육안점검 사진첩">
