@@ -465,6 +465,10 @@ def parse_post(path):
             "본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요."
         )
 
+    # 글별 안내 문구를 직접 적은 경우 그것을 쓴다(분류 기본 문구보다 우선).
+    if meta.get("disclaimer"):
+        disclaimer = meta["disclaimer"]
+
     return {
         "title": title,
         "slug": slug,
