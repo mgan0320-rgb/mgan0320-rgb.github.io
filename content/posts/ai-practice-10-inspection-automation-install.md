@@ -36,9 +36,9 @@ order: 10
 
 ②③④는 아래에서 바로 받으실 수 있습니다. ①은 55MB짜리 압축 파일이라 이 글에 붙이지 않고, Drive 링크로 걸었습니다.
 
-**[생애이력 자동화 엑셀 내려받기 (XLSM, 28KB)](assets/files/inspection-lifecycle-macro.xlsm)** — 「자동입력 / 실행」 버튼이 든 엑셀입니다. 아이디·비밀번호 칸(C14·C15)은 비워 두었으니, 받으신 뒤 본인 계정으로 채워 넣으십시오.
+**[생애이력 자동화 엑셀 내려받기 (XLSM, 32KB)](assets/files/inspection-lifecycle-macro.xlsm)** — 「자동입력 / 실행」 버튼이 든 엑셀입니다. 아이디·비밀번호 칸(C14·C15)에는 배포용 공용 계정이 미리 들어 있습니다. 그대로 두고 쓰시면 되고, 이 계정은 구글 시트의 허용 목록을 조회하고 사용 기록을 남기는 데 쓰입니다.
 
-**[사진분류 자동화 엑셀 내려받기 (XLSM, 29KB)](assets/files/inspection-photoclass-macro.xlsm)** — 「사진분류」 버튼이 든 엑셀입니다. 이 파일도 아이디·비밀번호 칸(D1·D2)이 비어 있습니다.
+**[사진분류 자동화 엑셀 내려받기 (XLSM, 33KB)](assets/files/inspection-photoclass-macro.xlsm)** — 「사진분류」 버튼이 든 엑셀입니다. 이 파일도 아이디·비밀번호 칸(D1·D2)에 같은 공용 계정이 들어 있습니다.
 
 **[보고서 양식 내려받기 (XLSX, 26KB)](assets/files/inspection-report-template.xlsx)** — 항목 47개 × 3줄, 142행짜리 표입니다.
 
@@ -145,8 +145,8 @@ order: 10
 이 글에서 말한 다섯 개입니다. 어디에 두어도 되지만, 압축을 푼 프로그램 폴더 옆에 두면 찾기 쉽습니다.
 
 - **[자동화 프로그램(BLCM) 압축 파일 — 260722-BLCM.zip (Drive, 55MB)](https://drive.google.com/file/d/1k8NGJC4XVF-zdBTQYzSqnNgW--azAeJx/view?usp=sharing)** — 풀면 `260707-BLCM` 폴더가 생깁니다.
-- **[생애이력 자동화 엑셀 (XLSM, 28KB)](assets/files/inspection-lifecycle-macro.xlsm)** — 아이디·비밀번호 칸(C14·C15)은 비워 두었습니다.
-- **[사진분류 자동화 엑셀 (XLSM, 29KB)](assets/files/inspection-photoclass-macro.xlsm)** — 아이디·비밀번호 칸(D1·D2)은 비워 두었습니다.
+- **[생애이력 자동화 엑셀 (XLSM, 32KB)](assets/files/inspection-lifecycle-macro.xlsm)** — 아이디·비밀번호 칸(C14·C15)에 공용 계정이 들어 있습니다.
+- **[사진분류 자동화 엑셀 (XLSM, 33KB)](assets/files/inspection-photoclass-macro.xlsm)** — 아이디·비밀번호 칸(D1·D2)에 공용 계정이 들어 있습니다.
 - **[보고서 양식 (XLSX, 26KB)](assets/files/inspection-report-template.xlsx)** — 항목 47개 × 3줄, 142행.
 - **[추가 설치 프로그램 (SeleniumBasic·ChromeSetup) — 설치 안내 페이지](https://app.notion.com/p/1cebc680d736807687bec64d8ea2369e)** — Notion 페이지에서 받으십시오.
 
@@ -154,4 +154,4 @@ order: 10
 
 ---
 
-*이 글은 내려받은 압축 파일과 엑셀 두 개, 보고서 양식, 프로그램 폴더의 `config.json`·`scenario.json`·`NOTICE.txt`, 그리고 설치 안내 페이지의 순서를 직접 열어 확인하고 적었습니다. 파일 280개·132MB·55MB와 `SeleniumBasic-2.0.9.0`의 이름은 압축 파일에서, 매크로 이름과 버튼은 엑셀 파일 안에서 확인했습니다. 프로그램 압축 파일(①)은 Drive 주소를, 추가 설치 프로그램(⑤)은 Notion 설치 안내 페이지 주소를 걸었고, 엑셀 두 개와 보고서 양식은 이 사이트에서 내려받을 수 있게 붙였습니다. 엑셀에 들어 있던 계정 아이디·비밀번호는 칸을 비워 두었습니다. 원문에 없는 수치·날짜는 만들지 않았습니다.*
+*이 글은 내려받은 압축 파일과 엑셀 두 개, 보고서 양식, 프로그램 폴더의 `config.json`·`scenario.json`·`NOTICE.txt`, 그리고 설치 안내 페이지의 순서를 직접 열어 확인하고 적었습니다. 파일 280개·132MB·55MB와 `SeleniumBasic-2.0.9.0`의 이름은 압축 파일에서, 매크로 이름과 버튼은 엑셀 파일 안에서 확인했습니다. 프로그램 압축 파일(①)은 Drive 주소를, 추가 설치 프로그램(⑤)은 Notion 설치 안내 페이지 주소를 걸었고, 엑셀 두 개와 보고서 양식은 이 사이트에서 내려받을 수 있게 붙였습니다. 엑셀의 아이디·비밀번호 칸은 원본에 들어 있던 공용 계정 그대로 두었습니다. 원문에 없는 수치·날짜는 만들지 않았습니다.*
