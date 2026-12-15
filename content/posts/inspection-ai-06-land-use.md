@@ -13,11 +13,11 @@ slug: inspection-ai-06-land-use
 
 정기점검 착수자료 시리즈 여섯 번째는 **⑥ 토지이용계획**입니다. 이 자료는 다른 자료와 성격이 조금 다릅니다. **로그인이 필요 없습니다.** 그래서 사람을 부르지 않고 AI 혼자 끝낼 수 있고, [④ 배치도](/posts/inspection-ai-04-site-plan/)가 처리되기를 기다리는 1~3분 사이에 먼저 받아 둡니다.
 
-![슬라이드 2 — 버려지는 대기 시간의 생산적 전환](assets/posts/inspection-ai-06-land-use/slide-02.jpg)
+![표지 — 토지이용계획 확인](assets/posts/inspection-ai-06-land-use/cover.jpg)
 
 > 이번 편의 실제 화면은 고객 건물이 아니라 **저희 사무소가 있는 대지**로 열람한 것입니다. 공개 정보라 그대로 실었습니다.
 
-![표지 — 토지이용계획 확인](assets/posts/inspection-ai-06-land-use/cover.jpg)
+![슬라이드 2 — 버려지는 대기 시간의 생산적 전환](assets/posts/inspection-ai-06-land-use/slide-02.jpg)
 
 ## 착수자료 9가지 중 여섯 번째
 
