@@ -33,11 +33,11 @@ slug: inspection-ai-01-notice
 
 점검기관 계정으로 **사람이 로그인**합니다. 저희는 점검기관이 여럿이라, AI가 화면 상단의 로그인 계정을 보고 어느 회사 건인지 판별해 저장할 폴더를 고릅니다. 생애이력 시스템은 로그인 세션이 짧은 편이라, 작업 중에 끊기면 AI가 다시 로그인을 요청합니다.
 
-![슬라이드 4 — 유일한 수동 작업, 시스템 접속](assets/posts/inspection-ai-01-notice/slide-04.jpg)
-
 ## 5단계 — 누가 무엇을 하나
 
 ![슬라이드 3 — 사람과 AI의 역할 분담, 5단계](assets/posts/inspection-ai-01-notice/slide-03.jpg)
+
+![슬라이드 4 — 유일한 수동 작업, 시스템 접속](assets/posts/inspection-ai-01-notice/slide-04.jpg)
 
 AI는 점검현황 목록을 **페이지마다 끝까지** 읽어 No·구분·통보일·주소·동 수·진행구분을 표로 정리합니다. 그다음 대상 건을 고릅니다.
 
