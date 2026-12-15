@@ -57,7 +57,6 @@
 <h2 id="sec1">착수자료 9가지 중 첫 번째</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-01-notice/slide-02.jpg" alt="슬라이드 2 — 아홉 가지 자료의 출발점" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 아홉 가지 자료의 출발점</figcaption></figure>
 <ul><li><strong>주소·동명</strong>: <a href="/posts/inspection-ai-03-building-register/">③ 건축물대장</a>, <a href="/posts/inspection-ai-04-site-plan/">④ 배치도</a>, ⑥~⑨ 조회에 그대로 들어갑니다.</li><li><strong>점검기한</strong>: 프로젝트 폴더 이름, 일정표, 보고서 추진일정의 끝점입니다.</li><li><strong>무량판 표기·점검대상 근거</strong>: <a href="/posts/inspection-ai-05-fee/">⑤ 업무대가</a>의 4개 항목 판단에 씁니다.</li></ul>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-01-notice/slide-08.jpg" alt="슬라이드 8 — 추출된 정보의 세 가지 주요 용도" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 추출된 정보의 세 가지 주요 용도</figcaption></figure>
 <h2 id="sec2">통보는 여기로 온다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-01-notice/capture-01.jpg" alt="캡처 1 — 건축물 생애이력 관리 시스템 첫 화면(로그인 전)" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 건축물 생애이력 관리 시스템 첫 화면(로그인 전)</figcaption></figure>
 <p>점검기관 계정으로 <strong>사람이 로그인</strong>합니다. 저희는 점검기관이 여럿이라, AI가 화면 상단의 로그인 계정을 보고 어느 회사 건인지 판별해 저장할 폴더를 고릅니다. 생애이력 시스템은 로그인 세션이 짧은 편이라, 작업 중에 끊기면 AI가 다시 로그인을 요청합니다.</p>
@@ -71,6 +70,7 @@
 <h2 id="sec4">통보서 한 장에서 읽는 값</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-01-notice/slide-07.jpg" alt="슬라이드 7 — 통보서에서 추출하는 여덟 가지 정보" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 통보서에서 추출하는 여덟 가지 정보</figcaption></figure>
 <p>통보서를 열면 AI가 점검기한, 사용승인일, 점검대상 근거, 통보번호, 동명, 지정방식, <strong>무량판 표기 여부</strong>, 통보 기관을 읽습니다. 통보서는 PDF로 저장합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-01-notice/slide-08.jpg" alt="슬라이드 8 — 추출된 정보의 세 가지 주요 용도" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 추출된 정보의 세 가지 주요 용도</figcaption></figure>
 <p>이 값들로 프로젝트 폴더 이름이 정해집니다.</p>
 <div class="code-block"><pre><code>{통보일 YYMMDD}-{주소}({건축물명}～{점검기한 YY.MM.DD.})({관리계획서 수립|미수립})\0. 착수자료\</code></pre></div>
 <p>폴더 이름의 마지막 괄호는 다음 편 <a href="/posts/inspection-ai-02-management-plan/">② 관리계획서 수립 여부</a>에서 정해집니다. 그래서 폴더는 <strong>이름이 다 정해진 뒤 한 번에</strong> 만듭니다. 취소·독촉 같은 진행 상태 단어는 넣지 않습니다. 상태는 바뀌지만 폴더 이름은 남기 때문입니다.</p>

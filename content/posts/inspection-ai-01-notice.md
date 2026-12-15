@@ -27,8 +27,6 @@ slug: inspection-ai-01-notice
 - **점검기한**: 프로젝트 폴더 이름, 일정표, 보고서 추진일정의 끝점입니다.
 - **무량판 표기·점검대상 근거**: [⑤ 업무대가](/posts/inspection-ai-05-fee/)의 4개 항목 판단에 씁니다.
 
-![슬라이드 8 — 추출된 정보의 세 가지 주요 용도](assets/posts/inspection-ai-01-notice/slide-08.jpg)
-
 ## 통보는 여기로 온다
 
 ![캡처 1 — 건축물 생애이력 관리 시스템 첫 화면(로그인 전)](assets/posts/inspection-ai-01-notice/capture-01.jpg)
@@ -55,6 +53,8 @@ AI는 점검현황 목록을 **페이지마다 끝까지** 읽어 No·구분·�
 ![슬라이드 7 — 통보서에서 추출하는 여덟 가지 정보](assets/posts/inspection-ai-01-notice/slide-07.jpg)
 
 통보서를 열면 AI가 점검기한, 사용승인일, 점검대상 근거, 통보번호, 동명, 지정방식, **무량판 표기 여부**, 통보 기관을 읽습니다. 통보서는 PDF로 저장합니다.
+
+![슬라이드 8 — 추출된 정보의 세 가지 주요 용도](assets/posts/inspection-ai-01-notice/slide-08.jpg)
 
 이 값들로 프로젝트 폴더 이름이 정해집니다.
 
