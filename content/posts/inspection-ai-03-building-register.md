@@ -28,7 +28,7 @@ slug: inspection-ai-03-building-register
 
 ## 착수자료 9가지 중 세 번째
 
-![그림 1 — 통보현황의 주소 하나로 착수자료 9가지](assets/posts/inspection-ai-03-building-register/fig-01.jpg)
+![슬라이드 2 — 주소 하나로 시작하는 아홉 가지 착수 자료](assets/posts/inspection-ai-03-building-register/slide-02.jpg)
 
 모든 일은 **통보현황**에서 시작합니다. 허가권자가 점검대상을 통보하면 건축물 생애이력 관리 시스템의 점검현황 목록에 주소가 뜹니다. 이 주소를 AI에게 넘기면, 나머지 여덟 가지 자료를 정해진 순서대로 발급·저장하고 검증합니다. 사람이 할 일은 **로그인과 승인**, 그리고 **마지막 확인**입니다.
 
@@ -36,22 +36,30 @@ slug: inspection-ai-03-building-register
 
 정기점검은 [건축물관리법 제13조](https://news.seoul.go.kr/citybuild/archives/29818)에 따라 소유자·관리자가 실시하고 그 결과를 허가권자에게 보고하는 제도이고, 점검의 방법과 업무대가는 국토교통부 고시 「건축물관리점검지침」이 정합니다. 착수 단계에서 건축물대장이 먼저 필요한 이유는 간단합니다. **뒤에 오는 거의 모든 판단이 대장의 숫자에서 나오기 때문**입니다.
 
+![슬라이드 3 — 모든 판단의 기준이 되는 건축물대장](assets/posts/inspection-ai-03-building-register/slide-03.jpg)
+
 - 업무대가 계산기의 **용도 계수, 경과년수, 연면적**
 - 업무대가 4개 항목 중 **구조강화점검**(사용승인 20년)과 **급배수·냉난방·환기 생략**(연면적 1만㎡) 판단
 - 승강기 검색과 위치도에 쓰는 **도로명주소**
 - 이번이 몇 번째 점검인지 알려 주는 **정기점검 이력**
 
+![슬라이드 4 — 다음 단계를 결정하는 문서 속 핵심 수치](assets/posts/inspection-ai-03-building-register/slide-04.jpg)
+
 ## 발급 5단계 — 누가 무엇을 하나
 
-![그림 2 — 건축물대장 발급 5단계, AI와 사람의 역할](assets/posts/inspection-ai-03-building-register/fig-02.jpg)
+![슬라이드 5 — 사람과 인공지능이 나누어 일하는 5단계](assets/posts/inspection-ai-03-building-register/slide-05.jpg)
 
 ### 1단계. 주소와 대상 확인 (AI)
 
 통보현황의 지번과 건축물명을 세움터 검색 후보와 대조합니다. 저희는 지시를 대부분 말로 하는데, 음성 입력 오타는 조회 결과와 맞춰 AI가 바로잡고, 다른 건물일 가능성이 있으면 짧게 묻습니다.
 
+![슬라이드 6 — 1단계: 주소와 대상 건물 교차 확인](assets/posts/inspection-ai-03-building-register/slide-06.jpg)
+
 ### 2단계. 세움터 로그인 (사람)
 
 ![캡처 1 — 세움터 발급서비스 로그인 전 화면](assets/posts/inspection-ai-03-building-register/capture-01.jpg)
+
+![슬라이드 7 — 2단계: 사람의 손으로 진행하는 안전한 접속](assets/posts/inspection-ai-03-building-register/slide-07.jpg)
 
 여기서 AI는 멈춥니다. **아이디·비밀번호·공동인증서는 사람이 직접** 입력합니다. AI에게 비밀번호를 알려 주지도, 저장된 비밀번호 자동완성을 누르게 하지도 않습니다. 로그인이 끝나면 "완료" 한마디로 다음 단계가 이어집니다.
 
@@ -61,7 +69,7 @@ slug: inspection-ai-03-building-register
 
 어떤 대장을 뗄지는 조회 결과로 정합니다.
 
-![그림 3 — 대장 종류와 동 수에 따른 판단 기준](assets/posts/inspection-ai-03-building-register/fig-03.jpg)
+![슬라이드 8 — 3단계: 조건에 맞는 문서 검색과 선택](assets/posts/inspection-ai-03-building-register/slide-08.jpg)
 
 - **집합건축물, 동 하나**: 표제부 1건. 예시 건은 '동명칭없음' 하나만 있는 단일 동 오피스텔이었고, 전유부가 224건 있었지만 받지 않았습니다.
 - **집합건축물, 동 여럿**: 총괄표제부와 대상 동의 표제부.
@@ -73,11 +81,13 @@ slug: inspection-ai-03-building-register
 
 신청 뒤 '발급' 버튼은 출력용 팝업을 엽니다. 처음 해 볼 때는 브라우저가 이 팝업을 막아서 제가 직접 눌렀고, "발급 → 인쇄 아이콘 → PDF, 가로 방향 → 저장" 순서로 저장된다는 걸 확인했습니다. 지금은 이 경험을 지침에 적어 두어서, AI가 같은 탭에서 출력 화면을 열고 PDF로 받습니다. 막히면 그때만 사람에게 한 번 눌러 달라고 합니다.
 
+![슬라이드 9 — 4단계: 사람의 최종 승인과 안전한 문서 저장](assets/posts/inspection-ai-03-building-register/slide-09.jpg)
+
 ### 5단계. 검증·값 추출 → 점검책임자 확인 (AI → 사람)
 
 AI는 받은 PDF를 열어 **쪽수, 소재지, 건축물명, 발급일**을 대조합니다. 예시 건은 4쪽(표제부 갑 2쪽, 을 건축물현황, 을 변동사항)이었고 누락이 없었습니다. 그다음 다음 단계에 쓸 값을 뽑습니다.
 
-![그림 4 — 대장에서 뽑은 값과 그 쓰임](assets/posts/inspection-ai-03-building-register/fig-04.jpg)
+![슬라이드 10 — 5단계: 내용 검증과 필수 정보 추출](assets/posts/inspection-ai-03-building-register/slide-10.jpg)
 
 ## AI에게 준 지침 — 스킬은 이렇게 생겼다
 
@@ -115,7 +125,7 @@ AI는 받은 PDF를 열어 **쪽수, 소재지, 건축물명, 발급일**을 대
 
 ## 점검책임자가 확인할 것, 주의사항
 
-![그림 5 — 점검책임자 확인 사항과 주의사항](assets/posts/inspection-ai-03-building-register/fig-05.jpg)
+![슬라이드 11 — 보완: 정식 출력본 확인과 표시 검증](assets/posts/inspection-ai-03-building-register/slide-11.jpg)
 
 AI가 "완료"라고 보고해도 점검책임자가 마지막으로 봅니다.
 
@@ -155,3 +165,5 @@ AI가 출력 화면의 PDF 버튼으로 받은 파일에는 위쪽 **발급확�
 건축물대장 발급은 몇 분이면 끝나는 일입니다. 하지만 정기점검이 몰리는 시기에는 이런 몇 분짜리 일이 수십 건 쌓이고, 그 사이에 주소를 잘못 넣거나 동을 잘못 고르는 실수도 생깁니다. AI에게 맡긴 건 **반복과 대조**이고, 사람에게 남긴 건 **로그인, 승인, 그리고 확인**입니다.
 
 다음 편은 **④ 배치도(건축물현황도) 발급**입니다. 배치도는 한 번만 발급되기 때문에 건축물대장보다 조심할 것이 하나 더 있습니다.
+
+![슬라이드 12 — 핵심 정리: 효율적이고 안전한 협업 체계](assets/posts/inspection-ai-03-building-register/slide-12.jpg)

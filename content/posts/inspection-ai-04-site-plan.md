@@ -21,7 +21,7 @@ slug: inspection-ai-04-site-plan
 
 ## 착수자료 9가지 중 네 번째
 
-![그림 1 — 시리즈 지도와 배치도가 필요한 이유](assets/posts/inspection-ai-04-site-plan/fig-01.jpg)
+![슬라이드 2 — 현장 파악과 점검 범위의 필수 기준](assets/posts/inspection-ai-04-site-plan/slide-02.jpg)
 
 배치도는 현장에 가기 전에 머릿속에 대지를 그려 보는 자료입니다.
 
@@ -31,29 +31,35 @@ slug: inspection-ai-04-site-plan
 
 저희는 착수자료를 받은 뒤 관리단에 보낼 사전 체크리스트를 만드는데, 그 체크리스트의 범위(어느 동, 주차장, 옥외 시설)를 정할 때 배치도를 가장 많이 봅니다.
 
+![슬라이드 3 — 단 한 번만 출력되는 발급 조건](assets/posts/inspection-ai-04-site-plan/slide-03.jpg)
+
 ## 발급 5단계 — 누가 무엇을 하나
 
-![그림 2 — 배치도 발급 5단계, AI와 사람의 역할](assets/posts/inspection-ai-04-site-plan/fig-02.jpg)
+![슬라이드 4 — 기계와 사람이 협업하는 발급 5단계](assets/posts/inspection-ai-04-site-plan/slide-04.jpg)
 
 ### 1~2단계. 메뉴 고르고 주소 조회 (AI)
 
 세움터 '건축물현황도 발급'에서 **배치도만** 고릅니다. 평면도는 받지 않습니다. 주소와 동은 ③ 건축물대장에서 확정한 값을 그대로 씁니다. 집합건축물이면 호 목록이 펼쳐져 조회 결과를 가리는 일이 있는데, AI가 목록을 닫고 조회합니다.
 
+![슬라이드 5 — 1~2단계: 정확한 도면 종류와 대상 지정](assets/posts/inspection-ai-04-site-plan/slide-05.jpg)
+
 ### 3단계. 담기 → 발급 신청 승인 (사람)
 
 '신청하기'는 민원 제출이라 사람이 승인합니다. 처음 지시할 때 "대장과 배치도 발급까지"라고 말해 두면 한 번의 승인으로 둘 다 진행합니다. 시험해 보니 배치도를 담은 뒤 화면이 다시 그려지면서 버튼이 사라진 것처럼 보이는 경우가 있었습니다. 이때 화면에 '총 1건의 민원'이 남아 있으면 그대로 신청하면 된다는 것을 지침에 적어 두었습니다.
+
+![슬라이드 6 — 3단계: 유일하게 사람이 개입하는 신청 승인](assets/posts/inspection-ai-04-site-plan/slide-06.jpg)
 
 ### 4단계. 처리 대기 → 그동안 다른 자료 먼저 (AI)
 
 배치도는 신청하자마자 나오지 않습니다. 시험 건에서는 약 3분 뒤에 '발급' 버튼이 생겼습니다.
 
-![그림 3 — 배치도 처리 대기 시간 동안 다른 자료를 먼저 받는 순서](assets/posts/inspection-ai-04-site-plan/fig-03.jpg)
+![슬라이드 7 — 4단계: 대기 시간을 활용한 동시 작업](assets/posts/inspection-ai-04-site-plan/slide-07.jpg)
 
 이 시간을 그냥 기다리지 않습니다. **로그인이 필요 없는** ⑥ 토지이용계획(토지이음)과 ⑦ 승강기 검사이력(국가승강기정보센터)을 먼저 받고 돌아와 신청내역을 다시 엽니다. 사람을 부를 일이 없는 작업을 대기 시간에 끼워 넣는 것, 이게 착수자료 아홉 가지를 한 번에 끝내는 요령입니다.
 
 ### 5단계. PDF 버튼 확인 → 한 번 저장 → 검증 (AI → 사람)
 
-![그림 4 — 한 번뿐인 발급이라 더 조심하는 세 가지](assets/posts/inspection-ai-04-site-plan/fig-04.jpg)
+![슬라이드 8 — 5단계: 실패를 막는 세 가지 안전장치](assets/posts/inspection-ai-04-site-plan/slide-08.jpg)
 
 1. **누르기 전에 확인.** 출력 화면에 PDF 버튼이 실제로 보이는지 화면을 먼저 보고 누릅니다.
 2. **받자마자 회수.** 다운로드된 파일은 바로 작업 폴더로 옮기고 크기를 봅니다. 저희 시험 건들은 450~600KB 사이였습니다. 이보다 훨씬 작으면 빈 파일을 의심합니다.
@@ -83,7 +89,7 @@ slug: inspection-ai-04-site-plan
 
 ## 점검책임자가 확인할 것, 주의사항
 
-![그림 5 — 배치도를 받고 점검책임자가 확인하는 다섯 가지](assets/posts/inspection-ai-04-site-plan/fig-05.jpg)
+![슬라이드 11 — 최종 점검 책임자가 확인해야 할 다섯 가지](assets/posts/inspection-ai-04-site-plan/slide-11.jpg)
 
 1. 대지 위치·지번이 **통보현황·대장과 같은가**
 2. 배치도의 동 수가 **대장의 동 구성과 맞는가**
@@ -93,6 +99,8 @@ slug: inspection-ai-04-site-plan
 
 건축물현황도는 허가·사용승인 당시의 도면입니다. 그 뒤에 생긴 증축, 용도 변경, 가설물은 도면에 없을 수 있습니다. 배치도는 "현장이 이럴 것이다"가 아니라 **"현장에서 무엇이 달라졌는지 찾기 위한 기준"**으로 봅니다.
 
+![슬라이드 9 — 달라진 현장을 찾아내는 절대적 기준점](assets/posts/inspection-ai-04-site-plan/slide-09.jpg)
+
 ### 실제 보완 사례 — 배치도에서도 같은 차이
 
 ![그림 7 — AI가 받은 배치도와 원본 비교 (내용은 흐림 처리)](assets/posts/inspection-ai-04-site-plan/fig-07-compare.jpg)
@@ -101,7 +109,7 @@ slug: inspection-ai-04-site-plan
 
 ## Claude로도, ChatGPT로도
 
-![그림 6 — 같은 지침을 Claude와 ChatGPT에 모두 쓰는 방식](assets/posts/inspection-ai-04-site-plan/fig-06.jpg)
+![슬라이드 10 — 도구보다 중요한 명확한 작업 지침](assets/posts/inspection-ai-04-site-plan/slide-10.jpg)
 
 저희는 이 착수 절차를 **Claude와 ChatGPT 양쪽으로** 돌려 보고 있습니다. 둘 다 브라우저를 직접 조작해 같은 결과물을 만들어 냅니다.
 
@@ -110,5 +118,7 @@ slug: inspection-ai-04-site-plan
 ## 마치며
 
 배치도 발급은 짧은 일이지만, **한 번뿐**이라는 조건 하나 때문에 자동화할 때 가장 조심스러운 단계였습니다. AI에게 "빨리"보다 **"확인하고 한 번만, 안 되면 멈추고 알려라"**를 먼저 가르쳤습니다.
+
+![슬라이드 12 — 성공적인 업무 자동화를 위한 핵심 정리](assets/posts/inspection-ai-04-site-plan/slide-12.jpg)
 
 다음 편은 **⑤ 업무대가**입니다. 생애이력 시스템의 계산기에 대장 값을 넣고, 구조안전 생략·구조강화점검·급배수 생략·무량판 조사 네 가지를 어떻게 판단하는지 다룹니다.
