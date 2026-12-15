@@ -220,12 +220,14 @@ footer { background: var(--ink); color: #f8f8f4; }
 
 img { max-width: 100%; height: auto; }
 .mast nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--accent); text-underline-offset: 9px; }
+.mast nav .contact-link[aria-current="page"] { border-color: var(--ink); background: var(--ink); color: var(--paper); text-decoration: none; }
 
 /* ---- 공통: 페이지 머리·섹션 ---- */
 .page-hero { padding-block: clamp(34px, 4.4vw, 66px) clamp(26px, 3.2vw, 46px); border-bottom: 1px solid var(--rule); }
 .page-hero h1 { margin: 15px 0 18px; max-width: 22em; }
 .page-hero .lead { max-width: 42em; font-size: clamp(16px, 1.4vw, 19px); }
 .section { padding-block: clamp(34px, 4.2vw, 62px); }
+.section .section-head { margin-bottom: 26px; }
 .section-head > div { flex: 1 1 auto; }
 .section-head p { margin-top: 9px; max-width: 42em; color: var(--muted); font-size: 15.5px; line-height: 1.7; }
 .ghost { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 24px; padding: 11px 18px; border: 1px solid var(--ink); border-radius: 2px; font-weight: 650; }

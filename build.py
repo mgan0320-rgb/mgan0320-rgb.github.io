@@ -1387,7 +1387,7 @@ def page_contact(posts):
 <section class="shell section">
   <div class="section-head"><div>
     <h2>이런 일을 합니다</h2>
-    <p>홈의 여덟 분야입니다. 해당하는 분야의 기록을 함께 보실 수 있습니다.</p>
+    <p>홈의 여덟 분야입니다. 해당되는 일이 있으면 편하게 문의해 주세요.</p>
   </div></div>
   <dl class="field-list">{field_rows}</dl>
 </section>
