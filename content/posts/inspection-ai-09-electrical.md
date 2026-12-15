@@ -19,9 +19,11 @@ slug: inspection-ai-09-electrical
 
 ![표지 — 전기 정기검사 확인](assets/posts/inspection-ai-09-electrical/cover.jpg)
 
+![슬라이드 2 — 고객번호를 찾는 것이 업무의 절반입니다](assets/posts/inspection-ai-09-electrical/slide-02.jpg)
+
 ## 착수자료 9가지 중 마지막
 
-![그림 1 — 시리즈 지도와 전기 정기검사 자료가 필요한 이유](assets/posts/inspection-ai-09-electrical/fig-01.jpg)
+![슬라이드 3 — 전기 관련 자료가 알려주는 세 가지 가치](assets/posts/inspection-ai-09-electrical/slide-03.jpg)
 
 - **정기검사 확인증**: 전기설비를 점검할 때 참고합니다.
 - **고객번호**: 관리단과 전기 관련 자료를 주고받을 때 기준이 됩니다.
@@ -30,6 +32,8 @@ slug: inspection-ai-09-electrical
 ## '중복 로그인 제한'을 먼저 알아야 한다
 
 ![캡처 1 — 전기안전여기로 첫 화면의 중복 로그인 제한 안내](assets/posts/inspection-ai-09-electrical/capture-01.jpg)
+
+![슬라이드 4 — 중복 접속을 막기 위한 단일 로그인 원칙](assets/posts/inspection-ai-09-electrical/slide-04.jpg)
 
 전기안전여기로 첫 화면에는 **중복 로그인 제한** 안내가 뜹니다. 하나의 계정으로 여러 기기나 여러 브라우저에서 동시에 로그인할 수 없고, 새로 로그인하면 기존 세션이 끊길 수 있다는 내용입니다.
 
@@ -41,9 +45,13 @@ AI와 함께 일할 때 이게 문제가 됩니다. AI가 쓰는 브라우저에
 
 ### 고객번호는 신청 화면 안에 있다
 
+![슬라이드 5 — 팝업 창을 피하는 안전한 화면 이동 방식](assets/posts/inspection-ai-09-electrical/slide-05.jpg)
+
 민원신청 → 정기검사 → 신청유형 '주소로 신청' → **고객설비찾기**로 들어가 주소를 검색하면, 설치주소·고객번호·상호·설비구분이 표로 나옵니다. AI는 여기서 **고객번호만 기록하고 멈춥니다.**
 
-![그림 3 — 신청 화면을 빌려 쓰되 신청은 하지 않는 선](assets/posts/inspection-ai-09-electrical/fig-03.jpg)
+![슬라이드 6 — 신청 화면을 빌려 고객번호만 기록합니다](assets/posts/inspection-ai-09-electrical/slide-06.jpg)
+
+![슬라이드 7 — 다음 단계 진행과 결제를 엄격히 차단합니다](assets/posts/inspection-ai-09-electrical/slide-07.jpg)
 
 '저장 및 다음단계'는 사람이 지시한 경우에만 누르고, **결제·제출은 절대 진행하지 않습니다.** 신청서가 제출되면 실제 민원이 접수되기 때문입니다. AI가 "끝까지 해 보려다" 누르는 일이 없도록 멈출 자리를 지침에 박아 두었습니다.
 
@@ -53,9 +61,13 @@ AI와 함께 일할 때 이게 문제가 됩니다. AI가 쓰는 브라우저에
 
 고객번호를 알면 확인증 출력 화면에서 민원종류 '정기검사'와 고객번호로 조회해 **수전설비**와 **비상용 예비전원** 확인증을 각각 PDF로 받습니다.
 
+![슬라이드 8 — 두 장의 확인증은 각각 나누어 저장합니다](assets/posts/inspection-ai-09-electrical/slide-08.jpg)
+
 ### 설비가 조회되지 않으면
 
 시험 건 중 하나(주차장·근린생활시설, 약 3,300㎡)는 "해당 주소의 설비를 찾을 수 없습니다"가 나왔습니다. 정기검사 대상 설비(수전·발전)가 그 주소로 등록돼 있지 않다는 뜻입니다. 이때 AI는 화면을 캡처해 `(전기정기검사-설비조회없음)동명 지번.png`로 저장하고, 화면에 나온 **관할 사업소 전화번호**와 함께 보고합니다. 그다음은 사람 차례입니다. 관리단에 고객번호와 수전설비 여부를 물어봅니다.
+
+![슬라이드 9 — 설비가 조회되지 않을 때의 대응 방식](assets/posts/inspection-ai-09-electrical/slide-09.jpg)
 
 ## AI에게 준 지침
 
@@ -79,7 +91,7 @@ AI와 함께 일할 때 이게 문제가 됩니다. AI가 쓰는 브라우저에
 
 ## 점검책임자가 확인할 것, 주의사항
 
-![그림 4 — 전기 자료를 받고 점검책임자가 확인하는 다섯 가지](assets/posts/inspection-ai-09-electrical/fig-04.jpg)
+![슬라이드 10 — 점검 책임자가 확인해야 할 다섯 가지](assets/posts/inspection-ai-09-electrical/slide-10.jpg)
 
 1. 설치주소가 **대상 건물과 같은가**
 2. **고객번호**를 착수 보고에 적었는가
@@ -91,6 +103,8 @@ AI와 함께 일할 때 이게 문제가 됩니다. AI가 쓰는 브라우저에
 
 이로써 착수자료 아홉 가지를 모두 정리했습니다. 돌아보면 각 사이트에서 AI에게 가르친 것은 기술보다 **선**이었습니다.
 
+![슬라이드 11 — 기술을 넘어 명확함이 핵심을 가리킵니다](assets/posts/inspection-ai-09-electrical/slide-11.jpg)
+
 - 로그인과 비밀번호는 사람이 (③, ⑧, ⑨)
 - 민원 제출은 사람의 승인 후에 (③, ④)
 - 한 번뿐인 발급은 확인하고 한 번만, 실패하면 멈춤 (④)
@@ -99,3 +113,5 @@ AI와 함께 일할 때 이게 문제가 됩니다. AI가 쓰는 브라우저에
 - 신청 화면을 빌려 써도 신청은 하지 않음 (⑨)
 
 시작점인 [① 통보현황](/posts/inspection-ai-01-notice/)과 [② 관리계획서 수립 여부](/posts/inspection-ai-02-management-plan/)도 함께 읽어 보세요. 다음에는 아홉 편을 한데 묶어 **"통보가 오면 AI가 혼자 끝까지 하는"** 전체 흐름을 정리하겠습니다.
+
+![슬라이드 12 — 개별 작업을 하나의 매끄러운 흐름으로 묶습니다](assets/posts/inspection-ai-09-electrical/slide-12.jpg)
