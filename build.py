@@ -48,9 +48,11 @@ import html
 import json
 import re
 import shutil
+from collections import Counter
 from datetime import date
 from pathlib import Path
 from string import Template
+from urllib.parse import quote
 
 # 같은 날짜 글의 노출 순서(order)를 지정하지 않은 글에 쓰는 값. 정렬 시 맨 뒤로 간다.
 NO_ORDER = 10 ** 6
@@ -323,6 +325,31 @@ SERVICES = [
     ("03", "감리", ["석면해체작업 감리", "건축물 해체공사 감리", "허가권자 지정 공사감리"]),
     ("04", "인허가·법규", ["건축사 업무대행", "용도변경", "위반건축물 양성화", "해체계획서"]),
 ]
+
+# 소개·문의 페이지가 쓰는 여덟 분야. 이름은 CATEGORY_ROWS(홈의 분류)와 같은 값을 그대로 쓴다.
+FIELDS = [
+    ("위반건축물 양성화", "「특별조치법」 요건 사전검토, 이행강제금·면적 산수, LH 피해주택 양성화 대행"),
+    ("해체계획서", "공장·공작물 등 해체계획서 작성과 검토, 심의·신고 대응"),
+    ("공사·해체 감리", "석면해체작업 감리, 해체공사·허가권자 지정 공사감리 수행"),
+    ("건축물 정기점검", "정기점검·관리계획서 수립, 점검 보고서 검토와 AI 점검 체계"),
+    ("설계 경제성 검토(VE)", "설계 단계 원가·대안 검토, VE 아이디어와 제안서 정리"),
+    ("건축 설계", "학교 석면 해체·제거 설계, 시설개선 설계용역"),
+    ("AI 건축·업무 활용", "점검·검토 AI와 자동화 도구, AI 비서와 업무 흐름 정리"),
+    ("학술·연구 아카이브", "학회 논문·석사학위논문·정책연구, BF 인증 실무와 연구"),
+]
+
+
+def contact_band():
+    """내부 페이지 끝에 붙는 문의 띠. 홈의 contact 섹션과 같은 문구·같은 번호를 쓴다."""
+    return f"""<section class="contact shell"><div>
+  <h2>건축물 검토를 의뢰하려면</h2>
+  <p>정기점검과 감리는 사무소로 문의해 주세요.<br />
+  위반건축물 양성화는 무료 사전진단을 신청할 수 있습니다.</p>
+</div>
+<div class="contact-actions">
+  <a class="primary" href="{SITE['diagnosis_url']}">양성화 무료 진단 신청 <i aria-hidden="true">↗</i></a>
+  <a class="text-link" href="tel:{SITE['tel']}">전화 문의 · {SITE['tel']}</a>
+</div></section>"""
 
 
 # ---------------------------------------------------------------- 유틸
@@ -650,25 +677,13 @@ STRUCTURED_DATA = {
     "founder": {"@type": "Person", "name": SITE["owner"], "jobTitle": "건축사"},
     "foundingDate": "2020-03-18",
     "areaServed": {"@type": "Country", "name": "대한민국"},
-    "knowsAbout": [
-        "건축물 정기점검",
-        "위반건축물 양성화",
-        "공사·해체 감리",
-        "해체계획서",
-        "설계 경제성 검토(VE)",
-    ],
+    "knowsAbout": [name for name, _ in FIELDS],
     "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "미지안 건축사사무소 서비스",
         "itemListElement": [
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": name}}
-            for name in [
-                "건축물 정기점검",
-                "위반건축물 양성화",
-                "공사·해체 감리",
-                "해체계획서",
-                "설계 경제성 검토(VE)",
-            ]
+            for name, _ in FIELDS
         ],
     },
 }
@@ -837,21 +852,35 @@ def cta_band(title="귀하의 건축물, 양성화가 가능한지 먼저 확인
 
 
 def page_hero(eyebrow, title, lead):
-    return f"""<section class="page-hero">
-  <div class="wrap">
-    <p class="eyebrow">{esc(eyebrow)}</p>
-    <h1>{title}</h1>
-    <p class="page-lead">{lead}</p>
-  </div>
-</section>"""
+    """내부 페이지 머리. 홈 첫 화면과 같은 rubric(점 + 영문 라벨)·큰 제목·리드를 쓴다."""
+    return f"""<section class="page-hero"><div class="shell">
+  <p class="rubric"><span class="dot"></span>{esc(eyebrow)}</p>
+  <h1>{title}</h1>
+  <p class="lead">{lead}</p>
+</div></section>"""
 
 
 # ---------------------------------------------------------------- 홈
 
-def field_layout(body, home_path=""):
+def field_layout(body, home_path="", current=""):
+    """메인·내부 페이지가 함께 쓰는 틀(머리·본문·푸터).
+
+    home_path 는 '홈의 업무 분야' 앵커를 부를 때만 쓰고, current 는 지금 보고 있는
+    메뉴(blog/about/contact)에 aria-current="page" 를 붙이는 데 쓴다.
+    """
     header = Template((ROOT / "content/field-header.html").read_text(encoding="utf-8"))
     footer = Template((ROOT / "content/field-footer.html").read_text(encoding="utf-8"))
-    return header.substitute(home_path=home_path) + body + footer.substitute(
+
+    def mark(key):
+        return ' aria-current="page"' if key == current else ""
+
+    return header.substitute(
+        home_path=home_path,
+        blog_current=mark("blog"),
+        practice_current=mark("practice"),
+        about_current=mark("about"),
+        contact_current=mark("contact"),
+    ) + body + footer.substitute(
         email=esc(SITE["email"]), address=esc(SITE["address"]),
     ) + "</body></html>"
 
@@ -1084,7 +1113,7 @@ def page_blog(posts):
     )
     target = ROOT / "blog/index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(intro + field_layout(body, "/"), encoding="utf-8")
+    target.write_text(intro + field_layout(body, "/", "blog"), encoding="utf-8")
 
 
 
@@ -1098,7 +1127,7 @@ TIMELINE = [
     ("2023", ["최우수상 · 국토교통부 장관상", "학교 시설개선 설계"]),
     ("2024", ["정기점검 연 40건", "석면감리인 공모전 장려"]),
     ("2025", ["경기도 허가권자 지정 공사감리자 명부 등재", "최우수상 · 국토교통부 장관상"]),
-    ("2026", ["LH 피해주택 위반건축물 양성화", "AI 점검 체계 구축", "최우수상 · 국토교통부 장관상"]),
+    ("2026", ["LH 피해주택 위반건축물 양성화", "AI 점검 체계 구축", "논문·BF 연구 아카이브 공개", "최우수상 · 국토교통부 장관상"]),
 ]
 
 AWARDS = [
@@ -1111,7 +1140,7 @@ AWARDS = [
 ]
 
 
-def page_about():
+def page_about(posts):
     meaning = [
         ("美", "아름다울 미", "오래 보아도 좋은 건축, 도시에 어울리는 건축"),
         ("知", "알 지", "법과 현장을 아는 전문성, 미리 살피는 점검"),
@@ -1135,110 +1164,121 @@ def page_about():
         for when, what, who in AWARDS
     )
 
-    body = header("about") + page_hero(
+    counts = Counter(p["category"] for p in posts)
+    field_rows = "".join(
+        f'<div><dt>{esc(name)}</dt><dd>{esc(desc)}'
+        f'<a class="field-link" href="/blog/?cat={quote(name)}">기록 {counts.get(name, 0)}편 보기 '
+        f'<span aria-hidden="true">↗</span></a></dd></div>'
+        for name, desc in FIELDS
+    )
+    field_names = " · ".join(name for name, _ in FIELDS)
+
+    body = page_hero(
         "About Migian",
         "원칙으로 짓고, 공정하게 지킵니다",
         "미지안(美知安)은 아름다움과 앎, 그리고 편안함을 담은 이름입니다. "
-        "2020년 3월 문을 연 뒤 건축물의 안전과 가치를 지키는 일을 해 왔습니다.",
-    ) + f"""
-<main>
-  <section class="wrap section section-top">
-    <div class="letter">
-      <div class="letter-side">
-        <p class="eyebrow">인사말</p>
-        <h2>원칙을 지키고<br />공정하게 살핍니다</h2>
-        <span class="rule-short"></span>
-      </div>
-      <div class="letter-body">
-        <p class="letter-lead">안녕하세요. 미지안 건축사사무소 대표 건축사 서재원입니다.</p>
-        <p>미지안(美知安)의 세 글자에는 저의 일 기준이 담겨 있습니다.
-          <strong>美</strong>는 오래 보아도 좋은 건축, <strong>知</strong>는 법과 현장을 아는 전문성,
-          <strong>安</strong>은 쓰는 사람이 편안한 공간입니다. 이름에 담은 이 뜻을 매년의 현장에서
-          다시 확인하며 일해 왔습니다.</p>
-        <p>반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤로 건축물 정기점검,
-          학교시설 석면 설계·감리, 공사·해체 감리, 위반건축물 양성화와 VE 검토까지 건축물의 안전과
-          가치를 지키는 일에 이 원칙을 지켜 왔습니다.</p>
-        <p>맡겨 주신 건물 하나하나를 내 가족이 쓰는 건물처럼 정직하고 꼼꼼하게 살피겠습니다.
-          작은 의문도 편하게 문의해 주십시오.</p>
-        <p class="letter-sign">미지안건축사사무소 대표 건축사 <strong>서재원</strong></p>
-      </div>
+        "2020년 3월 문을 연 뒤 건축물의 안전과 가치를 지키는 여덟 가지 일을 해 왔습니다.",
+    ) + "<main>" + f"""
+<section class="band"><div class="shell">
+  <div class="letter">
+    <div class="letter-side">
+      <p class="rubric">인사말</p>
+      <h2>원칙을 지키고<br />공정하게 살핍니다</h2>
+      <span class="rule-short"></span>
     </div>
-  </section>
+    <div class="letter-body">
+      <p class="letter-lead">안녕하세요. 미지안 건축사사무소 대표 건축사 서재원입니다.</p>
+      <p>미지안(美知安)의 세 글자에는 저의 일 기준이 담겨 있습니다.
+        <strong>美</strong>는 오래 보아도 좋은 건축, <strong>知</strong>는 법과 현장을 아는 전문성,
+        <strong>安</strong>은 쓰는 사람이 편안한 공간입니다. 이름에 담은 이 뜻을 매년의 현장에서
+        다시 확인하며 일해 왔습니다.</p>
+      <p>반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤로 건축물 정기점검과
+        관리계획서, 위반건축물 양성화, 해체계획서, 공사·해체 감리, 석면 설계, 설계 경제성 검토(VE)까지
+        건축물의 생애를 따라 일해 왔습니다.</p>
+      <p>2025년부터는 점검·검토 업무에 AI를 붙이는 일을 해 왔고, 그렇게 남긴 판단과 실수를 가리지 않고
+        이 사이트의 <strong>AI 건축·업무 활용</strong>과 <strong>학술·연구 아카이브</strong>에 기록으로
+        쌓고 있습니다. 도구는 바뀌어도 기준은 그대로입니다.</p>
+      <p>맡겨 주신 건물 하나하나를 내 가족이 쓰는 건물처럼 정직하고 꼼꼼하게 살피겠습니다.
+        작은 의문도 편하게 문의해 주십시오.</p>
+      <p class="letter-sign">미지안건축사사무소 대표 건축사 <strong>서재원</strong></p>
+    </div>
+  </div>
+</div></section>
 
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>이름의 의미</h2>
-      <p>美知安, 건축의 세 가지 요소를 담았습니다.</p>
-    </div>
-    <div class="meaning-grid">{meaning_html}</div>
-    <div class="meaning-notes">
-      <p><strong>미지(未知)</strong> · 아무도 가지 않은 길을 먼저 엽니다</p>
-      <p><strong>원칙(原則)</strong> · 반칙 없이, 공정하게 살핍니다</p>
-    </div>
-  </section>
+<section class="shell section">
+  <div class="section-head"><div>
+    <h2>이름의 의미</h2>
+    <p>美知安, 건축의 세 가지 요소를 담았습니다.</p>
+  </div></div>
+  <div class="meaning-grid">{meaning_html}</div>
+  <div class="meaning-notes">
+    <p><strong>미지(未知)</strong> · 아무도 가지 않은 길을 먼저 엽니다</p>
+    <p><strong>원칙(原則)</strong> · 반칙 없이, 공정하게 살핍니다</p>
+  </div>
+</section>
 
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>숫자로 보는 미지안</h2>
-      <p>2020년 3월부터 2026년 10월까지 수행(착수) 기준입니다.</p>
-    </div>
-    {stats_grid(STATS)}
-  </section>
+<section class="band"><div class="shell section">
+  <div class="section-head"><div>
+    <h2>숫자로 보는 미지안</h2>
+    <p>2020년 3월부터 2026년 10월까지 수행(착수) 기준입니다.</p>
+  </div></div>
+  {stats_grid(STATS)}
+</div></section>
 
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>연혁</h2>
-      <p>2020년부터 한 해씩 넓혀 온 길</p>
-    </div>
-    <div class="timeline">{timeline_html}</div>
-  </section>
+<section class="shell section">
+  <div class="section-head"><div>
+    <h2>연혁</h2>
+    <p>2020년부터 한 해씩 넓혀 온 길</p>
+  </div></div>
+  <div class="timeline">{timeline_html}</div>
+</section>
 
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>수상 · 평가</h2>
-      <p>건축물관리 경진대회 최우수상 4회를 포함한 외부 기관의 평가입니다.</p>
-    </div>
-    <div class="table-wrap">
-      <table class="info-table">
-        <thead><tr><th>시기</th><th>내용</th><th>수여·주관</th></tr></thead>
-        <tbody>{award_rows}</tbody>
-      </table>
-    </div>
-  </section>
+<section class="band"><div class="shell section">
+  <div class="section-head"><div>
+    <h2>수상 · 평가</h2>
+    <p>건축물관리 경진대회 최우수상 4회를 포함한 외부 기관의 평가입니다.</p>
+  </div></div>
+  <div class="table-wrap">
+    <table class="info-table">
+      <thead><tr><th>시기</th><th>내용</th><th>수여·주관</th></tr></thead>
+      <tbody>{award_rows}</tbody>
+    </table>
+  </div>
+</div></section>
 
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>사업 영역</h2>
-      <p>건축물의 생애를 네 갈래로 지킵니다.</p>
-    </div>
-    {services_grid()}
-  </section>
+<section class="shell section">
+  <div class="section-head"><div>
+    <h2>사업 영역</h2>
+    <p>홈의 여덟 분야를 그대로 합니다. 분야의 이름을 누르면 그 분야의 기록으로 갑니다.</p>
+  </div></div>
+  <dl class="field-list">{field_rows}</dl>
+</section>
 
-  <section class="wrap section section-last">
-    <div class="section-head">
-      <h2>사무소 개요</h2>
-    </div>
-    <div class="table-wrap">
-      <table class="info-table info-table-2col">
-        <tbody>
-          <tr><th>상호</th><td>{SITE['name']} ({SITE['name_en']})</td></tr>
-          <tr><th>대표</th><td>건축사 서재원</td></tr>
-          <tr><th>개설신고</th><td>{SITE['founded']} (건축사사무소 개설신고)</td></tr>
-          <tr><th>사업자등록번호</th><td>{SITE['biz_no']}</td></tr>
-          <tr><th>소재지</th><td>{SITE['address']}</td></tr>
-          <tr><th>주요 업무</th><td>건축물 정기점검·관리계획서, 석면 설계·감리, 공사·해체 감리,
-            설계 경제성 검토(VE), 설계, 인허가·업무대행</td></tr>
-          <tr><th>대표전화</th><td><a href="tel:{SITE['tel']}">{SITE['tel']}</a></td></tr>
-          <tr><th>팩스</th><td>{SITE['fax']}</td></tr>
-          <tr><th>이메일</th><td><a href="mailto:{SITE['email']}">{SITE['email']}</a></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
+<section class="band"><div class="shell section">
+  <div class="section-head"><div>
+    <h2>사무소 개요</h2>
+    <p>방문 상담은 사전에 전화나 이메일로 시간을 정해 주세요.</p>
+  </div></div>
+  <div class="table-wrap">
+    <table class="info-table info-table-2col">
+      <tbody>
+        <tr><th>상호</th><td>{SITE['name']} ({SITE['name_en']})</td></tr>
+        <tr><th>대표</th><td>건축사 서재원</td></tr>
+        <tr><th>개설신고</th><td>{SITE['founded']} (건축사사무소 개설신고)</td></tr>
+        <tr><th>사업자등록번호</th><td>{SITE['biz_no']}</td></tr>
+        <tr><th>소재지</th><td>{SITE['address']}</td></tr>
+        <tr><th>주요 업무</th><td>{esc(field_names)}</td></tr>
+        <tr><th>대표전화</th><td><a href="tel:{SITE['tel']}">{SITE['tel']}</a></td></tr>
+        <tr><th>팩스</th><td>{SITE['fax']}</td></tr>
+        <tr><th>이메일</th><td><a href="mailto:{SITE['email']}">{SITE['email']}</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
 
-  {cta_band()}
+{contact_band()}
 </main>
-""" + footer()
+"""
 
     target = ROOT / "about" / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -1246,10 +1286,11 @@ def page_about():
         head(
             f"미지안 소개 | {SITE['name']}",
             "원칙으로 짓고 공정하게 지킵니다. 미지안건축사사무소의 이름 뜻, 인사말, 연혁, "
-            "건축물관리 경진대회 최우수상 4회와 주요 실적을 소개합니다.",
+            "건축물관리 경진대회 최우수상 4회와 여덟 분야의 실적을 소개합니다.",
             SITE["url"] + "/about/",
             SITE["url"] + "/assets/og-about.jpg",
-        ) + body,
+            stylesheet="home.css",
+        ) + field_layout(body, "/", "about"),
         encoding="utf-8",
     )
 
@@ -1258,7 +1299,7 @@ def page_about():
 
 def page_contact(posts):
     steps = [
-        ("01", "문의", "무료 진단 신청 링크나 이메일로 건축물 정보를 보내 주세요."),
+        ("01", "문의", "무료 진단 신청 링크나 이메일, 전화로 건축물 정보를 알려 주세요."),
         ("02", "자료 검토", "건축물대장·도면·이행강제금 내역 등 기초 자료를 확인합니다."),
         ("03", "사전검토 의견", "가능성, 예상 절차, 비용의 큰 틀을 정리해 드립니다."),
         ("04", "관할청 협의", "필요한 경우 관할 행정청 사전협의로 방향을 확정합니다."),
@@ -1276,66 +1317,84 @@ def page_contact(posts):
         "소유권 및 공동주택 공용부분 관련 자료",
     ]
     prep_html = "".join(f"<li>{esc(x)}</li>" for x in prep)
+    field_rows = "".join(
+        f"<div><dt>{esc(name)}</dt><dd>{esc(desc)}</dd></div>" for name, desc in FIELDS
+    )
 
-    body = header("contact") + page_hero(
+    body = page_hero(
         "Free diagnosis",
         "무료 진단·문의",
-        "위반건축물 양성화, 건축물 정기점검, 해체·석면 절차까지 — 지금 상태에서 무엇이 가능한지 "
-        "먼저 확인해 드립니다. 도면과 대장만 있어도 방향을 가늠할 수 있습니다.",
-    ) + f"""
-<main>
-  <section class="wrap section section-top">
-    <div class="contact-grid">
-      <a class="contact-card contact-card-main" href="{SITE['diagnosis_url']}" target="_blank" rel="noopener">
-        <p class="eyebrow">무료 진단 신청</p>
-        <h2>위반건축물 양성화<br />무료 진단 신청하기</h2>
-        <p>건축물 정보와 궁금한 점을 남겨 주시면 검토 후 연락드립니다.</p>
-        <span class="btn btn-primary">신청 페이지로 이동 <span aria-hidden="true">&rarr;</span></span>
-      </a>
-      <div class="contact-side">
-        <div class="contact-card">
-          <p class="eyebrow">전화</p>
-          <h3><a href="tel:{SITE['tel']}">{SITE['tel']}</a></h3>
-          <p>평일 09:00~18:00. 통화가 어려우면 문자나 이메일로 남겨 주세요.</p>
-        </div>
-        <div class="contact-card">
-          <p class="eyebrow">이메일</p>
-          <h3><a href="mailto:{SITE['email']}">{SITE['email']}</a></h3>
-          <p>자료를 첨부해 보내 주시면 더 정확하게 검토할 수 있습니다.</p>
-        </div>
-        <div class="contact-card">
-          <p class="eyebrow">사무소</p>
-          <h3>{SITE['address_short']}</h3>
-          <p>방문 상담은 사전에 이메일로 시간을 정해 주세요.</p>
-        </div>
+        "위반건축물 양성화부터 정기점검, 해체계획서와 감리, VE, AI 업무까지 — 지금 상태에서 무엇이 "
+        "가능한지 먼저 확인해 드립니다. 도면과 건축물대장만 있어도 방향을 가늠할 수 있습니다.",
+    ) + "<main>" + f"""
+<section class="band"><div class="shell section">
+  <div class="contact-grid">
+    <a class="contact-card contact-card-main" href="{SITE['diagnosis_url']}" target="_blank" rel="noopener">
+      <p class="rubric"><span class="dot"></span>무료 진단 신청</p>
+      <h2>위반건축물 양성화<br />무료 진단 신청하기</h2>
+      <p>건축물 정보와 궁금한 점을 남겨 주시면 검토 후 연락드립니다.</p>
+      <span class="primary">신청 페이지로 이동 <i aria-hidden="true">↗</i></span>
+    </a>
+    <div class="contact-side">
+      <div class="contact-card">
+        <p class="rubric">전화</p>
+        <h3><a href="tel:{SITE['tel']}">{SITE['tel']}</a></h3>
+        <p>평일 09:00~18:00. 통화가 어려우면 문자나 이메일로 남겨 주세요.</p>
+      </div>
+      <div class="contact-card">
+        <p class="rubric">이메일</p>
+        <h3><a href="mailto:{SITE['email']}">{SITE['email']}</a></h3>
+        <p>자료를 첨부해 보내 주시면 더 정확하게 검토할 수 있습니다.</p>
+      </div>
+      <div class="contact-card">
+        <p class="rubric">사무소</p>
+        <h3>{SITE['address_short']}</h3>
+        <p>방문 상담은 사전에 전화나 이메일로 시간을 정해 주세요.</p>
       </div>
     </div>
-  </section>
+  </div>
+</div></section>
 
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>이렇게 진행됩니다</h2>
-      <p>문의부터 사전검토 의견까지, 보통 자료가 갖춰지면 일주일 안에 정리해 드립니다.</p>
-    </div>
-    <div class="steps">{steps_html}</div>
-  </section>
+<section class="shell section">
+  <div class="section-head"><div>
+    <h2>이렇게 진행됩니다</h2>
+    <p>문의부터 사전검토 의견까지, 보통 자료가 갖춰지면 일주일 안에 정리해 드립니다.</p>
+  </div></div>
+  <div class="steps">{steps_html}</div>
+</section>
 
-  <section class="wrap section">
-    <div class="section-head">
-      <h2>미리 준비해 주시면 좋은 자료</h2>
-      <p>모두 없어도 괜찮습니다. 있는 것부터 확인합니다.</p>
-    </div>
-    <ul class="prep-list">{prep_html}</ul>
-  </section>
+<section class="band"><div class="shell section">
+  <div class="section-head"><div>
+    <h2>미리 준비해 주시면 좋은 자료</h2>
+    <p>모두 없어도 괜찮습니다. 있는 것부터 확인합니다.</p>
+  </div></div>
+  <ul class="prep-list">{prep_html}</ul>
+  <div class="table-wrap" style="margin-top:32px">
+    <table class="info-table info-table-2col">
+      <tbody>
+        <tr><th>상호</th><td>{SITE['name']} ({SITE['name_en']})</td></tr>
+        <tr><th>대표</th><td>건축사 서재원</td></tr>
+        <tr><th>소재지</th><td>{SITE['address']}</td></tr>
+        <tr><th>대표전화</th><td><a href="tel:{SITE['tel']}">{SITE['tel']}</a></td></tr>
+        <tr><th>팩스</th><td>{SITE['fax']}</td></tr>
+        <tr><th>이메일</th><td><a href="mailto:{SITE['email']}">{SITE['email']}</a></td></tr>
+        <tr><th>업무 시간</th><td>평일 09:00~18:00 (토·일·공휴일 휴무)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
 
-  <section class="wrap section section-last">
-    <div class="section-head">
-      <h2>이런 일을 합니다</h2>
-    </div>
-    {services_grid()}
-  </section>
+<section class="shell section">
+  <div class="section-head"><div>
+    <h2>이런 일을 합니다</h2>
+    <p>홈의 여덟 분야입니다. 해당하는 분야의 기록을 함께 보실 수 있습니다.</p>
+  </div></div>
+  <dl class="field-list">{field_rows}</dl>
+</section>
+
+{contact_band()}
 </main>
-""" + footer()
+"""
 
     target = ROOT / "contact" / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -1345,18 +1404,52 @@ def page_contact(posts):
             "위반건축물 양성화 무료 진단 신청과 상담 안내. 대표전화 "
             + SITE['tel'] + ", 이메일 " + SITE['email'] + " 로 문의하실 수 있습니다.",
             SITE["url"] + "/contact/",
-        ) + body,
+            stylesheet="home.css",
+        ) + field_layout(body, "/", "contact"),
         encoding="utf-8",
     )
 
 
 # ---------------------------------------------------------------- 글 상세
 
+def with_toc(body_html):
+    """글 본문 h2 에 목차용 앵커(id)를 달고, 목차 항목 목록을 돌려준다."""
+    headings = []
+
+    def repl(match):
+        inner = match.group(1)
+        label = re.sub(r"<[^>]+>", "", inner).strip()
+        hid = f"sec{len(headings) + 1}"
+        headings.append((hid, label))
+        return f'<h2 id="{hid}">{inner}</h2>'
+
+    return re.sub(r"<h2>(.*?)</h2>", repl, body_html, flags=re.S), headings
+
+
+def toc_html(headings):
+    """소제목이 세 개 이상일 때만 목차를 붙인다(짧은 글에는 방해가 된다)."""
+    if len(headings) < 3:
+        return ""
+    links = "".join(f'<li><a href="#{hid}">{label}</a></li>' for hid, label in headings)
+    return (
+        '<nav class="post-toc" aria-label="이 글의 목차">'
+        "<p>이 글의 목차</p>"
+        f"<ol>{links}</ol>"
+        "</nav>"
+    )
+
+
 def page_posts(posts):
     ordered = sorted(posts, key=post_sort_key, reverse=True)
-    for idx, post in enumerate(ordered):
-        prev_post = ordered[idx + 1] if idx + 1 < len(ordered) else None
-        next_post = ordered[idx - 1] if idx > 0 else None
+    # 이전/다음 글: 날짜 오름차순, 같은 날짜는 order 오름차순(①→②)으로 이어 붙인다.
+    # 목록은 최신 날짜가 위로 오므로, 같은 날짜 안에서는 목록을 내려가는 순서가 곧 읽는 순서다.
+    chrono = sorted(posts, key=lambda p: (p["date"], p["order"]))
+    position = {p["slug"]: i for i, p in enumerate(chrono)}
+
+    for post in ordered:
+        idx = position[post["slug"]]
+        prev_post = chrono[idx - 1] if idx > 0 else None
+        next_post = chrono[idx + 1] if idx + 1 < len(chrono) else None
 
         def nav_item(p, label, arrow):
             if not p:
@@ -1366,26 +1459,23 @@ def page_posts(posts):
                     f'<span class="postnav-title">{arrow} {esc(p["title"])}</span></a>')
 
         tags = "".join(f'<span class="tag">#{esc(t)}</span>' for t in post["tags"])
+        body_html, headings = with_toc(post["html"])
 
-        body = header("blog") + f"""
+        body = f"""
 <main class="post-main">
-  <article class="post">
-    <div class="wrap wrap-narrow">
-      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
-      <header class="post-header">
-        <div class="card-meta">
-          <span class="chip chip-{post['cat_key']}">{esc(post['category'])}</span>
-          <time datetime="{post['date']}">{post['display_date']}</time>
-          <span class="read-time">약 {post['read_time']}분</span>
-        </div>
-        <h1 class="post-title">{esc(post['title'])}</h1>
-        {f'<p class="post-summary">{esc(post["summary"])}</p>' if post['show_summary'] else ''}
-      </header>
-    </div>
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>{esc(post['category'])}<span class="slash">/</span><time datetime="{post['date']}">{esc(post['display_date'])}</time></p>
+      <h1 class="post-title">{esc(post['title'])}</h1>
+      {f'<p class="post-summary">{esc(post["summary"])}</p>' if post['show_summary'] else ''}
+      <p class="post-meta"><span>약 {post['read_time']}분</span><span>{SITE['name']}</span></p>
+    </div></header>
 
-    <div class="wrap wrap-narrow">
+    <div class="post-wrap">
+      {toc_html(headings)}
       <div class="post-body">
-        {post['html']}
+        {body_html}
       </div>
       {f'<div class="post-tags">{tags}</div>' if tags else ''}
       {post_widget(post)}
@@ -1401,7 +1491,8 @@ def page_posts(posts):
   </article>
 </main>
 <script>try{{localStorage.setItem('mijian_interest_cat',{json.dumps(post['category'], ensure_ascii=False)});}}catch(_){{}}</script>
-""" + footer()
+<script src="/assets/js/site.js?v={JS_VER}" defer></script>
+"""
 
         target = ROOT / "posts" / post["slug"] / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -1411,7 +1502,8 @@ def page_posts(posts):
                 post["summary"] or SITE["description"],
                 post["url"],
                 (SITE["url"] + "/" + post["cover"]) if post["cover"] else None,
-            ) + body,
+                stylesheet="home.css",
+            ) + field_layout(body, "/", "blog"),
             encoding="utf-8",
         )
 
@@ -1455,16 +1547,22 @@ def page_misc(posts):
         f"페이지를 찾을 수 없습니다 | {SITE['name']}",
         SITE["description"],
         SITE["url"] + "/404.html",
-    ) + header() + """
+        stylesheet="home.css",
+    ) + field_layout(f"""
 <main class="post-main">
-  <div class="wrap wrap-narrow notfound">
-    <p class="eyebrow">404</p>
+  <div class="shell notfound">
+    <p class="rubric"><span class="dot"></span>404</p>
     <h1>찾으시는 페이지가 없습니다.</h1>
-    <p>주소가 바뀌었거나 아직 올리지 않은 글일 수 있습니다.</p>
-    <a class="btn btn-primary" href="/">홈으로</a>
+    <p>주소가 바뀌었거나 아직 올리지 않은 글일 수 있습니다. 사례·작업 노트에서 다시 찾아보시거나
+      사무소로 문의해 주세요.</p>
+    <div class="notfound-actions">
+      <a class="primary" href="/">홈으로 <i aria-hidden="true">&rarr;</i></a>
+      <a class="ghost" href="/blog/">사례·작업 노트</a>
+      <a class="ghost" href="/contact/">문의하기</a>
+    </div>
   </div>
 </main>
-""" + footer()
+""", "/", "")
     (ROOT / "404.html").write_text(notfound, encoding="utf-8")
 
 
@@ -1482,7 +1580,7 @@ def main():
 
     page_home(posts)
     page_blog(posts)
-    page_about()
+    page_about(posts)
     page_contact(posts)
     page_posts(posts)
     page_misc(posts)

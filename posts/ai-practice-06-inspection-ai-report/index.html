@@ -20,44 +20,34 @@
 <meta name="twitter:title" content="[AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기 | 미지안 건축사사무소" />
 <meta name="twitter:description" content="매뉴얼 해설서 PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;라고 말한 데서 시작해, 47개 점검 항목을 데이터로 만들고, PDF가 깨지..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-06-inspection-ai-report/cover.jpg" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["건축물 정기점검","위반건축물 양성화","공사·해체 감리","해체계획서","설계 경제성 검토(VE)"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"공사·해체 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","공사·해체 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"공사·해체 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
-<link rel="stylesheet" href="/assets/css/style.css?v=dfb815aa87" />
+<link rel="stylesheet" href="/assets/css/home.css?v=2e0de04595" />
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="/">
-      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
-      <span class="brand-text">
-        <strong>미지안 건축사사무소</strong>
-        <span class="brand-en">MIGIAN Architects</span>
-      </span>
-    </a>
-    <nav class="site-nav"><a href="/">홈</a><a href="/about/">미지안 소개</a><a href="/blog/" aria-current="page">사례·블로그</a><a href="/contact/">무료 진단·문의</a><a href="/admin/">관리자</a></nav>
-  </div>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
 </header>
-<main class="post-main">
-  <article class="post">
-    <div class="wrap wrap-narrow">
-      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·블로그로</a>
-      <header class="post-header">
-        <div class="card-meta">
-          <span class="chip chip-ai">AI 건축·업무 활용</span>
-          <time datetime="2026-12-13">2026. 12. 13.</time>
-          <span class="read-time">약 12분</span>
-        </div>
-        <h1 class="post-title">[AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기</h1>
-        <p class="post-summary">매뉴얼 해설서 PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;라고 말한 데서 시작해, 47개 점검 항목을 데이터로 만들고, PDF가 깨지고 기능을 욕심내다 오류가 터진 끝에 범위를 좁혀 완성한 기록입니다. 마지막에는 API 키를 브라우저에서 서버로 옮겨 누구나 열어 쓸 수 있는 구조까지. 프롬프트와 코드에서 무엇이 실제로 보고서를 만들었는지 정리했습니다.</p>
-      </header>
-    </div>
 
-    <div class="wrap wrap-narrow">
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-13">2026. 12. 13.</time></p>
+      <h1 class="post-title">[AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기</h1>
+      <p class="post-summary">매뉴얼 해설서 PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;라고 말한 데서 시작해, 47개 점검 항목을 데이터로 만들고, PDF가 깨지고 기능을 욕심내다 오류가 터진 끝에 범위를 좁혀 완성한 기록입니다. 마지막에는 API 키를 브라우저에서 서버로 옮겨 누구나 열어 쓸 수 있는 구조까지. 프롬프트와 코드에서 무엇이 실제로 보고서를 만들었는지 정리했습니다.</p>
+      <p class="post-meta"><span>약 12분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 출발 — PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;</a></li><li><a href="#sec2">2. 페르소나 — 역할·임무·규칙·출력 형식 네 줄</a></li><li><a href="#sec3">3. 막힘 ① — PDF가 깨졌다: oklch를 모르는 라이브러리</a></li><li><a href="#sec4">4. 막힘 ② — 욕심이 만든 오류</a></li><li><a href="#sec5">5. 완성 — API 키를 브라우저에서 서버로</a></li><li><a href="#sec6">6. 검증과 방어 — AI에게 일을 맡기면 입구를 좁혀야 한다</a></li><li><a href="#sec7">7. 출력물 — 화면에서 끝나지 않게</a></li><li><a href="#sec8">8. 이 앱이 하지 않는 일</a></li><li><a href="#sec9">9. 이 편의 실습 세 가지</a></li><li><a href="#sec10">10. 정리 — 남은 것은 코드가 아니라 범위</a></li></ol></nav>
       <div class="post-body">
         <p>안녕하세요, 미지안 건축사사무소입니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/cover.jpg" alt="표지 — 매뉴얼 한 권에서 47개 항목 보고서까지" loading="lazy" decoding="async" /></button><figcaption>표지 — 매뉴얼 한 권에서 47개 항목 보고서까지</figcaption></figure>
@@ -68,7 +58,7 @@
 <p>화면은 단순합니다. 왼쪽에 건물 정보와 사진, 오른쪽에 보고서. 위에 두 개의 버튼이 있습니다. <strong><code>항목별 보고서 작성</code></strong> 과 <strong><code>47개 전체작성</code></strong>. 이 두 버튼이 이 앱의 전부입니다.</p>
 <p>앱은 Google AI Studio에 공개로 올려 두었습니다. Google 계정으로 로그인해 열면 아래 링크에서 그대로 써 볼 수 있습니다.</p>
 <blockquote><p><strong>앱 열어 보기</strong> — <a href="https://aistudio.google.com/apps/9a319793-7b04-48da-a9a7-e2e967184a33?showPreview=true">건축물 정기점검 AI 보고서 생성기 (Google AI Studio)</a></p></blockquote>
-<h2>1. 출발 — PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;</h2>
+<h2 id="sec1">1. 출발 — PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;</h2>
 <p>출발점은 파일 하나였습니다. <strong><code>건축물 정기점검 매뉴얼 해설서(25.12.개정).pdf</code></strong>. 정기점검 현장에서 실제로 쓰는 그 해설서입니다. AI 스튜디오 대화창에 이 파일을 첨부하고, 이렇게 물었습니다.</p>
 <blockquote><p>&quot;이 매뉴얼 기준으로 현장 사진을 보고 검토의견서를 써 줘.&quot;</p></blockquote>
 <p>그냥 &quot;보고서 써 줘&quot;라고 하면, AI는 그럴듯하지만 어디에나 쓸 수 있는 글을 씁니다. 그래서 매뉴얼의 구조를 그대로 프롬프트에 옮겼습니다. 매뉴얼 3.1.1(대지의 조경)부터 3.5.10(지하층)까지, <strong>47개 항목 전체</strong>입니다.</p>
@@ -77,7 +67,7 @@
 <p>이 47개는 앱 안에서 목록으로만 쓰이지 않습니다. 항목마다 <strong>&quot;4번과 5번에 무엇을 물을지&quot;</strong> 를 따로 정의해 두었습니다. 예를 들어 <code>1-1 대지의 조경</code>은 4번이 <em>조경면적 변경 유형(실외기·간이 시설물·식재 훼손·바닥 포장 등)</em>, 5번이 <em>조경면적기준(건축물대장 또는 설계도서 상의 기준 면적)</em>입니다. 47개 항목 전부에 이 두 줄이 붙어 있습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-04.jpg" alt="슬라이드 4 — 항목마다 4번·5번 질문을 붙인다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 항목마다 4번·5번 질문을 붙인다</figcaption></figure>
 <p>이게 이 앱에서 가장 손이 많이 간 부분입니다. 보고서의 품질은 프롬프트 문장보다 <strong>&quot;무엇을 기준값으로 삼을지&quot;</strong> 에서 갈렸습니다. 조경이면 조경면적, 건폐율이면 사용승인 시 건폐율, 방화구획이면 방화문과 관통부. 기준값이 없으면 AI는 &quot;양호해 보입니다&quot;에서 멈춥니다.</p>
-<h2>2. 페르소나 — 역할·임무·규칙·출력 형식 네 줄</h2>
+<h2 id="sec2">2. 페르소나 — 역할·임무·규칙·출력 형식 네 줄</h2>
 <p>매뉴얼을 올린 다음에 쓴 프롬프트는 네 덩어리였습니다.</p>
 <div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">[역할]
 귀하는 '건축물 정기점검 매뉴얼 및 해설서' 전문 검토관입니다.
@@ -99,12 +89,12 @@ Markdown 형식을 사용하여 가독성 있게 출력합니다.
 <p>본문 형식은 매뉴얼의 서식 그대로 7단으로 고정했습니다.</p>
 <ol><li><strong>점검기준 적용</strong> — 점검 범위·적용 법령·주요 점검 내용을 표로</li><li><strong>현행기준과의 비교검토</strong> — 개선필요 / 해당없음</li><li><strong>설계도서(사용승인 도서)와의 적합여부</strong> — 적합 / 부적합 / 도면없음 / 해당없음</li><li><strong>점검세부항목 및 계량적평가</strong> — 양호 / 보통 / 미흡 / 불량</li><li><strong>세부항목 점검현황</strong> — 4번·5번 항목의 실측값</li><li><strong>개선방안에 대한 의견</strong> — 〈개선사항(위법)〉과 〈성능개선사항〉을 나누어</li><li><strong>개선방안에 대한 근거 및 관련 법령</strong> — 허가일 당시 법령과 조항을 인용</li></ol>
 <p>6번을 둘로 나눈 것이 핵심입니다. <strong>위법이라 원상복구해야 하는 것</strong>과 <strong>노후화에 대비해 권고하는 것</strong>은 성격이 다릅니다. 한 칸에 섞으면 건축주는 둘 다 &quot;해야 하는 일&quot;로 읽습니다. 그래서 체크박스도 전부 <code>[X]</code>로 표시하게 했습니다. 종이로 출력해 손으로 쓰는 서식과 같은 모양을 유지하려고요.</p>
-<h2>3. 막힘 ① — PDF가 깨졌다: oklch를 모르는 라이브러리</h2>
+<h2 id="sec3">3. 막힘 ① — PDF가 깨졌다: oklch를 모르는 라이브러리</h2>
 <p>보고서가 화면에 나오자마자 다음 요구가 왔습니다. &quot;PDF로 저장되게 해 줘.&quot;</p>
 <p>여기서 한 번 넘어졌습니다. 화면은 멀쩡한데 <strong>PDF 버튼을 누르면 보고서가 깨져 나왔습니다.</strong> 원인은 색상 표기였습니다. AI 스튜디오가 만들어 준 화면은 최신 Tailwind의 색상 함수인 <code>oklch()</code>를 씁니다. 그런데 화면을 그림으로 떠서 PDF로 묶는 <code>html2canvas</code>는 이 표기를 읽지 못합니다. 읽지 못한 색은 검정이나 투명으로 떨어지고, 표의 테두리와 글자가 같이 무너졌습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-06.jpg" alt="슬라이드 6 — 막힘 ①: oklch를 html2canvas가 읽지 못한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 막힘 ①: oklch를 html2canvas가 읽지 못한다</figcaption></figure>
 <p>해결은 의외로 짧았습니다. 보고서가 들어가는 영역(<code>#report-content</code>)에만 <strong>표준 Hex 색상으로 덮어쓰기</strong>를 걸었습니다. 본문·제목·표 테두리·배경색을 전부 <code>#0f172a</code>, <code>#cbd5e1</code>, <code>#ffffff</code> 같은 예전 표기로 고정했습니다. AI 스튜디오는 이 수정을 5초 만에 끝냈습니다. 라이브러리를 바꾸는 대신, 라이브러리가 읽을 수 있는 색으로 <strong>출력 영역만</strong> 낮춰 준 것입니다. 화면 전체를 손대지 않아도 된다는 것을 그때 알았습니다.</p>
-<h2>4. 막힘 ② — 욕심이 만든 오류</h2>
+<h2 id="sec4">4. 막힘 ② — 욕심이 만든 오류</h2>
 <p>PDF가 되자 자신이 붙었습니다. 한 번에 다 붙이려고 했습니다.</p>
 <ul><li>올린 사진을 <strong>47개 폴더로 자동 분류</strong>하는 분류기 (폴더 이름까지 47개를 직접 나열해 지시했습니다)</li><li>완성된 보고서를 <strong>드래그 앤 드롭으로 넣으면 항목별로 검토</strong>해 주는 검토기</li><li>초기화 버튼, 폴더·파일 전체 다운로드</li></ul>
 <p>지시는 거창했고, 결과는 같았습니다. <strong><code>There was an unexpected error. Finish what you were doing.</code></strong> 이 문장이 연달아 떴습니다. 한 번이 아니라 여러 번, 그것도 화면에 여러 줄로 쌓였습니다.</p>
@@ -117,7 +107,7 @@ Markdown 형식을 사용하여 가독성 있게 출력합니다.
 <ol><li><strong>사진 자동 분류는 접었습니다.</strong> 사진 한 장에 항목 하나를 붙이는 판단은 근거가 약합니다. 같은 사진이 조경과 배수에 동시에 걸립니다. 결국 사람이 항목을 고르는 편이 정확합니다. 대신 항목 선택 목록을 47개 전체로 만들었습니다.</li><li><strong>보고서 검토기는 접었습니다.</strong> 완성 보고서를 다시 검토하는 일은 그 자체로 별도 프로그램입니다. 한 앱에 두 개를 넣으면 둘 다 어설퍼집니다.</li><li><strong>핵심 세 가지에 집중했습니다.</strong> ① 사진·도면 기반 항목별 보고서, ② 47개 전체 작성, ③ PDF·Excel 저장.</li></ol>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-09.jpg" alt="슬라이드 9 — 남은 핵심 세 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 남은 핵심 세 가지</figcaption></figure>
 <p>버린 기능이 아깝지 않았습니다. 버린 덕분에 남은 세 가지가 실제로 돌아갔기 때문입니다. <strong>바이브 코딩에서 가장 어려운 일은 말을 잘하는 것이 아니라, 말을 줄이는 것</strong>이었습니다.</p>
-<h2>5. 완성 — API 키를 브라우저에서 서버로</h2>
+<h2 id="sec5">5. 완성 — API 키를 브라우저에서 서버로</h2>
 <p>기능이 돌아가자 마지막 관문이 남았습니다. API 키였습니다.</p>
 <p>처음 구조는 브라우저가 제미나이를 직접 부르는 방식이었습니다. 이 구조에서는 앱을 여는 사람의 브라우저에 키가 내려갑니다. 내 컴퓨터에서 혼자 쓸 때는 문제가 없지만, 링크를 받은 동료가 열면 이야기가 달라집니다. 키가 보이지 않게 하려면 <strong>호출을 서버로 옮겨야</strong> 했습니다.</p>
 <p>그래서 이렇게 한 줄로 시켰습니다(영어로 쓴 것은 그냥 그때 그렇게 썼습니다).</p>
@@ -129,24 +119,24 @@ Keep the app's UI and behavior the same.</code></pre></div>
 <p>결과는 <strong>4분 36초</strong>, 계획 4단계 전부 완료, 파일 6개 수정이었습니다. 바뀐 구조는 이렇습니다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>서버 라우트</th><th>하는 일</th></tr></thead><tbody><tr><td><code>/api/gemini/extract-building-info</code></td><td>건축물대장 이미지·PDF에서 허가일·용도·면적·구조 등을 JSON으로 추출</td></tr><tr><td><code>/api/gemini/inspection-report</code></td><td>선택한 항목 하나에 대한 검토의견서</td></tr><tr><td><code>/api/gemini/full-inspection-report</code></td><td>47개 항목 전체 보고서</td></tr></tbody></table></div>
 <p>키는 앱 설정의 <strong><code>Settings &gt; Secrets</code></strong> 패널에 두고, 서버가 그 값을 읽어 호출합니다. 브라우저는 이제 키를 모릅니다. 이 전환을 하고 나서 앱의 성격이 달라졌습니다. <strong>&quot;내가 쓰는 도구&quot;에서 &quot;링크를 주면 동료가 쓸 수 있는 도구&quot;</strong> 로요.</p>
-<h2>6. 검증과 방어 — AI에게 일을 맡기면 입구를 좁혀야 한다</h2>
+<h2 id="sec6">6. 검증과 방어 — AI에게 일을 맡기면 입구를 좁혀야 한다</h2>
 <p>서버로 옮기면서 검증 코드도 함께 들어왔습니다. 이 부분은 제가 시킨 것이 아니라, 서버 전환을 지시했을 때 AI가 같이 넣은 것입니다. 보고 나서 &quot;이건 남겨야겠다&quot; 싶었던 장치들입니다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>장치</th><th>값</th><th>왜</th></tr></thead><tbody><tr><td>파일 형식</td><td><code>image/*</code>, <code>application/pdf</code>만</td><td>엉뚱한 파일이 들어오면 호출 자체를 막음</td></tr><tr><td>파일 수</td><td>요청당 최대 50개</td><td>47개 항목에 사진을 몰아넣는 사용을 상정</td></tr><tr><td>요청 크기</td><td>50mb</td><td>초과하면 &quot;파일 수나 용량을 줄여 주세요&quot; 안내</td></tr><tr><td>이미지 축소</td><td>긴 변 1600px</td><td>보내기 전에 브라우저에서 줄여 전송량을 낮춤</td></tr><tr><td>온도(temperature)</td><td>0.2</td><td>같은 사진에 같은 판정이 나오도록 낮게</td></tr></tbody></table></div>
 <p>온도 0.2는 특히 마음에 듭니다. 보고서는 창의성이 필요한 글이 아닙니다. <strong>같은 현장을 두 번 점검했을 때 다른 말이 나오면 그 보고서는 신뢰를 잃습니다.</strong> 반대로 사진과 도면을 구분하는 일은 앱이 나누지 않았습니다. 업로드한 파일을 전부 한 목록으로 넘기면서, 코드에는 이렇게 적혀 있습니다. <em>&quot;We pass all files as photos to the service, the AI will distinguish them.&quot;</em> 사람이 규칙으로 나누는 것보다, 판단을 AI에게 맡기는 편이 나은 지점이 있었습니다.</p>
-<h2>7. 출력물 — 화면에서 끝나지 않게</h2>
+<h2 id="sec7">7. 출력물 — 화면에서 끝나지 않게</h2>
 <p>보고서는 결국 문서로 나가야 합니다. 저장은 두 갈래입니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-11.jpg" alt="슬라이드 11 — 출력물: A4 PDF와 항목별 Excel" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 출력물: A4 PDF와 항목별 Excel</figcaption></figure>
 <ul><li><strong>PDF</strong> — 보고서 영역을 2배 해상도로 떠서 A4 세로에 담고, 길면 여러 장으로 나눕니다. 파일 이름은 <code>정기점검보고서_전체_날짜.pdf</code> 또는 <code>정기점검보고서_항목명_날짜.pdf</code>.</li><li><strong>Excel</strong> — 47개 전체 보고서는 <code>### [1-1 대지의 조경]</code> 같은 항목 제목을 기준으로 잘라 <strong>한 행에 한 항목</strong>씩 담습니다. 열은 점검항목·용도·허가일·점검기준 적용·비교검토·도서 적합·판단결과·세부현황·개선방안·근거법령입니다.</li></ul>
 <p>여기서 하나 솔직하게 적습니다. PDF는 <strong>글자가 아니라 그림으로 떠서</strong> 담습니다. 그래서 글자를 복사하거나 검색할 수 없습니다. 보고서를 그대로 제출하는 용도로는 충분하지만, 문장을 고쳐 쓰려면 Excel이나 화면에서 다시 뽑아야 합니다. 이 한계는 지금도 남아 있습니다.</p>
-<h2>8. 이 앱이 하지 않는 일</h2>
+<h2 id="sec8">8. 이 앱이 하지 않는 일</h2>
 <p>정기점검 보고서에서 AI가 잘하는 것과, 절대 맡기면 안 되는 것을 나눠 두었습니다.</p>
 <p><strong>AI가 하는 일</strong> — 사진에서 보이는 현상을 항목에 맞춰 정리하고, 매뉴얼 기준과 비교해 초안을 만들고, 판단의 근거가 될 법령과 기준값을 채워 넣습니다.</p>
 <p><strong>사람이 하는 일</strong> — 그 판단이 맞는지 확인하고, 현장에서 실측한 값을 넣고, 서명합니다. 보고서에 들어가는 숫자와 법령 조문은 결국 사람이 최종 확인해야 합니다. AI는 <strong>초안을 빨리, 여러 번, 지우면서</strong> 만들 수 있게 해 줄 뿐입니다.</p>
 <p>이 구분이 없으면 앱이 위험해집니다. 그래서 프롬프트에도 &quot;허가일 당시의 법령을 찾아 인용하라&quot;는 규칙을 넣었지만, 그 인용이 정확한지는 여전히 사람이 봐야 합니다. <strong>허가일 기준</strong>이라는 조건을 넣은 이유도 같습니다. 같은 건물이라도 언제 허가받았느냐에 따라 적용 법령이 다르기 때문입니다.</p>
-<h2>9. 이 편의 실습 세 가지</h2>
+<h2 id="sec9">9. 이 편의 실습 세 가지</h2>
 <ol><li><strong>매뉴얼 한 권을 올리고 네 줄을 써 보십시오.</strong> 역할·임무·작성 규칙·출력 형식. 네 줄이 없으면 결과가 매번 달라집니다.</li><li><strong>기준값을 항목마다 붙여 보십시오.</strong> &quot;조경이면 조경면적, 건폐율이면 사용승인 시 건폐율&quot;처럼요. 이 한 줄이 보고서의 밀도를 바꿉니다.</li><li><strong>한 번에 세 개 이상 붙이지 마십시오.</strong> 새 기능은 하나씩. 오류가 났을 때 원인을 찾을 수 있는 유일한 방법입니다.</li></ol>
 <p>실습에 쓸 앱은 글 앞에서 링크한 <a href="https://aistudio.google.com/apps/9a319793-7b04-48da-a9a7-e2e967184a33?showPreview=true">건축물 정기점검 AI 보고서 생성기</a>입니다. Google 계정으로 로그인해 열고, 매뉴얼 해설서 PDF와 현장 사진 한 장을 준비해 두면 1번부터 바로 해 볼 수 있습니다.</p>
-<h2>10. 정리 — 남은 것은 코드가 아니라 범위</h2>
+<h2 id="sec10">10. 정리 — 남은 것은 코드가 아니라 범위</h2>
 <p>돌아보면 이 앱은 세 번 방향을 틀었습니다.</p>
 <ul><li>매뉴얼을 <strong>프롬프트로</strong> 옮기던 단계,</li><li>47개 폴더 분류기와 검토기를 <strong>버린</strong> 단계,</li><li>API 키를 <strong>서버로</strong> 옮긴 단계.</li></ul>
 <p>세 번 다 기능을 더한 것이 아니라 <strong>경계를 정한</strong> 일이었습니다. 바이브 코딩은 말로 프로그램을 만드는 일이지만, 실제로 프로그램을 완성하는 것은 <strong>무엇을 만들지 않겠다고 말하는 일</strong>이었습니다.</p>
@@ -198,31 +188,12 @@ Keep the app's UI and behavior the same.</code></pre></div>
         이 글은 2026. 12. 13. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
       </p>
       <nav class="post-nav" aria-label="다른 글">
-        <a class="postnav-item" href="/posts/ai-practice-07-photo-classifier/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [AI 실무 ⑦] AI는 사진을 한 장도 보지 않았다 — 파일 이름 47개로 점검사진을 분류하는 앱</span></a>
-        <a class="postnav-item" href="/posts/ai-practice-05-reference-cardnews-shorts/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; [AI 실무 ⑤] 레퍼런스에서 카드뉴스·30초 클립까지 — 무드보드 한 장, 다섯 장 카드뉴스, 세로 영상 하나</span></a>
+        <a class="postnav-item" href="/posts/ai-practice-05-reference-cardnews-shorts/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [AI 실무 ⑤] 레퍼런스에서 카드뉴스·30초 클립까지 — 무드보드 한 장, 다섯 장 카드뉴스, 세로 영상 하나</span></a>
+        <a class="postnav-item" href="/posts/ai-practice-07-photo-classifier/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; [AI 실무 ⑦] AI는 사진을 한 장도 보지 않았다 — 파일 이름 47개로 점검사진을 분류하는 앱</span></a>
       </nav>
     </div>
   </article>
 </main>
 <script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div class="footer-brand">
-      <svg class="logo-mark" viewBox="8 8 84 88" aria-hidden="true"><defs><clipPath id="mgl-t"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z"></path></clipPath><clipPath id="mgl-l"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z"></path></clipPath><clipPath id="mgl-r"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z"></path></clipPath></defs><g clip-path="url(#mgl-t)"><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z" fill="#D9DFF0"></path><path d="M29.22 44.80 L50.00 32.80 L70.78 44.80 L50.00 56.80 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M29.22 32.00 L29.22 44.80 M50.00 20.00 L50.00 32.80 M70.78 32.00 L70.78 44.80 M50.00 44.00 L50.00 56.80" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-l)"><path d="M32.68 49.20 L45.15 82.00 L20.21 67.60 Z" fill="#D9DFF0"></path><path d="M43.76 42.80 L56.24 75.60 L31.29 61.20 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path><path d="M32.68 49.20 L43.76 42.80 M45.15 82.00 L56.24 75.60 M20.21 67.60 L31.29 61.20" fill="none" stroke="#2747A8" stroke-width="4.4" stroke-linecap="round"></path></g><g clip-path="url(#mgl-r)"><path d="M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="#D9DFF0"></path><path d="M67.32 49.20 L67.23 50.93 L66.94 52.73 L66.48 54.59 L65.84 56.46 L65.03 58.31 L64.07 60.13 L62.98 61.86 L61.78 63.49 L60.48 64.98 L59.10 66.31 L57.68 67.46 L56.24 68.40 L54.79 69.13 L53.37 69.62 L51.99 69.87 L50.69 69.89 L49.49 69.65 L48.40 69.18 L47.44 68.47 L46.64 67.54 L45.99 66.41 L45.53 65.09 L45.25 63.62 L45.15 62.00 L45.25 60.27 L45.53 58.47 L45.99 56.61 L46.64 54.74 L47.44 52.89 L48.40 51.07 L49.49 49.34 L50.69 47.71 L51.99 46.22 L53.37 44.89 L54.79 43.74 L56.24 42.80 L57.68 42.07 L59.10 41.58 L60.48 41.33 L61.78 41.31 L62.98 41.55 L64.07 42.02 L65.03 42.73 L65.84 43.66 L66.48 44.79 L66.94 46.11 L67.23 47.58 Z" fill="#8C9CD2" stroke="#2747A8" stroke-width="4.4" stroke-linejoin="round"></path></g><path d="M29.22 32.00 L50.00 20.00 L70.78 32.00 L50.00 44.00 Z M32.68 49.20 L45.15 82.00 L20.21 67.60 Z M78.41 55.60 L78.31 57.33 L78.03 59.13 L77.56 60.99 L76.92 62.86 L76.11 64.71 L75.16 66.53 L74.07 68.26 L72.86 69.89 L71.56 71.38 L70.19 72.71 L68.77 73.86 L67.32 74.80 L65.87 75.53 L64.45 76.02 L63.08 76.27 L61.78 76.29 L60.57 76.05 L59.48 75.58 L58.53 74.87 L57.72 73.94 L57.08 72.81 L56.61 71.49 L56.33 70.02 L56.24 68.40 L56.33 66.67 L56.61 64.87 L57.08 63.01 L57.72 61.14 L58.53 59.29 L59.48 57.47 L60.57 55.74 L61.78 54.11 L63.08 52.62 L64.45 51.29 L65.87 50.14 L67.32 49.20 L68.77 48.47 L70.19 47.98 L71.56 47.73 L72.86 47.71 L74.07 47.95 L75.16 48.42 L76.11 49.13 L76.92 50.06 L77.56 51.19 L78.03 52.51 L78.31 53.98 Z" fill="none" stroke="#2747A8" stroke-width="3" stroke-linejoin="round"></path><path d="M50 12L84.64 32L84.64 72L50 92L15.36 72L15.36 32Z M15.36 32L50 52L84.64 32 M50 52L50 92" fill="none" stroke="#2747A8" stroke-width="5" stroke-linejoin="round"></path></svg>
-      <div>
-        <strong>미지안 건축사사무소</strong>
-        <p>원칙으로 짓고, 공정하게 지킵니다</p>
-      </div>
-    </div>
-    <div class="footer-meta">
-      <p><span class="label">대표</span> 서재원 건축사</p>
-      <p><span class="label">전화</span> <a href="tel:070-8211-0324">070-8211-0324</a></p>
-      <p><span class="label">소재지</span> 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
-      <p><span class="label">이메일</span> <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></p>
-      <p class="copy">&copy; 2026 미지안 건축사사무소. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
 <script src="/assets/js/site.js?v=d43b06b81b" defer></script>
-</body>
-</html>
+<footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
