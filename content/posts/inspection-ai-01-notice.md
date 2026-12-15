@@ -21,11 +21,13 @@ slug: inspection-ai-01-notice
 
 ## 착수자료 9가지 중 첫 번째
 
-![그림 1 — 시리즈 지도와 통보현황이 필요한 이유](assets/posts/inspection-ai-01-notice/fig-01.jpg)
+![슬라이드 2 — 아홉 가지 자료의 출발점](assets/posts/inspection-ai-01-notice/slide-02.jpg)
 
 - **주소·동명**: [③ 건축물대장](/posts/inspection-ai-03-building-register/), [④ 배치도](/posts/inspection-ai-04-site-plan/), ⑥~⑨ 조회에 그대로 들어갑니다.
 - **점검기한**: 프로젝트 폴더 이름, 일정표, 보고서 추진일정의 끝점입니다.
 - **무량판 표기·점검대상 근거**: [⑤ 업무대가](/posts/inspection-ai-05-fee/)의 4개 항목 판단에 씁니다.
+
+![슬라이드 8 — 추출된 정보의 세 가지 주요 용도](assets/posts/inspection-ai-01-notice/slide-08.jpg)
 
 ## 통보는 여기로 온다
 
@@ -33,18 +35,24 @@ slug: inspection-ai-01-notice
 
 점검기관 계정으로 **사람이 로그인**합니다. 저희는 점검기관이 여럿이라, AI가 화면 상단의 로그인 계정을 보고 어느 회사 건인지 판별해 저장할 폴더를 고릅니다. 생애이력 시스템은 로그인 세션이 짧은 편이라, 작업 중에 끊기면 AI가 다시 로그인을 요청합니다.
 
+![슬라이드 4 — 유일한 수동 작업, 시스템 접속](assets/posts/inspection-ai-01-notice/slide-04.jpg)
+
 ## 5단계 — 누가 무엇을 하나
 
-![그림 2 — 통보현황 5단계](assets/posts/inspection-ai-01-notice/fig-02.jpg)
+![슬라이드 3 — 사람과 AI의 역할 분담, 5단계](assets/posts/inspection-ai-01-notice/slide-03.jpg)
 
 AI는 점검현황 목록을 **페이지마다 끝까지** 읽어 No·구분·통보일·주소·동 수·진행구분을 표로 정리합니다. 그다음 대상 건을 고릅니다.
+
+![슬라이드 5 — 누락 없는 전체 페이지 탐색](assets/posts/inspection-ai-01-notice/slide-05.jpg)
 
 - 주소를 주면: 지번이 맞는 행. 같은 주소에 여러 건이면 가장 최근의 '미실시' 건, 애매하면 묻습니다.
 - "점검현황 확인"이라고 하면: '미실시'이면서 아직 폴더가 없는 건을 보여 주고 **멈춥니다.** 어느 건을 진행할지는 사람이 정합니다.
 
+![슬라이드 6 — 정확한 점검 대상 추출](assets/posts/inspection-ai-01-notice/slide-06.jpg)
+
 ## 통보서 한 장에서 읽는 값
 
-![그림 3 — 통보서에서 읽는 값과 그 쓰임](assets/posts/inspection-ai-01-notice/fig-03.jpg)
+![슬라이드 7 — 통보서에서 추출하는 여덟 가지 정보](assets/posts/inspection-ai-01-notice/slide-07.jpg)
 
 통보서를 열면 AI가 점검기한, 사용승인일, 점검대상 근거, 통보번호, 동명, 지정방식, **무량판 표기 여부**, 통보 기관을 읽습니다. 통보서는 PDF로 저장합니다.
 
@@ -55,6 +63,8 @@ AI는 점검현황 목록을 **페이지마다 끝까지** 읽어 No·구분·�
 ```
 
 폴더 이름의 마지막 괄호는 다음 편 [② 관리계획서 수립 여부](/posts/inspection-ai-02-management-plan/)에서 정해집니다. 그래서 폴더는 **이름이 다 정해진 뒤 한 번에** 만듭니다. 취소·독촉 같은 진행 상태 단어는 넣지 않습니다. 상태는 바뀌지만 폴더 이름은 남기 때문입니다.
+
+![슬라이드 9 — 모든 값이 모인 후 폴더 생성](assets/posts/inspection-ai-01-notice/slide-09.jpg)
 
 ## AI에게 준 지침
 
@@ -74,7 +84,7 @@ AI는 점검현황 목록을 **페이지마다 끝까지** 읽어 No·구분·�
 
 ## 다음 단계 — 통보가 오면, AI가 먼저 움직인다
 
-![그림 4 — 통보를 계기로 AI가 먼저 움직이는 흐름](assets/posts/inspection-ai-01-notice/fig-04.jpg)
+![슬라이드 10 — 자동 감지와 알림으로의 진화](assets/posts/inspection-ai-01-notice/slide-10.jpg)
 
 지금은 사람이 "착수 진행"이라고 말해야 시작합니다. 저희가 다음으로 만들고 있는 것은 **통보를 계기로 시작하는 흐름**입니다.
 
@@ -87,7 +97,7 @@ AI는 점검현황 목록을 **페이지마다 끝까지** 읽어 No·구분·�
 
 ## 점검책임자가 확인할 것, 주의사항
 
-![그림 5 — 통보현황을 받고 점검책임자가 확인하는 다섯 가지](assets/posts/inspection-ai-01-notice/fig-05.jpg)
+![슬라이드 11 — 책임자의 다섯 가지 최종 확인 사항](assets/posts/inspection-ai-01-notice/slide-11.jpg)
 
 1. 주소·동명이 **계약하려는 건물과 같은가**
 2. **점검기한**을 일정표·노션에 옮겼는가
@@ -98,3 +108,5 @@ AI는 점검현황 목록을 **페이지마다 끝까지** 읽어 No·구분·�
 ## 마치며
 
 통보현황은 착수자료 중 가장 단순해 보이지만, 여기서 주소 한 글자나 기한 하루가 틀리면 나머지 여덟 가지가 모두 틀립니다. 그래서 AI에게 가장 먼저 가르친 것도 **"애매하면 고르지 말고 물어라"**였습니다.
+
+![슬라이드 12 — 핵심 정리: 감지에서 동향 확인까지](assets/posts/inspection-ai-01-notice/slide-12.jpg)

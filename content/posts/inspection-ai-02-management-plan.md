@@ -21,29 +21,39 @@ slug: inspection-ai-02-management-plan
 
 ## 착수자료 9가지 중 두 번째
 
-![그림 1 — 시리즈 지도와 관리계획서 수립 여부가 필요한 이유](assets/posts/inspection-ai-02-management-plan/fig-01.jpg)
+![슬라이드 2 — 착수자료 9가지 중 두 번째](assets/posts/inspection-ai-02-management-plan/slide-02.jpg)
 
 ## '건축물 관리계획' 메뉴에서 시작한다
 
 ![캡처 1 — 생애이력 시스템 첫 화면의 건축물 관리계획 메뉴](assets/posts/inspection-ai-02-management-plan/capture-01.jpg)
 
+![슬라이드 3 — 꼼꼼한 접속과 정확한 조건 검색](assets/posts/inspection-ai-02-management-plan/slide-03.jpg)
+
 ① 통보현황 때 한 로그인이 그대로 이어집니다. AI는 관리계획 메뉴에서 **업무대행자 수립 대상** 화면으로 가서 시도·시군구·법정동·대지구분·번지로 조회하고, 결과 행의 **계획수립 여부**와 **정기점검대상 여부**를 읽습니다.
+
+![슬라이드 4 — 결과에서 반드시 읽어야 할 두 가지](assets/posts/inspection-ai-02-management-plan/slide-04.jpg)
 
 ## '다음'은 누르지 않는다
 
 조회 결과 아래에는 '다음' 버튼이 있습니다. 누르면 **관리계획 작성 절차**가 시작됩니다. 착수 단계에서 저희가 알고 싶은 건 "수립됐는가"뿐이므로, 지침에 **"'다음' 버튼은 절대 누르지 않는다"**고 적어 두었습니다.
 
+![슬라이드 5 — 다음 버튼은 절대 누르지 않습니다](assets/posts/inspection-ai-02-management-plan/slide-05.jpg)
+
 또 하나, 같은 메뉴 안에 '관리계획수립 현황'이나 '작성' 목록도 있습니다. 이 목록은 저희 계정이 작성 중인 것들이라 **판단 근거로 쓰지 않습니다.** 근거는 수립 대상 화면의 조회 결과 하나입니다.
+
+![슬라이드 6 — 판단 근거는 오직 단일 조회 결과뿐입니다](assets/posts/inspection-ai-02-management-plan/slide-06.jpg)
 
 ## 5단계 — 누가 무엇을 하나
 
-![그림 2 — 관리계획서 확인 5단계](assets/posts/inspection-ai-02-management-plan/fig-02.jpg)
+![슬라이드 7 — 인공지능과 작업자의 명확한 역할 분담](assets/posts/inspection-ai-02-management-plan/slide-07.jpg)
 
 4단계의 캡처는 조금 다릅니다. 화면을 그대로 찍으면 계정 정보와 다른 건물 목록이 함께 찍힙니다. 그래서 AI는 조회 결과 **값만 받아서** 같은 구성(제목, 경로, 안내문, 조회 조건, 결과 표)의 화면을 다시 그리고, 맨 아래에 **"조회 화면 재구성 · 조회 일시"**를 적어 PNG로 남깁니다. 원래 화면이 아니라는 점을 파일 안에 밝혀 두는 것입니다.
 
 ## 결과에 따라 달라지는 것
 
-![그림 3 — 수립·미수립에 따라 달라지는 프로젝트 타입, 폴더, 파일](assets/posts/inspection-ai-02-management-plan/fig-03.jpg)
+![슬라이드 8 — 원본 화면 대신 정보를 재구성하는 이유](assets/posts/inspection-ai-02-management-plan/slide-08.jpg)
+
+![슬라이드 9 — 수립 결과에 따른 프로젝트 구성 변화](assets/posts/inspection-ai-02-management-plan/slide-09.jpg)
 
 | 결과 | 프로젝트 타입 | 폴더 이름 끝 | 파일 |
 |---|---|---|---|
@@ -63,9 +73,11 @@ slug: inspection-ai-02-management-plan
    '관리계획수립 현황'·'작성' 목록은 판단 근거로 쓰지 않는다.
 ```
 
+![슬라이드 10 — 시스템에 부여된 세 줄의 핵심 지침](assets/posts/inspection-ai-02-management-plan/slide-10.jpg)
+
 ## 점검책임자가 확인할 것, 주의사항
 
-![그림 4 — 관리계획서 여부를 받고 점검책임자가 확인하는 다섯 가지](assets/posts/inspection-ai-02-management-plan/fig-04.jpg)
+![슬라이드 11 — 점검책임자가 최종 확인해야 할 다섯 가지](assets/posts/inspection-ai-02-management-plan/slide-11.jpg)
 
 1. 조회 지번이 **대상 건물과 같은가**
 2. **계획수립 여부**와 정기점검대상 여부를 둘 다 읽었는가
@@ -76,5 +88,7 @@ slug: inspection-ai-02-management-plan
 ## 마치며
 
 관리계획서 수립 여부는 "예/아니오" 한 칸입니다. 하지만 그 한 칸이 계약 범위와 폴더 이름을 바꾸고, 잘못 누른 버튼 하나가 원치 않는 작성 절차를 엽니다. 그래서 이 단계에서 AI에게 가르친 것은 **읽기만 하고 누르지 않는 법**이었습니다.
+
+![슬라이드 12 — 핵심 정리: 누르지 않고 읽어내는 법](assets/posts/inspection-ai-02-management-plan/slide-12.jpg)
 
 이로써 착수자료 아홉 가지를 모두 정리했습니다. 다음 글에서는 아홉 편을 한데 묶어, **통보부터 노션 등록까지 한 번에 이어지는 전체 흐름**과 노션 체크리스트를 정리하겠습니다.
