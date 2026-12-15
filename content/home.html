@@ -24,7 +24,7 @@
         <button type="button" data-view="list" aria-pressed="false">리스트</button>
       </div>
     </div>
-    <div class="sub-filters" role="group" aria-label="AI 건축·업무 활용 세부 분야" hidden>$sub_filters</div>
+    <div class="sub-filters" role="group" aria-label="세부 분야" hidden>$sub_filters</div>
     <p class="sr" id="result-count" aria-live="polite"></p>
     <div class="record-collection" data-view="grid">$notes</div>
   </div></section>
@@ -89,7 +89,7 @@
   const collection = document.querySelector('.record-collection');
   const cards = [...document.querySelectorAll('.record-card')];
   const resultCount = document.getElementById('result-count');
-  const AI_CATEGORY = "AI 건축·업무 활용";
+  const SUB_TABS = $sub_tabs;
   const savedView = localStorage.getItem('mijian_records_view') || 'grid';
   const params = new URLSearchParams(location.search);
   const paramTopic = TOPIC_ALIASES[params.get('topic') || params.get('cat') || ''];
@@ -117,16 +117,20 @@
   viewSwitch.hidden = false;
   applyView(savedView);
 
-  // 대분류 + 세부분류 두 조건을 같이 본다. AI 분류를 고를 때만 세부 탭이 열린다.
+  // 대분류 + 세부분류 두 조건을 같이 본다. 세부 탭이 있는 분류를 고를 때만 세부 탭이 열린다.
   function render() {
-    const isAI = topic === AI_CATEGORY;
-    subFilters.hidden = !isAI;
-    for (const button of subButtons) button.setAttribute('aria-pressed', String((button.value || '') === subtopic));
+    const names = SUB_TABS[topic] || [];
+    subFilters.hidden = names.length === 0;
+    for (const button of subButtons) {
+      const own = button.dataset.cat || '';
+      button.hidden = own ? own !== topic : false;
+      button.setAttribute('aria-pressed', String((button.value || '') === subtopic));
+    }
     let shown = 0;
     for (const card of cards) {
       const topicOK = !topic || card.dataset.topic === topic;
-      const subOK = !(isAI && subtopic) || card.dataset.subtopic === subtopic;
-      const poolOnly = card.dataset.extra === '1' && !isAI;
+      const subOK = !(names.length && subtopic) || card.dataset.subtopic === subtopic;
+      const poolOnly = card.dataset.extra === '1' && !(SUB_TABS[card.dataset.topic] || []).length;
       card.hidden = !topicOK || !subOK || poolOnly;
       if (!card.hidden) shown++;
     }
@@ -154,7 +158,7 @@
   render();
   if (paramTopic) {
     selectTopic(paramTopic);
-    if (paramTopic === AI_CATEGORY && paramSub && subButtons.some(b => b.value === paramSub)) {
+    if (paramSub && subButtons.some(b => b.value === paramSub && b.dataset.cat === paramTopic)) {
       subtopic = paramSub;
       announce(render());
     }
@@ -168,7 +172,7 @@
 
   subFilters.addEventListener('click', event => {
     const button = event.target.closest('button');
-    if (!button) return;
+    if (!button || button.hidden) return;
     subtopic = button.value || '';
     announce(render());
   });
