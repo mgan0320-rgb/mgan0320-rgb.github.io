@@ -1,7 +1,7 @@
 ---
 title: 급식실과 식당, 여덟 날 — 김포 ○○초등학교 석면해체 감리(2021)
 date: 2026-12-12
-category: 공사·해체 감리
+category: 석면 감리
 tags: 석면해체, 석면감리, 초등학교, 급식실, 작업장밀폐, 음압기, 비산측정, 석면농도
 summary: 급식실과 식당 두 구역, 천장 텍스 578.36㎡. 보양과 해체를 구역마다 따로 했고, 음압이 기준에 못 미친 날이 있었습니다. 여드레의 기록입니다.
 cover: assets/posts/gimpo-asbestos-supervision-2021-01/cover.jpg

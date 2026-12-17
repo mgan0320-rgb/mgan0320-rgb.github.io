@@ -1,7 +1,7 @@
 ---
 title: 280㎡, 이레 — 과천 ○○고등학교 영어동 3층 석면해체 감리(2021)
 date: 2026-12-12
-category: 공사·해체 감리
+category: 석면 감리
 tags: 석면해체, 석면감리, 고등학교, 영어동, 작업장밀폐, 음압기록장치, 비산측정, 석면농도
 summary: 무용실과 시청각실, 천장 텍스 280㎡. 일곱 날 중 해체는 하루였습니다. 여섯 지점이 모두 0.007 이상으로 나온 작은 현장의 기록입니다.
 cover: assets/posts/gwacheon-asbestos-supervision-2021-01/cover.jpg

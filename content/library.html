@@ -30,6 +30,9 @@
   const SUB_TABS = $sub_tabs;
   const params = new URLSearchParams(location.search);
   let category = params.get('cat') || '';
+  // 2026-12-17 분류를 '석면 감리'·'해체·공사 감리'로 나누기 전 주소로 들어온 링크도 열리게 한다.
+  const CAT_ALIASES = { '공사·해체 감리': '해체·공사 감리' };
+  category = CAT_ALIASES[category] || category;
   let subtopic = params.get('sub') || '';
   if (!subButtons.some(button => button.value === subtopic)) subtopic = '';
   const normalize = text => text.toLocaleLowerCase('ko').replace(/\s+/g, '');
