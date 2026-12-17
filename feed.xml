@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>미지안 건축사사무소 · 사례와 작업 노트</title>
+  <link>https://mgan0320-rgb.github.io/blog/</link>
+  <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
+  <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.</description>
+  <language>ko</language>
+  <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>안산시 상록구 다세대주택 위반건축물 양성화 사전검토 — 전유부 한 장이 판정을 끝냈다</title>
+    <link>https://mgan0320-rgb.github.io/posts/ansan-bonodong-yangseonghwa/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ansan-bonodong-yangseonghwa/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>특별조치법 시행일(2026.12.17.)에 맞춰 안산시 상록구의 4층 다세대주택 한 세대를 검토했습니다. 표제부만으로는 판정이 갈렸지만, 전유부에서 전유면적 57.36㎡를 확인하자 네 가지 요건이 모두 충족으로 정리됐습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ansan-bonodong-yangseonghwa/slide_01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>안산시 상록구 일동 다세대주택 양성화 사전검토 — 대장에 위반 표시가 없을 때</title>
+    <link>https://mgan0320-rgb.github.io/posts/ansan-ildong-unregistered-yangseonghwa/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ansan-ildong-unregistered-yangseonghwa/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>특별조치법 시행일 같은 날, 안산시 상록구 일동의 5층 다세대주택 한 세대를 검토했습니다. 이 건은 대장에 위반건축물 표시가 없었습니다. 등재가 없다고 신고가 막히는 것은 아니지만, 정리할 위반이 실제로 있는지부터 확인해야 하는 사례입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ansan-ildong-unregistered-yangseonghwa/slide_01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[점검 AI 총괄편] 폴더 정리에서 발송까지 — 정기점검 한 건을 10단계로 쪼개 AI와 나눠 맡는 법"</title>
+    <link>https://mgan0320-rgb.github.io/posts/inspection-ai-10steps/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-ai-10steps/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>정기점검 한 건은 지정통보에서 정산까지 13단계, 그 안에 착수자료 9종과 보고서·입력·검토가 겹겹이 들어 있습니다. 이 글은 그 일을 10단계로 다시 쪼개 각 단계에서 무엇을 AI가 하고 무엇을 사람이 붙잡는지 한 장에 담았습니다. 폴더 이름 규칙, 사람이 화면 앞에 와야 하는 다섯 번, 사진 137장이 35개 폴더가 된 기록, 36분짜리 입력, 일곱 개 검토 태그까지 — 지금까지 따로 올린 도구 글들을 순서대로 꿰었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-10steps/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[2027 강의 준비 ①] 남의 교재 35시간을 사흘 만에 해부하다 — 점검책임자 교육자료 검토·리뉴얼기"</title>
+    <link>https://mgan0320-rgb.github.io/posts/inspection-training-review/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-training-review/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>강의자료 16종, 35시간 분량을 매뉴얼 소항목과 법령 여덟 종에 대고 해부했습니다. 직접 중복 12건, 부분 반복 7건, 연계 9건을 찾아내고, 중복 정리 3시간과 신축·설계 축소 2시간으로 약 5시간을 확보했습니다. 사흘 만에 나온 검토의견서에는 판정표·제안 시간표·표준교안틀·간담회 안건까지 들어갔습니다 — 남의 교재를 읽는 일을 AI와 어떻게 나눴는지의 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-training-review/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[2027 강의 준비 ②] 4시간 강의를 녹취로 다시 듣다 — 점검요령 강의를 네 단어와 한 건물의 1년으로 다시 짜기"</title>
+    <link>https://mgan0320-rgb.github.io/posts/lecture-2027-inspection-story/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lecture-2027-inspection-story/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 8일 실제 강의 4교시를 녹취로 되짚었습니다. 전체의 3분의 1이 지난 발표 리뷰였고, 항목별 점검 포인트는 4퍼센트였습니다. 강사의 네 단어(OASIS·ACTS·FACT·C3)는 좋았지만 PPT에서는 각자 다른 장에 흩어져 있었습니다. 정의는 앞에서 한 번, 본문은 한 건물의 1년을 따라가는 순서로 — 150장 중 7장만 새로 만들면 되는 재구성안을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-2027-inspection-story/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[2027 강의 준비 ③] 201장 원고를 61장과 39장으로 — 보고서 작성요령·사고사례 PPT를 다시 만든 기록"</title>
+    <link>https://mgan0320-rgb.github.io/posts/lecture-report-accident-ppt/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lecture-report-accident-ppt/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>201장짜리 보고서 작성요령 원고를 59장으로 줄이고, 음성 피드백 네 마디를 받아 61장으로 다시 만들었습니다. 사고사례는 243장에서 39장으로 — 대신 본문 글자를 32~36px로 키우고 표 열 폭을 지정했습니다. 이 글은 "그림만 넣지 말고 기준을 넣어라"는 한마디가 어떻게 슬라이드를 바꾸는지, 그리고 원고에 남아 있던 팩트 오류 다섯 건을 어떻게 찾았는지의 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-report-accident-ppt/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[2027 강의 준비 ④] 43장에서 64장으로, 그리고 검수 5차 — 건축물관리법·점검결과 평가 PPT를 다시 세운 기록"</title>
+    <link>https://mgan0320-rgb.github.io/posts/lecture-act-evaluation-ppt/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lecture-act-evaluation-ppt/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>43장짜리 평가 과목 PPT를 세 번 다시 만들었습니다. 템플릿만 바꾸려다 멈춘 작업, 리서치 브리프로 법령을 정정한 43장, 그리고 64장으로 보강한 뒤 데이터 검수 서브에이전트를 5차까지 돌린 기록입니다. 최종 판정은 PASS 36 · N/A 23 · FIX 5, 레이아웃 오류 0. 숫자를 지어내지 않기 위해 '잠정'과 '가상'을 붙인 자리들까지 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-act-evaluation-ppt/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[논문 ①] BLCM을 통한 공동주택 안전관리 거버넌스 구축 방안 — 89건 점검 중 28%가 같은 자리에서 또 나왔다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-01-blcm-governance/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-01-blcm-governance/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>경기도 공동주택 정기점검에서 나온 적치물 위반 89건을 세어 보니 복도 58.4%, 계단실 24.7%였고, 그중 28%는 과거에 지적받았던 같은 자리에서 다시 나왔습니다. 사후 단속을 반복하는 대신 건축물 생애이력관리시스템(BLCM)을 거버넌스의 축으로 세우는 모델을 제안한 논문입니다. 한국화재소방학회 논문지 2026년 제40권 제1호에 실렸습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-01-blcm-governance/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[논문 ②] 공동주택 피난통로 적치물의 법·제도 개선 방안 — 4,000단지 지적률 18.2%, 계도로 끝난 민원 45%"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-02-evacuation-corridor/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-02-evacuation-corridor/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>경기도가 감사한 4,000개 단지 중 피난통로 적치물 지적은 18.2%, 그런데 지자체에 따라 민원의 45%가 단순 계도로 끝났습니다. 건축물 정기점검 91개 항목 중 피난통로는 7.7%뿐입니다. 같은 공간을 세 법이 다르게 규율하는 구조를 수치로 보이고, 유효폭 50%·반경 1m라는 두 개의 임계값을 제안한 논문입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-02-evacuation-corridor/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[논문 ③] 장애물 없는 생활환경 인증지표의 실사 적용 연구 — 장애인고용시설 12곳을 현장에서 재다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-03-bf-field-application/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-03-bf-field-application/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>2017년 서울과학기술대학교 행정학석사 학위논문입니다. 2008년부터 2016년까지 BF 인증 1,368건을 분석하고, 장애인고용시설 12곳을 현장에서 실측해 매개·내부·위생·안내시설을 하나씩 확인했습니다. 도면이 아니라 현장에서 잰 결과, 매개시설의 동선 분리와 위생시설의 회전 공간, 안내시설의 유도 설비가 가장 취약했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-03-bf-field-application/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[논문 ④] 장애인 근로자의 작업환경 접근성과 안전성 실태조사 — 33곳 설치율 66%, 적정설치율 52%"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-04-workplace-safety/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-04-workplace-safety/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>장애인 고용 사업장 33곳의 편의시설을 조사했습니다. 설치율은 66%였지만 적정하게 설치된 비율은 52%였습니다. 안내시설은 점자블록 1.4점, 유도설비 1.3점으로 네 시설군 가운데 가장 낮았습니다. 작업장 10곳을 따로 들여다보니 화장실과 식당이 층으로 갈리고, 휴게장소가 있는 곳은 두 곳뿐이었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-04-workplace-safety/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ⑭] 공고목록 사진 한 장에서 노션 입찰 카드 5건까지 — 투찰가와 난수, 마감 알림</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-g2b-5bids-to-notion/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-g2b-5bids-to-notion/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>나라장터 목록 캡처 한 장에서 시작해 다섯 건의 참가 자격 판정, 사정율 100.3% 기준 권장 투찰가, 복수예가 난수 두 개, 노션 일정관리 카드 다섯 장, 캘린더 등록, 마감 당일 오전 8시 30분 알림까지 한 흐름으로 끝난 기록입니다. 요청에서 노션 등록 완료까지 8분. 어디까지가 자동이고 어디부터가 사람의 몫인지도 함께 적었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-g2b-5bids-to-notion/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ⑮] 매일 아침 나라장터 3종 자동 감시 — 검색부터 노션 등록까지 예약 자동화</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-g2b-daily-watch/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-g2b-daily-watch/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>광역 VE, 기초 지자체 건축설계, 기초 지자체 감리 — 매일 아침 같은 세 가지 조합을 검색하던 20분을 매일 8시 15분의 예약 작업으로 옮겼습니다. 업종·지역 자격 1차 판별, 권장 투찰가와 난수 산출, 중복 방지 기록, 노션·캘린더 등록, 변동이 있을 때만 오는 알림까지. 자동이 해도 되는 일과 하면 안 되는 일을 나눈 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-g2b-daily-watch/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[논문 ⑤] 북한의 장애인을 위한 시설 및 설비 분석 — 장애인구 6.2%, 법은 있는데 기준이 없다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-05-north-korea-facilities/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-05-north-korea-facilities/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>2019년 한국생태환경건축학회 춘계학술발표대회에서 발표한 원고입니다. 북한의 장애인구는 6.2%로 남한의 4.9%보다 높습니다. 장애자보호법은 6장 54조로 영역은 다 갖췄지만, BF 인증에 가장 가까운 제47조가 "생활환경보장" 한 줄입니다. 복지기관 29곳을 정리하고, 2017년 유엔 특별보고관 방북 보고서가 지적한 건물 설계 문제까지 함께 봤습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-05-north-korea-facilities/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[논문 ⑥] 장애인 고용부담금 연구 — 장애인 1명을 고용하면 시설비용은 얼마인가"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-06-employment-levy-2019/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-06-employment-levy-2019/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>2019년 한국장애인고용공단 고용개발원 정책연구입니다. 부담금은 장애인 고용에 드는 비용을 근거로 산정되므로, "한 명을 고용하면 시설에 얼마가 드는가"가 제도 설계의 출발점입니다. 300개소·700개소 설문, 표준사업장·융자 지원 실적, 25개소 도면 산출까지 다섯 방법으로 재보니 1인당 연 250만 원에서 2,530만 원까지 10배가량 벌어졌고, 가장 객관적인 값은 표준건축비로 계산한 월 20만 8,000원이었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-06-employment-levy-2019/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[논문 ⑦] 장애인 고용부담금 차등제 연구 — 시설비용을 어떻게 잴 것인가"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-07-employment-levy-2020/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-07-employment-levy-2020/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>2020년 한국장애인고용공단 고용개발원 정책연구입니다. 1년 전 연구가 남긴 "단위면적당 표준시설비용" 과제를 이어받아, 조달청 233곳·서울시 372곳·장애인 고용사업장 25곳의 ㎡당 공사비를 나란히 놓고 비교했습니다. 장애인 사업장은 ㎡당 1,698천 원으로 조달청보다 527천 원 낮았고, 이 값은 2014년 표준건축비 1,693천 원과 거의 같았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-07-employment-levy-2020/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>해체계획서 98개 항목, 22번의 질문 — 매뉴얼을 앱으로 옮긴 기록과 앱이 하지 못하는 일</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-20260731-224363530514/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-20260731-224363530514/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>국토교통부 해체계획서 작성·검토 매뉴얼의 점검표를 22개 묶음·98개 항목으로 데이터로 옮기고, PDF를 올리면 항목별 검토의견과 근거 페이지를 내놓는 앱을 만들었습니다. 앱 안의 프롬프트 6개 규칙, 텍스트 25,000자 상한, 이미지 15쪽 제한, 22번의 순차 호출까지 실제 코드에서 확인한 값으로 적었습니다. 그리고 이 앱이 판정해 주지 않는 것 — 마지막에 사람이 봐야 하는 지점입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-20260731-224363530514/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[BF 연구 ①] BF 인증 컨설팅 단가는 어떻게 정해지나 — 나라장터 11년치 사례와 대가 산정기준 연구</title>
+    <link>https://mgan0320-rgb.github.io/posts/bf-research-01-fee-standard/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bf-research-01-fee-standard/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>나라장터에서 2015~2026년 BF 인증 용역 264건을 모아 117건을 분석했습니다. 본인증 중앙값 1,400만 원, 같은 면적 구간에서도 7배 차이, 76%가 2,000만 원 이하. 면적이 10배 늘어도 금액은 1.49배만 올랐습니다. 그 자리에 산정표 초안과 델파이 설계를 놓았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-01-fee-standard/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>47개 항목 × 3줄, 142행 — 정기점검 보고서 양식의 구조</title>
+    <link>https://mgan0320-rgb.github.io/posts/jeomgeom-20260807-224371245579/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/jeomgeom-20260807-224371245579/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축물 정기점검</category>
+    <description>이 양식은 칸이 142줄입니다. 항목 47개에 각각 세 줄(개선사항·성능개선사항·비고)이 붙어 141줄, 머리글이 한 줄. 다섯 대분류·열네 중분류로 나뉜 47개 항목과, 양식에 남아 있는 예시 값 다섯 군데를 확인해 적었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/jeomgeom-20260807-224371245579/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>베란다 14.04㎡가 연면적을 바꾼 날 — 안산시 다세대주택 8세대 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-01/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-01/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>LH가 매입한 전세사기 피해주택 가운데 안산시 다세대주택 한 세대. 베란다 확장과 다용도실 14.04㎡가 연면적을 564.60㎡에서 578.64㎡로 밀어 올렸고, 용적률도 214.60%에서 219.93%가 됐습니다. 사전심의 신청서·현장조사서·결정서의 수치를 그대로 놓고 산수를 맞춰 본 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-01/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[추가 설치] 엑셀 매크로가 크롬을 부르려면 필요한 두 파일</title>
+    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-20260807-224371230946/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-20260807-224371230946/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>압축을 풀면 실행 파일이 두 개 나옵니다. 크롬 설치본과 SeleniumBasic 2.0.9.0. 정기점검·양성화 자동화에 공통으로 쓰는 구동용 파일이고, 이 글은 그중 SeleniumBasic이 무엇을 하는지와 프로그램이 실제로 어떤 순서로 도는지를 적었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260807-224371230946/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>수강생에게 링크 하나만 보내는 페이지 — AI 실습 사전준비 포털, 링크 11개와 체크박스 4개</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-20261014-224441320131/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-20261014-224441320131/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>실습 강의에서 무너지는 곳은 강의 내용이 아니라 첫 10분입니다. 계정, 로그인, 창 배치. 그래서 수강생에게 보내는 안내문 대신 링크 하나를 보냅니다. 안에 든 것은 AI 도구 4개, 레퍼런스 사이트 4곳, 제작 도구 3개, 그리고 마지막 체크박스 4개입니다. 페이지의 구성과 함께, 실제로 로그인에서 멈췄던 기록과 링크가 죽는 문제까지 적었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-20261014-224441320131/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[BF 연구 ②] BF 인증 심사·심의 운영실태와 평가운영규정 제안 — 델파이 연구 설계</title>
+    <link>https://mgan0320-rgb.github.io/posts/bf-research-02-delphi-evaluation/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bf-research-02-delphi-evaluation/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>BF 인증은 심사·심의와 컨설팅이 모두 평가받지 않은 채 개인 판단에 맡겨져 있습니다. 건축심의·성능위주설계·조달청·건축물관리·석면감리는 이미 장치를 갖췄는데 BF에는 없습니다. 그 여섯 가지 장치를 비교하고, 18명 패널·3라운드 델파이와 34문항 설계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-02-delphi-evaluation/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>창고 9.45㎡와 계단실 10.80㎡ — 화성시 단독주택·근린생활시설 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-hwaseong-01/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-hwaseong-01/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>한 동에 상가와 주택이 층으로 갈린 건물입니다. 1층 후면 창고 9.45㎡와 4층 계단실 10.80㎡, 그리고 창고가 만든 이격거리 위반 4.0㎡. 연면적 칸이 두 시점 모두 같은 값으로 적힌 서식에서 층별 면적을 더해 허가 당시 값을 되짚었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-hwaseong-01/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>7개 파트, 25개 카드 — 건축사 실무 AI 지도 한 장을 만든 이유</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-20261014-224441320759/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-20261014-224441320759/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>생성형 AI를 건축 실무에 붙이는 일은 도구를 아는 것보다 순서를 아는 일입니다. 아이스브레이킹·메타 프롬프트, 리서치, 슬라이드, 이미지, 회의록, 웹페이지·Canvas, 레퍼런스까지 7개 파트 25개 카드로 만든 지도 한 장을 공유합니다. 카드마다 무엇이 열리는지, 실습 5·시연 4·예제 1을 어떻게 나눴는지, 원클릭 복사 프롬프트까지 페이지에 있는 그대로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-20261014-224441320759/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[BF 연구 ③] 점멸·음성형 피난구유도등 설치기준 개선 — 후속연구 제안서</title>
+    <link>https://mgan0320-rgb.github.io/posts/bf-research-03-evacuation-sign/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bf-research-03-evacuation-sign/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>점멸·음성형 피난구유도등의 설치 위치는 소방기준·편의법·BF 인증기준 어디에도 없습니다. 그 빈자리를 심사·심의위원 개인 판단이 메우고 있고, 의견서 22건에서 같은 질문에 설치 6건·미설치 4건으로 갈렸습니다. 델파이 1단계와 시각장애인 실증실험 2단계 설계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-03-evacuation-sign/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>옥상 한 칸 11.34㎡ — 안산시 다세대주택 최상층 세대 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-02/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-02/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>같은 해 같은 날 착공하고 완공된 여덟 세대 다세대주택인데, 위반은 최상층 한 세대에만 있었습니다. 연면적 571.77㎡에서 583.11㎡, 위반 11.34㎡. 허가 당시 228.8%이던 용적률이 현재 칸에는 219.93%로 적힌 서식을 층별 면적과 계산으로 되짚었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-02/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>1.40㎡가 남긴 숙제 — 안양시 도시형생활주택 원룸 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-anyang-01/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-anyang-01/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>일곱 건 가운데 위반 면적이 가장 작은 1.40㎡, 베란다에 든 보일러실입니다. 그런데 이 건만 결정서에 권고가 한 줄 붙었습니다. 하중 증가 5% 미만이라는 구조 검토 근거와, 매입 뒤로 넘어간 내진검토 권고를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-anyang-01/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>18.4㎡가 건축면적까지 밀어 올린 날 — 안산시 도시형생활주택 한 세대 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-03/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-03/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>LH가 매입한 전세사기 피해주택 가운데 안산시 도시형생활주택 4층 한 세대. 베란다에 다용도실 18.4㎡를 들이면서 연면적이 544.05㎡에서 562.45㎡로, 건축면적까지 173.60㎡에서 176.70㎡로 늘었습니다. 건폐율이 움직인 몇 안 되는 사례이고, 한 동에 도시형생활주택과 다세대주택이 섞여 있는 건물이기도 합니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-03/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>보일러실 2.16㎡, 다섯 층 건물에서 가장 작은 숫자 — 안산시 다세대주택 8세대 한 세대 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-04/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-04/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>이 사업에서 다룬 11건 가운데 위반 면적이 둘째로 작은 2.16㎡, 5층 한 세대의 보일러실 확장입니다. 연면적은 537.73㎡에서 539.89㎡로 2.16㎡만 늘었는데, 같은 표의 옥탑층 12.96㎡는 연면적에서 빠져 있습니다. 작은 숫자 두 개가 연면적 계산의 규칙을 보여 주는 사례입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-04/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>4.29㎡ 다용도실과 1.09포인트의 어긋남 — 안산시 도시형생활주택 한 세대 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-05/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-05/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>2018년에 완공된 도시형생활주택 4층 한 세대. 베란다에 다용도실 4.29㎡가 들어가면서 연면적이 401.62㎡에서 405.91㎡로 늘었습니다. 그런데 용적률 차이는 4.29㎡를 대지면적으로 나눈 값과 맞지 않습니다. 1.09포인트라는 숫자가 어디서 왔는지 되짚은 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-05/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>가구가 하나에서 넷이 된 집 — 화성시 다가구주택 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-hwaseong-02/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-hwaseong-02/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>2022년에 완공된 지 4년 된 다가구주택입니다. 1층 보일러실·창고 증축 1.21㎡와 함께, 공부상 한 가구이던 1층이 실제로는 네 가구로 나뉘어 있었습니다. 면적 위반과 가구 수 위반이 한 건에 같이 들어 있는 사례, 그리고 같은 위반 면적이 두 문서에서 1.21㎡와 1.27㎡로 갈린 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-hwaseong-02/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>지붕에 난 창호 하나 — 안산시 다세대주택 최상층 세대 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-06/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-06/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>2002년에 지어진 다세대주택 최상층 세대. 베란다를 다용도실로 바꾸고 지붕에 창호를 얹으면서 연면적이 8.19㎡, 건축면적이 0.9㎡ 늘었습니다. 24년 된 건물의 증축·대수선 개요서를 새로 써야 했고, 이 건만 결정서와 별개로 소방시설 보완 계획이 붙었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-06/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>13.22㎡, 최상층 베란다가 실내가 된 자리 — 안산시 다세대주택 4층 세대 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-07/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-07/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>2011년에 지어진 다세대주택 4층 세대. 베란다를 다용도실로 바꾸고 지붕창호를 얹으면서 연면적이 585.56㎡에서 598.78㎡로, 용적률이 216.31%에서 221.20%로 올랐습니다. 층별 면적이 2~3층으로 묶여 적힌 표와 반자높이 '확인필요' 칸, 두 가지 서식 습관을 함께 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-07/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>15.44㎡, 열일곱 해 된 다세대주택의 마지막 빈칸 — 안산시 다세대주택 한 세대 위반건축물 양성화(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-08/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-08/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>2009년에 지어진 다세대주택 4층 세대. 베란다를 다용도실로 바꾸면서 연면적이 508.48㎡에서 523.92㎡로, 용적률이 199.83%에서 206.27%로 올랐습니다. 1층에 주차장이 섞인 건물의 층별 합계가 10㎡ 틀려 있던 표, 그리고 신청서와 심의결과서의 용도지구 표기가 갈린 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-08/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>옥상 위 7㎡ — 다가구주택 옥탑 증축 양성화 사전진단(2026)</title>
+    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-20260731-224364059088/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-20260731-224364059088/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>2021년 사용승인을 받은 지 5개월 만에 옥상에 7㎡ 방을 얹은 다가구주택입니다. 면적과 주거비율은 여유가 있는데, 옥탑이 '주택으로 쓰는 층수'가 되는 순간 다가구 660㎡ 기준을 잃습니다. 그 한 줄을 어떻게 볼지 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260731-224364059088/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ⑬] 건축사협회 명부 메일이 오면 드라이브 저장부터 노션 보고까지</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-association-roster-sync/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-association-roster-sync/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>매달 오는 건축사협회 명부 통보 메일은 첨부 PDF 네 부, 3,100여 줄입니다. 그 안에서 우리 사무소 네 줄을 찾는 일을 매달 반복하지 않도록, 메일함을 1시간마다 살펴 첨부를 드라이브 날짜 폴더에 넣고 노션 「사무관리」에 보고 행을 만드는 규칙을 걸었습니다. 12월 9일 통보 건을 시범으로 처리하며 드러난 것 — 세 부에 남아 있던 옛 주소와 '명부 갱신 요망' 비고까지.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-association-roster-sync/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>신고서류 넷과 30일 — 접수에서 대장 정리까지, 비용은 어디에 붙나</title>
+    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-20260726-224358295805/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-20260726-224358295805/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>12월 17일부터 접수가 시작됩니다. 낼 서류 네 가지와 30일 심의, 주차장 면제의 세 층, 과태료 5회분 계산법, 그리고 비용이 붙는 네 자리를 순서대로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260726-224358295805/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[AI 실무 ⑭] 강의안에서 4지선다 기말고사까지 — ○○대학교 시험 출제·검증 프롬프트</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-practice-14-exam-generator/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-practice-14-exam-generator/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>15주 강의자료를 20문항 4지선다로 바꾸는 일은 문제를 만드는 일이 아니라 근거를 붙이는 일입니다. 세 과목을 실제로 출제하며 남은 기준 — 논문의 주장을 묻는 발문, 오답 보기에도 출처를 두는 설계, 정답 ①~④를 5개씩 나누는 배치, 정답과 오답 80개를 원문과 다시 대조하는 검증 루틴, 그리고 보고서 자체의 오기 다섯 건을 피한 기록까지 프롬프트와 함께 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-practice-14-exam-generator/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>면적이 맞아도 떨어지는 자리 — 특별법 심의가 보는 다섯 가지</title>
+    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-20260725-224357565797/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-20260725-224357565797/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>대상 판정을 통과해도 심의에서 멈추는 건이 있습니다. 법 제6조가 보는 네 항목과 시행령이 정한 소방 기준 세 줄, 그리고 현장에서 실제로 걸리는 다섯 자리를 순서대로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260725-224357565797/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+</channel>
+</rss>

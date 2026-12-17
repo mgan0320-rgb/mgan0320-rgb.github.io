@@ -477,3 +477,33 @@ body.lightbox-open { overflow: hidden; }
   .lightbox-btn.prev { left: 4px; }
   .lightbox-btn.next { right: 4px; }
 }
+
+/* ---- 새 글 알림 구독 띠 (모든 페이지 푸터 위) ---- */
+.subscribe { background: #e8eeec; border-top: 1px solid var(--rule); }
+.subscribe-inner { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 72px); align-items: center; padding-block: clamp(36px, 4.5vw, 64px); }
+.subscribe-inner > * { min-width: 0; }
+.subscribe-copy h2 { margin: 14px 0 12px; font-size: clamp(26px, 2.5vw, 36px); }
+.subscribe-copy p:not(.rubric) { max-width: 30em; color: var(--muted); line-height: 1.75; }
+.subscribe-box { padding: 26px 24px; background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--ink); border-radius: 3px; }
+.subscribe-row { display: flex; gap: 8px; }
+.subscribe-row input { flex: 1; min-width: 0; min-height: 50px; padding: 10px 14px; border: 1px solid #9aa6aa; border-radius: 2px; background: #fff; font: inherit; font-size: 16px; color: var(--ink); }
+.subscribe-row input:focus { border-color: var(--ink); outline: none; box-shadow: 0 0 0 3px rgba(23, 43, 59, .14); }
+.subscribe-row button { min-height: 50px; padding: 0 22px; border: 0; border-radius: 2px; background: var(--accent); color: #fff; font-weight: 700; white-space: nowrap; }
+.subscribe-row button:hover { background: #87341f; }
+.subscribe-row button:disabled { opacity: .6; cursor: progress; }
+.subscribe-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.subscribe-agree { display: flex; gap: 8px; align-items: flex-start; margin-top: 12px; font-size: 14px; line-height: 1.55; cursor: pointer; }
+.subscribe-agree input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: var(--ink); }
+.subscribe-agree small { display: block; color: var(--muted); font-size: 12.5px; }
+.subscribe-msg { min-height: 1.4em; margin-top: 10px; font-size: 14px; font-weight: 600; }
+.subscribe-msg.is-ok { color: #1d6b45; }
+.subscribe-msg.is-error { color: var(--accent); }
+.subscribe-soon { color: var(--muted); }
+.subscribe-alt { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; padding-top: 12px; border-top: 1px solid #e1e5e3; font-size: 13px; color: var(--muted); }
+.subscribe-alt a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 780px) {
+  .subscribe-inner { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .subscribe-row { flex-direction: column; }
+}

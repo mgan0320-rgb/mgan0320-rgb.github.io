@@ -229,6 +229,50 @@ ANALYTICS = {
 }
 
 
+# ---- 새 글 알림 구독 (Google Apps Script · tools/newsletter/Code.gs) ----
+# 구독용 웹앱을 배포한 뒤 아래 api 에 /exec 주소를 넣고 build.py 를 다시 돌리면
+# 모든 페이지 하단에 이메일 구독란이 켜진다. 비워 두면 RSS 구독 안내만 보인다.
+SUBSCRIBE = {
+    "api": "",
+}
+
+
+def subscribe_api():
+    return SUBSCRIBE.get("api", "").strip()
+
+
+def subscribe_band():
+    """모든 페이지 푸터 위에 붙는 '새 글 알림' 띠. 이메일 구독 + RSS."""
+    api = subscribe_api()
+    if api:
+        form = f'''<form class="subscribe-form" data-api="{esc(api)}" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v={asset_version(ROOT / "assets/js/subscribe.js")}" defer></script>'''
+    else:
+        form = '<p class="subscribe-soon">이메일 구독은 곧 열립니다. 지금은 RSS로 새 글을 받아 보실 수 있습니다.</p>'
+    return f'''<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    {form}
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section>'''
+
+
 def analytics_api():
     return ANALYTICS.get("api", "").strip()
 
@@ -725,6 +769,7 @@ def head(title, description, canonical, og_image=None, stylesheet="style.css"):
 <meta name="twitter:description" content="{esc(meta_desc)}" />
 <meta name="twitter:image" content="{image}" />
 {STRUCTURED_DATA_HTML}
+<link rel="alternate" type="application/rss+xml" title="{esc(SITE['name'])} 새 글" href="{SITE['url']}/feed.xml" />
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -883,7 +928,7 @@ def field_layout(body, home_path="", current=""):
         practice_current=mark("practice"),
         about_current=mark("about"),
         contact_current=mark("contact"),
-    ) + body + footer.substitute(
+    ) + body + subscribe_band() + footer.substitute(
         email=esc(SITE["email"]), address=esc(SITE["address"]),
     ) + "</body></html>"
 
@@ -1514,6 +1559,48 @@ def page_posts(posts):
 
 # ---------------------------------------------------------------- 기타 파일
 
+def write_feed(ordered, limit=40):
+    """feed.xml (RSS 2.0). RSS 리더 구독과 새 글 알림 메일 발송(Apps Script)이 함께 읽는다."""
+    from email.utils import format_datetime
+    from datetime import datetime, timedelta, timezone
+    kst = timezone(timedelta(hours=9))
+
+    def rfc822(d):
+        try:
+            y, m, dd = (int(x) for x in str(d)[:10].split("-"))
+            return format_datetime(datetime(y, m, dd, 9, 0, tzinfo=kst))
+        except ValueError:
+            return format_datetime(datetime.now(kst))
+
+    def x(text):
+        return html.escape(str(text or ""), quote=False)
+
+    items = []
+    for p in ordered[:limit]:
+        image = f'\n    <enclosure url="{x(SITE["url"] + "/" + p["cover"])}" type="image/jpeg" length="0" />' if p.get("cover") else ""
+        items.append(f"""  <item>
+    <title>{x(p['title'])}</title>
+    <link>{x(p['url'])}</link>
+    <guid isPermaLink="true">{x(p['url'])}</guid>
+    <pubDate>{rfc822(p['date'])}</pubDate>
+    <category>{x(p['category'])}</category>
+    <description>{x(p['summary'])}</description>{image}
+  </item>""")
+    last = rfc822(ordered[0]["date"]) if ordered else rfc822(date.today().isoformat())
+    (ROOT / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
+        f"  <title>{x(SITE['name'])} · 사례와 작업 노트</title>\n"
+        f"  <link>{SITE['url']}/blog/</link>\n"
+        f'  <atom:link href="{SITE["url"]}/feed.xml" rel="self" type="application/rss+xml" />\n'
+        f"  <description>{x(SITE['description'])}</description>\n"
+        "  <language>ko</language>\n"
+        f"  <lastBuildDate>{last}</lastBuildDate>\n"
+        + "\n".join(items) + "\n</channel>\n</rss>\n",
+        encoding="utf-8",
+    )
+
+
 def page_misc(posts):
     ordered = sorted(posts, key=post_sort_key, reverse=True)
     last = ordered[0]["date"] if ordered else date.today().isoformat()
@@ -1539,6 +1626,8 @@ def page_misc(posts):
         f"{body_urls}{post_urls}</urlset>\n",
         encoding="utf-8",
     )
+
+    write_feed(ordered)
 
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE['url']}/sitemap.xml\n",
