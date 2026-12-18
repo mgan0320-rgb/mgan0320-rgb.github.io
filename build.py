@@ -233,7 +233,7 @@ ANALYTICS = {
 # 구독용 웹앱을 배포한 뒤 아래 api 에 /exec 주소를 넣고 build.py 를 다시 돌리면
 # 모든 페이지 하단에 이메일 구독란이 켜진다. 비워 두면 RSS 구독 안내만 보인다.
 SUBSCRIBE = {
-    "api": "",
+    "api": "https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec",
 }
 
 
