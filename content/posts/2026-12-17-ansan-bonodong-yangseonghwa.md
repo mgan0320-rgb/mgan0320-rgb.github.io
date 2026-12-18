@@ -4,7 +4,7 @@ date: 2026-12-17
 category: 위반건축물 양성화
 tags: 위반건축물, 양성화, 특정건축물, 특별조치법, 다세대주택, 이행강제금, 안산시 상록구, 85제곱미터
 summary: 특별조치법 시행일(2026.12.17.)에 맞춰 안산시 상록구의 4층 다세대주택 한 세대를 검토했습니다. 표제부만으로는 판정이 갈렸지만, 전유부에서 전유면적 57.36㎡를 확인하자 네 가지 요건이 모두 충족으로 정리됐습니다.
-cover: assets/posts/ansan-bonodong-yangseonghwa/slide_01.jpg
+cover: assets/posts/ansan-bonodong-yangseonghwa/cover.jpg
 cover_alt: 안산시 상록구 다세대주택 위반건축물 양성화 사전검토 표지
 slug: ansan-bonodong-yangseonghwa
 featured: true
@@ -18,12 +18,16 @@ featured: true
 
 > 이 글에 나오는 대지의 상세 번지·호실·소유자·상호는 비식별화했습니다. 수치는 2026년 12월 17일 발급한 건축물대장(표제부·전유부)과 토지이용계획 열람, 신청인 제공 현장사진을 기준으로 한 사전검토 값입니다.
 
+![표지 — 안산시 상록구 다세대주택 위반건축물 양성화 사전검토](assets/posts/ansan-bonodong-yangseonghwa/cover.jpg)
+
 ## 한눈에 보는 결론
 
 - **대상 요건 네 가지 모두 충족.** 2005년 사용승인, 주거용 100%, 적용제외 구역 아님, 그리고 **전유 57.36㎡ + 증축 14㎡ = 71.36㎡**.
 - **판정을 끝낸 것은 전유부 한 장.** 표제부는 건물 전체 수치만 보여줘 판정이 갈렸지만, 전유부에서 전유면적을 확인하자 85㎡까지 **13.64㎡ 여유**로 정리됐습니다.
 - **건폐율·용적률은 요건이 아닙니다.** 특별법 제6조는 도로·조경·일조·구조안전·방화를 심사합니다.
 - **주차는 특례가 있습니다.** 세대수를 늘리는 대수선이 아니면 추가 주차 의무가 면제됩니다(법 제7조).
+
+![슬라이드 2 — 한눈에 보는 결론](assets/posts/ansan-bonodong-yangseonghwa/slide_02.jpg)
 
 ## 대장이 말해주는 것
 
@@ -38,6 +42,8 @@ featured: true
 
 층별 면적에서 눈여겨볼 지점이 있습니다. 4층(119.32㎡)이 2·3층(156.18㎡)보다 작습니다. 4층이 세트백된 형태라는 뜻이고, 현장 측면 사진에서 확인되는 **옥상 레벨의 막음·증축부**와 맞물립니다.
 
+![슬라이드 3 — 대장이 말해주는 것](assets/posts/ansan-bonodong-yangseonghwa/slide_03.jpg)
+
 ## 위반 등재 내역
 
 표제부에는 위반건축물 표시가 붙어 있고, 등재된 호수는 **4층의 두 세대**입니다.
@@ -48,7 +54,7 @@ featured: true
 
 등재가 2007년이라는 점은 이번 특별법에서 중요합니다. **2023년 12월 31일 이전에 이미 존재한 위반**이라는 사실이 대장 자체로 입증되기 때문입니다.
 
-![대장에 남은 위반 표시](assets/posts/ansan-bonodong-yangseonghwa/slide_04.jpg)
+![슬라이드 4 — 위반 등재 내역](assets/posts/ansan-bonodong-yangseonghwa/slide_04.jpg)
 
 ## 특별법 요건 네 가지
 
@@ -59,7 +65,7 @@ featured: true
 | 세대당 전용면적 85㎡ 이하 | 전유 57.36㎡ + 증축 14㎡ = 71.36㎡ | **충족** |
 | 적용제외 구역·부지 아님 | 제2종일반주거지역, 도시군계획시설·개발제한구역 등 아님 | 충족 |
 
-![01 Executive Summary — 요건 네 가지](assets/posts/ansan-bonodong-yangseonghwa/slide_06.jpg)
+![슬라이드 5 — 특별법 요건 네 가지](assets/posts/ansan-bonodong-yangseonghwa/slide_05.jpg)
 
 ## 전유부가 확정한 숫자
 
@@ -74,9 +80,11 @@ featured: true
 
 여기서 한 가지 정리가 필요합니다. **공용면적 4.59㎡는 더하지 않습니다.** 시행령 제2조는 전용면적을 「주택법」상 **주거전용면적**으로 산정하도록 정하고 있고, 전유부의 전유면적이 바로 그 값입니다. 계단실을 더해 76㎡라고 계산하는 사례가 많은데, 그렇게 하면 실제보다 불리하게 판정하게 됩니다.
 
-![면적이 판정을 가른다](assets/posts/ansan-bonodong-yangseonghwa/slide_07.jpg)
+![슬라이드 6 — 전유부가 확정한 숫자](assets/posts/ansan-bonodong-yangseonghwa/slide_06.jpg)
 
 다만 신고는 대장 기재가 아니라 **현장조사서의 실측값**으로 심의됩니다. 실측에서 증축면적이 대장보다 크게 나오면 판정이 달라질 수 있으니, 실측은 판정을 확정하는 절차로 봐야 합니다. 71.36㎡는 85㎡까지 13.64㎡의 여유가 있어 그 폭이 넉넉한 편입니다.
+
+![슬라이드 7 — 면적이 판정을 가른다](assets/posts/ansan-bonodong-yangseonghwa/slide_07.jpg)
 
 ## 왜 건폐율·용적률이 아니라 전유면적인가
 
@@ -88,13 +96,15 @@ featured: true
 - 용적률 223.16% (법정 250%) — 심사요건 아님
 - 실제 심사: 도로 접도, 정북 일조, 구조안전, 방화·소방
 
-![건폐율·용적률은 요건이 아니다](assets/posts/ansan-bonodong-yangseonghwa/slide_08.jpg)
+![슬라이드 8 — 건폐율·용적률은 심사요건이 아니다](assets/posts/ansan-bonodong-yangseonghwa/slide_08.jpg)
 
 ## 주차는 특례가 있습니다
 
 법 제7조는 사용승인으로 부설주차장 기준에 미달하게 되어도 **추가 설치 의무를 지지 않는다**고 정했습니다. 다만 세대·가구·호수를 늘리는 대수선을 한 경우는 예외입니다.
 
 이 건은 베란다·옥상 증축으로 세대수가 늘지 않습니다(8세대 유지). 따라서 주차 문제로 탈락할 가능성은 낮습니다. 다만 1층 상가 사용이 무단 용도변경으로 확인되면 이야기가 달라지므로, 허가 용도와의 일치 여부는 별도로 확인해야 합니다.
+
+![슬라이드 9 — 주차 특례](assets/posts/ansan-bonodong-yangseonghwa/slide_09.jpg)
 
 ## 과태료는 '5회분'이 전부가 아닙니다
 
@@ -106,6 +116,8 @@ featured: true
 
 그래서 첫 단계가 "과거 이행강제금 고지서와 납부내역 확인"입니다. 이 내역 없이 견적을 내면 실제 부담액과 크게 어긋납니다. 이 건은 소유권이 2022년에 이전된 이력이 있어, 확인 범위를 이전 소유자 시기까지 넓혀 잡는 것이 안전합니다.
 
+![슬라이드 10 — 과태료는 이행강제금 5회분](assets/posts/ansan-bonodong-yangseonghwa/slide_10.jpg)
+
 ## 추진 절차
 
 1. 자료 확정 — 전유부, 기존 허가·사용승인 도면, 이행강제금 부과·납부 내역
@@ -116,7 +128,7 @@ featured: true
 6. 건축위원회 심의 — 접수일부터 30일 내
 7. 사용승인·대장 정리 — 과태료 납부, 위반 표시 말소, 등기 정리
 
-![신고에서 사용승인까지 7단계](assets/posts/ansan-bonodong-yangseonghwa/slide_11.jpg)
+![슬라이드 11 — 추진 절차 7단계](assets/posts/ansan-bonodong-yangseonghwa/slide_11.jpg)
 
 ## 이 건에서 남은 숙제
 
@@ -136,6 +148,6 @@ featured: true
 - 과태료는 5회분에서 기납부액을 뺀 금액이므로, 고지서부터 모아야 합니다.
 - 신고기간은 2028년 6월 16일까지. 다만 대출·매도 일정이 있다면 그보다 훨씬 먼저 움직여야 합니다.
 
-![정리](assets/posts/ansan-bonodong-yangseonghwa/slide_12.jpg)
+![슬라이드 12 — 남은 숙제와 정리](assets/posts/ansan-bonodong-yangseonghwa/slide_12.jpg)
 
 위반건축물 양성화는 대장 한 장과 실측 한 번으로 결론이 바뀌는 일이 많습니다. 검토가 필요하시면 아래 무료 진단으로 대장과 현장사진을 보내 주세요.
