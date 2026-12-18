@@ -6,7 +6,16 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
+    <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+    <category>위반건축물 양성화</category>
+    <description>2026년 12월 17일 「특정건축물 정리에 관한 특별조치법」이 시행됐습니다. 국토교통부가 배포한 36쪽 업무처리 가이드의 대상 요건, 면적 산정, 과태료, 주차장 특례, 9단계 절차를 건축주 눈높이로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/special-building-act-2026-guide/cover.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>안산시 상록구 다세대주택 위반건축물 양성화 사전검토 — 전유부 한 장이 판정을 끝냈다</title>
     <link>https://mgan0320-rgb.github.io/posts/ansan-bonodong-yangseonghwa/</link>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>15주 강의자료를 20문항 4지선다로 바꾸는 일은 문제를 만드는 일이 아니라 근거를 붙이는 일입니다. 세 과목을 실제로 출제하며 남은 기준 — 논문의 주장을 묻는 발문, 오답 보기에도 출처를 두는 설계, 정답 ①~④를 5개씩 나누는 배치, 정답과 오답 80개를 원문과 다시 대조하는 검증 루틴, 그리고 보고서 자체의 오기 다섯 건을 피한 기록까지 프롬프트와 함께 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-practice-14-exam-generator/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>면적이 맞아도 떨어지는 자리 — 특별법 심의가 보는 다섯 가지</title>
-    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-20260725-224357565797/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-20260725-224357565797/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>대상 판정을 통과해도 심의에서 멈추는 건이 있습니다. 법 제6조가 보는 네 항목과 시행령이 정한 소방 기준 세 줄, 그리고 현장에서 실제로 걸리는 다섯 자리를 순서대로 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260725-224357565797/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
