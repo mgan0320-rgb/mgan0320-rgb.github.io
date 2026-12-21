@@ -17,6 +17,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-desktop-5min-setup/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[피클 사례 ⑯] 모집공고 매일 아침 감시부터 서류 초안까지 — 양식 다운로드·노션 등록 자동화</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-kira-recruitment-auto/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-kira-recruitment-auto/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>○○협회 건축계 소식 게시판을 매일 아침 8시 30분에 확인해 위원회·자문단·평가위원 모집 공고를 찾고, 자격을 검토해 공고문과 양식을 내려받고, 제출 서류 초안까지 한글로 만들어 드라이브에 넣고 노션 세 곳에 보고합니다. 서명·날인·최종 제출은 사람 몫으로 남겨 두었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-kira-recruitment-auto/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>매달 오는 건축사협회 명부 통보 메일은 첨부 PDF 네 부, 3,100여 줄입니다. 그 안에서 우리 사무소 네 줄을 찾는 일을 매달 반복하지 않도록, 메일함을 1시간마다 살펴 첨부를 드라이브 날짜 폴더에 넣고 노션 「사무관리」에 보고 행을 만드는 규칙을 걸었습니다. 12월 9일 통보 건을 시범으로 처리하며 드러난 것 — 세 부에 남아 있던 옛 주소와 '명부 갱신 요망' 비고까지.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-association-roster-sync/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>신고서류 넷과 30일 — 접수에서 대장 정리까지, 비용은 어디에 붙나</title>
-    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-20260726-224358295805/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-20260726-224358295805/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>12월 17일부터 접수가 시작됩니다. 낼 서류 네 가지와 30일 심의, 주차장 면제의 세 층, 과태료 5회분 계산법, 그리고 비용이 붙는 네 자리를 순서대로 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260726-224358295805/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
