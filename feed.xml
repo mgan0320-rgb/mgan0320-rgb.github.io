@@ -89,6 +89,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-ai-cross-check-delphi/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[피클 사례 ㉔] 일상과 학습까지 넓힌 피클 — 기차 취소표 30분 감시와 잠금화면 퀴즈 앱</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-daily-tools-srt-apk/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-daily-tools-srt-apk/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>매진된 고속열차 취소표를 30분마다 감시하다 좌석이 나오지 않아 감시를 깔끔하게 종료한 이야기, 그리고 새벽에 시작해 그날 오후 폰 잠금화면에서 돌아간 퀴즈 앱을 11분 만에 빌드한 이야기입니다. 일상과 학습까지 넓힌 피클의 두 장면입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-daily-tools-srt-apk/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[피클 사례 ㉕] 네이버 AI 에이전트 '버드(Bird)'의 블로그 자동 발행, 원본과 대조해 봤더니</title>
     <link>https://mgan0320-rgb.github.io/posts/pickle-bird-vs-pickle-blog/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-bird-vs-pickle-blog/</guid>
@@ -357,15 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>일곱 건 가운데 위반 면적이 가장 작은 1.40㎡, 베란다에 든 보일러실입니다. 그런데 이 건만 결정서에 권고가 한 줄 붙었습니다. 하중 증가 5% 미만이라는 구조 검토 근거와, 매입 뒤로 넘어간 내진검토 권고를 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-anyang-01/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>18.4㎡가 건축면적까지 밀어 올린 날 — 안산시 도시형생활주택 한 세대 위반건축물 양성화(2026)</title>
-    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-03/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-03/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>LH가 매입한 전세사기 피해주택 가운데 안산시 도시형생활주택 4층 한 세대. 베란다에 다용도실 18.4㎡를 들이면서 연면적이 544.05㎡에서 562.45㎡로, 건축면적까지 173.60㎡에서 176.70㎡로 늘었습니다. 건폐율이 움직인 몇 안 되는 사례이고, 한 동에 도시형생활주택과 다세대주택이 섞여 있는 건물이기도 합니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-03/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
