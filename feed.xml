@@ -53,6 +53,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-grade-docs-batch/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[피클 사례 ⑳] 2027년 반복 일정 59건을 한 번에 — 공식 일정 조회부터 '3주 전 신청' 계산까지</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-annual-59-events/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-annual-59-events/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>매달 반복되는 행사와 신청, 세금계산서 발행을 2027년 1년치로 달력에 넣었습니다. ○○협회 공식 페이지에서 개최일 24회를 직접 확인하고, 개최 3주 전 평일 신청일 23건을 계산하고, 매월 24일 세금계산서 12건을 더해 총 59건을 중복 없이 등록했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-annual-59-events/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
@@ -357,15 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>2002년에 지어진 다세대주택 최상층 세대. 베란다를 다용도실로 바꾸고 지붕에 창호를 얹으면서 연면적이 8.19㎡, 건축면적이 0.9㎡ 늘었습니다. 24년 된 건물의 증축·대수선 개요서를 새로 써야 했고, 이 건만 결정서와 별개로 소방시설 보완 계획이 붙었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-06/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>13.22㎡, 최상층 베란다가 실내가 된 자리 — 안산시 다세대주택 4층 세대 위반건축물 양성화(2026)</title>
-    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-07/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-07/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>2011년에 지어진 다세대주택 4층 세대. 베란다를 다용도실로 바꾸고 지붕창호를 얹으면서 연면적이 585.56㎡에서 598.78㎡로, 용적률이 216.31%에서 221.20%로 올랐습니다. 층별 면적이 2~3층으로 묶여 적힌 표와 반자높이 '확인필요' 칸, 두 가지 서식 습관을 함께 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-07/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
