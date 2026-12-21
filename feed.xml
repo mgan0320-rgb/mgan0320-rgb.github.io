@@ -35,6 +35,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-drawing-prompts-and-screen/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[AI 실무] PDF·비트맵 도면 → CAD 벡터 변환 실전기 — 샘플을 정답지로 삼아 F1 0.987까지"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-pdf-to-cad-vector/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-pdf-to-cad-vector/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>스캔한 PDF 도면 3장을 DXF로 바꾼 실전 기록입니다. 좌표계(1/150=18mm/px, 1/60=7.3mm/px)와 레이어 4종, 50mm·10mm 스냅 규칙, 원본 대비 F1 0.842→0.987의 검증표, OCR 30% 같은 한계와 이를 스킬 파일로 남긴 방법까지 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-pdf-to-cad-vector/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>학술·연구 아카이브</category>
     <description>나라장터에서 2015~2026년 BF 인증 용역 264건을 모아 117건을 분석했습니다. 본인증 중앙값 1,400만 원, 같은 면적 구간에서도 7배 차이, 76%가 2,000만 원 이하. 면적이 10배 늘어도 금액은 1.49배만 올랐습니다. 그 자리에 산정표 초안과 델파이 설계를 놓았습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-01-fee-standard/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>47개 항목 × 3줄, 142행 — 정기점검 보고서 양식의 구조</title>
-    <link>https://mgan0320-rgb.github.io/posts/jeomgeom-20260807-224371245579/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/jeomgeom-20260807-224371245579/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>이 양식은 칸이 142줄입니다. 항목 47개에 각각 세 줄(개선사항·성능개선사항·비고)이 붙어 141줄, 머리글이 한 줄. 다섯 대분류·열네 중분류로 나뉜 47개 항목과, 양식에 남아 있는 예시 값 다섯 군데를 확인해 적었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/jeomgeom-20260807-224371245579/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
