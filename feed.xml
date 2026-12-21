@@ -35,6 +35,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-lifecycle-morning-check/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[피클 사례 ⑱] 장애·오류 우회와 이중 안전망 — 막히면 돌아가고, 발송은 두 번 확인한다</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-failover-and-dual-safety/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-failover-and-dual-safety/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 17일 세움터 정기배포로 로그인이 막히자 정부24로 우회해 건축물대장을 받았고, 12월 21일 지메일 예약 발송이 웹 오류로 막히자 네이버 메일 정각 발송 예약과 30분 뒤 재발송 확인 예약을 두 겹으로 걸었습니다. 보낸메일함까지 직접 확인한 장애 대응 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-failover-and-dual-safety/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
@@ -357,15 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>2009년에 지어진 다세대주택 4층 세대. 베란다를 다용도실로 바꾸면서 연면적이 508.48㎡에서 523.92㎡로, 용적률이 199.83%에서 206.27%로 올랐습니다. 1층에 주차장이 섞인 건물의 층별 합계가 10㎡ 틀려 있던 표, 그리고 신청서와 심의결과서의 용도지구 표기가 갈린 기록입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-08/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>옥상 위 7㎡ — 다가구주택 옥탑 증축 양성화 사전진단(2026)</title>
-    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-20260731-224364059088/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-20260731-224364059088/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>2021년 사용승인을 받은 지 5개월 만에 옥상에 7㎡ 방을 얹은 다가구주택입니다. 면적과 주거비율은 여유가 있는데, 옥탑이 '주택으로 쓰는 층수'가 되는 순간 다가구 660㎡ 기준을 잃습니다. 그 한 줄을 어떻게 볼지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260731-224364059088/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
