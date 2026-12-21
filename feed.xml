@@ -125,6 +125,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-04-toilet-count/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[BF 연구 ⑤] 장애인승강기 외부 호출버튼 좌우 기준 — 법은 비워 두었고, 장애인은 동선을 본다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/bf-research-05-elevator-button/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bf-research-05-elevator-button/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>승강기 카 안쪽의 휠체어용 조작반은 편의법·승강기 안전기준·BF 인증기준 세 곳이 모두 '진입방향 우측면'으로 정해 두었습니다. 그런데 문 밖 호출버튼의 좌우는 어느 나라도 정하지 않습니다. 2대를 나란히 두면 '모두 오른쪽'과 '좌우 대칭'이 동시에 성립하지 않는다는 기하학적 모순까지, 법과 인지 근거를 함께 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-05-elevator-button/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>생성형 AI를 건축 실무에 붙이는 일은 도구를 아는 것보다 순서를 아는 일입니다. 아이스브레이킹·메타 프롬프트, 리서치, 슬라이드, 이미지, 회의록, 웹페이지·Canvas, 레퍼런스까지 7개 파트 25개 카드로 만든 지도 한 장을 공유합니다. 카드마다 무엇이 열리는지, 실습 5·시연 4·예제 1을 어떻게 나눴는지, 원클릭 복사 프롬프트까지 페이지에 있는 그대로 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-20261014-224441320759/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[BF 연구 ③] 점멸·음성형 피난구유도등 설치기준 개선 — 후속연구 제안서</title>
-    <link>https://mgan0320-rgb.github.io/posts/bf-research-03-evacuation-sign/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bf-research-03-evacuation-sign/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>점멸·음성형 피난구유도등의 설치 위치는 소방기준·편의법·BF 인증기준 어디에도 없습니다. 그 빈자리를 심사·심의위원 개인 판단이 메우고 있고, 의견서 22건에서 같은 질문에 설치 6건·미설치 4건으로 갈렸습니다. 델파이 1단계와 시각장애인 실증실험 2단계 설계를 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-03-evacuation-sign/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
