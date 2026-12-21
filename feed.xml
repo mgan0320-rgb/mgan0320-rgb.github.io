@@ -80,6 +80,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-hidden-calendar-cleanup/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[피클 사례 ㉓] 초안에서 멈추지 않는 AI 협업 — 교차검토와 71문항 설문 폼 자동 제작</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-ai-cross-check-delphi/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-ai-cross-check-delphi/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>구조·내화 질의 1차 검토서를 다른 AI로 교차검토해 5가지 보완점을 확인하고, 건축 기준 수치 연구 마스터는 법령 8건 원문 대조(7건 일치·1건 정정)를 거쳤습니다. 그 마스터를 바탕으로 71문항 델파이 1차 구글 폼까지 명령으로 자동 생성한 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-ai-cross-check-delphi/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
@@ -357,15 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>이 사업에서 다룬 11건 가운데 위반 면적이 둘째로 작은 2.16㎡, 5층 한 세대의 보일러실 확장입니다. 연면적은 537.73㎡에서 539.89㎡로 2.16㎡만 늘었는데, 같은 표의 옥탑층 12.96㎡는 연면적에서 빠져 있습니다. 작은 숫자 두 개가 연면적 계산의 규칙을 보여 주는 사례입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-04/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>4.29㎡ 다용도실과 1.09포인트의 어긋남 — 안산시 도시형생활주택 한 세대 위반건축물 양성화(2026)</title>
-    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-05/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-05/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>2018년에 완공된 도시형생활주택 4층 한 세대. 베란다에 다용도실 4.29㎡가 들어가면서 연면적이 401.62㎡에서 405.91㎡로 늘었습니다. 그런데 용적률 차이는 4.29㎡를 대지면적으로 나눈 값과 맞지 않습니다. 1.09포인트라는 숫자가 어디서 왔는지 되짚은 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-05/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
