@@ -26,6 +26,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/demolition-review-checklist-5/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[정기점검 실무] 손그림 7점을 현황도 위에 — 조사도 프롬프트 3부작과 차면시설 1,800·940의 뿌리"</title>
+    <link>https://mgan0320-rgb.github.io/posts/inspection-drawing-prompts-and-screen/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-drawing-prompts-and-screen/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축물 정기점검</category>
+    <description>손그림 7점을 건축물현황도 위에 올려 강도 측정점 #1~#14와 부재변형 12개 측정점 조사도로 만든 프롬프트 3부작, 그리고 차면시설 1,800·940mm가 법정 규격이 아니라 관행임을 건축법 시행령 제55조·민법 제243조·법제처 해석 22-0156으로 추적한 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-drawing-prompts-and-screen/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>건축물 정기점검</category>
     <description>이 양식은 칸이 142줄입니다. 항목 47개에 각각 세 줄(개선사항·성능개선사항·비고)이 붙어 141줄, 머리글이 한 줄. 다섯 대분류·열네 중분류로 나뉜 47개 항목과, 양식에 남아 있는 예시 값 다섯 군데를 확인해 적었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/jeomgeom-20260807-224371245579/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>베란다 14.04㎡가 연면적을 바꾼 날 — 안산시 다세대주택 8세대 위반건축물 양성화(2026)</title>
-    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-01/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-01/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>LH가 매입한 전세사기 피해주택 가운데 안산시 다세대주택 한 세대. 베란다 확장과 다용도실 14.04㎡가 연면적을 564.60㎡에서 578.64㎡로 밀어 올렸고, 용적률도 214.60%에서 219.93%가 됐습니다. 사전심의 신청서·현장조사서·결정서의 수치를 그대로 놓고 산수를 맞춰 본 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-01/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
