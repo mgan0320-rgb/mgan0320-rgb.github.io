@@ -6,7 +6,16 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
+    <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>클로드랑 친해지기</category>
+    <description>2026년 12월, 클로드가 채팅과 코워크를 한 화면으로 합쳤습니다. 왜 웹이 아니라 데스크톱 앱이어야 하는지, 설치에서 구글 로그인까지 5분, 바뀐 왼쪽 사이드바 여섯 메뉴와 폴더 권한, 채팅과 코워크의 차이, 무료·프로·맥스·울트라 요금을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-desktop-5min-setup/cover.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
@@ -357,15 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>12월 17일부터 접수가 시작됩니다. 낼 서류 네 가지와 30일 심의, 주차장 면제의 세 층, 과태료 5회분 계산법, 그리고 비용이 붙는 네 자리를 순서대로 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260726-224358295805/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[AI 실무 ⑭] 강의안에서 4지선다 기말고사까지 — ○○대학교 시험 출제·검증 프롬프트</title>
-    <link>https://mgan0320-rgb.github.io/posts/ai-practice-14-exam-generator/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-practice-14-exam-generator/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>15주 강의자료를 20문항 4지선다로 바꾸는 일은 문제를 만드는 일이 아니라 근거를 붙이는 일입니다. 세 과목을 실제로 출제하며 남은 기준 — 논문의 주장을 묻는 발문, 오답 보기에도 출처를 두는 설계, 정답 ①~④를 5개씩 나누는 배치, 정답과 오답 80개를 원문과 다시 대조하는 검증 루틴, 그리고 보고서 자체의 오기 다섯 건을 피한 기록까지 프롬프트와 함께 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-practice-14-exam-generator/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
