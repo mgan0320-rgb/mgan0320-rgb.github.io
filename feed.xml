@@ -53,6 +53,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-certification-5-opinions/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[현장 자문] 현장에서 반복되는 다섯 질문 — 벽체 균열·무량판 제외·노유자 공용부·도로사선·현장자문 의견서"</title>
+    <link>https://mgan0320-rgb.github.io/posts/inspection-field-advice-5cases/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-field-advice-5cases/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축물 정기점검</category>
+    <description>2026년 11~12월 현장 자문과 법규 검토 다섯 건을 한데 묶었습니다. 지하1층 벽체 균열, 무량판 구조 점검 제외 확인서, 노유자시설 공용부(복도·화장실) 사용, 허가일 기준 도로사선, 현장자문 검토의견서(안)의 검토 포인트와 공통 원칙을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-field-advice-5cases/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>학술·연구 아카이브</category>
     <description>2020년 한국장애인고용공단 고용개발원 정책연구입니다. 1년 전 연구가 남긴 "단위면적당 표준시설비용" 과제를 이어받아, 조달청 233곳·서울시 372곳·장애인 고용사업장 25곳의 ㎡당 공사비를 나란히 놓고 비교했습니다. 장애인 사업장은 ㎡당 1,698천 원으로 조달청보다 527천 원 낮았고, 이 값은 2014년 표준건축비 1,693천 원과 거의 같았습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-07-employment-levy-2020/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>해체계획서 98개 항목, 22번의 질문 — 매뉴얼을 앱으로 옮긴 기록과 앱이 하지 못하는 일</title>
-    <link>https://mgan0320-rgb.github.io/posts/ai-20260731-224363530514/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-20260731-224363530514/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>국토교통부 해체계획서 작성·검토 매뉴얼의 점검표를 22개 묶음·98개 항목으로 데이터로 옮기고, PDF를 올리면 항목별 검토의견과 근거 페이지를 내놓는 앱을 만들었습니다. 앱 안의 프롬프트 6개 규칙, 텍스트 25,000자 상한, 이미지 15쪽 제한, 22번의 순차 호출까지 실제 코드에서 확인한 값으로 적었습니다. 그리고 이 앱이 판정해 주지 않는 것 — 마지막에 사람이 봐야 하는 지점입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-20260731-224363530514/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
