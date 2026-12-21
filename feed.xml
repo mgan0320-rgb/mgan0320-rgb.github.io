@@ -62,6 +62,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-annual-59-events/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[피클 사례 ㉑] 화면 캡처 한 장으로 같이 고치는 원격 세팅 — 홈페이지 새 글 알림 연동기</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-remote-apps-script-guide/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-remote-apps-script-guide/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>홈페이지 새 글 알림 구독란을 구글 시트와 Apps Script 웹앱으로 붙였습니다. 시험 메일이 오지 않자 사용자가 보낸 편집기 캡처 한 장으로 원인을 독립 스크립트로 짚고, 고칠 두 줄을 안내해 setup과 testSendToMe까지 확인했습니다. 캡처 한 장씩 주고받으며 원격으로 같이 고친 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-remote-apps-script-guide/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
@@ -357,15 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>2022년에 완공된 지 4년 된 다가구주택입니다. 1층 보일러실·창고 증축 1.21㎡와 함께, 공부상 한 가구이던 1층이 실제로는 네 가구로 나뉘어 있었습니다. 면적 위반과 가구 수 위반이 한 건에 같이 들어 있는 사례, 그리고 같은 위반 면적이 두 문서에서 1.21㎡와 1.27㎡로 갈린 기록입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-hwaseong-02/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>지붕에 난 창호 하나 — 안산시 다세대주택 최상층 세대 위반건축물 양성화(2026)</title>
-    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-06/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-ansan-06/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>2002년에 지어진 다세대주택 최상층 세대. 베란다를 다용도실로 바꾸고 지붕에 창호를 얹으면서 연면적이 8.19㎡, 건축면적이 0.9㎡ 늘었습니다. 24년 된 건물의 증축·대수선 개요서를 새로 써야 했고, 이 건만 결정서와 별개로 소방시설 보완 계획이 붙었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-06/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
