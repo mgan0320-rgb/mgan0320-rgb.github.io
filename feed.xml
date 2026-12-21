@@ -71,6 +71,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-remote-apps-script-guide/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[피클 사례 ㉒] 숨은 다른 계정 캘린더 찾기 — 노션에 뜨던 반복 일정을 뿌리째 지운 날</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-hidden-calendar-cleanup/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-hidden-calendar-cleanup/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>노션 캘린더에 매일 뜨던 외국어 학습 앱 반복 일정을 지워 달라는 요청으로, 기본 계정 캘린더 다섯 개와 노션을 먼저 뒤졌습니다. 캡처 한 장과 브라우저 계정 전환으로 숨은 두 번째 구글 계정의 캘린더를 찾아내 반복 일정을 전체 삭제하고, 앱 연동 확인까지 안내했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-hidden-calendar-cleanup/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
@@ -357,15 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>2018년에 완공된 도시형생활주택 4층 한 세대. 베란다에 다용도실 4.29㎡가 들어가면서 연면적이 401.62㎡에서 405.91㎡로 늘었습니다. 그런데 용적률 차이는 4.29㎡를 대지면적으로 나눈 값과 맞지 않습니다. 1.09포인트라는 숫자가 어디서 왔는지 되짚은 기록입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-ansan-05/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>가구가 하나에서 넷이 된 집 — 화성시 다가구주택 위반건축물 양성화(2026)</title>
-    <link>https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-hwaseong-02/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lh-yangseonghwa-hwaseong-02/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>2022년에 완공된 지 4년 된 다가구주택입니다. 1층 보일러실·창고 증축 1.21㎡와 함께, 공부상 한 가구이던 1층이 실제로는 네 가구로 나뉘어 있었습니다. 면적 위반과 가구 수 위반이 한 건에 같이 들어 있는 사례, 그리고 같은 위반 면적이 두 문서에서 1.21㎡와 1.27㎡로 갈린 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lh-yangseonghwa-hwaseong-02/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
