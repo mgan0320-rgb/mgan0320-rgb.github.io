@@ -71,6 +71,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-small-self-checklist/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"지하주차장 리뉴얼 종합 제안서 세트 — 현황 진단에서 공정·예산까지"</title>
+    <link>https://mgan0320-rgb.github.io/posts/parking-renewal-proposal-set/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/parking-renewal-proposal-set/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축 설계</category>
+    <description>2026년 10월 3일부터 14일까지 ○○아파트 ○○동 지하주차장 리뉴얼을 준비하며 만든 산출물 — 디자인 예시도, 설계제안서(LIGHT·WAY·GALLERY), 누수 방지 방안, 작성 지침, 종합제안서, 20분 발표 시나리오 — 와 산출내역서·원가계산 기록을 순서대로 정리했습니다. 단지명·금액·공정 일수는 원천 기록에 없어 미확인으로 남겼습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/parking-renewal-proposal-set/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>학술·연구 아카이브</category>
     <description>2019년 한국생태환경건축학회 춘계학술발표대회에서 발표한 원고입니다. 북한의 장애인구는 6.2%로 남한의 4.9%보다 높습니다. 장애자보호법은 6장 54조로 영역은 다 갖췄지만, BF 인증에 가장 가까운 제47조가 "생활환경보장" 한 줄입니다. 복지기관 29곳을 정리하고, 2017년 유엔 특별보고관 방북 보고서가 지적한 건물 설계 문제까지 함께 봤습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-05-north-korea-facilities/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[논문 ⑥] 장애인 고용부담금 연구 — 장애인 1명을 고용하면 시설비용은 얼마인가"</title>
-    <link>https://mgan0320-rgb.github.io/posts/research-06-employment-levy-2019/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-06-employment-levy-2019/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>2019년 한국장애인고용공단 고용개발원 정책연구입니다. 부담금은 장애인 고용에 드는 비용을 근거로 산정되므로, "한 명을 고용하면 시설에 얼마가 드는가"가 제도 설계의 출발점입니다. 300개소·700개소 설문, 표준사업장·융자 지원 실적, 25개소 도면 산출까지 다섯 방법으로 재보니 1인당 연 250만 원에서 2,530만 원까지 10배가량 벌어졌고, 가장 객관적인 값은 표준건축비로 계산한 월 20만 8,000원이었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-06-employment-levy-2019/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
