@@ -152,6 +152,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-07-thesis-5areas/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[화재 연구 ①] 물류창고 화재 법제도의 변천과 전기차 화재 예방 수조 설계"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-warehouse-ev-fire/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-warehouse-ev-fire/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>2020년 신축공사장 화재 38명, 2021년 물류센터 4,743억 원, 2022년 냉동창고 소방관 3명 순직, 2026년 109시간 연소. 법은 사고 뒤에 강해졌지만 전국 물류창고 5,949곳 중 4,325곳(72.7%)은 강화 이전 기준 건물입니다. 법령 변천 연표와 정기점검 연계, 전기차 화재의 4단계 예방과 수조 설계의 현실 점검을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-warehouse-ev-fire/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
     <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>실습 강의에서 무너지는 곳은 강의 내용이 아니라 첫 10분입니다. 계정, 로그인, 창 배치. 그래서 수강생에게 보내는 안내문 대신 링크 하나를 보냅니다. 안에 든 것은 AI 도구 4개, 레퍼런스 사이트 4곳, 제작 도구 3개, 그리고 마지막 체크박스 4개입니다. 페이지의 구성과 함께, 실제로 로그인에서 멈췄던 기록과 링크가 죽는 문제까지 적었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-20261014-224441320131/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[BF 연구 ②] BF 인증 심사·심의 운영실태와 평가운영규정 제안 — 델파이 연구 설계</title>
-    <link>https://mgan0320-rgb.github.io/posts/bf-research-02-delphi-evaluation/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bf-research-02-delphi-evaluation/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>BF 인증은 심사·심의와 컨설팅이 모두 평가받지 않은 채 개인 판단에 맡겨져 있습니다. 건축심의·성능위주설계·조달청·건축물관리·석면감리는 이미 장치를 갖췄는데 BF에는 없습니다. 그 여섯 가지 장치를 비교하고, 18명 패널·3라운드 델파이와 34문항 설계를 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-02-delphi-evaluation/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
