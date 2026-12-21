@@ -6,7 +6,16 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>"[해체 실무] 지하층 해체 — 허가 vs 변경허가, 지상층은 끝났는데 지하 40~50㎡가 남았다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/demolition-underground-permit-vs-change/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/demolition-underground-permit-vs-change/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>해체계획서</category>
+    <description>지상층 해체를 마치고 지하층 40~50㎡만 남은 현장에서, 남은 해체가 신고인지 허가인지, 기존 허가를 바꾸면 되는지(변경허가)를 건축물관리법 제30조 원문으로 따라가 봤습니다. 소요 기간 6~10주와 비용 450~800만 원은 법정 기준이 아닌 실무 추정치로 구분해 적었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/demolition-underground-permit-vs-change/cover.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
@@ -357,15 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>압축을 풀면 실행 파일이 두 개 나옵니다. 크롬 설치본과 SeleniumBasic 2.0.9.0. 정기점검·양성화 자동화에 공통으로 쓰는 구동용 파일이고, 이 글은 그중 SeleniumBasic이 무엇을 하는지와 프로그램이 실제로 어떤 순서로 도는지를 적었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-20260807-224371230946/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>수강생에게 링크 하나만 보내는 페이지 — AI 실습 사전준비 포털, 링크 11개와 체크박스 4개</title>
-    <link>https://mgan0320-rgb.github.io/posts/ai-20261014-224441320131/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-20261014-224441320131/</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>실습 강의에서 무너지는 곳은 강의 내용이 아니라 첫 10분입니다. 계정, 로그인, 창 배치. 그래서 수강생에게 보내는 안내문 대신 링크 하나를 보냅니다. 안에 든 것은 AI 도구 4개, 레퍼런스 사이트 4곳, 제작 도구 3개, 그리고 마지막 체크박스 4개입니다. 페이지의 구성과 함께, 실제로 로그인에서 멈췄던 기록과 링크가 죽는 문제까지 적었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-20261014-224441320131/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
