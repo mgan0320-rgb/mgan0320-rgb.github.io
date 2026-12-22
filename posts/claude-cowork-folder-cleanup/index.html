@@ -44,7 +44,7 @@
       <p class="rubric"><span class="dot"></span>클로드랑 친해지기<span class="slash">/</span><time datetime="2026-12-22">2026. 12. 22.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습</h1>
       <p class="post-summary">클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안전 3원칙, 그대로 복사해 쓰는 실습 프롬프트 2종, 가상 테스트 폴더 38개로 직접 돌린 전/후 실측(이동 38건·이름 변경 29건·삭제 0건), 건축 실무의 프로젝트별 정리와 ③편 표준 폴더 트리 연결을 정리했습니다.</p>
-      <p class="post-meta"><span>약 20분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-meta"><span>약 21분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
@@ -157,6 +157,9 @@
 <h3>검증 — 삭제 0건, 유실 0건</h3>
 <ul><li><strong>이동 38건 · 이름 변경 29건 · 삭제 0건</strong></li><li>분류 이동 29건(프로젝트 A 10 · 프로젝트 B 10 · 공통·일반 9) + 보관 이동 9건(오래된파일 5 · 삭제후보 4)</li><li>해시 대조: 전 38개 = 후 38개 = 백업 38개, <strong>38/38 일치 · 유실 0 · 용량 동일(8.64 MB)</strong></li><li>보관함 파일 9건은 <strong>이름을 바꾸지 않았습니다.</strong> 원래 이름 그대로 남겨 두어야 나중에 되돌려 놓기 쉽습니다.</li></ul>
 <p><strong>결과 파일:</strong> <code>after-summary.json</code>, <code>after-tree.txt</code>, <code>rename-map.csv</code>(29줄), <code>move-log.csv</code>(38줄)</p>
+<h3>실습 결과 파일 다운로드</h3>
+<p>이 실습에 쓴 결과 파일을 그대로 내려받을 수 있습니다. 가상 테스트 폴더 38개의 가명 자료만 들어 있습니다.</p>
+<ul><li><strong><a href="/assets/posts/claude-cowork-folder-cleanup/rename-map-sample.csv">이름 변경표(rename-map) CSV 다운로드 (CSV, 29줄)</a></strong> — 원본 파일명·새 경로·프로젝트·유형·제목·수정일·이유.</li><li><strong><a href="/assets/posts/claude-cowork-folder-cleanup/move-log-sample.csv">이동 기록(move-log) CSV 다운로드 (CSV, 38줄)</a></strong> — 원본 파일명·옮긴 경로·구분·이름 변경 여부·이유.</li><li><strong><a href="/assets/posts/claude-cowork-folder-cleanup/folder-cleanup-demo-results.zip">실습 결과 전체 ZIP 다운로드 (ZIP, 12KB)</a></strong> — <code>before-tree.txt</code>·<code>after-tree.txt</code>·<code>before-summary.json</code>·<code>after-summary.json</code>·<code>rename-map.csv</code>·<code>move-log.csv</code> 6개 파일.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-09.jpg" alt="슬라이드 9 — 실습 결과 ③ After 폴더 트리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 실습 결과 ③ After 폴더 트리</figcaption></figure>
 <h2 id="sec8">8. 일괄 이름 변경 — 전/후 비교 (rename-map 실제 결과)</h2>
 <p>이름 규칙은 하나입니다. <strong><code>{프로젝트}_{유형}_{내용 제목}_{수정일}</code></strong> — 확장자는 그대로 둡니다. 내용 제목은 문서 첫 줄이나 사진 설명에서 꺼냈고, 날짜는 파일을 수정한 날짜입니다.</p>

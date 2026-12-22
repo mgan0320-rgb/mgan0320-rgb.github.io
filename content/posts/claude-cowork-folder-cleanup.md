@@ -250,6 +250,14 @@ demo-folder/                          (파일 38개 · 폴더 21개 · 8.64 MB �
 
 **결과 파일:** `after-summary.json`, `after-tree.txt`, `rename-map.csv`(29줄), `move-log.csv`(38줄)
 
+### 실습 결과 파일 다운로드
+
+이 실습에 쓴 결과 파일을 그대로 내려받을 수 있습니다. 가상 테스트 폴더 38개의 가명 자료만 들어 있습니다.
+
+- **[이름 변경표(rename-map) CSV 다운로드 (CSV, 29줄)](/assets/posts/claude-cowork-folder-cleanup/rename-map-sample.csv)** — 원본 파일명·새 경로·프로젝트·유형·제목·수정일·이유.
+- **[이동 기록(move-log) CSV 다운로드 (CSV, 38줄)](/assets/posts/claude-cowork-folder-cleanup/move-log-sample.csv)** — 원본 파일명·옮긴 경로·구분·이름 변경 여부·이유.
+- **[실습 결과 전체 ZIP 다운로드 (ZIP, 12KB)](/assets/posts/claude-cowork-folder-cleanup/folder-cleanup-demo-results.zip)** — `before-tree.txt`·`after-tree.txt`·`before-summary.json`·`after-summary.json`·`rename-map.csv`·`move-log.csv` 6개 파일.
+
 ![슬라이드 9 — 실습 결과 ③ After 폴더 트리](assets/posts/claude-cowork-folder-cleanup/slide-09.jpg)
 
 ## 8. 일괄 이름 변경 — 전/후 비교 (rename-map 실제 결과)

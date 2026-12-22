@@ -191,6 +191,13 @@ order: 14
 
 ![슬라이드 9 — 결과 ② 소장님 보고용 일정 원페이퍼](assets/posts/claude-cowork-brief-summary/slide-09.jpg)
 
+### 예시 결과물 다운로드 (비식별)
+
+이 글에서 쓴 원페이퍼 두 장을 PDF로 바로 내려받을 수 있습니다. 발주처·사업명·지명·지번·실명·연락처·예산 금액은 모두 `○○`으로 가린 비식별 표본입니다.
+
+- **[담당자용 전략 원페이퍼 PDF 다운로드 (A4 1쪽)](/assets/posts/claude-cowork-brief-summary/strategy-onepager-sample.pdf)** — `01_담당자용_전략원페이퍼.pdf`와 같은 내용(81KB).
+- **[소장님 보고용 일정 원페이퍼 PDF 다운로드 (A4 1쪽)](/assets/posts/claude-cowork-brief-summary/executive-onepager-sample.pdf)** — `02_소장님보고용_일정원페이퍼.pdf`와 같은 내용(77KB).
+
 ## 4. "짧게 요약해 줘"가 실패하는 이유 & 품질 높이는 4요소
 
 ### 왜 "짧게 요약해 줘"는 실패하는가
