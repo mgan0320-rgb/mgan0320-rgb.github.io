@@ -179,6 +179,33 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/topdown-demolition-game-analysis/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>손도면 한 장으로 평면도 — 사무실 이전과 임차 사무실 도면 정리</title>
+    <link>https://mgan0320-rgb.github.io/posts/hand-sketch-to-floorplan/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/hand-sketch-to-floorplan/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>임차 오피스텔 ○○○호로 사무실을 옮기며, 기존 도면 사진과 현장 치수 메모·가구 목록표 27개를 AI에 맡겨 평면도를 그린 기록입니다. Claude 대화 「사무실 이전 평면도 작성」(2026-10-30)과 아티팩트 「○○호 평면도」(10-31), Gemini 대화 「손도면 기반 건축 평면도 작성」을 대조했습니다. 45°로 가정한 날개가 실제로는 51°였던 오류, 원도면과 현장 메모가 4곳에서 어긋난 값, 기둥 610각·면적 69.7㎡·가구 27개 중 23개 배치, 원도면 트레이싱 겹쳐보기까지 — AI가 해낸 것과 사람이 고쳐야 했던 것을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/hand-sketch-to-floorplan/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피난 연구 ①] 지하 40m 아래의 피난 — 고심도 철도 역사, 4분·6분 기준은 지킬 수 있는가</title>
+    <link>https://mgan0320-rgb.github.io/posts/deep-rail-station-evacuation/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/deep-rail-station-evacuation/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>NotebookLM 노트북 「(피난연구)고심도 철도 역사」(소스 35개)와 관련 노트북 2개를 실제로 열어 정리한 연구 노트입니다. '고심도'의 정의(30m·40m·한계심도), 30m 이상 역사 37개소·만덕역 66m·홍옌춘역 116m 같은 사례, 「도시철도 정거장 및 환승·편의시설 설계 지침」 3.5.3의 4분·6분 기준과 철도역사 설계·소방시설법의 겹겹 규정, 엘리베이터를 피난에 쓰지 못하는 가정, 1역사 1동선 93.6%·청담역 655m 같은 실태, 그리고 피난대피소·피난용 엘리베이터·특별법 제정 같은 연구 제언까지 담았습니다. 수치는 노트북 소스에서 확인된 것만 쓰고 미확인은 미확인으로 표기했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/deep-rail-station-evacuation/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피난 연구 ②] 반다비 체육관의 피난 — 무장애(BF)는 있는데, 피난은 어디에 있나</title>
+    <link>https://mgan0320-rgb.github.io/posts/bandabi-sports-center-evacuation/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bandabi-sports-center-evacuation/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>NotebookLM 노트북 「(피난연구)반다비 체육관-법제도 개선중심」(소스 38개)과 「(피난연구)반다비 체육관-UD관점」(소스 32개)을 실제로 열어 정리한 연구 노트입니다. 반다비 체육센터 사업(체육기금 30~40억 원·2027년 150개소 목표), BF와 피난 기준의 충돌, 방화문 133N·피난용 승강기 30층/120m 문턱, 피난안전구역 면적 산식 0.28㎡의 한계, UD 7원칙으로 본 경사로·통로·정보·대기 공간, 그리고 유니버설 피난 디자인(UED) 대안 3가지와 법제도 개선 제안을 담았습니다. 소스에서 확인된 수치만 썼고 미확인은 미확인으로 표기했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bandabi-sports-center-evacuation/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>PEB 지붕틀 브레이싱 내화도료 — 법령 쟁점 6가지와 확인 체크리스트 12항목</title>
     <link>https://mgan0320-rgb.github.io/posts/peb-bracing-fireproofing-law/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/peb-bracing-fireproofing-law/</guid>
@@ -339,33 +366,6 @@
     <category>학술·연구 아카이브</category>
     <description>조달청 평가위원 유의사항 18개는 2011년부터 공공부문 전체로 퍼진 '평가자를 묶는 문안'입니다. 이를 출발점으로 건축위원회가 바뀐 네 가지 이유와 판례, 공무원 의제의 빈자리를 살핀 뒤, BF 심사·심의위원에게 옮길 법률·운영규정·절차 세 층의 제안을 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-06-ethics-code/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[BF 연구 ⑦] BF 인증은 왜 넓어졌으나 깊어지지 못했나 — 5개 영역 선행연구가 가리킨 제도 개선"</title>
-    <link>https://mgan0320-rgb.github.io/posts/bf-research-07-thesis-5areas/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bf-research-07-thesis-5areas/</guid>
-    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>2008년 BF 제도가 도입되고 2015년 공공건축물에 의무화되면서 인증은 넓어졌습니다. 그러나 24개 용도를 하나의 통합 평가지표로 심사하면서 용도별 특성이 지표에 담기지 못했습니다. 주거·공공·교육·야외·심사절차 5개 영역의 선행연구를 가로지르며 찾은 공백과 네 가지 제도 개선안을 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-research-07-thesis-5areas/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[화재 연구 ①] 물류창고 화재 법제도의 변천과 전기차 화재 예방 수조 설계"</title>
-    <link>https://mgan0320-rgb.github.io/posts/research-warehouse-ev-fire/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-warehouse-ev-fire/</guid>
-    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>2020년 신축공사장 화재 38명, 2021년 물류센터 4,743억 원, 2022년 냉동창고 소방관 3명 순직, 2026년 109시간 연소. 법은 사고 뒤에 강해졌지만 전국 물류창고 5,949곳 중 4,325곳(72.7%)은 강화 이전 기준 건물입니다. 법령 변천 연표와 정기점검 연계, 전기차 화재의 4단계 예방과 수조 설계의 현실 점검을 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-warehouse-ev-fire/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>2026 「특정건축물 정리에 관한 특별조치법」 전면 시행 — 국토교통부 업무처리 가이드 36쪽 핵심 총정리</title>
-    <link>https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-building-act-2026-guide/</guid>
-    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>2026년 12월 17일 「특정건축물 정리에 관한 특별조치법」이 시행됐습니다. 국토교통부가 배포한 36쪽 업무처리 가이드의 대상 요건, 면적 산정, 과태료, 주차장 특례, 9단계 절차를 건축주 눈높이로 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/special-building-act-2026-guide/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
