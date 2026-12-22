@@ -80,6 +80,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/parking-renewal-proposal-set/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[클로드랑 친해지기 ②] 클로드 업무 체계화·인수인계 규칙 — 폴더·절차 표준"</title>
+    <link>https://mgan0320-rgb.github.io/posts/claude-workflow-handover-rules/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-workflow-handover-rules/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>클로드랑 친해지기</category>
+    <description>클로드에게 정기점검 업무를 맡기기 전에 먼저 정한 세 가지 — 폴더·파일 정리 규칙, AI 작업 인수인계 문서, 역할·전달물 절차 표. 2026년 11월의 대화 기록과 12월 착수자료 업무 매뉴얼을 바탕으로, 사람과 AI 사이의 선을 어디에 그었는지 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-workflow-handover-rules/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>광역 VE, 기초 지자체 건축설계, 기초 지자체 감리 — 매일 아침 같은 세 가지 조합을 검색하던 20분을 매일 8시 15분의 예약 작업으로 옮겼습니다. 업종·지역 자격 1차 판별, 권장 투찰가와 난수 산출, 중복 방지 기록, 노션·캘린더 등록, 변동이 있을 때만 오는 알림까지. 자동이 해도 되는 일과 하면 안 되는 일을 나눈 기록입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-g2b-daily-watch/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[논문 ⑤] 북한의 장애인을 위한 시설 및 설비 분석 — 장애인구 6.2%, 법은 있는데 기준이 없다"</title>
-    <link>https://mgan0320-rgb.github.io/posts/research-05-north-korea-facilities/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-05-north-korea-facilities/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>2019년 한국생태환경건축학회 춘계학술발표대회에서 발표한 원고입니다. 북한의 장애인구는 6.2%로 남한의 4.9%보다 높습니다. 장애자보호법은 6장 54조로 영역은 다 갖췄지만, BF 인증에 가장 가까운 제47조가 "생활환경보장" 한 줄입니다. 복지기관 29곳을 정리하고, 2017년 유엔 특별보고관 방북 보고서가 지적한 건물 설계 문제까지 함께 봤습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-05-north-korea-facilities/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
