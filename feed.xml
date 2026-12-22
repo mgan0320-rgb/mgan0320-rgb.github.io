@@ -134,6 +134,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-brief-summary/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[클로드랑 친해지기 ⑥] 현장 사진·서류 일괄 이름 변경과 포맷 변환·리사이즈 — 실행 전 계획 승인 필수</title>
+    <link>https://mgan0320-rgb.github.io/posts/claude-cowork-rename-convert/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-cowork-rename-convert/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>클로드랑 친해지기</category>
+    <description>현장 사진·서류의 이름을 YYYYMMDD_설명 하나로 통일하고, PNG→JPG·가로 2000px 리사이즈·XLSX→CSV·PDF 병합까지 한 번에 맡기는 실전편입니다. 가장 중요한 2줄(실행 전 계획 승인·승인 전 1장도 변경 금지)과 오인식이 났을 때 말로 고치는 법("3번은 전기 말고 발전기야!"), 확장자만 바꾸기와 동명 충돌(_01, _02) 두 가지 주의, 작업 도중 영문 전환 지시까지 가상 샘플 12장으로 직접 돌려 57.88MB→5.18MB(91.0% 절감)·원본 해시 15/15 일치를 실측했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-rename-convert/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>43장짜리 평가 과목 PPT를 세 번 다시 만들었습니다. 템플릿만 바꾸려다 멈춘 작업, 리서치 브리프로 법령을 정정한 43장, 그리고 64장으로 보강한 뒤 데이터 검수 서브에이전트를 5차까지 돌린 기록입니다. 최종 판정은 PASS 36 · N/A 23 · FIX 5, 레이아웃 오류 0. 숫자를 지어내지 않기 위해 '잠정'과 '가상'을 붙인 자리들까지 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-act-evaluation-ppt/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[논문 ①] BLCM을 통한 공동주택 안전관리 거버넌스 구축 방안 — 89건 점검 중 28%가 같은 자리에서 또 나왔다"</title>
-    <link>https://mgan0320-rgb.github.io/posts/research-01-blcm-governance/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-01-blcm-governance/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>경기도 공동주택 정기점검에서 나온 적치물 위반 89건을 세어 보니 복도 58.4%, 계단실 24.7%였고, 그중 28%는 과거에 지적받았던 같은 자리에서 다시 나왔습니다. 사후 단속을 반복하는 대신 건축물 생애이력관리시스템(BLCM)을 거버넌스의 축으로 세우는 모델을 제안한 논문입니다. 한국화재소방학회 논문지 2026년 제40권 제1호에 실렸습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-01-blcm-governance/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
