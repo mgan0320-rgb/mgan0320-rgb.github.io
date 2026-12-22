@@ -179,6 +179,33 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/topdown-demolition-game-analysis/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>PEB 지붕틀 브레이싱 내화도료 — 법령 쟁점 6가지와 확인 체크리스트 12항목</title>
+    <link>https://mgan0320-rgb.github.io/posts/peb-bracing-fireproofing-law/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/peb-bracing-fireproofing-law/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축물 정기점검</category>
+    <description>PEB 지붕틀 X-브레이싱에 내화도료를 시공하지 않은 것이 맞는지에 대한 두 건의 질의를, 건축법 제2조 제1항 제7호(주요구조부 열거)부터 건축법 시행령 제56조 제1항(허가일 기준 적용), 건축물방화구조규칙 제3조 제5호 다목(높이 12.2m 충족·반자 준불연 미충족·조문 번호 정정), 법제처 21-0478(지붕틀과 지붕은 별개), KOSHA 지침 D-45-2012의 성격과 2026년 C-C-89-2026 개편, 우레탄 지붕패널 0.5시간 내화인정, 플랜지 브레이스와 X-브레이싱의 구분까지 차례로 대조했습니다. 발주처·건물·지자체·문서번호는 ○○로 가렸고, 확인하지 못한 것은 미확인으로 표기했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/peb-bracing-fireproofing-law/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>강의 오프닝 「AI는 시간을 돌려주고, 인간은 방향을 결정한다」 — 다윈의 문장에서 선택과 판단까지</title>
+    <link>https://mgan0320-rgb.github.io/posts/lecture-opening-ai-time-direction/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lecture-opening-ai-time-direction/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>AI 활용의 네 감정(기쁨·분노·애증·즐거움)에서 출발해 『사피엔스』의 세 능력(상상·축적·연결)에 판단을 더하고, "AI는 시간을 돌려주고, 인간은 방향을 결정한다"는 한 줄로 오프닝을 설계한 기록입니다. 7장 초안이 12장 PPT(표지·아이스브레이킹 2장·S1~S8)와 25쪽 발표 시나리오로 어떻게 바뀌었는지, 15분 30초 구성표와 슬라이드별 멘트, 아이스브레이킹 2장을 마지막에 회수하는 연출, 다윈 인용의 출처 주의까지 정리했습니다. 강의명·기관명은 ○○로 가렸고, 인용 출처는 원문으로 다시 확인했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-opening-ai-time-direction/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[클로드랑 친해지기 ⑨] 평일 7:54 모닝 브리프 40일 — 받아쓰기 지침 그대로, 매일 쓸 만한 아침이 된 이유</title>
+    <link>https://mgan0320-rgb.github.io/posts/claude-morning-brief-40days/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-morning-brief-40days/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>클로드랑 친해지기</category>
+    <description>회사 Claude 계정의 예약 작업 「모닝 브리프」가 평일 오전 7:54에 11월 2일~12월 14일 33회 이상 실행되며 앱 아티팩트 26건으로 쌓인 기록입니다. 음성 받아쓰기 그대로 적어 둔 지침(회사 메일만·정기점검 우선·"30년 건축사 소장" 페르소나·법적 근거)의 전문과, 지침을 다듬지 않아도 매일 쓸 만한 결과가 나온 이유, 11월 4일 단 1건이 "승인 필요"로 멈춘 경계 설정, "내 이력을 AI에게 알려 주는 법", 피클 아침 브리핑과의 차이까지 정리했습니다. 메일 원문·거래처·계정은 ○○로 가렸고, 아티팩트는 이름·날짜·상태만 확인했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-morning-brief-40days/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -339,33 +366,6 @@
     <category>위반건축물 양성화</category>
     <description>2026년 12월 17일 「특정건축물 정리에 관한 특별조치법」이 시행됐습니다. 국토교통부가 배포한 36쪽 업무처리 가이드의 대상 요건, 면적 산정, 과태료, 주차장 특례, 9단계 절차를 건축주 눈높이로 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/special-building-act-2026-guide/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>안산시 상록구 다세대주택 위반건축물 양성화 사전검토 — 전유부 한 장이 판정을 끝냈다</title>
-    <link>https://mgan0320-rgb.github.io/posts/ansan-bonodong-yangseonghwa/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ansan-bonodong-yangseonghwa/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>특별조치법 시행일(2026.12.17.)에 맞춰 안산시 상록구의 4층 다세대주택 한 세대를 검토했습니다. 표제부만으로는 판정이 갈렸지만, 전유부에서 전유면적 57.36㎡를 확인하자 네 가지 요건이 모두 충족으로 정리됐습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ansan-bonodong-yangseonghwa/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>안산시 상록구 일동 다세대주택 양성화 사전검토 — 대장에 위반 표시가 없을 때</title>
-    <link>https://mgan0320-rgb.github.io/posts/ansan-ildong-unregistered-yangseonghwa/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ansan-ildong-unregistered-yangseonghwa/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>특별조치법 시행일 같은 날, 안산시 상록구 일동의 5층 다세대주택 한 세대를 검토했습니다. 이 건은 대장에 위반건축물 표시가 없었습니다. 등재가 없다고 신고가 막히는 것은 아니지만, 정리할 위반이 실제로 있는지부터 확인해야 하는 사례입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ansan-ildong-unregistered-yangseonghwa/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[점검 AI 총괄편] 폴더 정리에서 발송까지 — 정기점검 한 건을 10단계로 쪼개 AI와 나눠 맡는 법"</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-ai-10steps/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-ai-10steps/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>정기점검 한 건은 지정통보에서 정산까지 13단계, 그 안에 착수자료 9종과 보고서·입력·검토가 겹겹이 들어 있습니다. 이 글은 그 일을 10단계로 다시 쪼개 각 단계에서 무엇을 AI가 하고 무엇을 사람이 붙잡는지 한 장에 담았습니다. 폴더 이름 규칙, 사람이 화면 앞에 와야 하는 다섯 번, 사진 137장이 35개 폴더가 된 기록, 36분짜리 입력, 일곱 개 검토 태그까지 — 지금까지 따로 올린 도구 글들을 순서대로 꿰었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-10steps/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
