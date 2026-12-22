@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습 | 미지안 건축사사무소</title>
+<meta name="description" content="클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-cowork-folder-cleanup/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습 | 미지안 건축사사무소" />
+<meta property="og:description" content="클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-folder-cleanup/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-cowork-folder-cleanup/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-folder-cleanup/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=85c06a7811" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>클로드랑 친해지기<span class="slash">/</span><time datetime="2026-12-22">2026. 12. 22.</time></p>
+      <h1 class="post-title">[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습</h1>
+      <p class="post-summary">클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안전 3원칙, 그대로 복사해 쓰는 실습 프롬프트 2종, 가상 테스트 폴더 38개로 직접 돌린 전/후 실측(이동 38건·이름 변경 29건·삭제 0건), 건축 실무의 프로젝트별 정리와 ③편 표준 폴더 트리 연결을 정리했습니다.</p>
+      <p class="post-meta"><span>약 20분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. ①~③편 다음 — 눈으로 보기에서 일 맡기기로</a></li><li><a href="#sec2">2. 파일 업로드 vs 폴더 지정 — 무엇이 다른가</a></li><li><a href="#sec3">3. 안전 3원칙 — 분석 먼저, 삭제 금지, 통째 백업</a></li><li><a href="#sec4">4. 그대로 복사해 쓰는 실습 프롬프트 2종</a></li><li><a href="#sec5">5. 직접 돌려 본 가상 테스트 폴더 — 실습 전(Before)</a></li><li><a href="#sec6">6. 실행 계획 — 승인 전, 삭제 0건</a></li><li><a href="#sec7">7. After 폴더 트리 — 실제로 옮긴 결과</a></li><li><a href="#sec8">8. 일괄 이름 변경 — 전/후 비교 (rename-map 실제 결과)</a></li><li><a href="#sec9">9. Windows 탐색기에서 직접 확인하는 법</a></li><li><a href="#sec10">10. 건축 실무로 넓히기 — 유형별 → 프로젝트별 → 표준 트리</a></li><li><a href="#sec11">11. 체크리스트 &amp; 주의사항</a></li><li><a href="#sec12">12. 마무리</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p><a href="/posts/claude-desktop-5min-setup/">①편</a>에서는 클로드 데스크톱 앱을 설치하고 바뀐 화면을 읽는 데서 멈췄고, <a href="/posts/claude-workflow-handover-rules/">②편</a>에서는 일을 맡기기 전에 정할 '그릇' — 폴더·파일 이름 규칙, AI 작업 인수인계 문서, 역할·전달물 절차 표 — 을 정리했습니다. <a href="/posts/claude-inspection-flow-and-folders/">③편</a>에서는 정기점검 13단계 흐름도와 에이전트용 표준 폴더 트리(<code>00_</code>~<code>08_</code>)를 실제 현장 폴더 4개에 대 보았습니다.</p>
+<p>이번 ④편은 눈으로 보는 데서 끝내지 않고 <strong>진짜 일을 맡기는 첫 실습</strong>입니다. 클로드 데스크톱 앱의 <strong>코워크(Cowork)</strong>에 폴더 하나를 통째로 맡겨, 파일을 정리하고, 요약 보고를 받고, 이름을 일괄로 바꿉니다. 바탕화면이나 다운로드 폴더처럼 파일이 뒤섞인 곳을 맡긴다고 생각하면 됩니다.</p>
+<blockquote><p><strong>실측 안내.</strong> 이 글의 전/후 수치는 실제 개인·현장 파일이 아니라 가명 더미 38개로 만든 가상 테스트 폴더(<code>work/claude-series-04/demo-folder/</code>)를 대상으로, 이 글에서 안내하는 규칙과 같은 순서(스캔 → 내용 확인 → 분류 계획 → 승인 → 이동·이름 변경 → 해시 검증)를 파이썬 스크립트로 직접 돌려 얻은 결과입니다. 실제 코워크 앱에 폴더를 맡긴 기록은 아니며, 화면 흐름은 2026-12-22 기준 공식 안내와 ①편 내용을 따랐습니다. 현장명·지명·인물·계정·연락처는 모두 <code>프로젝트 A</code> · <code>프로젝트 B</code> · <code>공통·일반</code> 가명만 썼습니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-01.jpg" alt="슬라이드 1 — 클로드랑 친해지기 ④" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 클로드랑 친해지기 ④</figcaption></figure>
+<h2 id="sec1">1. ①~③편 다음 — 눈으로 보기에서 일 맡기기로</h2>
+<ul><li><strong>①편 — 5분 세팅.</strong> 클로드 데스크톱 앱을 설치하고, 2026년 12월 채팅과 코워크가 하나가 된 화면을 읽었습니다.</li><li><strong>②편 — 그릇 먼저.</strong> 폴더·파일 이름 규칙, AI 작업 인수인계 문서, 역할·전달물 절차 표를 정했습니다. &quot;그릇이 먼저다&quot;였습니다.</li><li><strong>③편 — 표준 폴더 트리.</strong> 정기점검 13단계 흐름도와 4개 현장 폴더 실측을 대조해, 날짜 대신 단계 번호로 고정한 <code>00_</code>~<code>08_</code> 트리를 제안했습니다.</li><li><strong>④편 — 첫 실습.</strong> 이제 그릇에 실제로 일을 담습니다. 코워크에 폴더 하나를 지정하고, <strong>파일 정리 · 요약 보고 · 일괄 이름 변경</strong>을 시킵니다.</li></ul>
+<p>에이전트에게 일을 맡긴다는 건 질문에 답을 받는 것이 아니라 <strong>실제 파일이 바뀌어 남는 것</strong>입니다. 그래서 이번 편은 말보다 순서가 중요합니다. 분석 먼저 → 계획 확인 → 승인 → 실행 → 검증.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-02.jpg" alt="슬라이드 2 — ①~③편에서 ④편으로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — ①~③편에서 ④편으로</figcaption></figure>
+<h2 id="sec2">2. 파일 업로드 vs 폴더 지정 — 무엇이 다른가</h2>
+<p>여기서 가장 중요한 차이는 <strong>파일을 올리는 것이 아니라 폴더를 지정하는 것</strong>입니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>구분</th><th>파일 업로드</th><th>폴더 지정</th></tr></thead><tbody><tr><td>하는 방법</td><td>대화창에 파일을 하나씩 붙인다</td><td><code>+</code> 버튼 → <strong>폴더에서 작업</strong> → 폴더 선택</td></tr><tr><td>범위</td><td>올린 파일만</td><td>허용한 폴더 전체 (하위 폴더 포함)</td></tr><tr><td>원본</td><td>그대로 둔다, 읽기만</td><td>읽기·옮기기·이름 바꾸기·새 파일 저장</td></tr><tr><td>권한</td><td>없음</td><td>폴더마다 <strong>허용</strong> / <strong>항상 허용</strong></td></tr><tr><td>밖의 파일</td><td>—</td><td>허용한 폴더 밖은 접근하지 않음</td></tr></tbody></table></div>
+<p>데스크톱 앱에서 순서는 이렇습니다.</p>
+<ol><li>클로드 데스크톱 앱을 엽니다.</li><li>대화창 왼쪽의 <strong><code>+</code> 버튼</strong>을 누르고 <strong><code>폴더에서 작업</code></strong>을 고릅니다. 계정·버전에 따라 '폴더 추가'로 보일 수 있습니다.</li><li>정리하고 싶은 폴더를 선택합니다. 예를 들어 바탕화면 폴더나 다운로드 폴더입니다.</li><li><strong>권한 대화상자</strong>가 나오면 — 클로드가 이 폴더의 파일을 읽고 편집하고 삭제할 수 있도록 허용할지 묻습니다 — <strong>허용</strong>을 누릅니다.</li><li>자주 쓰는 폴더라면 <strong>항상 허용</strong>을 골라도 좋습니다. 그 밖의 폴더는 그때그때 <strong>허용</strong>만 하는 편이 안전합니다.</li></ol>
+<p>이렇게 하면 클로드는 <strong>허용한 폴더 안에서만</strong> 파일을 읽고, 옮기고, 이름을 바꾸고, 새로 만듭니다. 내 컴퓨터 전체를 뒤지지 않습니다. 접근 범위를 사람이 정해 주는 것이고, 그래서 &quot;어디까지 맡겼는지&quot;가 분명해집니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-03.jpg" alt="슬라이드 3 — 파일 업로드 vs 폴더 지정" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 파일 업로드 vs 폴더 지정</figcaption></figure>
+<h2 id="sec3">3. 안전 3원칙 — 분석 먼저, 삭제 금지, 통째 백업</h2>
+<p>파일을 통째로 맡기는 일이라, 실행보다 안전장치가 먼저입니다. 이번 실습의 원칙은 세 가지입니다.</p>
+<h3>원칙 ① — 분석만 먼저 시킨다</h3>
+<p>첫 지시는 &quot;정리해 줘&quot;가 아니라 <strong>&quot;아무것도 옮기지 말고 보고만 해 줘&quot;</strong>입니다. 클로드가 폴더 전체를 스캔해 파일 수·확장자·크기·연도·키워드별로 어떻게 생겼는지 표로 보여 주게 하고, 나는 그 계획을 확인한 뒤에 승인합니다.</p>
+<h3>원칙 ② — 삭제는 하지 않는다</h3>
+<p>클로드는 기본적으로 폴더 파일을 영구 삭제하기 전에 확인을 묻습니다. 하지만 확인창 한 번에 기대지 말고, 프롬프트에 <strong>&quot;삭제 금지&quot;</strong>를 못 박습니다. 지워도 될 것 같은 파일(사본·복사본·<code>(1)</code>·<code>~$</code> 임시파일)과 오래된 파일은 삭제하지 않고 <strong>별도 폴더 <code>_확인필요·보관/</code>으로 이동만</strong> 합니다. 폴더 이름 앞의 밑줄(<code>_</code>)은 정렬에서 맨 뒤로 보내는 표시이기도 합니다.</p>
+<h3>원칙 ③ — 중요한 폴더는 통째로 백업</h3>
+<p>작업을 시작하기 전에 정리할 폴더를 <strong>통째로 복사</strong>해 둡니다. 이번 실습에서는 <code>demo-folder-backup/</code>을 먼저 만들었습니다. 삭제 0건 + 백업 1벌이면, 무슨 일이 생겨도 원래대로 돌아갈 수 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-04.jpg" alt="슬라이드 4 — 안전 3원칙" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 안전 3원칙</figcaption></figure>
+<h2 id="sec4">4. 그대로 복사해 쓰는 실습 프롬프트 2종</h2>
+<p>아래 두 프롬프트를 순서대로 붙여 넣으면 됩니다. 폴더를 먼저 지정한 뒤(§2)에 보내세요. 프로젝트 이름만 내 폴더 사정에 맞게 바꾸면 됩니다.</p>
+<h3>프롬프트 ① — 1차 분석·보고용 (아무것도 옮기지 않음)</h3>
+<div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">이 폴더의 파일을 분석만 해 주세요. 아무것도 옮기거나 이름을 바꾸지 말고, 보고만 해 주세요.
+
+1. 파일 개수와 전체 용량, 폴더 구조
+2. 확장자별·유형별(이미지 / 문서 / 엑셀 / PDF / 기타) 개수
+3. 크기 구간별(100KB 미만 / 100KB~1MB / 1MB 이상) 개수
+4. 수정한 날짜의 연도별 분포와, 오래된 파일(예: 2025년 1월 1일 이전 수정) 목록
+5. 파일 이름과 내용을 보고 '프로젝트 A · 프로젝트 B · 공통/미분류'로 나눠 본 개수
+6. 삭제 후보(사본·복사본·(1)·임시파일 ~$) 목록 — 삭제는 절대 하지 말 것
+
+끝나면 어떻게 정리할지 계획을 먼저 보여 주세요. 내가 승인하기 전에는 어떤 파일도 건드리지 마세요.</code></pre></div>
+<h3>프롬프트 ② — 정리 + 일괄 이름 변경 실행용</h3>
+<div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">분석 결과대로 정리해 주세요. 규칙은 세 가지입니다.
+
+1. 삭제는 절대 하지 마세요. 삭제 후보와 오래된 파일은 지우지 말고
+   '_확인필요·보관/오래된파일/'과 '_확인필요·보관/삭제후보/'로 옮겨 주세요.
+2. 나머지 파일은 '프로젝트 A' · '프로젝트 B' · '공통·일반' 폴더를 만들고,
+   그 아래에 '이미지 / 문서 / 엑셀 / PDF / 기타' 폴더로 나눠 옮겨 주세요.
+   프로젝트 구분은 파일 이름 키워드와 문서 내용을 함께 보고 판단해 주세요.
+3. 옮기는 김에 이름을 '프로젝트_유형_내용제목_수정일' 형식으로 일괄 변경해 주세요.
+   예: 프로젝트A_문서_견적서_v3_2026-11-28.docx
+
+옮기기 전에 이 폴더 전체를 먼저 백업해 주세요(예: 한 단계 위에 demo-folder-backup).
+끝나면 옮긴 파일 수, 이름을 바꾼 파일 수, 삭제한 파일 수(0건),
+그리고 원본 → 새 경로를 적은 표(CSV)를 보여 주세요.</code></pre></div>
+<blockquote><p>백업 폴더를 허용한 폴더 바깥에 만들면 클로드가 접근하려면 권한을 한 번 더 물어봅니다. 권한 대화상자에서 허용해 주면 됩니다. 허용 범위를 넓히고 싶지 않으면 허용한 폴더 안에 <code>_백업/</code>처럼 두어도 됩니다.</p></blockquote>
+<blockquote><p><strong>한 줄 더 붙이면 요약 보고서.</strong> 프롬프트 ① 끝에 &quot;문서마다 한 줄 요약을 붙여 <code>index.csv</code>(파일명, 프로젝트, 유형, 제목, 한 줄 요약)로 저장해 줘&quot;를 더하면, 정리와 함께 폴더의 목차가 생깁니다. 이번 실습의 <code>rename-map.csv</code>가 그 자리이고, 문서 첫 줄에서 꺼낸 제목이 요약의 씨앗이 됐습니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-05.jpg" alt="슬라이드 5 — 실습 프롬프트 ①" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 실습 프롬프트 ①</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-06.jpg" alt="슬라이드 6 — 실습 프롬프트 ②" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 실습 프롬프트 ②</figcaption></figure>
+<h2 id="sec5">5. 직접 돌려 본 가상 테스트 폴더 — 실습 전(Before)</h2>
+<p>실제 개인 파일을 쓸 수 없으니, 바탕화면·다운로드처럼 어지러운 <strong>가상 테스트 폴더</strong>를 만들었습니다. <code>work/claude-series-04/demo-folder/</code>에 더미 파일 <strong>38개</strong>, 하위 폴더는 <strong>0개</strong> — 전부 루트에 평평하게 놓여 있습니다. 전체 용량은 <strong>8.64 MB</strong>(9,063,643바이트)입니다.</p>
+<h3>유형별 구성</h3>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>유형</th><th>개수</th><th>확장자</th><th>대표 파일</th></tr></thead><tbody><tr><td>문서</td><td>12</td><td><code>.docx</code> 7 · <code>.txt</code> 3 · <code>.hwp</code> 2</td><td><code>최종_진짜최종_회의록.docx</code>, <code>A현장_견적서_v3.docx</code></td></tr><tr><td>이미지</td><td>10</td><td><code>.jpg</code> 6 · <code>.png</code> 4</td><td><code>IMG_20261103_142233.jpg</code>, <code>스크린샷_2026-12-10_1730.png</code></td></tr><tr><td>엑셀</td><td>6</td><td><code>.xlsx</code> 6</td><td><code>A현장_물량내역.xlsx</code>, <code>B현장_견적비교.xlsx</code></td></tr><tr><td>PDF</td><td>6</td><td><code>.pdf</code> 6</td><td><code>A현장_계약서_스캔.pdf</code>, <code>B현장_보고서_초안.pdf</code></td></tr><tr><td>기타</td><td>4</td><td><code>.zip</code> 2 · <code>.log</code> 1 · <code>.pptx</code> 1</td><td><code>A프로젝트_일정.zip</code>, <code>사무실_좌석배치.pptx</code></td></tr><tr><td><strong>합계</strong></td><td><strong>38</strong></td><td></td><td><strong>8.64 MB</strong></td></tr></tbody></table></div>
+<h3>크기·연도·키워드별</h3>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>기준</th><th>구분</th><th>개수</th></tr></thead><tbody><tr><td>크기</td><td>100KB 미만</td><td>29</td></tr><tr><td></td><td>100KB~1MB</td><td>6</td></tr><tr><td></td><td>1MB 이상</td><td>3</td></tr><tr><td>수정 연도</td><td>2023년</td><td>2</td></tr><tr><td></td><td>2024년</td><td>3</td></tr><tr><td></td><td>2025년</td><td>5</td></tr><tr><td></td><td>2026년</td><td>28</td></tr><tr><td>키워드</td><td>프로젝트 A</td><td>12</td></tr><tr><td></td><td>프로젝트 B</td><td>12</td></tr><tr><td></td><td>공통/미분류</td><td>14</td></tr></tbody></table></div>
+<p>1MB 이상 파일은 세 개입니다 — <code>A현장_계약서_스캔.pdf</code>(2.90 MB), <code>프린터_설정_백업.zip</code>(2.10 MB), <code>B현장_보고서_초안.pdf</code>(1.94 MB).</p>
+<h3>오래된 파일 5건 (2025-01-01 이전 수정)</h3>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>파일</th><th>수정일</th><th>크기</th></tr></thead><tbody><tr><td><code>A현장_초기_도면.pdf</code></td><td>2024-03-14</td><td>22.5 KB</td></tr><tr><td><code>회의록_2024.docx</code></td><td>2024-06-20</td><td>35.9 KB</td></tr><tr><td><code>표준양식_2024.hwp</code></td><td>2024-09-05</td><td>727 B</td></tr><tr><td><code>B현장_견적_2023.xlsx</code></td><td>2023-11-02</td><td>4.9 KB</td></tr><tr><td><code>스캔_20230812_001.jpg</code></td><td>2023-08-12</td><td>230.3 KB</td></tr></tbody></table></div>
+<h3>삭제 후보 4건 — 지우지 않고 보관만</h3>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>파일</th><th>수정일</th><th>후보로 본 이유</th></tr></thead><tbody><tr><td><code>A현장_견적서_v3_사본.docx</code></td><td>2026-11-28</td><td>'사본' — <code>A현장_견적서_v3.docx</code>와 해시가 같은 동일 파일</td></tr><tr><td><code>B현장_사진_01 (1).jpg</code></td><td>2026-10-14</td><td>'(1)' — <code>B현장_사진_01.jpg</code>와 동일 파일</td></tr><tr><td><code>~$사무실_예산.xlsx</code></td><td>2026-12-03</td><td><code>~$</code> — 엑셀 임시 잠금 파일(169 B)</td></tr><tr><td><code>회의록_20261127_복사본.docx</code></td><td>2026-11-27</td><td>'복사본' — <code>회의록_20261127.docx</code>와 동일 파일</td></tr></tbody></table></div>
+<p>이름도 제각각입니다. <code>최종_진짜최종_회의록.docx</code>처럼 '최종'이 두 번 들어간 이름, <code>IMG_20261103_142233.jpg</code>처럼 카메라가 붙인 이름, <code>A현장_...</code>·<code>A프로젝트_...</code>·<code>A_...</code>처럼 접두어가 섞인 이름, <code>스크린샷_2026-12-10_1730.png</code>처럼 날짜만 있는 이름이 한 자리에 있습니다. 이대로는 &quot;어느 파일이 어느 프로젝트 것인지&quot;가 이름만으로는 보이지 않습니다.</p>
+<p><strong>결과 파일:</strong> <code>before-summary.json</code>(집계 전체), <code>before-tree.txt</code>(전체 파일 목록 38줄)</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-07.jpg" alt="슬라이드 7 — 실습 결과 ① Before" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 실습 결과 ① Before</figcaption></figure>
+<h2 id="sec6">6. 실행 계획 — 승인 전, 삭제 0건</h2>
+<p>분석 표를 보고 승인하기 전에, 계획은 이렇게 적혀 있었습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>내용</th><th>건수</th></tr></thead><tbody><tr><td>백업</td><td><code>demo-folder-backup/</code>에 38개 전체 복사 · 해시 일치 확인</td><td>38</td></tr><tr><td>분류 이동</td><td>프로젝트 A 10 · 프로젝트 B 10 · 공통·일반 9</td><td>29</td></tr><tr><td>하위 폴더</td><td>각 프로젝트 아래 이미지 · 문서 · 엑셀 · PDF · 기타</td><td>5종 × 3</td></tr><tr><td>보관 이동</td><td>오래된 파일 5 · 삭제 후보 4 → <code>_확인필요·보관/</code></td><td>9</td></tr><tr><td>일괄 이름 변경</td><td><code>프로젝트_유형_제목_수정일</code> 규칙</td><td>29</td></tr><tr><td>생성한 폴더</td><td>최상위 4개 + 하위 17개</td><td>21</td></tr><tr><td><strong>삭제</strong></td><td><strong>삭제한 파일</strong></td><td><strong>0</strong></td></tr></tbody></table></div>
+<h3>어떻게 프로젝트를 갈랐나 — 이름만 보지 않는다</h3>
+<p>파일 이름에 <code>프로젝트 A</code>·<code>A현장</code>·<code>A프로젝트</code> 또는 <code>프로젝트 B</code>·<code>B현장</code> 같은 키워드가 있으면 그 프로젝트로 갑니다. 하지만 모든 파일에 그런 이름이 붙어 있지는 않습니다. 이름만으로 갈리지 않는 파일은 <strong>내용을 직접 열어</strong> 확인했습니다.</p>
+<ul><li><code>최종_진짜최종_회의록.docx</code> — 이름에는 프로젝트가 없습니다. 문서 첫 줄 <strong>'프로젝트 A 회의록 최종'</strong>을 읽고 프로젝트 A로 분류했습니다.</li><li><code>IMG_20261014_093512.jpg</code> — 카메라 파일 이름입니다. 사진 설명(메타데이터)의 <strong>'프로젝트 B 현장 사진 02'</strong>를 확인해 프로젝트 B로 분류했습니다.</li><li><code>스크린샷_2026-12-10_1730.png</code> — 화면 설명이 <strong>'공통 사무실 화면'</strong>이라 공통·일반으로 분류했습니다.</li><li><code>~$사무실_예산.xlsx</code> — 엑셀이 열려 있을 때 생기는 임시 잠금 파일이라, 분류하지 않고 <code>삭제후보/</code>로 보냈습니다.</li></ul>
+<p>회의록·시방서·견적서·물량내역 같은 문서는 docx·xlsx·pdf·pptx·hwp 안의 글자를 읽었고, 이미지는 PNG 설명·JPEG 코멘트를 읽었습니다. 문서 종류별로 열어 보는 방법이 다르지만, <strong>&quot;파일 이름 + 파일 내용&quot;</strong> 두 가지를 함께 본다는 원칙은 같습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-08.jpg" alt="슬라이드 8 — 실습 결과 ② 실행 계획" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 실습 결과 ② 실행 계획</figcaption></figure>
+<h2 id="sec7">7. After 폴더 트리 — 실제로 옮긴 결과</h2>
+<p>실행 뒤 <code>demo-folder/</code>의 루트에는 파일이 하나도 남지 않았습니다. 최상위 폴더 4개와 그 아래 17개, 모두 21개 폴더가 생겼습니다.</p>
+<div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">demo-folder/                          (파일 38개 · 폴더 21개 · 8.64 MB · 루트 파일 0개)
+├─ 프로젝트 A/  (10)
+│  ├─ 이미지/   (3)  프로젝트A_이미지_도면_수정_2026-11-18.png · ...
+│  ├─ 문서/     (3)  프로젝트A_문서_견적서_v3_2026-11-28.docx · ...
+│  ├─ 엑셀/     (1)  프로젝트A_엑셀_물량_내역_2026-11-20.xlsx
+│  ├─ PDF/      (2)  프로젝트A_PDF_계약서_스캔_2026-12-05.pdf · ...
+│  └─ 기타/     (1)  프로젝트A_기타_일정_2025-11-29.zip
+├─ 프로젝트 B/  (10)
+│  ├─ 이미지/   (3)  프로젝트B_이미지_현장_사진_01_2026-10-14.jpg · ...
+│  ├─ 문서/     (2)  프로젝트B_문서_시방서_2026-10-05.docx · ...
+│  ├─ 엑셀/     (2)  프로젝트B_엑셀_견적_비교_2026-10-08.xlsx · ...
+│  ├─ PDF/      (2)  프로젝트B_PDF_배치도_2026-10-02.pdf · ...
+│  └─ 기타/     (1)  프로젝트B_기타_작업_로그_2026-10-29.log
+├─ 공통·일반/   (9)
+│  ├─ 이미지/   (2)  공통_이미지_영수증_스캔_2026-11-05.jpg · ...
+│  ├─ 문서/     (3)  공통_문서_주간_회의록_2026-11-27.docx · ...
+│  ├─ 엑셀/     (1)  공통_엑셀_사무실_예산_2026-12-03.xlsx
+│  ├─ PDF/      (1)  공통_PDF_표준_체크리스트_2025-08-20.pdf
+│  └─ 기타/     (2)  공통_기타_좌석_배치_2026-12-09.pptx · ...
+└─ _확인필요·보관/  (9)   ← 삭제하지 않고 격리만
+   ├─ 오래된파일/  (5)  A현장_초기_도면.pdf · 회의록_2024.docx · ...
+   └─ 삭제후보/    (4)  A현장_견적서_v3_사본.docx · ~$사무실_예산.xlsx · ...</code></pre></div>
+<h3>프로젝트별 · 유형별 최종 배치</h3>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>폴더</th><th>합계</th><th>이미지</th><th>문서</th><th>엑셀</th><th>PDF</th><th>기타</th></tr></thead><tbody><tr><td>프로젝트 A</td><td>10</td><td>3</td><td>3</td><td>1</td><td>2</td><td>1</td></tr><tr><td>프로젝트 B</td><td>10</td><td>3</td><td>2</td><td>2</td><td>2</td><td>1</td></tr><tr><td>공통·일반</td><td>9</td><td>2</td><td>3</td><td>1</td><td>1</td><td>2</td></tr><tr><td>_확인필요·보관</td><td>9</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td><strong>합계</strong></td><td><strong>38</strong></td><td><strong>8</strong></td><td><strong>8</strong></td><td><strong>4</strong></td><td><strong>5</strong></td><td><strong>4</strong></td></tr></tbody></table></div>
+<h3>검증 — 삭제 0건, 유실 0건</h3>
+<ul><li><strong>이동 38건 · 이름 변경 29건 · 삭제 0건</strong></li><li>분류 이동 29건(프로젝트 A 10 · 프로젝트 B 10 · 공통·일반 9) + 보관 이동 9건(오래된파일 5 · 삭제후보 4)</li><li>해시 대조: 전 38개 = 후 38개 = 백업 38개, <strong>38/38 일치 · 유실 0 · 용량 동일(8.64 MB)</strong></li><li>보관함 파일 9건은 <strong>이름을 바꾸지 않았습니다.</strong> 원래 이름 그대로 남겨 두어야 나중에 되돌려 놓기 쉽습니다.</li></ul>
+<p><strong>결과 파일:</strong> <code>after-summary.json</code>, <code>after-tree.txt</code>, <code>rename-map.csv</code>(29줄), <code>move-log.csv</code>(38줄)</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-09.jpg" alt="슬라이드 9 — 실습 결과 ③ After 폴더 트리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 실습 결과 ③ After 폴더 트리</figcaption></figure>
+<h2 id="sec8">8. 일괄 이름 변경 — 전/후 비교 (rename-map 실제 결과)</h2>
+<p>이름 규칙은 하나입니다. <strong><code>{프로젝트}_{유형}_{내용 제목}_{수정일}</code></strong> — 확장자는 그대로 둡니다. 내용 제목은 문서 첫 줄이나 사진 설명에서 꺼냈고, 날짜는 파일을 수정한 날짜입니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>#</th><th>Before (원본 이름)</th><th>After (바뀐 이름)</th></tr></thead><tbody><tr><td>1</td><td><code>최종_진짜최종_회의록.docx</code></td><td><code>프로젝트A_문서_회의록_최종_2026-12-01.docx</code></td></tr><tr><td>2</td><td><code>IMG_20261103_142233.jpg</code></td><td><code>프로젝트A_이미지_현장_사진_2026-11-03.jpg</code></td></tr><tr><td>3</td><td><code>A프로젝트_도면_수정.png</code></td><td><code>프로젝트A_이미지_도면_수정_2026-11-18.png</code></td></tr><tr><td>4</td><td><code>A현장_견적서_v3.docx</code></td><td><code>프로젝트A_문서_견적서_v3_2026-11-28.docx</code></td></tr><tr><td>5</td><td><code>A현장_물량내역.xlsx</code></td><td><code>프로젝트A_엑셀_물량_내역_2026-11-20.xlsx</code></td></tr><tr><td>6</td><td><code>A현장_도면메모.txt</code></td><td><code>프로젝트A_문서_도면_메모_2025-12-19.txt</code></td></tr><tr><td>7</td><td><code>B_스크린샷_1014.png</code></td><td><code>프로젝트B_이미지_보고서_화면_2026-10-16.png</code></td></tr><tr><td>8</td><td><code>B현장_견적비교.xlsx</code></td><td><code>프로젝트B_엑셀_견적_비교_2026-10-08.xlsx</code></td></tr><tr><td>9</td><td><code>IMG_20261014_093512.jpg</code></td><td><code>프로젝트B_이미지_현장_사진_02_2026-10-14.jpg</code></td></tr><tr><td>10</td><td><code>스크린샷_2026-12-10_1730.png</code></td><td><code>공통_이미지_사무실_화면_2026-12-10.png</code></td></tr><tr><td>11</td><td><code>회의록_20261127.docx</code></td><td><code>공통_문서_주간_회의록_2026-11-27.docx</code></td></tr><tr><td>12</td><td><code>사무실_비품목록.hwp</code></td><td><code>공통_문서_비품_목록_2025-09-18.hwp</code></td></tr><tr><td>13</td><td><code>사무실_좌석배치.pptx</code></td><td><code>공통_기타_좌석_배치_2026-12-09.pptx</code></td></tr><tr><td>14</td><td><code>프린터_설정_백업.zip</code></td><td><code>공통_기타_프린터_설정_백업_2025-07-15.zip</code></td></tr></tbody></table></div>
+<p>29건 전부는 <code>rename-map.csv</code>에 원본 이름·새 경로·프로젝트·유형·제목·수정일·이유까지 한 줄씩 남아 있습니다. 나중에 &quot;이 파일 원래 이름이 뭐였지?&quot;를 찾을 때 이 표 하나만 보면 됩니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>보관(이름 유지)</th><th>이동한 곳</th></tr></thead><tbody><tr><td><code>A현장_견적서_v3_사본.docx</code> · <code>B현장_사진_01 (1).jpg</code> · <code>~$사무실_예산.xlsx</code> · <code>회의록_20261127_복사본.docx</code></td><td><code>_확인필요·보관/삭제후보/</code></td></tr><tr><td><code>A현장_초기_도면.pdf</code> · <code>B현장_견적_2023.xlsx</code> · <code>스캔_20230812_001.jpg</code> · <code>표준양식_2024.hwp</code> · <code>회의록_2024.docx</code></td><td><code>_확인필요·보관/오래된파일/</code></td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-10.jpg" alt="슬라이드 10 — 일괄 이름 변경 전/후 예시" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 일괄 이름 변경 전/후 예시</figcaption></figure>
+<h2 id="sec9">9. Windows 탐색기에서 직접 확인하는 법</h2>
+<p>에이전트가 &quot;정리했습니다&quot;라고 답했다고 끝내지 않습니다. 탐색기를 열어 눈으로 확인합니다.</p>
+<ol><li><code>Win + E</code>로 파일 탐색기를 열고 정리한 폴더로 갑니다(이번 실습은 <code>work/claude-series-04/demo-folder</code>).</li><li><strong>보기 → 세부 정보</strong>(또는 <code>Ctrl + Shift + 6</code>)로 바꾸면 수정한 날짜·유형·크기가 칼럼으로 보입니다. <strong>보기 → 파일 확장명</strong>도 켜 둡니다.</li><li><code>프로젝트 A</code> → <code>PDF</code>처럼 폴더를 하나씩 열어, 예상한 파일이 그 자리에 있는지 확인합니다.</li><li>탐색기 오른쪽 위 검색창에 <code>프로젝트A_</code>를 치면, 이름이 통일된 파일만 모여 나옵니다. 정리가 잘됐는지 제일 빨리 보는 방법입니다.</li><li>파일을 우클릭 → <strong>속성</strong>을 열면 '수정한 날짜'가 그대로입니다. 이번 실행은 파일을 옮기고 이름만 바꿨기 때문에 수정일이 보존됐고, 날짜가 이름에도 들어가 탐색기 정렬과 맞습니다.</li><li>되돌리려면 <code>demo-folder-backup/</code>을 통째로 다시 복사합니다. 백업 38개의 해시가 원본과 같습니다.</li></ol>
+<blockquote><p>탐색기의 <code>Ctrl + Z</code>(실행 취소)는 탐색기에서 직접 옮긴 작업에만 듣습니다. 에이전트가(또는 스크립트가) 옮긴 경우에는 <strong>백업 폴더</strong>가 되돌림 장치입니다.</p></blockquote>
+<h2 id="sec10">10. 건축 실무로 넓히기 — 유형별 → 프로젝트별 → 표준 트리</h2>
+<h3>1차 — 유형별 정리: 한눈에 보이지만 현장은 안 보인다</h3>
+<p>가장 쉬운 정리는 유형별(이미지·문서·엑셀·PDF·기타)입니다. 한눈에 폴더가 정리되지만, 건축 실무에서는 한 가지가 더 필요합니다. <strong>어느 현장(프로젝트)의 파일인지</strong>입니다. 현장이 둘 이상이면 유형별 폴더 안에서 프로젝트 A 사진과 프로젝트 B 사진이 다시 섞입니다.</p>
+<h3>2차 — 프로젝트별 + 유형별: 이름 키워드 + 내용 확인</h3>
+<p>그래서 이번 실습은 <strong>프로젝트별 폴더 아래에 유형별 폴더</strong>를 두는 2단 구조로 했습니다. 키워드가 없는 파일은 문서 내용을 읽어 판단했습니다(§6). 실제 사무실에서는 <code>프로젝트 A</code> 자리에 실제 현장 이름이 들어가고, 이름 규칙은 ②편의 <code>&lt;통보일 YYMMDD&gt;-&lt;주소&gt;(&lt;건축물명&gt;~&lt;기한&gt;)(&lt;관리계획서 수립|미수립&gt;)</code>을 쓰면 됩니다. 이 글에서는 현장 식별을 피하려고 가명만 썼습니다.</p>
+<h3>3차 — ③편 표준 폴더 트리(<code>00_</code>~<code>08_</code>)와 연결</h3>
+<p>③편에서 제안한 표준 트리는 유형이 아니라 <strong>단계</strong>로 폴더를 고정합니다. 이번 실습의 구조를 그 트리로 옮기면 이렇게 대응시킬 수 있습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>이번 실습(유형별)</th><th>③편 표준 트리(단계별)</th></tr></thead><tbody><tr><td><code>프로젝트 A</code> · <code>프로젝트 B</code> · <code>공통·일반</code></td><td>현장 루트 <code>{통보일}-{주소}(...)</code> 하나씩</td></tr><tr><td><code>문서/</code></td><td><code>00_지정·기본서류</code>, <code>02_계약</code>, <code>03_점검계획·체크리스트</code></td></tr><tr><td><code>엑셀/</code></td><td><code>01_대가·견적</code>, <code>08_정산·청구</code></td></tr><tr><td><code>이미지/</code></td><td><code>04_현장자료</code>, <code>05_보고서_초안·보완</code></td></tr><tr><td><code>PDF/</code></td><td><code>00_지정·기본서류</code>, <code>06_생애이력·최종</code></td></tr><tr><td><code>_확인필요·보관/</code></td><td><code>_임시·참고</code> (AI 읽기 제외)</td></tr></tbody></table></div>
+<p>이 대응은 예시입니다. 실제 현장에서는 파일 하나가 어느 단계에 속하는지가 러프하기 때문에, ③편의 <strong>분기 규칙</strong>(관리계획서 미수립·호별 대장·고유번호증 등)을 01단계 관문에서 먼저 가른 뒤 단계 폴더로 옮기는 순서가 안전합니다.</p>
+<p>마지막으로, 정리는 에이전트가 해도 <strong>관문은 사람 몫</strong>입니다. 삭제, 메일 발송, 제출 버튼은 이번 실습에서도 사람이 판단하는 자리로 남겨 두었습니다. ③편의 원칙 그대로입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-11.jpg" alt="슬라이드 11 — 건축 실무 확장" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 건축 실무 확장</figcaption></figure>
+<h2 id="sec11">11. 체크리스트 &amp; 주의사항</h2>
+<h3>맡기기 전 체크리스트</h3>
+<ul><li>□ 작업 전에 폴더를 통째로 백업했는가?</li><li>□ 첫 지시는 <strong>&quot;분석만, 아무것도 옮기지 말고 보고만&quot;</strong>인가?</li><li>□ 프롬프트에 <strong>&quot;삭제 금지&quot;</strong>를 적었는가?</li><li>□ 삭제 후보·오래된 파일은 <code>_확인필요·보관/</code>으로만 옮기게 했는가?</li><li>□ 권한은 폴더 단위로 줬는가? '항상 허용'은 자주 쓰는 폴더만인가?</li><li>□ 결과가 끝나면 <strong>탐색기에서</strong> 파일 수·이름을 직접 확인했는가?</li><li>□ 되돌릴 백업이 그대로 남아 있는가?</li></ul>
+<h3>주의사항</h3>
+<ul><li><strong>화면·메뉴 이름은 달라질 수 있습니다.</strong> 이 글은 2026-12-22 기준입니다. ①편에서는 <code>+</code> 메뉴에 '폴더 추가'로 적었고, 이번 지시에서는 '폴더에서 작업'으로 들어왔습니다. 비슷한 이름이 보이면 그걸 고르면 됩니다.</li><li><strong>삭제 정책은 확인창에만 맡기지 않습니다.</strong> 클로드는 폴더 파일을 영구 삭제하기 전에 확인을 묻도록 되어 있지만, 정책은 버전에 따라 바뀔 수 있습니다. 프롬프트로 금지하고 백업을 두는 편이 안전합니다.</li><li><strong>파일이 수천~수만 개라면</strong> 백업·분석에 시간이 먼저 듭니다. 1차 분석만 돌려 시간과 용량을 보고, 나눠서 실행합니다.</li><li><strong>이름을 바꾸면 다른 프로그램의 링크가 깨질 수 있습니다.</strong> 바로가기, 최근 문서 목록, 다른 문서에 걸어 둔 하이퍼링크는 이름이 바뀌면 끊깁니다. 백업이 되돌림 장치입니다.</li><li><strong>실측의 범위.</strong> 이 글의 수치는 같은 규칙을 파이썬 스크립트로 직접 돌린 결과입니다. 실제 코워크 앱에서 같은 폴더를 돌려 문자 그대로 같은 파일 이름이 나오는지는 앱 버전과 모델에 따라 다를 수 있습니다. 프롬프트와 순서는 그대로 쓸 수 있습니다.</li></ul>
+<h2 id="sec12">12. 마무리</h2>
+<ul><li><strong>④편은 첫 실습입니다.</strong> ①~③편에서 읽고 정한 것을, 코워크에 폴더를 맡겨 실제 파일로 옮겼습니다.</li><li><strong>핵심은 업로드가 아니라 폴더 지정.</strong> <code>+</code> → '폴더에서 작업' → 폴더 선택 → 권한 허용. 허용한 폴더 밖은 건드리지 않습니다.</li><li><strong>안전 3원칙.</strong> 분석만 먼저 · 삭제 금지(보관 폴더로만 이동) · 통째로 백업.</li><li><strong>가상 테스트 폴더 38개 실측.</strong> 이동 38건 · 이름 변경 29건 · 삭제 0건 · 폴더 21개 생성 · 해시 38/38 일치.</li><li><strong>건축 실무는 프로젝트별 + 유형별 → ③편 표준 트리.</strong> 유형별에서 시작해 프로젝트별로 넓히고, 단계가 정해지면 <code>00_</code>~<code>08_</code>로 고정합니다.</li></ul>
+<p><strong>미확인 · 확인 필요</strong></p>
+<ul><li>실측은 실제 코워크 앱 실행이 아니라, 같은 규칙·같은 순서를 파이썬으로 구현한 <code>work/claude-series-04/</code>의 스크립트(<code>build_demo_folder.py</code>, <code>analyze_before.py</code>, <code>organize.py</code>) 실행 결과입니다. 실제 코워크 화면의 문구·단추 이름은 앱 버전에 따라 다를 수 있습니다.</li><li>코워크의 폴더 권한·삭제 확인 정책은 2026-12-22 기준 ①편에서 확인한 공식 안내를 따랐고, 그 이후 바뀌었을 수 있습니다.</li><li>실제 현장 폴더(④편 이후 사무소 자료)에 이 프롬프트를 적용한 결과는 아직 없습니다. 적용 시에는 현장명이 드러나지 않도록 글과 슬라이드에 비식별 처리가 필요합니다.</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-12.jpg" alt="슬라이드 12 — 체크리스트 &amp; 주의사항" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 체크리스트 &amp; 주의사항</figcaption></figure>
+<blockquote><p>이 글의 슬라이드 12장은 크림·남색·주황 청사진 스타일의 로컬 도해로 직접 렌더링했습니다. 테스트 폴더의 파일·폴더 이름은 모두 가상의 가명입니다.</p></blockquote>
+      </div>
+      <div class="post-tags"><span class="tag">#클로드</span><span class="tag">#Claude</span><span class="tag">#ClaudeCowork</span><span class="tag">#코워크</span><span class="tag">#폴더정리</span><span class="tag">#파일이름변경</span><span class="tag">#일괄이름변경</span><span class="tag">#AI에이전트</span><span class="tag">#업무자동화</span><span class="tag">#실습</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="claude-cowork-folder-cleanup" data-title="[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="claude-cowork-folder-cleanup" data-title="[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-claude-cowork-folder-cleanup">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-claude-cowork-folder-cleanup" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-claude-cowork-folder-cleanup">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-claude-cowork-folder-cleanup" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 22. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/claude-inspection-flow-and-folders/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [클로드랑 친해지기 ③] 정기점검 13단계 흐름도와 에이전트용 표준 폴더 트리 — 4개 현장 실측 개선안</span></a>
+        <span class="postnav-item is-empty"></span>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"클로드랑 친해지기");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=c20b17a8e8" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
