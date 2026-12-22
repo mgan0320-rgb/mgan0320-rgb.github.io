@@ -170,6 +170,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-research-to-deck/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>탑다운 해체공사 게임 분석 — 무너지지 않게 부수는 5층 해체 시뮬레이터</title>
+    <link>https://mgan0320-rgb.github.io/posts/topdown-demolition-game-analysis/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/topdown-demolition-game-analysis/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026-12-22 개인 Claude에서 만든 HTML 아티팩트 「탑다운 해체공사」를 코드 원문과 해체 기준에 대조해 분석했습니다. 5층×3칸·50부재, 하중 한도 10·굴착기 7·잭서포트 +4·잔재 3/2/1 같은 규칙 수치, 실패 4종과 아차사고 2종, 감리 조언만 따라가면 83스텝·79시간·아차사고 0으로 완승하는 자동 검증 실측, 「건축물 해체계획서의 작성 및 감리업무 등에 관한 기준」 제9조·제11조①·제13조②·제14조·제28조5호와 시행규칙 제12조 대응표, 잘 만든 점 6가지와 공학·법규 관점의 보완점, ‘감리 모드’ 확장 아이디어까지 정리했습니다. 게임 링크와 실제 화면 스크린샷 포함.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/topdown-demolition-game-analysis/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>정기점검 한 건은 지정통보에서 정산까지 13단계, 그 안에 착수자료 9종과 보고서·입력·검토가 겹겹이 들어 있습니다. 이 글은 그 일을 10단계로 다시 쪼개 각 단계에서 무엇을 AI가 하고 무엇을 사람이 붙잡는지 한 장에 담았습니다. 폴더 이름 규칙, 사람이 화면 앞에 와야 하는 다섯 번, 사진 137장이 35개 폴더가 된 기록, 36분짜리 입력, 일곱 개 검토 태그까지 — 지금까지 따로 올린 도구 글들을 순서대로 꿰었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-10steps/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[2027 강의 준비 ①] 남의 교재 35시간을 사흘 만에 해부하다 — 점검책임자 교육자료 검토·리뉴얼기"</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-training-review/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-training-review/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>강의자료 16종, 35시간 분량을 매뉴얼 소항목과 법령 여덟 종에 대고 해부했습니다. 직접 중복 12건, 부분 반복 7건, 연계 9건을 찾아내고, 중복 정리 3시간과 신축·설계 축소 2시간으로 약 5시간을 확보했습니다. 사흘 만에 나온 검토의견서에는 판정표·제안 시간표·표준교안틀·간담회 안건까지 들어갔습니다 — 남의 교재를 읽는 일을 AI와 어떻게 나눴는지의 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-training-review/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
