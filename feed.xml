@@ -152,6 +152,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-multi-bot-notion-process/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[클로드랑 친해지기 ⑦] 영수증·경조사비 사진 10장, 폴더째 맡겨 엑셀까지 — 멀티파일 처리 실습</title>
+    <link>https://mgan0320-rgb.github.io/posts/claude-cowork-receipts-to-excel/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-cowork-receipts-to-excel/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>클로드랑 친해지기</category>
+    <description>분기·월말마다 영수증 10~30장과 경조사비 증빙을 정리해 세무사·회계사에게 넘기는 일을 클로드 코워크 멀티파일 처리로 줄이는 실전편입니다. 영수증이 정형 구조라 AI가 잘 읽는 이유, 마법이 아니라 Claude 내부 리눅스 가상 머신에서 Python과 openpyxl로 .xlsx를 만드는 원리, 밝은 자연광·그림자 없이 수평 정면 촬영 팁, 폴더 지정(공유)→일괄 분석→엑셀 생성(합계 SUM·카테고리 SUMIF)→말로 오류 수정→세무사 양식 스타일 유지 입력까지 5단계를 가상 영수증 10장으로 직접 돌렸습니다. 1차 합계 471,200원에서 오류 2건(4번 구겨진 영수증 금액 43,000→48,000원, 8번 경조사비 기타→경조사비)을 말로 고쳐 476,200원으로 재생성했고, 카드번호·전화번호·승인번호 등 민감 정보 마스킹과 보안 담당자 확인까지 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-receipts-to-excel/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>12월 8일 실제 강의 4교시를 녹취로 되짚었습니다. 전체의 3분의 1이 지난 발표 리뷰였고, 항목별 점검 포인트는 4퍼센트였습니다. 강사의 네 단어(OASIS·ACTS·FACT·C3)는 좋았지만 PPT에서는 각자 다른 장에 흩어져 있었습니다. 정의는 앞에서 한 번, 본문은 한 건물의 1년을 따라가는 순서로 — 150장 중 7장만 새로 만들면 되는 재구성안을 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-2027-inspection-story/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[2027 강의 준비 ③] 201장 원고를 61장과 39장으로 — 보고서 작성요령·사고사례 PPT를 다시 만든 기록"</title>
-    <link>https://mgan0320-rgb.github.io/posts/lecture-report-accident-ppt/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lecture-report-accident-ppt/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>201장짜리 보고서 작성요령 원고를 59장으로 줄이고, 음성 피드백 네 마디를 받아 61장으로 다시 만들었습니다. 사고사례는 243장에서 39장으로 — 대신 본문 글자를 32~36px로 키우고 표 열 폭을 지정했습니다. 이 글은 "그림만 넣지 말고 기준을 넣어라"는 한마디가 어떻게 슬라이드를 바꾸는지, 그리고 원고에 남아 있던 팩트 오류 다섯 건을 어떻게 찾았는지의 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-report-accident-ppt/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
