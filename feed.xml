@@ -143,6 +143,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-rename-convert/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>정기점검 AI 협업 프로세스와 폴더 체계 — 노션 프로젝트 한 줄로 피클·Claude 잇기</title>
+    <link>https://mgan0320-rgb.github.io/posts/inspection-ai-multi-bot-notion-process/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-ai-multi-bot-notion-process/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>자동화 봇이 여러 개 돌지만 서로 이어져 있지 않습니다. 봇을 더 만들기 전에 노션 Project 한 줄을 모든 봇의 기준(지시판)으로 삼는 제안을 정리했습니다. 점검기한이 노션 일정보다 빠른 8건 경보, 설계와 실제 수행의 9구간 갭, 드라이브 프로젝트 92개 실측 진단, 큰 단계 0~5와 노션 속성 6종, 08:00 피클 → 09:30 Claude → 사람 타임라인, 0.~5.·9. 폴더 체계와 이름 규칙, 적용 순서 6단계까지 담았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-multi-bot-notion-process/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>201장짜리 보고서 작성요령 원고를 59장으로 줄이고, 음성 피드백 네 마디를 받아 61장으로 다시 만들었습니다. 사고사례는 243장에서 39장으로 — 대신 본문 글자를 32~36px로 키우고 표 열 폭을 지정했습니다. 이 글은 "그림만 넣지 말고 기준을 넣어라"는 한마디가 어떻게 슬라이드를 바꾸는지, 그리고 원고에 남아 있던 팩트 오류 다섯 건을 어떻게 찾았는지의 기록입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-report-accident-ppt/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[2027 강의 준비 ④] 43장에서 64장으로, 그리고 검수 5차 — 건축물관리법·점검결과 평가 PPT를 다시 세운 기록"</title>
-    <link>https://mgan0320-rgb.github.io/posts/lecture-act-evaluation-ppt/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lecture-act-evaluation-ppt/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>43장짜리 평가 과목 PPT를 세 번 다시 만들었습니다. 템플릿만 바꾸려다 멈춘 작업, 리서치 브리프로 법령을 정정한 43장, 그리고 64장으로 보강한 뒤 데이터 검수 서브에이전트를 5차까지 돌린 기록입니다. 최종 판정은 PASS 36 · N/A 23 · FIX 5, 레이아웃 오류 0. 숫자를 지어내지 않기 위해 '잠정'과 '가상'을 붙인 자리들까지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-act-evaluation-ppt/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
