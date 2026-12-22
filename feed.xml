@@ -107,6 +107,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ax-contest-excel-macro-contract/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[클로드랑 친해지기 ③] 정기점검 13단계 흐름도와 에이전트용 표준 폴더 트리 — 4개 현장 실측 개선안</title>
+    <link>https://mgan0320-rgb.github.io/posts/claude-inspection-flow-and-folders/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-inspection-flow-and-folders/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>클로드랑 친해지기</category>
+    <description>정기점검 13단계 업무 흐름도(00~12 · 5개 역할 · 9개 분업 봇)와 구글 드라이브의 실제 현장 폴더 4개를 대조해, 클로드 에이전트가 헷갈리는 지점 5가지와 날짜 대신 단계 번호로 고정한 표준 폴더 트리(00_~08_ + _임시·참고), 분기 규칙, 젠팀 클라우드 검토 의견, 도입 로드맵 4단계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-inspection-flow-and-folders/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>학술·연구 아카이브</category>
     <description>2017년 서울과학기술대학교 행정학석사 학위논문입니다. 2008년부터 2016년까지 BF 인증 1,368건을 분석하고, 장애인고용시설 12곳을 현장에서 실측해 매개·내부·위생·안내시설을 하나씩 확인했습니다. 도면이 아니라 현장에서 잰 결과, 매개시설의 동선 분리와 위생시설의 회전 공간, 안내시설의 유도 설비가 가장 취약했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-03-bf-field-application/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[논문 ④] 장애인 근로자의 작업환경 접근성과 안전성 실태조사 — 33곳 설치율 66%, 적정설치율 52%"</title>
-    <link>https://mgan0320-rgb.github.io/posts/research-04-workplace-safety/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-04-workplace-safety/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>장애인 고용 사업장 33곳의 편의시설을 조사했습니다. 설치율은 66%였지만 적정하게 설치된 비율은 52%였습니다. 안내시설은 점자블록 1.4점, 유도설비 1.3점으로 네 시설군 가운데 가장 낮았습니다. 작업장 10곳을 따로 들여다보니 화장실과 식당이 층으로 갈리고, 휴게장소가 있는 곳은 두 곳뿐이었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-04-workplace-safety/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
