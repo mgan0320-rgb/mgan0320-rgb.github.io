@@ -98,6 +98,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/design-brief-and-safety-estimate/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"경진대회 AX 발표 · 엑셀 매크로 최적화 · 표준계약서 실무 — 정기점검 업무자동화의 세 갈래"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ax-contest-excel-macro-contract/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ax-contest-excel-macro-contract/</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 7월부터 12월까지 남은 세 갈래의 기록을 묶었습니다. ○○ 경진대회의 정기점검 업무 AX 발표 준비(신청서·발표자료·사례집 구성), 엑셀 매크로의 통합·팝업 처리·속도 최적화·오류 수정, 관리소장 요구사항에 맞춘 표준계약서 작성입니다. 원천 기록에 없는 조항·수치는 미확인으로 구분했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ax-contest-excel-macro-contract/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</title>
     <link>https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/</guid>
@@ -357,15 +366,6 @@
     <category>학술·연구 아카이브</category>
     <description>장애인 고용 사업장 33곳의 편의시설을 조사했습니다. 설치율은 66%였지만 적정하게 설치된 비율은 52%였습니다. 안내시설은 점자블록 1.4점, 유도설비 1.3점으로 네 시설군 가운데 가장 낮았습니다. 작업장 10곳을 따로 들여다보니 화장실과 식당이 층으로 갈리고, 휴게장소가 있는 곳은 두 곳뿐이었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-04-workplace-safety/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ⑭] 공고목록 사진 한 장에서 노션 입찰 카드 5건까지 — 투찰가와 난수, 마감 알림</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-g2b-5bids-to-notion/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-g2b-5bids-to-notion/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>나라장터 목록 캡처 한 장에서 시작해 다섯 건의 참가 자격 판정, 사정율 100.3% 기준 권장 투찰가, 복수예가 난수 두 개, 노션 일정관리 카드 다섯 장, 캘린더 등록, 마감 당일 오전 8시 30분 알림까지 한 흐름으로 끝난 기록입니다. 요청에서 노션 등록 완료까지 8분. 어디까지가 자동이고 어디부터가 사람의 몫인지도 함께 적었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-g2b-5bids-to-notion/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
