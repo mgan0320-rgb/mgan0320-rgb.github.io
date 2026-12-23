@@ -78,8 +78,8 @@ Canva 개발자 문서(Canva MCP, 2026년 12월 기준)를 보면 Canva MCP 도�
 - **Claude 쪽 플랜**: Anthropic 도움말은 "웹 커넥터는 모든 사용자"에게 제공된다고 안내합니다. 즉 **Claude Free에서도 Canva 커넥터를 연결할 수 있고**, Canva Free와 조합해 생성·편집·내보내기(표준 품질)까지 해 볼 수 있습니다.
 - **AI 사용량은 별도 예산이 아닙니다.** Canva 공식 안내에 따르면 커넥터에서 디자인·이미지를 생성하면 **Canva 계정의 월간 AI 사용량**에서 차감됩니다. Canva 안에서 쓰는 것과 같은 한도이고, Free는 제한된 한도, Pro는 더 높은 한도입니다. 남은 양은 Canva 설정 → 결제(Billing) → AI usage에서 확인합니다.
 - **프리미엄 요소**가 들어간 디자인은 어느 플랜이든 라이선스가 없으면 내보내기가 `license_required`로 실패할 수 있습니다.
-- Canva의 일부 도움말 페이지는 플랜 표기가 조금씩 다르게 적혀 있습니다(예: 자동 채우기·Education 계정). 이 글은 **Canva 개발자 문서의 플랜 표**를 기준으로 삼았고, 세부 조건은 내 계정에서 한 번 확인하는 것이 안전합니다.
-- **가격은 참고만**: Canva 공식 가격 페이지(미국 기준, 2026년 12월)에서 Pro는 월 **US$18** · 연 **US$144**로 안내되고 있습니다. 원화 가격과 프로모션은 지역·계정에 따라 다릅니다.
+- Canva의 일부 도움말 페이지는 플랜 표기가 조금씩 다르게 적혀 있습니다(예: 자동 채우기·Education 계정). 이 글은 **Canva 개발자 문서의 플랜 표**를 기준으로 삼았고, 세부 조건은 내 계정에서 한 번 확인하는 것이 안전합니다. 참고로 Canva 요금제 페이지에는 무료 플랜에도 '브랜드 키트 1개(색상 최대 3개)'가 표시되지만, 커넥터에서 브랜드 키트를 불러 쓰는 도구(`list-brand-kits` 등)는 개발자 문서 기준 Pro 이상입니다.
+- **가격은 참고만**: Canva 공식 요금제 페이지(한국, 2026-12-23 확인, 연간 결제 기준)에서 무료는 **₩0**, Pro는 월 **₩9,900**(연간 결제 시), Business는 월 **₩13,900**(1인당)으로 안내되고 있습니다. 요금제 페이지의 Pro 주요 기능에도 "AI 도구(크기 조정, 자동 번역, 배경 제거 등)"가 들어 있습니다. 프로모션·결제 주기에 따라 달라질 수 있습니다.
 
 **그래서 운영 순서는 이렇습니다 — 무료 계정으로 시작하고, 마음에 들면 유료(Pro)로 올린다.** 포스터 한 장, 발표자료 한 벌 뽑아 보는 데는 Free로 충분합니다. "리사이즈를 자주 쓴다", "브랜드 키트로 색·폰트를 고정하고 싶다"가 되면 그때 Pro를 검토합니다.
 
@@ -264,6 +264,7 @@ Canva 커넥터도 만능은 아닙니다. 지금까지 써 보면, 다음 세 �
 - Canva — Canva + Claude: Create editable, on-brand designs: <https://www.canva.com/ai-connector/claude/>
 - Canva — Design smarter than ever with Canva's AI Connector: <https://www.canva.com/ai-connector/>
 - Canva — How to connect Canva to an AI Agent in 7 Minutes (AI 사용량 안내): <https://www.canva.com/resources/connect-canva-to-ai-agent/>
+- Canva — 요금제 (한국, 2026-12-23 확인): <https://www.canva.com/ko_kr/pricing/>
 - Canva Newsroom — Create on-brand Canva designs directly inside Claude: <https://www.canva.com/newsroom/news/claude-ai-connector/>
 - Canva Help Center — Connect Canva to Claude: <https://www.canva.com/help/connect-claude-to-canva/>
 - Canva Help Center — Connect Canva to an AI assistant: <https://www.canva.com/help/mcp-agent-setup/>
