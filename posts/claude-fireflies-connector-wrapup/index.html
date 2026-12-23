@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[클로드랑 친해지기 ⑮] Fireflies 연동과 커넥터 총정리 — 회의 녹음·전사·액션 아이템 자동화와 스킬 예고 | 미지안 건축사사무소</title>
+<meta name="description" content="⑪편 커넥터 개념에서 시작한 시리즈를 ⑮편에서 마무리합니다. ⑭편의 Notion 노트테이커가 Business 이상 유료 플랜이라면, 유료..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-fireflies-connector-wrapup/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[클로드랑 친해지기 ⑮] Fireflies 연동과 커넥터 총정리 — 회의 녹음·전사·액션 아이템 자동화와 스킬 예고 | 미지안 건축사사무소" />
+<meta property="og:description" content="⑪편 커넥터 개념에서 시작한 시리즈를 ⑮편에서 마무리합니다. ⑭편의 Notion 노트테이커가 Business 이상 유료 플랜이라면, 유료..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-fireflies-connector-wrapup/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-fireflies-connector-wrapup/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[클로드랑 친해지기 ⑮] Fireflies 연동과 커넥터 총정리 — 회의 녹음·전사·액션 아이템 자동화와 스킬 예고 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="⑪편 커넥터 개념에서 시작한 시리즈를 ⑮편에서 마무리합니다. ⑭편의 Notion 노트테이커가 Business 이상 유료 플랜이라면, 유료..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-fireflies-connector-wrapup/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=85c06a7811" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>클로드랑 친해지기<span class="slash">/</span><time datetime="2026-12-23">2026. 12. 23.</time></p>
+      <h1 class="post-title">[클로드랑 친해지기 ⑮] Fireflies 연동과 커넥터 총정리 — 회의 녹음·전사·액션 아이템 자동화와 스킬 예고</h1>
+      <p class="post-summary">⑪편 커넥터 개념에서 시작한 시리즈를 ⑮편에서 마무리합니다. ⑭편의 Notion 노트테이커가 Business 이상 유료 플랜이라면, 유료 노션을 쓰지 않는 사무소는 회의록 전담 에이전트로 Fireflies.ai를 씁니다. Zoom·Google Meet·Microsoft Teams 회의에 봇이 들어가 자동 녹음·전사하고, Claude가 전사본에서 핵심 요약·화자 구분·결정 사항·체크리스트·액션 아이템을 뽑아 Notion 회의록 페이지와 DB에 기록합니다. 2026년 12월 기준 Fireflies 요금제(Free·Pro·Business·Enterprise)와 무제한 전사 조건, 커넥터 연결 4단계와 MCP 도구, 실전 활용 3가지, 통신비밀보호법 제3조·제14조를 정확히 정리한 녹음·사전 동의 절차, 그리고 Gmail·Canva·Notion·Fireflies 커넥터 4종 총정리와 연결 테스트·트러블슈팅·보안 체크리스트까지 담았습니다. 다음 ⑯편은 스킬(Skill)과 마크다운(Markdown) 예고입니다.</p>
+      <p class="post-meta"><span>약 30분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 왜 Fireflies.ai가 필요한가 — 메모를 못 하는 회의</a></li><li><a href="#sec2">2. Fireflies 요금제 — 2026년 12월 공식 가격</a></li><li><a href="#sec3">3. Fireflies 커넥터 연결 4단계 — 그리고 &quot;내 회의만&quot; 원칙</a></li><li><a href="#sec4">4. Fireflies MCP 도구 — 무엇을 읽고 쓸 수 있나</a></li><li><a href="#sec5">5. 실전 ① — 긴 1~2시간 회의 전사본 → 핵심 요약·화자 구분·결정 사항·시간순 정리</a></li><li><a href="#sec6">6. 실전 ② — 설계팀·클라이언트 요청사항, 크리틱·대표님 피드백 → 체크리스트·액션 아이템</a></li><li><a href="#sec7">7. 실전 ③ — Fireflies × Notion: 복사·붙여넣기 제로</a></li><li><a href="#sec8">8. 한국 법적 주의사항 — 통신비밀보호법 제3조·제14조를 정확히</a></li><li><a href="#sec9">9. 커넥터 4종 총정리 — ⑪~⑮편 마무리</a></li><li><a href="#sec10">10. 연결 테스트·트러블슈팅·보안·비용 체크리스트</a></li><li><a href="#sec11">11. 다음 장 예고 — ⑯편 스킬(Skill)·마크다운(Markdown)</a></li><li><a href="#sec12">12. 체크리스트 &amp; 주의사항</a></li><li><a href="#sec13">13. 마무리</a></li><li><a href="#sec14">14. 참고 출처</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p><a href="/posts/claude-desktop-5min-setup/">①편</a>에서 클로드 데스크톱 앱을 세팅했고, <a href="/posts/claude-workflow-handover-rules/">②편</a>에서 폴더·이름 규칙을 정했고, <a href="/posts/claude-inspection-flow-and-folders/">③편</a>에서 정기점검 13단계와 표준 폴더 트리를 만들었고, <a href="/posts/claude-cowork-folder-cleanup/">④편</a>에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, <a href="/posts/claude-cowork-brief-summary/">⑤편</a>에서 100쪽 공고서를 원페이퍼로 요약했고, <a href="/posts/claude-cowork-rename-convert/">⑥편</a>에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, <a href="/posts/claude-cowork-receipts-to-excel/">⑦편</a>에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, <a href="/posts/claude-cowork-research-to-deck/">⑧편</a>에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, <a href="/posts/claude-morning-brief-40days/">⑨편</a>에서 평일 7:54 모닝 브리프를 40일 돌렸고, <a href="/posts/claude-cowork-excel-merge-analysis/">⑩편</a>에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, <a href="/posts/claude-connectors-mcp-intro/">⑪편</a>에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했고, <a href="/posts/claude-gmail-email-assistant/">⑫편</a>에서 Gmail 커넥터를 이메일 비서 에이전트로 부려 봤고, <a href="/posts/claude-canva-design-agent/">⑬편</a>에서 Canva 커넥터로 디자인 초안을 뽑았고, <a href="/posts/claude-notion-knowledge-agent/">⑭편</a>에서 Notion 커넥터로 회의록·프로젝트 DB·리서치를 기록하는 에이전트를 만들었습니다.</p>
+<p>이번 <strong>⑮편</strong>은 회의록 전담 에이전트 <strong>Fireflies(파이어플라이즈)</strong> 를 연동하고, ⑪~⑮편에서 다룬 <strong>커넥터 4종(Gmail·Canva·Notion·Fireflies)을 한눈에 총정리</strong>하는 마무리 편입니다. 마지막에 다음 장 <strong>⑯편 스킬(Skill)·마크다운(Markdown)</strong> 예고까지 이어집니다.</p>
+<blockquote><p><strong>확인 기준 안내.</strong> 이 글은 Fireflies 공식 요금 페이지(<code>fireflies.ai/pricing</code>), Fireflies Knowledge Base·API 문서, Anthropic Claude Help Center·Claude Docs, 국가법령정보센터 통신비밀보호법 조문을 <strong>2026년 12월 23일</strong> 기준으로 확인해 정리했습니다. 요금과 화면 구성은 바뀔 수 있으니 가입·결제 전에 공식 페이지를 한 번 더 확인하세요. 개인 이름·이메일 주소·사업명·지번은 쓰지 않았고, 예시는 모두 비식별(○○)입니다. 화면 캡처 대신 설명용 도해 2장과 노트북 발표자 슬라이드 12장으로 구성했습니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-01.jpg" alt="슬라이드 1 — 클로드랑 친해지기 ⑮" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 클로드랑 친해지기 ⑮</figcaption></figure>
+<h2 id="sec1">1. 왜 Fireflies.ai가 필요한가 — 메모를 못 하는 회의</h2>
+<p>회의가 끝나면 머릿속에는 내용이 가득한데, 기억이 잘 나지 않습니다. 그래서 메모를 하려고 하면 정작 회의에 집중하기 어렵습니다. <a href="/posts/claude-notion-knowledge-agent/">⑭편</a>에서 정리한 <strong>Notion 노트테이커(Notetaker)</strong> 는 Notion <strong>Business 이상</strong> 유료 플랜에서 쓸 수 있는 기능이라, 무료·플러스 노션을 쓰는 사무소에는 부담이 됩니다.</p>
+<p>그래서 이번 편의 주인공은 <strong>회의록 전담 에이전트 — Fireflies.ai</strong>입니다. Zoom·Google Meet·Microsoft Teams 같은 화상회의에 <strong>Fireflies.ai Notetaker</strong> 봇이 들어가 <strong>자동으로 녹음하고, 전사(Transcription, 음성을 텍스트로 받아쓰는 기능)</strong> 해 줍니다. 전사본에는 <strong>화자 구분과 타임스탬프</strong>가 붙습니다. 그 전사본을 Claude가 읽고 요약·체크리스트·액션 아이템으로 정리하면 됩니다.</p>
+<p><strong>전사(Transcription)가 무엇인가.</strong> 요즘 말로는 <strong>받아쓰기</strong>입니다. 내가 말한 것을 글로 옮겨 적는 일이고, 영어로는 Transcription이라고 합니다. 음성 인식(STT)이 요즘이 워낙 좋아져서, 1~2시간 회의도 전사본으로 남길 수 있게 됐습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th></th><th>Fireflies 없이</th><th>Fireflies + Claude</th></tr></thead><tbody><tr><td>회의 중</td><td>메모하느라 회의에 집중이 어렵다</td><td>그냥 회의만 하면 된다 — 봇이 녹음·전사</td></tr><tr><td>회의 직후</td><td>기억을 더듬어 정리</td><td>전사본·요약·액션 아이템이 이미 준비</td></tr><tr><td>회의록</td><td>손으로 옮겨 적는다</td><td>&quot;어제 ○○ 미팅 요약해 줘&quot; 한 마디</td></tr><tr><td>후속 일</td><td>누가 뭘 하기로 했는지 잊는다</td><td>담당자·마감일 체크리스트 → Notion DB</td></tr><tr><td>비용</td><td>무료</td><td>Free로 시작, 필요하면 Pro</td></tr></tbody></table></div>
+<p><strong>무료 대안도 있습니다.</strong> 갤럭시 기본 녹음, 스마트폰 녹음 앱, 회의 메모는 추가 비용이 들지 않습니다. Fireflies는 여기에 <strong>자동 입장·전사·화자 구분·검색·Claude 연동</strong>을 더하는 쪽입니다. 가끔 쓰는 회의라면 무료 대안으로 충분하고, 매주 회의록이 쌓이는 사무소라면 Fireflies가 훨씬 편합니다.</p>
+<blockquote><p><strong>한 줄 요지 — &quot;회의는 봇이 들어가 녹음·전사하고, 정리는 Claude가 한다.&quot;</strong></p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-02.jpg" alt="슬라이드 2 — 왜 Fireflies.ai인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 왜 Fireflies.ai인가</figcaption></figure>
+<h2 id="sec2">2. Fireflies 요금제 — 2026년 12월 공식 가격</h2>
+<p>공식 요금 페이지(<code>fireflies.ai/pricing</code>)와 Fireflies 지식 베이스를 <strong>2026년 12월 23일</strong> 기준으로 정리했습니다. 가격은 <strong>US 달러, 좌석(seat)당</strong>입니다. 팀에 초대한 사람 한 명마다 좌석이 하나씩 늘어납니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>구분</th><th>Free</th><th>Pro</th><th>Business</th><th>Enterprise</th></tr></thead><tbody><tr><td>가격(연간 결제)</td><td>$0</td><td><strong>$10/좌석/월</strong></td><td><strong>$19/좌석/월</strong></td><td><strong>$39/좌석/월</strong></td></tr><tr><td>가격(월 결제)</td><td>$0</td><td>$18/좌석/월</td><td>$29/좌석/월</td><td>연간 결제만</td></tr><tr><td>전사</td><td>기본 전사 3건*</td><td>무제한</td><td>무제한</td><td>무제한</td></tr><tr><td>AI 요약</td><td>제한적</td><td>무제한</td><td>무제한</td><td>무제한</td></tr><tr><td>보관(저장)</td><td>400분/팀</td><td>8,000분/좌석</td><td>무제한</td><td>무제한</td></tr><tr><td>AI 크레딧</td><td>20 (가입 시 1회성)</td><td>20</td><td>30</td><td>50</td></tr><tr><td>회의당 녹음 한도</td><td>2시간</td><td>2시간</td><td>3시간</td><td>4시간</td></tr><tr><td>영상 녹화</td><td>✗</td><td>✓ (720p)</td><td>✓ (720p·1080p)</td><td>✓</td></tr><tr><td>액션 아이템·태스크</td><td>기본</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>API 한도</td><td>30회/분 · 500회/일</td><td>60회/분 · 5,000회/일</td><td>좌석별 풀링</td><td>좌석별 풀링</td></tr><tr><td>그 밖의 특징</td><td>Chrome 확장·모바일 앱·데스크톱 앱</td><td>무제한 연동, AI Skills, Voice Agents</td><td>다국어 모드, 팀 분석, 공개 회의</td><td>SSO·SCIM, 감사 로그, 프라이빗 저장</td></tr></tbody></table></div>
+<p>**\*Free 플랜의 &quot;무제한 전사&quot; 조건.<strong> 2026년 9월 1일 이후 가입자는 기본 전사 3건이 제공됩니다. 여기서 </strong>Auto-join을 <code>All meetings with web-conf link</code>로<strong>, </strong>요약 메일을 <code>Everyone on the invite</code>로** 두 가지 모두 켜면, 공유 봇 회의(shared bot meetings)·Chrome 확장·모바일 앱에서 전사가 무제한으로 열립니다. 다른 옵션을 고르면 기본 3건으로 돌아갑니다.</p>
+<p><strong>표 아래에 덧붙일 사실.</strong></p>
+<ul><li><strong>AI 크레딧은 팀 공용 1회성</strong>입니다. Free 20, Pro 20, Business 30, Enterprise 50이 가입 때 한 번 지급되고, 추가 크레딧은 <strong>유료 플랜에서만</strong> 살 수 있습니다.</li><li><strong>AI 요약·전사·요약 메일은 크레딧을 쓰지 않습니다.</strong> 크레딧은 AskFred·AI Skills 같은 고급 AI 기능에 쓰입니다.</li><li><strong>보관(storage)은 월 한도가 아니라 저장 총량</strong>입니다. Free 400분은 팀 전체 기준으로 7시간이 안 되므로, 회의를 계속 저장하면 오래된 회의를 지워 공간을 비워야 합니다.</li><li><strong>한국어.</strong> Fireflies의 <strong>100개 이상 언어 전사·요약 지원 목록에 한국어(ko, ko-KR)</strong> 가 들어 있습니다. 다만 기본 회의 언어가 <strong>English (Global)</strong> 로 되어 있으니, 설정에서 <strong>한국어</strong>나 <strong>Auto-detect</strong>로 바꿔 두세요. 여러 언어를 섞어 쓰는 <strong>Multi-Language Mode</strong>는 Business 이상입니다.</li><li><strong>가입은 Google 또는 Microsoft(Outlook) 계정</strong>으로만 됩니다. 아이디·비밀번호를 새로 만드는 방식이 아닙니다.</li></ul>
+<p><strong>그래서 어느 플랜으로 시작할까.</strong></p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>이런 경우</th><th>추천</th></tr></thead><tbody><tr><td>가끔 쓰는 회의록, 비용 없이 먼저 써 보고 싶다</td><td><strong>Free</strong> — 조건부 무제한 전사 + 저장 400분/팀</td></tr><tr><td>매일 회의록, 무제한 AI 요약, 액션 아이템 관리가 필요하다</td><td><strong>Pro</strong> — 연 $10/좌석/월</td></tr><tr><td>저장 무제한·팀 분석·다국어 회의가 필요하다</td><td>Business</td></tr><tr><td>SSO·감사 로그·프라이빗 저장 등 보안 요건이 있다</td><td>Enterprise</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-03.jpg" alt="슬라이드 3 — Fireflies 요금제" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — Fireflies 요금제</figcaption></figure>
+<h2 id="sec3">3. Fireflies 커넥터 연결 4단계 — 그리고 &quot;내 회의만&quot; 원칙</h2>
+<p>⑪~⑭편과 같은 흐름입니다. Claude 데스크톱 앱 기준으로 안내합니다.</p>
+<ol><li><strong>① 채팅창 아래 <code>+</code> → Connectors → Manage connectors</strong> — Claude 데스크톱 앱 채팅 입력창 왼쪽 아래의 <code>+</code>를 누릅니다(또는 <code>/</code> 입력). 사이드바에서 <code>Plugins</code>(예전 <code>Customize</code>) → Connectors로 들어가도 됩니다.</li><li><strong>② Connectors 옆 <code>+</code> → 커넥터 디렉터리에서 Fireflies 검색 → Connect</strong> — Fireflies는 <strong>공식 Claude MCP 디렉터리</strong>에 등재되어 있습니다. 목록에서 <strong>Fireflies</strong>를 찾아 Connect를 누릅니다.</li><li><strong>③ Fireflies 계정 로그인 → 권한 허용</strong> — Google 또는 Microsoft 계정으로 OAuth 로그인한 뒤 권한을 허용합니다. 로그인 화면에 뜨는 <strong>Fred read / Fred write</strong> 권한은 AskFred 세션 도구를 쓸 때 필요합니다. 읽기만 쓰고 싶으면 Fred write를 꺼 관리해도 됩니다.</li><li><strong>④ Claude에서 <code>+</code> → Connectors → Fireflies 켜기 → 요청</strong> — 대화마다 <code>+</code> 아래에서 Fireflies 토글을 켜고 요청합니다. 새 대화에서 안 보이면 새 대화를 열어 다시 켭니다.</li></ol>
+<p><strong>수동 연결도 있습니다.</strong> 디렉터리에서 연결하지 않고 <strong>커스텀 커넥터(Add custom connector)</strong> 로 붙이려면 Fireflies MCP 서버 주소 <strong><code>https://api.fireflies.ai/mcp</code></strong> 를 넣으면 됩니다. 인증은 OAuth(Google·Microsoft) 또는 Fireflies <strong>API 키</strong>(설정 → Developer Settings)를 씁니다. Fireflies MCP 서버는 <strong>Streamable HTTP</strong>만 지원하므로, 예전 SSE 방식(<code>--transport sse-only</code>)을 쓰면 405·410 오류가 날 수 있습니다.</p>
+<p><strong>플랜 주의.</strong> Fireflies의 Claude 연결 안내에는 <strong>&quot;유료 Claude 플랜(Pro·Team·Enterprise)&quot;이 필요하다</strong>고 적혀 있습니다. Anthropic 도움말은 웹 커넥터가 모든 사용자에게 제공된다고 안내하지만, Fireflies처럼 서비스가 정한 조건이 있는 경우는 Fireflies 쪽 안내를 따르는 것이 안전합니다. Claude <strong>Team·Enterprise</strong> 플랜에서는 관리자(Owner)가 먼저 조직에 Fireflies 커넥터를 허용해야 할 수 있습니다.</p>
+<blockquote><p><strong>연결은 &quot;출입증&quot;입니다.</strong> Claude는 연결한 Fireflies 계정의 권한을 그대로 물려받습니다. Fireflies 문서는 &quot;<strong>자기 계정의 회의만</strong> 접근할 수 있다&quot;고 적습니다. 다시 말해 <strong>내가 참석했거나 접근 권한이 있는 회의록만</strong> 조회됩니다. 다른 사람의 회의는 Claude도 못 봅니다.</p></blockquote>
+<p>Fireflies 도움말에 따르면, MCP로 주고받은 데이터는 Fireflies가 아니라 <strong>Anthropic의 약관</strong>에 따라 처리됩니다. Fireflies 쪽은 &quot;한 번 Fireflies 밖으로 나간 데이터의 삭제·보관·학습 여부를 보장할 수 없다&quot;고 명시하니, 외부 AI로 보내면 안 되는 회의는 연결 범위를 따로 관리하세요.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-04.jpg" alt="슬라이드 4 — Fireflies 커넥터 연결 4단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — Fireflies 커넥터 연결 4단계</figcaption></figure>
+<h2 id="sec4">4. Fireflies MCP 도구 — 무엇을 읽고 쓸 수 있나</h2>
+<p>Fireflies API 문서의 MCP 도구 목록(2026년 12월)을 보면, <strong>읽기 도구</strong>와 <strong>쓰기 도구</strong>가 함께 있습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>할 수 있는 일</th><th>대표 도구</th><th>내용</th></tr></thead><tbody><tr><td><strong>회의 목록·검색</strong></td><td><code>fireflies_get_transcripts</code>, <code>fireflies_search</code></td><td>날짜·키워드·참석자로 회의를 찾는다</td></tr><tr><td><strong>전사본 읽기</strong></td><td><code>fireflies_get_transcript</code></td><td>화자·타임스탬프가 붙은 문장을 가져온다</td></tr><tr><td><strong>요약 읽기</strong></td><td><code>fireflies_get_summary</code></td><td>개요·키워드·액션 아이템을 가져온다</td></tr><tr><td><strong>진행 중 회의</strong></td><td><code>fireflies_get_active_meetings</code></td><td>현재 진행 중인 회의 목록을 본다</td></tr><tr><td><strong>분석</strong></td><td><code>fireflies_get_analytics</code></td><td>회의 수·발언 지표 등</td></tr><tr><td><strong>공유</strong></td><td><code>fireflies_share_meeting</code>, <code>fireflies_revoke_meeting_access</code></td><td>회의를 메일로 공유하거나 회수한다</td></tr><tr><td><strong>제목·공개 범위</strong></td><td><code>fireflies_update_meeting_title</code>, <code>fireflies_update_meeting_privacy</code></td><td>회의 제목·공개 범위를 바꾼다</td></tr><tr><td><strong>이동·클립</strong></td><td><code>fireflies_move_meeting</code>, <code>fireflies_create_soundbite</code></td><td>채널로 옮기고 클립을 만든다</td></tr><tr><td><strong>Fred</strong></td><td><code>fred_session_</code> 계열</td><td>AskFred에게 회의를 물어본다</td></tr></tbody></table></div>
+<p><strong>쓰기 도구는 내 계정으로 실행됩니다.</strong> 회의 공유·공개 범위 변경은 되돌리기 어려울 수 있으니, 커넥터 페이지의 <strong>Tool permissions</strong>에서 쓰기 도구를 <strong>Needs approval</strong>(승인 필요)로 두고 확인을 거쳐 쓰세요. 처음에는 <code>Manual</code> + <code>Allow once</code>를 권합니다. 도구 목록과 사용 가능 여부는 <strong>클라이언트·Fireflies 플랜·권한</strong>에 따라 달라지고, <code>fireflies_search</code>·<code>fireflies_fetch</code>는 실험(Experimental) 도구입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-05.jpg" alt="슬라이드 5 — Fireflies MCP 도구" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — Fireflies MCP 도구</figcaption></figure>
+<h2 id="sec5">5. 실전 ① — 긴 1~2시간 회의 전사본 → 핵심 요약·화자 구분·결정 사항·시간순 정리</h2>
+<p>첫 번째 활용은 <strong>긴 회의 전사본을 정리하는 것</strong>입니다. 1~2시간짜리 회의도 전사본은 수만 자입니다. Claude가 이 텍스트를 읽고 <strong>핵심 요약 · 화자 구분 · 결정 사항 · 시간순 진행</strong>으로 구조화합니다.</p>
+<div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">어제 ○○ 주민센터 프로젝트 미팅 회의록을 Fireflies에서 가져와
+핵심 요약 · 화자별 발언 · 결정 사항 · 시간순 진행으로 정리해 줘.
+근거가 된 문장에는 타임스탬프를 붙여 줘.</code></pre></div>
+<ul><li><strong>화자 구분</strong> — 전사본의 화자 라벨을 그대로 살려 &quot;누가 무슨 말을 했는지&quot;를 남깁니다.</li><li><strong>결정 사항</strong> — &quot;결정됐다&quot;고 말한 것만 따로 모읍니다.</li><li><strong>시간순 정리</strong> — 논의가 어떻게 흘렀는지 타임스탬프와 함께 다시 꺼내 볼 수 있습니다.</li><li><strong>대조</strong> — 요약과 결정 사항은 <strong>원문 전사본과 한 번 대조</strong>합니다. AI가 지어내지 않게 &quot;근거 문장을 함께&quot;라고 붙입니다.</li></ul>
+<blockquote><p><strong>팁 — &quot;어제 ○○ 미팅&quot;처럼 회의를 이름으로 부르게 하세요.</strong> Fireflies에 회의 제목이 <code>○○ 주민센터 미팅</code>처럼 남아 있으면 찾기가 쉽습니다. 이름이 애매하면 <code>fireflies_get_transcripts</code>로 날짜 범위를 정해 찾게 합니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-06.jpg" alt="슬라이드 6 — 실전 ① 긴 회의 전사본 정리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 실전 ① 긴 회의 전사본 정리</figcaption></figure>
+<h2 id="sec6">6. 실전 ② — 설계팀·클라이언트 요청사항, 크리틱·대표님 피드백 → 체크리스트·액션 아이템</h2>
+<p>두 번째 활용은 <strong>요청사항과 피드백을 체크리스트·액션 아이템으로 뽑는 것</strong>입니다. 설계팀·클라이언트의 요청사항, 현상관리·크리틱·대표님 피드백은 회의에서 &quot;말로만&quot; 지나가기 쉽습니다. 전사본에서 그 부분만 뽑아 <strong>누가·무엇을·언제까지</strong> 할지 정리합니다.</p>
+<div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">이 회의 전사본에서 설계팀·클라이언트 요청사항과
+현상관리·크리틱·대표님 피드백을 뽑아
+담당자 · 할 일 · 마감일이 있는 체크리스트로 만들어 줘.
+각 항목에 발언 근거와 타임스탬프를 함께 적어 줘.</code></pre></div>
+<ul><li><strong>요청사항</strong> — 클라이언트가 &quot;이렇게 해 달라&quot;고 한 것.</li><li><strong>피드백</strong> — 크리틱·현상관리·대표님이 지적한 것.</li><li><strong>액션 아이템</strong> — 할 일·담당자·마감일이 붙은 체크리스트. 마감일이 회의에서 안 정해졌으면 &quot;미정&quot;으로 두고 내가 채웁니다. AI가 날짜를 지어내지 않게 합니다.</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-07.jpg" alt="슬라이드 7 — 실전 ② 체크리스트·액션 아이템" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 실전 ② 체크리스트·액션 아이템</figcaption></figure>
+<h2 id="sec7">7. 실전 ③ — Fireflies × Notion: 복사·붙여넣기 제로</h2>
+<p>세 번째 활용은 <strong>Fireflies와 Notion을 함께 쓰는 것</strong>입니다. <a href="/posts/claude-notion-knowledge-agent/">⑭편</a>에서 Notion 커넥터를 연결해 두었으니, 이제 <strong>전사본이 회의록 페이지와 액션 아이템 DB까지 알아서 이어집니다.</strong></p>
+<p><strong>흐름</strong>: 화상회의 자동 녹음 → Fireflies 전사·요약 → Claude가 회의록 구조로 정리 → <strong>Notion 회의록 페이지에 기록</strong> → <strong>액션 아이템을 Notion DB에 추가</strong>.</p>
+<div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">이 회의의 액션 아이템을 Notion ○○ 프로젝트 DB에
+할 일 · 담당자 · 마감일로 추가하고,
+회의록 링크를 함께 붙여 줘.
+
+회의록은 ○○ 회의록 페이지에
+"요약 · 화자별 발언 · 결정 사항 · 체크리스트" 순서로 정리해 줘.</code></pre></div>
+<p><strong>중간에 복사·붙여넣기가 0번입니다.</strong> Fireflies에서 전사본을 복사해 와서 Claude에 붙이고, 결과를 다시 Notion에 붙이는 일을 하지 않습니다. Claude가 <strong>Fireflies 커넥터로 읽고 → 정리하고 → Notion 커넥터로 씁니다.</strong> 지난 회의록을 물어볼 때도 같습니다. &quot;지난주 ○○ 미팅에서 결정된 게 뭐였지?&quot; 하고 물으면 Fireflies와 Notion을 오가며 답을 찾습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-08.jpg" alt="슬라이드 8 — Fireflies + Notion" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — Fireflies + Notion</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/fireflies-notion-pipeline.png" alt="화상회의 녹음 → Fireflies 전사 → Claude 정리 → Notion 기록 파이프라인과 사전 동의" loading="lazy" decoding="async" /></button><figcaption>화상회의 녹음 → Fireflies 전사 → Claude 정리 → Notion 기록 파이프라인과 사전 동의</figcaption></figure>
+<h2 id="sec8">8. 한국 법적 주의사항 — 통신비밀보호법 제3조·제14조를 정확히</h2>
+<p>회의 녹음은 편의보다 <strong>법과 동의</strong>가 먼저입니다. 통신비밀보호법 조문을 정확히 읽어 보겠습니다. (시행 2026년 10월 2일, 법률 제21989호 기준)</p>
+<blockquote><p><strong>통신비밀보호법 제3조(통신 및 대화비밀의 보호) 제1항</strong><br />누구든지 이 법과 「형사소송법」, 「고위공직자범죄수사처 설치 및 운영에 관한 법률」, 「특별검사의 임명 등에 관한 법률」, 「군사법원법」에 따르지 아니하고는 우편물의 검열·전기통신의 감청 또는 통신사실확인자료의 제공을 하거나 <strong>공개되지 아니한 타인간의 대화를 녹음 또는 청취하지 못한다.</strong></p></blockquote>
+<blockquote><p><strong>제14조(타인의 대화비밀 침해금지) 제1항</strong><br />누구든지 <strong>공개되지 아니한 타인간의 대화를 녹음하거나 전자장치 또는 기계적 수단을 이용하여 청취할 수 없다.</strong></p></blockquote>
+<p><strong>여기서 &quot;타인간의 대화&quot;가 핵심입니다.</strong> 이 조문이 금지하는 것은 <strong>내가 참여하지 않은 제3자 사이의 대화</strong>를 엿듣거나 녹음하는 것입니다. 대법원도 &quot;대화에 원래부터 참여하지 않는 제3자가 그 대화를 녹음·청취해서는 안 된다는 취지&quot;로 해석해 왔습니다(대법원 2006. 10. 12. 선고 2006도4981 등). 즉 <strong>내가 당사자로 참여한 회의를 녹음하는 것</strong>은 이 조문이 직접 금지하는 대상이 아닙니다. 위반하면 제16조 제1항에 따라 <strong>1년 이상 10년 이하의 징역과 5년 이하의 자격정지</strong>에 처해질 수 있습니다.</p>
+<p><strong>그런데도 사전 고지·동의를 받아야 하는 이유.</strong></p>
+<ul><li><strong>업무 윤리</strong> — 녹음 사실을 숨기고 회의하면 신뢰 문제가 됩니다. Fireflies 봇은 참가자 목록에 <strong>드러나게</strong> 들어갑니다.</li><li><strong>보안·비밀유지</strong> — 고객사·발주처와 비밀유지 약정(NDA)이 있으면 녹음·외부 전송이 제한될 수 있습니다.</li><li><strong>해외 법규</strong> — 미국 일부 주처럼 <strong>모든 참석자의 동의</strong>를 요구하는 곳도 있고, EU는 GDPR로 대화 내용을 개인정보로 다룹니다. 해외 참석자가 있는 회의는 더 조심합니다.</li><li><strong>민사 분쟁 예방</strong> — 나중에 &quot;동의한 적 없다&quot;는 말이 나오지 않게.</li><li><strong>증거</strong> — 위법한 녹음은 재판·징계에서 증거로 쓰이지 못할 수 있습니다(제4조, 제14조 제2항에서 준용).</li></ul>
+<p><strong>Fireflies가 제공하는 동의 장치.</strong></p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>장치</th><th>내용</th></tr></thead><tbody><tr><td><strong>1시간 전 안내 메일</strong></td><td>회의 1시간 전 참석자에게 녹음 안내 메일. 거절 링크를 누르면 봇이 들어오지 않는다</td></tr><tr><td><strong>회의 채팅 고정 안내</strong></td><td>봇이 들어오면 채팅에 &quot;녹음·노트 시작&quot; 안내가 고정된다</td></tr><tr><td><strong>봇 숨김 불가</strong></td><td>봇은 참가자 목록에 <code>Fireflies.ai Notetaker</code>로 보이고 숨길 수 없다</td></tr><tr><td><strong>채팅 명령</strong></td><td><code>/ff pause</code>(일시정지) · <code>/ff resume</code>(재개) · <code>/ff leave</code>(나가기)</td></tr><tr><td><strong>Zoom 동의 팝업</strong></td><td>Zoom 설정에 따라 참석자가 승인해야 봇이 들어온다</td></tr><tr><td><strong>모바일 앱·Chrome 확장</strong></td><td>대면 회의(모바일 앱)·Google Meet(Chrome 확장)는 봇 없이 녹음되므로, 고지·동의는 사람이 직접 챙긴다</td></tr></tbody></table></div>
+<p><strong>실무 원칙 5가지.</strong></p>
+<ol><li><strong>회의 전에 고지한다</strong> — &quot;회의록 정리를 위해 녹음·전사합니다. 괜찮으세요?&quot;</li><li><strong>동의하지 않으면 녹음하지 않는다</strong> — 한 사람이라도 꺼리면 <code>/ff leave</code>로 봇을 내보내거나 녹음을 끈다.</li><li><strong>민감한 구간은 일시정지</strong> — 개인 신상·금액 협상·비밀 사안은 <code>/ff pause</code>.</li><li><strong>보관 주기와 범위를 정한다</strong> — 저장 한도(Free 400분/팀)와 사내 규정을 확인한다.</li><li><strong>사내 규정·발주처 계약을 먼저 확인한다</strong> — 고객사 회의는 그 회사 규정이 우선이다.</li></ol>
+<blockquote><p><strong>이 절은 일반 정보이며 법률 자문이 아닙니다.</strong> 실제 분쟁이 걱정되면 변호사·개인정보보호 책임자에게 확인하세요.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-09.jpg" alt="슬라이드 9 — 한국 법적 주의사항" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 한국 법적 주의사항</figcaption></figure>
+<h2 id="sec9">9. 커넥터 4종 총정리 — ⑪~⑮편 마무리</h2>
+<p>⑪편에서 개념을 잡고 ⑫~⑮편에서 하나씩 연결해 본 커넥터 4종을 한눈에 비교합니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>커넥터</th><th>하는 일</th><th>무료 기준</th><th>강점</th><th>주의점</th></tr></thead><tbody><tr><td><strong>Gmail</strong> (⑫)</td><td>검색·읽기, 초안·답장, 라벨·분류</td><td>Claude 웹 커넥터는 모든 사용자</td><td>아침 브리핑·자연어 메일 검색·초안</td><td><strong>발송은 초안 확인 뒤 직접</strong> — 자동 발송은 하지 않는다</td></tr><tr><td><strong>Canva</strong> (⑬)</td><td>포스터·발표자료 초안, 편집·내보내기</td><td>Canva Free도 연결 가능. 리사이즈·브랜드 키트는 Pro</td><td>디자인을 편집 가능한 초안으로</td><td>섬세한 타이포그래피·조감도 삽입은 한계</td></tr><tr><td><strong>Notion</strong> (⑭)</td><td>회의록·프로젝트 DB·리서치 기록</td><td>Notion MCP는 무료 포함. 노트테이커는 Business+</td><td>기록을 살아 있는 DB로</td><td>페이지·DB 이름과 속성을 정확히</td></tr><tr><td><strong>Fireflies</strong> (⑮)</td><td>화상회의 녹음·전사, 요약·액션 아이템</td><td>Free: 기본 3건(설정 시 무제한)·저장 400분/팀. Pro: 무제한 AI 요약</td><td>내가 참석한 회의만, 전사본→체크리스트→Notion DB</td><td><strong>녹음 전 사전 동의</strong></td></tr></tbody></table></div>
+<p>그 밖에 <strong>Google Calendar</strong>(오늘 일정), <strong>GitHub</strong>(저장소·이슈·PR), <strong>Slack</strong>·<strong>Microsoft 365</strong> 등도 같은 방식으로 연결합니다. 다만 ⑪편에서 말했듯 <strong>전부 연결할 필요는 없습니다.</strong> 내 업무에서 반복되는 병목 하나에 하나씩 붙이는 게 좋습니다.</p>
+<h3>연결 테스트 시나리오 — 두 개만 해 봐도 감이 잡힌다</h3>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>시나리오</th><th>흐름</th></tr></thead><tbody><tr><td><strong>① Gmail ↔ Notion 양방향 연계</strong></td><td>Gmail에서 지난주 ○○ 관련 메일·첨부 검색 → Notion ○○ 회의록 페이지에 요약 기록 → 그 내용으로 Gmail 후속 메일 초안</td></tr><tr><td><strong>② 매일 오전 9시 브리핑 예약 작업</strong></td><td>Gmail·Calendar에서 오늘 일정 + 급한 메일 3건을 읽어 → Notion 일일 브리핑 페이지에 기록 (매일 오전 9시)</td></tr></tbody></table></div>
+<div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">① "지난주 ○○ 프로젝트 관련 메일과 첨부를 Gmail에서 찾아 요약하고,
+   ○○ 회의록 페이지에 정리한 다음, 후속 답장 초안을 만들어 줘. 보내지는 마."
+
+② "매일 오전 9시에 오늘 일정과 급한 메일 3건을 요약해서
+   ○○ 일일 브리핑 페이지에 기록해 줘."</code></pre></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-10.jpg" alt="슬라이드 10 — 커넥터 4종 총정리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 커넥터 4종 총정리</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/connectors-4-summary.png" alt="커넥터 4종 총정리와 연결 테스트, 다음 장 예고" loading="lazy" decoding="async" /></button><figcaption>커넥터 4종 총정리와 연결 테스트, 다음 장 예고</figcaption></figure>
+<h2 id="sec10">10. 연결 테스트·트러블슈팅·보안·비용 체크리스트</h2>
+<p><strong>트러블슈팅 — 안 될 때 이 순서로 봅니다.</strong></p>
+<ul><li><strong>커넥터가 켜져 있나</strong> — 대화 입력창 <code>+</code> → Connectors에서 그 커넥터 <strong>토글이 ON</strong>인지 확인합니다.</li><li><strong>도구 권한이 막혀 있나</strong> — 커넥터 페이지 → Tool permissions에서 <strong>Blocked</strong>로 되어 있지 않은지, <strong>Needs approval</strong>면 승인이 떴는지 봅니다.</li><li><strong>회사 계정(관리자 차단)</strong> — Microsoft 365 같은 회사 계정은 <strong>관리자가 연동을 막을 수 있습니다</strong>. Claude Team·Enterprise는 Owner가, Fireflies 쪽도 관리자 설정이 필요할 수 있습니다.</li><li><strong>Fireflies에 회의가 없나</strong> — 봇이 캘린더에 초대됐는지, Auto-join이 켜져 있는지, 참석자가 녹음 승인을 거절하지 않았는지, 저장 한도를 넘지 않았는지 확인합니다.</li><li><strong>도구 목록이 다르다</strong> — 클라이언트·Fireflies 플랜·권한에 따라 달라집니다. 없는 도구는 계획이 당신 클라이언트에 아직 열리지 않은 것입니다.</li></ul>
+<p><strong>예약 작업의 제약 — &quot;PC를 켜 둬야 한다&quot;는 절반만 맞습니다.</strong></p>
+<ul><li>Claude Cowork의 <strong>예약 작업(Scheduled tasks)</strong> 은 유료 플랜(Pro·Max·Ultra·Team·Enterprise)에서 제공됩니다.</li><li><strong>2026년 10월 6일 이후</strong>, Pro·Max·Ultra의 새 Cowork 작업은 <strong>클라우드에서 실행</strong>되어 <strong>컴퓨터가 꺼져 있거나 데스크톱 앱이 닫혀 있어도</strong> 정해진 시각에 돌아갑니다.</li><li>다만 <strong>로컬 폴더를 쓰거나 <code>Require this computer</code>를 켠 작업</strong>, <strong>로컬 커넥터(데스크톱 확장)</strong> 를 쓰는 작업은 <strong>컴퓨터가 깨어 있고 Claude 데스크톱 앱이 열려 있어야</strong> 합니다.</li><li>그래서 &quot;매일 오전 9시 브리핑&quot;처럼 <strong>클라우드 커넥터만 쓰는 작업</strong>은 PC를 켜 둘 필요가 없습니다. 로컬 파일까지 다루게 하려면 PC를 켜 두거나, 상시 켜져 있는 <strong>클라우드·모바일 AI 비서(피클 AI 등)</strong> 에 맡기는 방법도 있습니다.</li></ul>
+<p><strong>보안·비용 체크리스트.</strong></p>
+<ul><li>□ <strong>초안 확인 후 직접 발송</strong> — Gmail 초안은 사람이 읽고 보냅니다. 자동 발송은 만들지 않습니다.</li><li>□ <strong>녹음 전 사전 동의</strong> — Fireflies 봇 입장 전에 고지하고, 꺼리면 봇을 뺍니다.</li><li>□ <strong>예약 작업은 토큰·사용량이 는다</strong> — 매일 도는 작업은 컨텍스트를 꽤 씁니다. Pro 이상을 권합니다.</li><li>□ <strong>안 쓰는 커넥터는 정기 해제</strong> — 커넥터 페이지에서 <strong>Disconnect</strong>(연결 해제) 또는 <strong>Remove</strong>. 연결을 끊어도 그 서비스 계정이 삭제되지는 않습니다.</li><li>□ <strong>쓰기 도구는 Needs approval</strong> — 공유·수정·발송 계열은 승인을 거칩니다.</li><li>□ <strong>개인정보</strong> — 전사본에 개인 이름·연락처·금액이 들어가면 Claude·Notion에 남기기 전에 비식별(○○)을 합니다.</li></ul>
+<blockquote><p><strong>태도 한 줄 — &quot;GitHub든 뭐든 직접 눌러 보고 '아, 이런 게 있구나'를 쌓아야 거부감이 사라진다.&quot;</strong></p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-11.jpg" alt="슬라이드 11 — 연결 테스트·트러블슈팅·보안 체크리스트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 연결 테스트·트러블슈팅·보안 체크리스트</figcaption></figure>
+<h2 id="sec11">11. 다음 장 예고 — ⑯편 스킬(Skill)·마크다운(Markdown)</h2>
+<p>이번 편까지 커넥터 4종을 다 연결했습니다. 그런데 매번 &quot;이렇게 정리해 줘, 저렇게 써 줘&quot; 하고 <strong>길게 지시하기가 번거롭습니다.</strong></p>
+<p>그래서 다음 <strong>⑯편</strong>은 <strong>스킬(Skill)과 마크다운(Markdown)</strong> 입니다. <strong>&quot;이메일 정리해&quot;</strong> 한 마디로 <strong>늘 같은 스타일·품질</strong>이 나오게 하는 방법으로 넘어갑니다. 지금처럼 프롬프트를 매번 베껴 붙여넣는 대신, 일하는 방법을 문서로 적어 두고 재사용하는 단계입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-fireflies-connector-wrapup/slide-12.jpg" alt="슬라이드 12 — 다음 장 예고 ⑯편 스킬·마크다운" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 다음 장 예고 ⑯편 스킬·마크다운</figcaption></figure>
+<h2 id="sec12">12. 체크리스트 &amp; 주의사항</h2>
+<h3>Fireflies 연동 사용 전 체크리스트</h3>
+<ul><li>□ <strong>Fireflies 계정</strong>을 만들었는가? (Google 또는 Microsoft 계정)</li><li>□ 회의 언어를 <strong>한국어</strong> 또는 Auto-detect로 바꿨는가? (기본은 English)</li><li>□ Claude에서 <code>+</code> → Connectors의 <strong>Fireflies 토글</strong>을 켰는가?</li><li>□ 유료 Claude 플랜 조건을 확인했는가? (Fireflies 안내 기준 Pro·Team·Enterprise)</li><li>□ <strong>사전 고지·동의</strong> 절차를 정했는가? (1시간 전 메일·채팅 안내·동의 없으면 뺀다)</li><li>□ 회의록·액션 아이템을 어느 <strong>Notion 페이지·DB</strong>에 저장할지 정했는가?</li><li>□ <strong>쓰기 도구</strong>를 Needs approval로 두었는가?</li><li>□ 개인 이름·연락처·금액은 <strong>○○로 비식별</strong>했는가?</li><li>□ 안 쓰면 <strong>Disconnect</strong> 하기로 했는가?</li></ul>
+<h3>주의사항 · 확인 기준</h3>
+<ul><li><strong>확인 시점</strong>: Fireflies 요금·기능·동의 절차는 2026-12-23 기준 Fireflies 공식 요금 페이지·Knowledge Base·API 문서에서, Claude 연결·예약 작업은 Anthropic Claude Help Center·Claude Docs에서, 법령은 국가법령정보센터 통신비밀보호법(시행 2026-10-02)에서 확인했습니다.</li><li><strong>Fireflies 요금(2026-12-23, US 달러, 좌석당)</strong>: Free $0 · Pro 연 $10/월 $18 · Business 연 $19/월 $29 · Enterprise 연 $39(연간만). AI 크레딧은 가입 시 1회성(Free·Pro 20, Business 30, Enterprise 50). 가격은 바뀔 수 있습니다.</li><li><strong>Free 플랜 전사</strong>: 2026-09-01 이후 가입자는 기본 전사 3건. Auto-join <code>All meetings with web-conf link</code> + 요약 메일 <code>Everyone on the invite</code>를 모두 켜면 공유 봇 회의·Chrome 확장·모바일 앱 전사가 무제한. 저장 400분/팀, 회의당 2시간.</li><li><strong>MCP</strong>: Fireflies MCP 주소는 <code>https://api.fireflies.ai/mcp</code>(Streamable HTTP·OAuth). 도구 목록은 클라이언트·플랜·권한에 따라 달라지며, <code>fireflies_search</code>·<code>fireflies_fetch</code>는 실험 도구입니다. <strong>자기 계정의 회의만</strong> 접근됩니다.</li><li><strong>법령</strong>: 통신비밀보호법 제3조 제1항·제14조 제1항은 &quot;공개되지 아니한 <strong>타인간의</strong> 대화&quot; 녹음·청취를 금지합니다. 내가 당사자로 참여한 회의의 녹음은 직접 금지 대상이 아니지만, 업무 윤리·보안·해외 법규·분쟁 예방을 위해 <strong>사전 고지·동의</strong>를 받으세요. 이 글은 법률 자문이 아닙니다.</li><li><strong>예약 작업</strong>: 클라우드 실행 작업은 PC가 꺼져 있어도 됩니다. 로컬 폴더·로컬 커넥터·<code>Require this computer</code> 작업만 PC와 데스크톱 앱이 켜져 있어야 합니다.</li><li><strong>개인정보</strong>: 이 글에는 개인 이름·이메일 주소·사업명·상세 지번을 넣지 않았습니다. 예시는 모두 비식별 일반 사례입니다.</li></ul>
+<h2 id="sec13">13. 마무리</h2>
+<ul><li><strong>⑮편의 한 줄</strong>: <strong>&quot;회의는 봇이 들어가 녹음·전사하고, 정리는 Claude가 한다.&quot;</strong></li><li><strong>연결 4단계</strong>: <code>+</code> → Connectors → Manage connectors → <code>+</code> → Fireflies 검색 → Connect → Fireflies 로그인·권한 허용 → 대화에서 Fireflies 켜기.</li><li><strong>요금</strong>: Free(조건부 무제한 전사·저장 400분)로 시작 → 매일 회의록·무제한 AI 요약이면 <strong>Pro(연 $10/좌석/월)</strong>.</li><li><strong>실전 3가지</strong>: ① 긴 회의 전사본 → 핵심 요약·화자 구분·결정 사항·시간순 ② 요청사항·피드백 → 체크리스트·액션 아이템 ③ Fireflies × Notion — 복사·붙여넣기 제로.</li><li><strong>법</strong>: 통신비밀보호법 제3조·제14조는 &quot;타인간의 대화&quot;를 금지한다. 내가 참여한 회의라도 <strong>사전 고지·동의</strong>가 원칙, 꺼리면 <code>/ff leave</code>.</li><li><strong>커넥터 4종</strong>: Gmail(⑫)·Canva(⑬)·Notion(⑭)·Fireflies(⑮). 전부 연결하지 말고, 반복되는 병목 하나에 하나씩.</li><li><strong>태도</strong>: <strong>&quot;GitHub든 뭐든 직접 눌러 보고 '아, 이런 게 있구나'를 쌓아야 거부감이 사라진다.&quot;</strong></li><li><strong>다음 편 예고</strong> — ⑯편 <strong>스킬(Skill)·마크다운(Markdown)</strong>: &quot;이메일 정리해&quot; 한 마디로 늘 같은 스타일·품질이 나오게.</li></ul>
+<h2 id="sec14">14. 참고 출처</h2>
+<ul><li>Fireflies — Pricing &amp; Plans (2026-12-23 확인): &lt;https://fireflies.ai/pricing&gt;</li><li>Fireflies Knowledge Base — Understanding Fireflies Billing: Terms, Plans &amp; AI Credits: &lt;https://guide.fireflies.ai/articles/9606045468-fireflies-billing-terms&gt;</li><li>Fireflies Knowledge Base — Learn About Fireflies Free Plan Features: &lt;https://guide.fireflies.ai/articles/6176608577-learn-about-fireflies-free-plan-features&gt;</li><li>Fireflies Knowledge Base — Unlock Unlimited Transcriptions on the Fireflies Free Plan: &lt;https://guide.fireflies.ai/articles/8632872350-unlock-unlimited-transcriptions-on-the-fireflies-free-plan&gt;</li><li>Fireflies Knowledge Base — Learn about storage, and rate limits: &lt;https://guide.fireflies.ai/articles/2631950139-learn-about-transcription-credits-storage-and-rate-limits-for-meetings&gt;</li><li>Fireflies Knowledge Base — Learn about Fireflies supported languages: &lt;https://guide.fireflies.ai/articles/2973706448-learn-about-fireflies-supported-languages&gt;</li><li>Fireflies Knowledge Base — Fireflies MCP Connectors for ChatGPT &amp; Claude: &lt;https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server-model-context-protocol&gt;</li><li>Fireflies Knowledge Base — Fireflies MCP Server: Connect Your AI Tools Directly to Your Meeting Data: &lt;https://guide.fireflies.ai/articles/3039542843-learn-about-fireflies-mcp-server-connect-your-ai-tool&gt;</li><li>Fireflies Knowledge Base — Recording Consent and Meeting Compliance: Opt-In, Opt-Out, and Controls: &lt;https://guide.fireflies.ai/articles/7003995379-Recording+Consent+and+Meeting+Compliance+in+Fireflies%3A+Opt-In%2C+Opt-Out%2C+and+Controls&gt;</li><li>Fireflies Knowledge Base — How Fireflies joins and records your meetings — FAQs: &lt;https://guide.fireflies.ai/articles/9554534786-how-fireflies-joins-and-records-your-meetings-faqs&gt;</li><li>Fireflies API Docs — MCP Server Configuration: &lt;https://docs.fireflies.ai/getting-started/mcp-configuration&gt;</li><li>Fireflies API Docs — MCP Tools: &lt;https://docs.fireflies.ai/mcp-tools/overview&gt;</li><li>Fireflies Blog — Fireflies + Claude: Connect Your Meetings to Claude: &lt;https://fireflies.ai/blog/fireflies-claude&gt;</li><li>Claude Help Center — Use connectors to extend Claude's capabilities: &lt;https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities&gt;</li><li>Claude Help Center — Schedule recurring tasks in Claude Cowork: &lt;https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork&gt;</li><li>Claude Docs — Get started with connectors: &lt;https://claude.com/docs/connectors/getting-started&gt;</li><li>Claude Docs — Scheduled tasks: &lt;https://claude.com/docs/cowork/scheduled-tasks&gt;</li><li>국가법령정보센터 — 통신비밀보호법 제3조(통신 및 대화비밀의 보호): &lt;https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1024694309&gt;</li><li>국가법령정보센터 — 통신비밀보호법 제14조(타인의 대화비밀 침해금지): &lt;https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1028764483&gt;</li><li>국가법령정보센터 — 통신비밀보호법 제16조(벌칙): &lt;https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1028764417&gt;</li></ul>
+<blockquote><p>이 글의 슬라이드 12장은 제미나이 노트북(Gemini Notebook) 발표자 슬라이드로 만들었습니다. 도해 2장(화상회의→Fireflies→Claude→Notion 파이프라인, 커넥터 4종 총정리)은 공식 문서와 실무 사례를 바탕으로 직접 그린 설명용 모식도입니다.</p></blockquote>
+      </div>
+      <div class="post-tags"><span class="tag">#클로드</span><span class="tag">#Claude</span><span class="tag">#Fireflies</span><span class="tag">#파이어플라이즈</span><span class="tag">#Fireflies커넥터</span><span class="tag">#회의록</span><span class="tag">#전사</span><span class="tag">#Transcription</span><span class="tag">#회의녹음</span><span class="tag">#액션아이템</span><span class="tag">#Notion</span><span class="tag">#Gmail</span><span class="tag">#Canva</span><span class="tag">#커넥터</span><span class="tag">#MCP</span><span class="tag">#통신비밀보호법</span><span class="tag">#녹음동의</span><span class="tag">#예약작업</span><span class="tag">#스킬</span><span class="tag">#마크다운</span><span class="tag">#업무자동화</span><span class="tag">#AI에이전트</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="claude-fireflies-connector-wrapup" data-title="[클로드랑 친해지기 ⑮] Fireflies 연동과 커넥터 총정리 — 회의 녹음·전사·액션 아이템 자동화와 스킬 예고">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="claude-fireflies-connector-wrapup" data-title="[클로드랑 친해지기 ⑮] Fireflies 연동과 커넥터 총정리 — 회의 녹음·전사·액션 아이템 자동화와 스킬 예고">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-claude-fireflies-connector-wrapup">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-claude-fireflies-connector-wrapup" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-claude-fireflies-connector-wrapup">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-claude-fireflies-connector-wrapup" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 23. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/claude-notion-knowledge-agent/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [클로드랑 친해지기 ⑭] Notion 연동: 기록을 저장하는 에이전트 — 회의록·프로젝트 DB·리서치 자동 기록</span></a>
+        <span class="postnav-item is-empty"></span>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"클로드랑 친해지기");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=c20b17a8e8" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
