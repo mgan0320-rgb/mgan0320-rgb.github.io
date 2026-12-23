@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mgan0320-rgb.github.io/</loc><lastmod>2026-12-23</lastmod><priority>1.0</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/blog/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/about/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/contact/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/blog/</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/about/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/contact/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/construction-cost-and-bid-price/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/demolition-supervision-fee-claim/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/jiphap-building-common-part-dispute/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/external-structure-office-inspection-collab/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/inspection-field-records-nov-dec-2026/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mgan0320-rgb.github.io/posts/hanmunje-fire-app-wireframes/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mgan0320-rgb.github.io/posts/notion-time-smart-system-coaching/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mgan0320-rgb.github.io/posts/blog-monetization-5step-ladder/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
