@@ -206,6 +206,69 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/next-inspection-notice-safety-diagnosis-agency/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[연구 아카이브 ①] 시각경보장치 설치기준의 빈틈 — 전체의 78%가 설치 비대상, 15cd의 경계"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-visual-alarm-installation/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-visual-alarm-installation/</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>공장 평균 소음은 94dB인데 경보음 기준은 90dB입니다. 전체 특정소방대상물의 78%는 시각경보장치 설치 대상에서 빠져 있고, 기준은 유효광도 15cd 하나뿐입니다. 미국 NFPA 72의 75~1000cd 세분화·수면지역 110cd·배치 간격·동조기와 비교하며 설치 기준의 빈틈과 개선안을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-visual-alarm-installation/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[연구 아카이브 ②] 무선 복합식 단독경보형감지기와 비화재보 — 경보가 거짓말하지 않게 만드는 네 가지 모드"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-wireless-detector-nuisance-alarm/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-wireless-detector-nuisance-alarm/</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>소방 사각지대인 소형 건축물의 단독경보형감지기는 개별 경보로 피난을 늦추고, 단일 센서 탓에 비화재보가 잦습니다. 열+연기 복합, 네 가지 감지 모드(열·연기·OR·AND), 무선 일제경보를 담은 2012년 석사연구를 형식승인 시험 비교와 함께 정리했습니다. 논문에는 시제품 실험 수치가 없다는 한계도 함께 적었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-wireless-detector-nuisance-alarm/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[연구 아카이브 ③] 초고층 건축물 통합 방재 — 200m 위, 25개 층마다 피난안전구역, 그리고 6개월마다 종합점검"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-highrise-disaster-management/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-highrise-disaster-management/</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>층수 50층 이상 또는 높이 200m 이상이 초고층 건축물입니다. 25개 층마다 피난안전구역, 사용승인 후 30일 이내 특급소방안전관리자, 6개월마다 종합점검, 60m 이상 피뢰설비. 두 노트북에 담긴 표준 방재계획서 초안·소방계획서 예시·발표 자료를 묶어 초고층 방재 5단계와 두 사례, 개선안을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-highrise-disaster-management/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[연구 아카이브 ④] 고교학점제 학교의 '이동하는 교실' — 쉬는 시간 10분, 피난 안전은 어디에 있나"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-credit-system-school-evacuation/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-credit-system-school-evacuation/</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>고교학점제에서는 50분 수업 뒤 10분 쉬는 시간에 수천 명이 동시에 교실을 옮깁니다. 순간 최대 이동량이 복도·계단 병목에 몰리고, ○○지역 조사에서는 75%의 학교가 복도 음수대로 유효폭을 잠식하고 있었습니다. 복도 장애물이 있으면 피난 322초로 허용 240초를 넘고, 제거·저층 배치에서는 214.5초로 줄었습니다. PBD·시간표 분산·하드웨어·소프트웨어 개선안을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-credit-system-school-evacuation/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[연구 아카이브 ⑤] 지하철 역사 화재, 장애인은 어디로 가는가 — 1역사 1동선 93.6%의 그늘"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-subway-disabled-evacuation/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-subway-disabled-evacuation/</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>2019년 국가화재통계에서 장애인 화재 사망률은 비장애인의 2.5배였습니다. 엘리베이터 설치율 99.4%인데 1역사 1동선 확보율은 93.6%이고, 화재 시 엘리베이터는 피난 설비가 아닙니다. 역사별 대피시간 초과 사례, 리프트 10여 분, 연단 간격 56.3%를 숫자로 정리하고 2단계 수평 피난안전구역 개선안을 살펴봤습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-subway-disabled-evacuation/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[연구 아카이브 ⑥] 영문 피난·접근성 논문 5편 — 고층 아파트·지하철·취약시설·유니버설 디자인을 한 줄로 꿰면"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-english-evacuation-accessibility/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-english-evacuation-accessibility/</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>영문 제목으로 정리한 NotebookLM 노트북 5개를 묶었습니다. 고층 아파트 피난(평균 27.2층, 사다리차 한계 70m), 지하철 장애인 피난(연단 간격 56.3%), 피난약자시설(요양시설 2,429개소·소방 자동연락 64% 부재), 유니버설 디자인(편의법과 피난규칙의 값이 다른 표)을 숫자로 비교하고, 다섯 편이 같은 결론을 향하는지 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-english-evacuation-accessibility/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[연구 아카이브 ⑦] 장애인편의증진론·편의증진사 문제은행 4종 — 과목 구성과 출제 범위를 읽다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/research-accessibility-exam-bank/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-accessibility-exam-bank/</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>학술·연구 아카이브</category>
+    <description>NotebookLM에 정리한 편의증진사 문제은행 노트북 6개(1교시·2교시·2교시 지역·3교시·문제 출제 2종)를 묶었습니다. 소스는 편의법, 도시철도 정거장 설계 지침, BF 인증지표(여객시설·도로·지역·교통수단)입니다. 기출·시중 문제 원문은 싣지 않고 과목 구성·출제 범위·출제 조건과 자체 예시로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-accessibility-exam-bank/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"[해체 실무] 지하층 해체 — 허가 vs 변경허가, 지상층은 끝났는데 지하 40~50㎡가 남았다"</title>
     <link>https://mgan0320-rgb.github.io/posts/demolition-underground-permit-vs-change/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/demolition-underground-permit-vs-change/</guid>
@@ -303,69 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026년 7월부터 12월까지 남은 세 갈래의 기록을 묶었습니다. ○○ 경진대회의 정기점검 업무 AX 발표 준비(신청서·발표자료·사례집 구성), 엑셀 매크로의 통합·팝업 처리·속도 최적화·오류 수정, 관리소장 요구사항에 맞춘 표준계약서 작성입니다. 원천 기록에 없는 조항·수치는 미확인으로 구분했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ax-contest-excel-macro-contract/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[클로드랑 친해지기 ③] 정기점검 13단계 흐름도와 에이전트용 표준 폴더 트리 — 4개 현장 실측 개선안</title>
-    <link>https://mgan0320-rgb.github.io/posts/claude-inspection-flow-and-folders/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-inspection-flow-and-folders/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>클로드랑 친해지기</category>
-    <description>정기점검 13단계 업무 흐름도(00~12 · 5개 역할 · 9개 분업 봇)와 구글 드라이브의 실제 현장 폴더 4개를 대조해, 클로드 에이전트가 헷갈리는 지점 5가지와 날짜 대신 단계 번호로 고정한 표준 폴더 트리(00_~08_ + _임시·참고), 분기 규칙, 젠팀 클라우드 검토 의견, 도입 로드맵 4단계를 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-inspection-flow-and-folders/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습</title>
-    <link>https://mgan0320-rgb.github.io/posts/claude-cowork-folder-cleanup/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-cowork-folder-cleanup/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>클로드랑 친해지기</category>
-    <description>클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안전 3원칙, 그대로 복사해 쓰는 실습 프롬프트 2종, 가상 테스트 폴더 38개로 직접 돌린 전/후 실측(이동 38건·이름 변경 29건·삭제 0건), 건축 실무의 프로젝트별 정리와 ③편 표준 폴더 트리 연결을 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-folder-cleanup/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[클로드랑 친해지기 ⑤] 100쪽 현상설계 공고서, 코워크로 원페이퍼 요약하기 — 역할·목적·분량·형식 4요소</title>
-    <link>https://mgan0320-rgb.github.io/posts/claude-cowork-brief-summary/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-cowork-brief-summary/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>클로드랑 친해지기</category>
-    <description>100쪽 현상설계 공고서를 클로드 코워크(Cowork)로 원페이퍼로 요약하는 실전편입니다. 챗봇 요약과 코워크 요약의 차이, 같은 공고서가 담당자용 전략 원페이퍼와 소장님 보고용 일정 원페이퍼로 어떻게 달라지는지, "짧게 요약해 줘"가 실패하는 이유와 목적·역할·분량·형식 4요소, 그대로 복사해 쓰는 프롬프트 2종, 실제 공고서 3종 103쪽을 비식별로 돌려 만든 원페이퍼 2종(MD·PDF)과 쪽수 근거 검증까지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-brief-summary/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[클로드랑 친해지기 ⑥] 현장 사진·서류 일괄 이름 변경과 포맷 변환·리사이즈 — 실행 전 계획 승인 필수</title>
-    <link>https://mgan0320-rgb.github.io/posts/claude-cowork-rename-convert/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-cowork-rename-convert/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>클로드랑 친해지기</category>
-    <description>현장 사진·서류의 이름을 YYYYMMDD_설명 하나로 통일하고, PNG→JPG·가로 2000px 리사이즈·XLSX→CSV·PDF 병합까지 한 번에 맡기는 실전편입니다. 가장 중요한 2줄(실행 전 계획 승인·승인 전 1장도 변경 금지)과 오인식이 났을 때 말로 고치는 법("3번은 전기 말고 발전기야!"), 확장자만 바꾸기와 동명 충돌(_01, _02) 두 가지 주의, 작업 도중 영문 전환 지시까지 가상 샘플 12장으로 직접 돌려 57.88MB→5.18MB(91.0% 절감)·원본 해시 15/15 일치를 실측했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-rename-convert/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>정기점검 AI 협업 프로세스와 폴더 체계 — 노션 프로젝트 한 줄로 피클·Claude 잇기</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-ai-multi-bot-notion-process/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-ai-multi-bot-notion-process/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>자동화 봇이 여러 개 돌지만 서로 이어져 있지 않습니다. 봇을 더 만들기 전에 노션 Project 한 줄을 모든 봇의 기준(지시판)으로 삼는 제안을 정리했습니다. 점검기한이 노션 일정보다 빠른 8건 경보, 설계와 실제 수행의 9구간 갭, 드라이브 프로젝트 92개 실측 진단, 큰 단계 0~5와 노션 속성 6종, 08:00 피클 → 09:30 Claude → 사람 타임라인, 0.~5.·9. 폴더 체계와 이름 규칙, 적용 순서 6단계까지 담았습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-multi-bot-notion-process/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[클로드랑 친해지기 ⑦] 영수증·경조사비 사진 10장, 폴더째 맡겨 엑셀까지 — 멀티파일 처리 실습</title>
-    <link>https://mgan0320-rgb.github.io/posts/claude-cowork-receipts-to-excel/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-cowork-receipts-to-excel/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>클로드랑 친해지기</category>
-    <description>분기·월말마다 영수증 10~30장과 경조사비 증빙을 정리해 세무사·회계사에게 넘기는 일을 클로드 코워크 멀티파일 처리로 줄이는 실전편입니다. 영수증이 정형 구조라 AI가 잘 읽는 이유, 마법이 아니라 Claude 내부 리눅스 가상 머신에서 Python과 openpyxl로 .xlsx를 만드는 원리, 밝은 자연광·그림자 없이 수평 정면 촬영 팁, 폴더 지정(공유)→일괄 분석→엑셀 생성(합계 SUM·카테고리 SUMIF)→말로 오류 수정→세무사 양식 스타일 유지 입력까지 5단계를 가상 영수증 10장으로 직접 돌렸습니다. 1차 합계 471,200원에서 오류 2건(4번 구겨진 영수증 금액 43,000→48,000원, 8번 경조사비 기타→경조사비)을 말로 고쳐 476,200원으로 재생성했고, 카드번호·전화번호·승인번호 등 민감 정보 마스킹과 보안 담당자 확인까지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-receipts-to-excel/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[클로드랑 친해지기 ⑧] 설계공모 레퍼런스 조사부터 PPT·워드·PDF 3종 보고서까지 한 번에</title>
-    <link>https://mgan0320-rgb.github.io/posts/claude-cowork-research-to-deck/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-cowork-research-to-deck/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>클로드랑 친해지기</category>
-    <description>설계공모 레퍼런스 조사를 한 번의 흐름으로 끝내고 발표용 PPT 7장·상세 Word 보고서·회의 배포용 PDF 2쪽을 같은 데이터에서 한 번에 만드는 실전편입니다. 처음 질문 ‘○○병원 증축 설계’를 2021~2026년 주민공동시설·주민센터 설계공모 12건으로 구체화하는 법, 주제·기간·규모·출력 항목·출처 URL 다섯 요소를 못 박는 프롬프트, 왼쪽 사이드바의 작업 계획·진행 확인, 코워크 빌트인 스킬로 3종을 한 흐름에 생성하는 구조, 거짓말·환각을 막는 URL·수치 검증과 수정 재생성, 보고서 품질을 높이는 3가지 꿀팁까지 정리했습니다. 12건 수치는 실습용 가상 데이터로 표기하고, 공식 출처 5건(건축HUB·국가법령정보센터)은 2026-12-22 직접 열어 HTTP 200을 확인했으며, 같은 단일 데이터로 만든 세 파일의 핵심 수치 29개 검증 항목이 모두 일치했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-research-to-deck/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
