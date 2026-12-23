@@ -53,6 +53,24 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-field-records-nov-dec-2026/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"증명·여권사진 규정 맞춤 제작 — 용도별 규격과 AI 보정의 경계"</title>
+    <link>https://mgan0320-rgb.github.io/posts/id-photo-passport-photo-rules/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/id-photo-passport-photo-rules/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 2일 젠스파크에 「여권사진 규정 제작」을 맡겼고, 제미나이에는 「증명사진·여권사진 보정」과 「여권 사진 생성」이라는 대화가 남아 있습니다. 기존 글 「AI 실무 ㉓」이 이 작업을 한 줄로 언급했으므로, 이 글은 용도별 사진 규격을 공식 기준으로 다시 정리하고 AI 보정·생성이 허용되는 선을 확인했습니다. 기준 확인일은 2026년 12월 24일입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/id-photo-passport-photo-rules/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"제미나이에 남은 네 개의 기획 — 마케팅 자동화 분석, 건축법령 AI 앱 가이드, 맞춤형 앱 설문, ○○사무소 웹 기획안"</title>
+    <link>https://mgan0320-rgb.github.io/posts/office-app-web-planning-four-flows/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/office-app-web-planning-four-flows/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 12월 14일 수집한 제미나이 최근 대화 35건 가운데 앱·웹 기획에 관한 네 대화가 있습니다. 「AI 마케팅 자동화 분석」, 「건축법령 AI 앱 제작 가이드」, 「건축사사무소 맞춤형 앱 기획 설문」, 「○○건축사사무소 맞춤형 웹 기획안」입니다. 이미 발행한 앱·웹 제작기가 '만든 뒤'의 기록이라면, 이 글은 '만들기 전'의 네 갈래 — 무엇을 자동화할지, 법령을 어떻게 다룰지, 사무소에 무엇을 물을지, 웹으로 어떻게 보여 줄지 — 를 제목과 일반 질문 틀 중심으로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/office-app-web-planning-four-flows/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[피클 사례 ㉖] 한문제 소방공무원 화면 시안 — 7아트보드 설계 기록</title>
     <link>https://mgan0320-rgb.github.io/posts/hanmunje-fire-app-wireframes/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/hanmunje-fire-app-wireframes/</guid>
@@ -348,24 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>스캔한 PDF 도면 3장을 DXF로 바꾼 실전 기록입니다. 좌표계(1/150=18mm/px, 1/60=7.3mm/px)와 레이어 4종, 50mm·10mm 스냅 규칙, 원본 대비 F1 0.842→0.987의 검증표, OCR 30% 같은 한계와 이를 스킬 파일로 남긴 방법까지 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-pdf-to-cad-vector/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[BF 본인증] 심사의견 5건 — 현장 사진에서 조문까지"</title>
-    <link>https://mgan0320-rgb.github.io/posts/bf-certification-5-opinions/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bf-certification-5-opinions/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>○○ 목재문화체험장 BF 본인증 심사에서 현장 사진과 객관식 양식을 읽고 5개 항목(1.3.7 경고블록, 2.1.4 손잡이·점자표지판, 2.3.5 점형블록, 3.3.5 기타설비, 4.1.1 안내판)의 의견서를 작성한 과정을 정리했습니다. 사진에서 보이는 사실을 항목 번호·산출기준 등급표와 연결하는 방법을 풀었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bf-certification-5-opinions/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[현장 자문] 현장에서 반복되는 다섯 질문 — 벽체 균열·무량판 제외·노유자 공용부·도로사선·현장자문 의견서"</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-field-advice-5cases/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-field-advice-5cases/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>2026년 11~12월 현장 자문과 법규 검토 다섯 건을 한데 묶었습니다. 지하1층 벽체 균열, 무량판 구조 점검 제외 확인서, 노유자시설 공용부(복도·화장실) 사용, 허가일 기준 도로사선, 현장자문 검토의견서(안)의 검토 포인트와 공통 원칙을 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-field-advice-5cases/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
