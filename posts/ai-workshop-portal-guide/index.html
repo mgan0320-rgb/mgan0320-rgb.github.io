@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리 | 미지안 건축사사무소</title>
+<meta name="description" content="건축사 AI 워크숍에서 쓰는 도구를 한 글에 모았습니다. 메타 프롬프트부터 리서치, 슬라이드, 이미지, 회의록, 웹페이지·미니앱, 레퍼런스..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-workshop-portal-guide/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리 | 미지안 건축사사무소" />
+<meta property="og:description" content="건축사 AI 워크숍에서 쓰는 도구를 한 글에 모았습니다. 메타 프롬프트부터 리서치, 슬라이드, 이미지, 회의록, 웹페이지·미니앱, 레퍼런스..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-01-metaprompt-research-recording/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-workshop-portal-guide/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="건축사 AI 워크숍에서 쓰는 도구를 한 글에 모았습니다. 메타 프롬프트부터 리서치, 슬라이드, 이미지, 회의록, 웹페이지·미니앱, 레퍼런스..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-01-metaprompt-research-recording/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=85c06a7811" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
+      <h1 class="post-title">건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리</h1>
+      <p class="post-summary">건축사 AI 워크숍에서 쓰는 도구를 한 글에 모았습니다. 메타 프롬프트부터 리서치, 슬라이드, 이미지, 회의록, 웹페이지·미니앱, 레퍼런스 사이트까지, 강의 중에도 실무에서도 바로 클릭해 실행할 수 있게 공식 링크와 예시 프롬프트를 함께 정리했습니다.</p>
+      <p class="post-meta"><span>약 6분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">실습 환경 권장 안내</a></li><li><a href="#sec2">1. 아이스 브레이킹 &amp; 메타 프롬프트</a></li><li><a href="#sec3">2. 리서치 &amp; 분석 도구</a></li><li><a href="#sec4">3. 슬라이드 &amp; 프레젠테이션</a></li><li><a href="#sec5">4. 이미지 만들기 — 건축 비주얼 생성</a></li><li><a href="#sec6">5. 회의록 작성 &amp; 문서 요약</a></li><li><a href="#sec7">6. 웹페이지 만들기 &amp; Gemini Canvas 실습</a></li><li><a href="#sec8">7. 디자인 &amp; 레퍼런스 참고 사이트</a></li><li><a href="#sec9">마무리</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>이 글은 건축사 대상 AI 실무 워크숍에서 사용하는 <strong>원스톱 AI 포털</strong>을 블로그 글로 옮긴 것입니다. 강의 화면을 보면서 실습 창을 바로 열 수 있도록, 도구마다 공식 링크를 달았습니다. 강의 전에 가입·로그인부터 마치고 싶으신 분은 먼저 <a href="/posts/ai-workshop-prep-portal/">AI 실습 강의 사전 준비 — 가입·로그인 체크리스트</a>를 확인해 주세요.</p>
+<h2 id="sec1">실습 환경 권장 안내</h2>
+<ul><li><strong>Chrome 브라우저 + Google 계정 로그인</strong>이 기본입니다. 대부분의 실습 도구가 크롬에서 가장 안정적으로 동작합니다.</li><li>강의 화면과 실습 창을 나눠 볼 수 있는 <strong>듀얼 모니터 또는 창 분할</strong>을 권장합니다.</li><li>설계 도서·법규 검토 자료 등 민감한 자료를 업로드할 때는 <strong>개인정보와 건축주 정보를 가리고</strong> 올려 주세요.</li><li>AI 답변은 그럴듯하지만 틀릴 수 있습니다(환각). 특히 법규·조례는 <strong>원문과 대조해 검증</strong>한 뒤 실무에 쓰세요.</li></ul>
+<h2 id="sec2">1. 아이스 브레이킹 &amp; 메타 프롬프트</h2>
+<p>처음에는 가볍게 시작합니다. AI에게 20년 경력 건축사 역할을 주고, 최근 업무 고민 세 가지와 해결 방안, 워크숍에서 배우고 싶은 AI 기술을 묻는 식으로 대화를 열어 보세요. 긴장이 풀리고, AI가 어떤 식으로 답하는지도 감이 잡힙니다.</p>
+<h3>프롬프트 쉽게 만들기 — 메타 프롬프트 공식</h3>
+<p>좋은 프롬프트를 직접 짜기 어렵다면, AI에게 프롬프트를 만들어 달라고 하면 됩니다. 기본 설계 공식은 다섯 칸입니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>칸</th><th>내용</th></tr></thead><tbody><tr><td>역할</td><td>AI가 어떤 전문가로 답할지</td></tr><tr><td>목표</td><td>무엇을 얻으려는지</td></tr><tr><td>배경</td><td>대지·용도·규모 같은 주어진 조건</td></tr><tr><td>제약</td><td>적용 법령, 기준일, 예외 조건</td></tr><tr><td>출력 형식</td><td>표·목차·문장 길이 등 결과물의 모양</td></tr></tbody></table></div>
+<p>&quot;프롬프트 엔지니어링 전문가&quot; 역할을 주고, 원하는 결과를 말하면 이 다섯 칸이 갖춰진 프롬프트로 다듬어 달라고 요청하는 것이 메타 프롬프트의 출발점입니다.</p>
+<h3>실습 — 설계 개요·법규 검토 질의서 자동 생성</h3>
+<p>아래 예시는 그대로 복사해 조건만 바꿔 쓰실 수 있습니다.</p>
+<blockquote><p>제1종 일반주거지역, 대지 300㎡, 지하 1층·지상 4층 근린생활시설을 계획 중입니다. 건폐율, 용적률, 법정 주차대수, 일조권 사선 제한을 각각 법규 근거 조문과 함께 표로 정리해 주세요. 지자체 조례로 달라질 수 있는 항목은 &quot;조례 확인 필요&quot;로 표시해 주세요.</p></blockquote>
+<h2 id="sec3">2. 리서치 &amp; 분석 도구</h2>
+<ul><li><a href="https://www.perplexity.ai/">Perplexity</a> — 실시간 웹 출처를 달아 주는 리서치 도구입니다. &quot;서울시 건축 조례상 공개공지 설치 기준과 완화 조건을 최신 개정일과 출처 링크와 함께 요약해 줘&quot;처럼 물으면 근거 링크까지 확인할 수 있습니다.</li><li><a href="https://notebooklm.google.com/">NotebookLM</a> — 시방서·제안서·지침 문서를 소스로 등록해 나만의 지식 베이스를 만드는 도구입니다. 새 노트북을 만들고 PDF·웹사이트·텍스트 소스를 추가한 뒤, 출처를 확인하며 질문하고 오디오 개요나 마인드맵으로 정리할 수 있습니다.</li><li>소스 정리·라벨 기능 — 설계 자료와 인허가 문서를 법규/시방서/회의록/참고사례로 분류하고 주제별 라벨로 필터링해 질의하면, 문서가 많아도 답의 근거를 찾기 쉽습니다.</li><li>챗봇 공유·뷰 링크 — 분석 결과와 전용 챗봇을 뷰 전용 링크로 직원·건축주와 공유할 수 있습니다. 전달 전에 민감한 소스가 포함되지 않았는지 꼭 확인하세요.</li></ul>
+<h2 id="sec4">3. 슬라이드 &amp; 프레젠테이션</h2>
+<ul><li><a href="https://www.genspark.ai/">Genspark</a> — AI 에이전트 리서치로 기획 슬라이드 초안을 자동으로 빌드합니다.</li><li><a href="https://manus.im/">Manus</a> — 디자인 레이아웃과 도표가 포함된 발표 프레젠테이션을 생성합니다.</li><li><a href="https://gemini.google.com/">Gemini</a> 슬라이드 — 슬라이드 개요와 스크립트를 작성한 뒤 Google Slides로 내보내 다듬을 수 있습니다.</li><li><a href="https://workspace.google.com/products/vids/">Google Vids</a> — 구글 슬라이드를 AI 성우 음성과 모션이 포함된 영상 브리핑으로 변환합니다.</li></ul>
+<h2 id="sec5">4. 이미지 만들기 — 건축 비주얼 생성</h2>
+<p>스케치, 매스 다이어그램, 조감도, 재질 표현을 자연어 프롬프트로 생성하는 실습입니다. 아래는 워크숍에서 쓰는 예시 프롬프트를 하나씩만 옮긴 것입니다.</p>
+<ul><li><a href="https://chatgpt.com/">ChatGPT</a> 이미지 예시 — &quot;한옥의 곡선 지붕과 현대적 콘크리트·유리 파사드가 결합된 3층 문화센터, 황혼 시간대, 따뜻한 조명, 실사 렌더링, 16:9 비율로 그려 줘.&quot;</li><li><a href="https://www.midjourney.com/">Midjourney</a> 예시 — 노출 콘크리트와 목재 루버, 대형 유리창, 석양빛이 비치는 미니멀 주택 외관을 영문으로 묘사하고 <code>--ar 16:9 --style raw</code> 같은 파라미터를 붙이는 방식입니다. 파사드, 인테리어 씬, 야경 투시도, 콘크리트·목재 질감 묘사에 강합니다.</li></ul>
+<h2 id="sec6">5. 회의록 작성 &amp; 문서 요약</h2>
+<ul><li><a href="https://clovanote.naver.com/">클로바노트</a> — 건축주 미팅·감리 현장 회의를 녹음하면 화자 분리 텍스트로 변환하고 핵심 안건을 요약해 줍니다.</li><li><a href="https://lilys.ai/">릴리스AI</a> — 긴 기술 유튜브 영상, 웨비나, PDF 설계 보고서를 목차와 표 형태로 빠르게 추출해 요약합니다.</li></ul>
+<h2 id="sec7">6. 웹페이지 만들기 &amp; Gemini Canvas 실습</h2>
+<ul><li>홈페이지 만들기 — 건축사사무소 포트폴리오 웹사이트를 코딩 지식 없이 반응형 HTML/CSS로 생성해 봅니다.</li><li><a href="https://claude.ai/">Claude</a> 아티팩트 — 우측 창에서 실시간으로 구동되는 웹페이지를 만들며 수정하는 방식을 시연합니다.</li><li><a href="https://chatgpt.com/">ChatGPT</a> Canvas — 건축 프로젝트 소개 랜딩페이지를 협업하듯 고쳐 나갑니다.</li><li><a href="https://gemini.google.com/">Gemini</a> Canvas 게임·미니앱 — 건축 블록 쌓기나 2D 공간 배치 미니게임, 건폐율/용적률 계산기, 공사 면적별 대략 견적 산출기 같은 실무 유틸리티를 직접 만듭니다.</li><li>나만의 앱·개인 자유 주제 — 맞춤형 양식, 법규 체크리스트, 고객 상담 설문 웹앱을 완성하는 최종 프로젝트입니다.</li></ul>
+<h2 id="sec8">7. 디자인 &amp; 레퍼런스 참고 사이트</h2>
+<ul><li><a href="https://www.pinterest.com/">Pinterest</a> — 건축 스타일, 무드보드, 인테리어 비주얼 아이디어 수집</li><li><a href="https://www.behance.net/">Behance</a> — 글로벌 건축가·디자이너 포트폴리오 레이아웃 레퍼런스</li><li><a href="https://unsplash.com/">Unsplash</a> — 상업적 무료 고화질 사진, 광원·재질 프롬프트 구도 참고</li><li><a href="https://www.freepik.com/">Freepik</a> — 건축 다이어그램용 벡터 아이콘, 그래픽 에셋, 목업 자료</li></ul>
+<h2 id="sec9">마무리</h2>
+<p>도구는 많지만 순서는 단순합니다. 질문을 설계하고(메타 프롬프트), 근거를 확인하고(리서치), 결과물을 만들고(슬라이드·이미지·웹), 기록을 남기는(회의록) 흐름입니다. 강의 전 준비는 <a href="/posts/ai-workshop-prep-portal/">사전 준비 체크리스트</a>에서 확인하세요.</p>
+<p>건축 실무에 AI를 어떻게 붙일지, 혹은 위반건축물 양성화·정기점검·해체계획서 상담이 필요하시면 미지안 건축사사무소로 연락 주세요.</p>
+<ul><li>전화: 070-8211-0324</li><li>무료 사전진단 신청: <a href="https://naver.me/GVVmRnxT">네이버 폼</a></li></ul>
+      </div>
+      <div class="post-tags"><span class="tag">#건축사AI</span><span class="tag">#AI실무활용</span><span class="tag">#메타프롬프트</span><span class="tag">#퍼플렉시티</span><span class="tag">#NotebookLM</span><span class="tag">#젠스파크</span><span class="tag">#미드저니</span><span class="tag">#AI강의</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-workshop-portal-guide" data-title="건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-workshop-portal-guide" data-title="건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-workshop-portal-guide">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-workshop-portal-guide" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-workshop-portal-guide">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-workshop-portal-guide" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 24. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/office-law-qa-six-exterior-piloti/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; &quot;[사무소 Q&amp;A] 외벽·필로티 불연재는 언제부터였나 — 사무소에서 받은 법규 질문 여섯&quot;</span></a>
+        <a class="postnav-item" href="/posts/ai-workshop-prep-portal/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; AI 실습 강의 사전 준비 — 가입·로그인 체크리스트</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=c20b17a8e8" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>

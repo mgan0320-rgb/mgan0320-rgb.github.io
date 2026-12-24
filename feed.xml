@@ -116,6 +116,24 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/office-law-qa-six-exterior-piloti/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-workshop-portal-guide/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-workshop-portal-guide/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축사 AI 워크숍에서 쓰는 도구를 한 글에 모았습니다. 메타 프롬프트부터 리서치, 슬라이드, 이미지, 회의록, 웹페이지·미니앱, 레퍼런스 사이트까지, 강의 중에도 실무에서도 바로 클릭해 실행할 수 있게 공식 링크와 예시 프롬프트를 함께 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-practice-01-metaprompt-research-recording/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>AI 실습 강의 사전 준비 — 가입·로그인 체크리스트</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-workshop-prep-portal/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-workshop-prep-portal/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>AI 실습 강의가 시작되기 전에 가입과 로그인을 마쳐 두면 실습 시간을 온전히 쓸 수 있습니다. 핵심 AI 도구, 디자인·레퍼런스 사이트, 콘텐츠 제작 도구 링크와 최종 점검 체크리스트를 한 글에 모았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-practice-04-workshop-prep-toolkit/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[피클 사례 ㉖] 한문제 소방공무원 화면 시안 — 7아트보드 설계 기록</title>
     <link>https://mgan0320-rgb.github.io/posts/hanmunje-fire-app-wireframes/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/hanmunje-fire-app-wireframes/</guid>
@@ -348,24 +366,6 @@
     <category>학술·연구 아카이브</category>
     <description>고교학점제에서는 50분 수업 뒤 10분 쉬는 시간에 수천 명이 동시에 교실을 옮깁니다. 순간 최대 이동량이 복도·계단 병목에 몰리고, ○○지역 조사에서는 75%의 학교가 복도 음수대로 유효폭을 잠식하고 있었습니다. 복도 장애물이 있으면 피난 322초로 허용 240초를 넘고, 제거·저층 배치에서는 214.5초로 줄었습니다. PBD·시간표 분산·하드웨어·소프트웨어 개선안을 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-credit-system-school-evacuation/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[연구 아카이브 ⑤] 지하철 역사 화재, 장애인은 어디로 가는가 — 1역사 1동선 93.6%의 그늘"</title>
-    <link>https://mgan0320-rgb.github.io/posts/research-subway-disabled-evacuation/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-subway-disabled-evacuation/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>2019년 국가화재통계에서 장애인 화재 사망률은 비장애인의 2.5배였습니다. 엘리베이터 설치율 99.4%인데 1역사 1동선 확보율은 93.6%이고, 화재 시 엘리베이터는 피난 설비가 아닙니다. 역사별 대피시간 초과 사례, 리프트 10여 분, 연단 간격 56.3%를 숫자로 정리하고 2단계 수평 피난안전구역 개선안을 살펴봤습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-subway-disabled-evacuation/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[연구 아카이브 ⑥] 영문 피난·접근성 논문 5편 — 고층 아파트·지하철·취약시설·유니버설 디자인을 한 줄로 꿰면"</title>
-    <link>https://mgan0320-rgb.github.io/posts/research-english-evacuation-accessibility/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-english-evacuation-accessibility/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>영문 제목으로 정리한 NotebookLM 노트북 5개를 묶었습니다. 고층 아파트 피난(평균 27.2층, 사다리차 한계 70m), 지하철 장애인 피난(연단 간격 56.3%), 피난약자시설(요양시설 2,429개소·소방 자동연락 64% 부재), 유니버설 디자인(편의법과 피난규칙의 값이 다른 표)을 숫자로 비교하고, 다섯 편이 같은 결론을 향하는지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-english-evacuation-accessibility/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
