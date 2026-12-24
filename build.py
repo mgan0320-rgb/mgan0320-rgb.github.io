@@ -300,15 +300,18 @@ def ebook_cta():
         f'<span class="ebook-price">{esc(price)}</span></li>'
         for no, name, price in EBOOK_CTA["books"]
     )
-    return f'''<section class="ebook-cta" aria-labelledby="ebook-cta-title"><div class="shell">
+    # 배너 버튼 클릭은 기존 조회수·반응 백엔드(ANALYTICS)의 이벤트 스키마(event_type: view)를 그대로 쓴다.
+    # subscribe.js 가 이 data-analytics-api 를 읽어 가상 슬러그(ebook-cta-newsletter / ebook-cta-contact)로 보낸다.
+    api_attr = f' data-analytics-api="{esc(analytics_api())}"' if analytics_api() else ''
+    return f'''<section class="ebook-cta" aria-labelledby="ebook-cta-title"{api_attr}><div class="shell">
   <div class="ebook-card">
     <p class="rubric"><span class="dot"></span>{esc(EBOOK_CTA["eyebrow"])}</p>
     <h2 id="ebook-cta-title">{esc(EBOOK_CTA["title"])}</h2>
     <p class="ebook-lead">{EBOOK_CTA["lead"]}</p>
     <ol class="ebook-list">{books}</ol>
     <div class="ebook-actions">
-      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe>출간 알림 뉴스레터 구독</a>
-      <a class="ebook-btn" href="/contact/">강의·컨설팅 문의</a>
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe data-cta-slug="ebook-cta-newsletter">출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/" data-ebook-contact data-cta-slug="ebook-cta-contact">강의·컨설팅 문의</a>
     </div>
     <p class="ebook-note">{esc(EBOOK_CTA["note"])}</p>
   </div>

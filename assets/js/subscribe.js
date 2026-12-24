@@ -7,16 +7,80 @@
 (function () {
   'use strict';
 
-  // 전자책 배너의 '출간 알림 뉴스레터 구독' 버튼: 구독란으로 부드럽게 스크롤하고 이메일 칸에 포커스
+  // ---- 전자책 배너 CTA 클릭 계측 ----
+  // 기존 조회수·반응 백엔드(ANALYTICS, build.py)의 이벤트 스키마(event_type: 'view')를 그대로 쓴다.
+  //  - 가상 슬러그 ebook-cta-newsletter / ebook-cta-contact 로 기록되어 /admin/ 글별 표에 '조회'로 집계된다.
+  //  - 비차단: 클릭 동작(스크롤·포커스·링크 이동)을 막지 않고 fetch(no-cors, keepalive)로 보낸 뒤
+  //    실패하면 1×1 이미지 비콘(action=hit)으로 대신한다. 같은 세션의 같은 슬러그는 서버가 중복으로 막는다.
+  var banner = document.querySelector('.ebook-cta');
+  var ctaApi = banner ? (banner.getAttribute('data-analytics-api') || '').trim() : '';
+  if (ctaApi.indexOf('script.google.com') === -1) ctaApi = '';
+
+  function ctaSessionId() {
+    try {
+      var id = window.sessionStorage.getItem('mijian:sid');
+      if (!id) {
+        id = 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+        window.sessionStorage.setItem('mijian:sid', id);
+      }
+      return id;
+    } catch (e) { return ''; }
+  }
+
+  function ctaDevice() {
+    var ua = navigator.userAgent || '';
+    if (/Mobi|Android|iPhone|iPod|iPad/i.test(ua)) return 'mobile';
+    if (window.matchMedia && window.matchMedia('(max-width: 760px)').matches) return 'mobile';
+    return 'desktop';
+  }
+
+  function trackCta(slug, title) {
+    if (!ctaApi || !slug) return;
+    var payload = {
+      slug: slug,
+      title: title,
+      event_type: 'view',
+      referrer: (document.referrer || '').slice(0, 300),
+      device: ctaDevice(),
+      session_id: ctaSessionId()
+    };
+    function beacon() {
+      var qs = Object.keys(payload).map(function (k) {
+        return encodeURIComponent(k) + '=' + encodeURIComponent(payload[k] == null ? '' : String(payload[k]));
+      }).join('&');
+      var img = new Image();
+      img.src = ctaApi + '?action=hit&' + qs;
+    }
+    try {
+      if (window.fetch && window.URLSearchParams) {
+        var body = new URLSearchParams();
+        Object.keys(payload).forEach(function (k) { body.set(k, payload[k] == null ? '' : String(payload[k])); });
+        window.fetch(ctaApi, { method: 'POST', mode: 'no-cors', body: body, keepalive: true }).catch(beacon);
+        return;
+      }
+    } catch (e) {}
+    beacon();
+  }
+
+  // '출간 알림 뉴스레터 구독' 버튼: 구독란으로 부드럽게 스크롤하고 이메일 칸에 포커스 + 클릭 계측
   var cta = document.querySelector('[data-ebook-subscribe]');
   if (cta) {
     cta.addEventListener('click', function (event) {
+      trackCta(cta.getAttribute('data-cta-slug') || 'ebook-cta-newsletter', '전자책 배너 · 출간 알림 뉴스레터 구독 클릭');
       var section = document.getElementById('subscribe');
       if (!section) return;
       event.preventDefault();
       section.scrollIntoView({ behavior: 'smooth', block: 'center' });
       var input = document.getElementById('subscribe-email');
       if (input) window.setTimeout(function () { input.focus({ preventScroll: true }); }, 450);
+    });
+  }
+
+  // '강의·컨설팅 문의' 버튼: /contact/ 로 이동하는 링크는 막지 않고 클릭만 기록한다.
+  var contactCta = document.querySelector('[data-ebook-contact]');
+  if (contactCta) {
+    contactCta.addEventListener('click', function () {
+      trackCta(contactCta.getAttribute('data-cta-slug') || 'ebook-cta-contact', '전자책 배너 · 강의·컨설팅 문의 클릭');
     });
   }
 

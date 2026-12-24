@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&quot;[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지&quot; | 미지안 건축사사무소</title>
+<meta name="description" content="2026년 12월 24일, 홈페이지 구독 폼은 &quot;확인 메일을 보냈습니다&quot;라고 떴지만 시트에는 행이 없고 메일도 오지 않았습니다. no-co..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/pickle-newsletter-dopost-redeploy-fix/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="&quot;[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지&quot; | 미지안 건축사사무소" />
+<meta property="og:description" content="2026년 12월 24일, 홈페이지 구독 폼은 &quot;확인 메일을 보냈습니다&quot;라고 떴지만 시트에는 행이 없고 메일도 오지 않았습니다. no-co..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-newsletter-dopost-redeploy-fix/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/pickle-newsletter-dopost-redeploy-fix/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="&quot;[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지&quot; | 미지안 건축사사무소" />
+<meta name="twitter:description" content="2026년 12월 24일, 홈페이지 구독 폼은 &quot;확인 메일을 보냈습니다&quot;라고 떴지만 시트에는 행이 없고 메일도 오지 않았습니다. no-co..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-newsletter-dopost-redeploy-fix/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=f022307a8f" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
+      <h1 class="post-title">&quot;[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지&quot;</h1>
+      <p class="post-summary">2026년 12월 24일, 홈페이지 구독 폼은 &quot;확인 메일을 보냈습니다&quot;라고 떴지만 시트에는 행이 없고 메일도 오지 않았습니다. no-cors fetch는 응답을 읽지 못해 실패해도 성공 문구를 띄웁니다. 응답 본문에서 getSheetByName 오류를 찾아내고, 편집기에서 고친 코드가 웹앱 배포에 반영되지 않았다는 원인을 확인한 뒤 새 버전으로 재배포해 시트 기록·확인 메일까지 검증한 기록입니다.</p>
+      <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 증상 — 화면은 성공, 실제는 0건</a></li><li><a href="#sec2">2. 왜 화면은 성공처럼 보이나</a></li><li><a href="#sec3">3. 진짜 오류 잡기 — 응답 본문</a></li><li><a href="#sec4">4. 원인 — 구버전이 응답하고 있었다</a></li><li><a href="#sec5">5. 왜 getActiveSpreadsheet가 null인가</a></li><li><a href="#sec6">6. 해결 — 새 버전 배포 (3클릭)</a></li><li><a href="#sec7">7. 재테스트 — POST가 302로 바뀌었다</a></li><li><a href="#sec8">8. 시트에 행 하나가 생겼다</a></li><li><a href="#sec9">9. 확인 메일 도착 — 16:46:02</a></li><li><a href="#sec10">10. 확인 링크를 누르면 — 구독중</a></li><li><a href="#sec11">11. 숫자로 보면</a></li><li><a href="#sec12">12. 남은 것 — 자동 발송과 저장소 동기화</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>2026년 12월 24일, 홈페이지에 새 글 알림 뉴스레터 구독란을 붙이고 <strong>직접 구독 신청을 해 봤습니다</strong>. 화면에는 &quot;확인 메일을 보냈습니다&quot;가 떴습니다. 그런데 시트에는 행이 하나도 없었고, 메일함에도 아무것도 오지 않았습니다. 이 글은 그 <strong>보이지 않던 오류를 찾아 고치기까지</strong>의 기록입니다.</p>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-24 뉴스레터 구독 테스트·재테스트 기록(<code>work/monetization-test-20261224/</code>, <code>work/newsletter-retest-20261224/result.md</code>)을 근거로 썼습니다. 웹앱 주소의 토큰, 시트 ID, 확인 토큰, 신청한 이메일 주소는 <code>○○</code>로 가리거나 빼고 적지 않았습니다. 시각은 한국시간(KST)입니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/cover.jpg" alt="표지 — 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증" loading="lazy" decoding="async" /></button><figcaption>표지 — 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-01.jpg" alt="슬라이드 1 — 정적 홈페이지 뉴스레터 doPost 오류 진단" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 정적 홈페이지 뉴스레터 doPost 오류 진단</figcaption></figure>
+<h2 id="sec1">1. 증상 — 화면은 성공, 실제는 0건</h2>
+<p>그날 오후, 구독란에 이메일을 넣고 개인정보 동의를 체크한 뒤 「구독하기」를 눌렀습니다. 화면은 이렇게 답했습니다.</p>
+<blockquote><p>&quot;확인 메일을 보냈습니다. 메일의 [구독 확인] 버튼을 누르면 구독이 완료됩니다. (스팸함도 확인해 주세요)&quot;</p></blockquote>
+<p>그런데 세 곳을 확인해 보니 아무 일도 일어나지 않았습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>확인한 곳</th><th>결과</th></tr></thead><tbody><tr><td>시트 <code>구독자</code> 탭</td><td>머리줄 1행뿐 — 0명</td></tr><tr><td>받은편지함</td><td>확인 메일 0통</td></tr><tr><td>스팸함</td><td>0통</td></tr></tbody></table></div>
+<p><strong>화면의 성공 문구는 성공의 근거가 아니었습니다.</strong></p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-02.jpg" alt="슬라이드 2 — 증상: 화면은 성공, 실제는 0건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 증상: 화면은 성공, 실제는 0건</figcaption></figure>
+<h2 id="sec2">2. 왜 화면은 성공처럼 보이나</h2>
+<p>원인은 구독 스크립트가 서버로 요청을 보내는 방식에 있었습니다. 브라우저에서 Apps Script 웹앱으로 요청을 보낼 때는 <strong><code>fetch(api, { method: 'POST', mode: 'no-cors' })</code></strong> 를 씁니다. 교차 출처라서 응답을 읽을 수 없기 때문입니다.</p>
+<ul><li><code>no-cors</code>에서 브라우저는 <strong>응답 본문을 읽지 못합니다</strong></li><li>그런데도 <code>fetch</code>는 <strong>성공·실패와 무관하게 <code>then()</code>으로</strong> 넘어갑니다</li><li><code>catch()</code>는 <strong>네트워크 자체가 끊겼을 때만</strong> 불립니다</li></ul>
+<p>그래서 서버가 오류를 내도 화면에는 <code>then()</code> 안의 문구가 뜹니다. &quot;확인 메일을 보냈습니다&quot;는 <strong>보냈다는 뜻이 아니라, 요청을 보내 봤다는 뜻</strong>이었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-03.jpg" alt="슬라이드 3 — 왜 화면은 성공처럼 보이나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 왜 화면은 성공처럼 보이나</figcaption></figure>
+<h2 id="sec3">3. 진짜 오류 잡기 — 응답 본문</h2>
+<p>화면 문구로는 알 수 없으니, 서버의 <strong>응답 본문을 직접</strong> 읽었습니다. 구독 처리에는 같은 주소로 10분에 한 번만 접수하는 캐시(<code>sub:이메일</code>, 600초)가 있어서, 첫 신청이 캐시에 걸린 뒤 <strong>16:03:53에 다시 보낸 POST</strong>에서 응답 본문을 받았습니다.</p>
+<p>응답은 이랬습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>HTTP 상태</td><td>200</td></tr><tr><td>페이지 제목</td><td>Error</td></tr><tr><td>오류</td><td><code>TypeError: Cannot read properties of null (reading 'getSheetByName') (line 219)</code></td></tr></tbody></table></div>
+<p>오류는 홈페이지가 아니라 <strong>Apps Script 서버 쪽</strong>에서 나고 있었습니다. <code>HTTP 200</code>이라는 숫자에 속으면 안 됩니다. Apps Script는 오류 페이지도 200으로 돌려줍니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-04.jpg" alt="슬라이드 4 — 진짜 오류 잡기: 응답 본문" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 진짜 오류 잡기: 응답 본문</figcaption></figure>
+<h2 id="sec4">4. 원인 — 구버전이 응답하고 있었다</h2>
+<p>코드를 보면 이유가 분명했습니다.</p>
+<ul><li><strong>12-21</strong> 편집기에서 시트를 직접 여는 방식(<code>SHEET_ID</code> 상수 + <code>SpreadsheetApp.openById(SHEET_ID)</code>)으로 고쳤습니다</li><li>그 상태에서 편집기에서 돌린 <code>setup</code>·<code>testSendToMe</code>는 <strong>성공</strong>했습니다</li><li>그러나 <strong>웹앱 배포(<code>/exec</code>)는 12-18 버전 그대로</strong>였습니다 — 신청자 POST는 구버전 코드(컨테이너 시트를 여는 <code>getActiveSpreadsheet()</code>)를 타고 있었습니다</li></ul>
+<p><strong>편집기 저장과 웹앱 배포는 다른 단계입니다.</strong> 편집기에서 고친 코드는 편집기에서 실행하면 새 코드로, 방문자의 요청은 <strong>배포된 버전</strong>으로 실행됩니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-05.jpg" alt="슬라이드 5 — 원인: 구버전이 응답하고 있었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 원인: 구버전이 응답하고 있었다</figcaption></figure>
+<h2 id="sec5">5. 왜 getActiveSpreadsheet가 null인가</h2>
+<p><code>SpreadsheetApp.getActiveSpreadsheet()</code>는 <strong>시트에 붙어 있는(컨테이너 결합) 스크립트</strong>에서만 시트를 돌려줍니다. 시트 바깥에서 만든 독립 스크립트에는 붙어 있는 시트가 없으므로 <strong><code>null</code></strong>이 됩니다. 그 위에서 <code>getSheetByName</code>을 부르면, 그제야 오류가 나는 것입니다.</p>
+<ul><li>독립 스크립트 → <code>getActiveSpreadsheet()</code> → <code>null</code></li><li><code>openById(SHEET_ID)</code> → 시트 ID로 <strong>직접 연다</strong></li><li>구독자 명단 시트 ID는 편집기 코드에는 들어 있었지만, <strong>배포 버전에는 없었습니다</strong></li></ul>
+<p>그래서 코드만 고쳐서는 부족했고, <strong>배포 버전을 새로 만들어야</strong> 했습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-06.jpg" alt="슬라이드 6 — 왜 getActiveSpreadsheet가 null인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 왜 getActiveSpreadsheet가 null인가</figcaption></figure>
+<h2 id="sec6">6. 해결 — 새 버전 배포 (3클릭)</h2>
+<p>고치는 방법은 편집기가 아니라 <strong>배포 관리</strong>에서 이뤄졌습니다.</p>
+<ol><li>Apps Script 프로젝트를 연다</li><li><strong>배포 → 배포 관리 → 연필(수정) 아이콘</strong></li><li><strong>버전: 새 버전</strong> 선택 → <strong>배포</strong></li></ol>
+<p>이때 <strong>기존 <code>/exec</code> 주소는 그대로 유지</strong>됩니다. 홈페이지에 박아 둔 주소를 바꿀 필요가 없습니다. 코드는 이미 새 코드였으니, 버전만 올려 주면 끝입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-07.jpg" alt="슬라이드 7 — 해결: 새 버전 배포 (3클릭)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 해결: 새 버전 배포 (3클릭)</figcaption></figure>
+<h2 id="sec7">7. 재테스트 — POST가 302로 바뀌었다</h2>
+<p>새 버전 배포 뒤, <strong>16:46:00</strong>에 구독 요청을 다시 보냈습니다. 이번에는 응답 모양이 완전히 달랐습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>이전</th><th>이후</th></tr></thead><tbody><tr><td>요청</td><td><code>action=subscribe</code>, <code>email</code>, <code>website</code>, <code>page</code> (form-urlencoded)</td><td>같음</td></tr><tr><td>응답</td><td>HTTP 200 · Error 페이지</td><td><strong>HTTP 302</strong> → <code>script.googleusercontent.com/macros/echo…</code></td></tr></tbody></table></div>
+<p>정상 실행되면 Apps Script가 ContentService 출력을 돌려주기 위해 리다이렉트를 보냅니다. <strong>302는 정상 실행의 신호</strong>였고, <code>getSheetByName</code> 오류는 다시 나오지 않았습니다. 웹앱의 GET 상태 확인(<strong>16:47:11</strong>)도 HTTP 200, &quot;미지안 건축사사무소 새 글 알림 웹앱이 동작 중입니다.&quot;였습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-08.jpg" alt="슬라이드 8 — 재테스트: POST가 302로 바뀌었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 재테스트: POST가 302로 바뀌었다</figcaption></figure>
+<h2 id="sec8">8. 시트에 행 하나가 생겼다</h2>
+<p>가장 중요한 확인은 시트였습니다. <code>구독자</code> 탭을 다시 읽으니 <strong>머리줄 아래에 행 하나</strong>가 새로 생겼습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>열</th><th>값</th></tr></thead><tbody><tr><td>이메일</td><td>○○ (테스트로 신청한 주소)</td></tr><tr><td>상태</td><td><strong>확인 대기</strong></td></tr><tr><td>신청일</td><td>2026. 12. 24 오후 4:46:03</td></tr><tr><td>확인일</td><td>(비어 있음)</td></tr><tr><td>토큰</td><td>○○</td></tr><tr><td>신청 페이지</td><td><code>/</code></td></tr></tbody></table></div>
+<p>열 구성은 <code>이메일 · 상태 · 신청일 · 확인일 · 토큰 · 신청 페이지</code> 여섯 개입니다. 토큰은 확인 링크에 쓰이는 값이라 이 글에는 싣지 않았습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-09.jpg" alt="슬라이드 9 — 시트에 행 하나가 생겼다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 시트에 행 하나가 생겼다</figcaption></figure>
+<h2 id="sec9">9. 확인 메일 도착 — 16:46:02</h2>
+<p>시트 기록과 <strong>같은 초</strong>에 확인 메일이 도착했습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>제목</td><td>[미지안 건축사사무소] 새 글 알림 구독 확인</td></tr><tr><td>발신</td><td>&quot;미지안 건축사사무소&quot;</td></tr><tr><td>시각</td><td>2026-12-24 16:46:02 KST</td></tr><tr><td>위치</td><td>받은편지함 (스팸 아님)</td></tr><tr><td>본문</td><td>&quot;새 글 알림 구독을 확인해 주세요&quot; + [구독 확인] 버튼</td></tr><tr><td>링크</td><td>같은 웹앱 주소 <code>?action=confirm&amp;token=○○</code></td></tr></tbody></table></div>
+<p>메일에는 수신 거부 링크가 없습니다. 수신 거부는 매일 요약 메일 하단에만 붙는 설계입니다. 확인 메일에는 <strong>구독 확인 버튼 하나</strong>만 둡니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-10.jpg" alt="슬라이드 10 — 확인 메일 도착: 16:46:02" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 확인 메일 도착: 16:46:02</figcaption></figure>
+<h2 id="sec10">10. 확인 링크를 누르면 — 구독중</h2>
+<p>메일의 [구독 확인] 버튼을 누르자 시트의 상태가 바뀌었습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>상태</th><th>확인일</th></tr></thead><tbody><tr><td>확인 대기 → <strong>구독중</strong></td><td>2026. 12. 24</td></tr></tbody></table></div>
+<p>이 구조는 <strong>이중 확인</strong>입니다. 신청만으로는 구독이 되지 않고, 메일의 확인 링크를 눌러야 <code>구독중</code>이 됩니다. 남의 이메일 주소로 함부로 구독시킬 수 없게 하는 장치입니다. 같은 주소로 다시 신청하면 <strong>10분 캐시</strong>에 걸려 한 번만 처리됩니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-11.jpg" alt="슬라이드 11 — 확인 링크를 누르면: 구독중" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 확인 링크를 누르면: 구독중</figcaption></figure>
+<h2 id="sec11">11. 숫자로 보면</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>오류 응답을 잡은 시각</td><td>16:03:53</td></tr><tr><td>재테스트 POST</td><td>16:46:00 (HTTP 302)</td></tr><tr><td>시트 기록</td><td>16:46:03 (확인 대기)</td></tr><tr><td>확인 메일</td><td>16:46:02</td></tr><tr><td>구독중 전환</td><td>2026-12-24</td></tr><tr><td>같은 주소 재신청 캐시</td><td>10분 (600초)</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-12.jpg" alt="슬라이드 12 — 남은 것: 자동 발송과 저장소 동기화" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 남은 것: 자동 발송과 저장소 동기화</figcaption></figure>
+<h2 id="sec12">12. 남은 것 — 자동 발송과 저장소 동기화</h2>
+<ul><li><strong>매일 09:00 자동 발송 트리거</strong> — <code>checkNewPosts</code>가 등록됐는지는 아직 확인하지 못했습니다. 첫 자동 메일이 오는지 지켜봅니다.</li><li><strong>저장소 동기화</strong> — 저장소의 <code>tools/newsletter/Code.gs</code>가 12-18 구버전(<code>getActiveSpreadsheet</code>)이었습니다. 12-24에 <code>SHEET_ID</code>·<code>openById</code> 전환만 반영하고, &quot;웹앱 재배포 검증 완료 · 실제 배포본 전체와 추후 대조 권장&quot;이라는 주석을 남겼습니다. 실제 배포본 전체와는 추후 한 번 더 대조할 예정입니다.</li><li><strong>no-cors 문구는 성공의 근거로 쓰지 않는다</strong> — 이번에 얻은 가장 큰 교훈입니다. 화면 문구 대신 <strong>시트 행·메일 도착·리다이렉트</strong>로 확인합니다.</li></ul>
+<p>정적 홈페이지에서 폼 하나가 동작하는지는 <strong>화면이 아니라 뒤쪽 기록</strong>으로 확인해야 합니다. 그 차이를 확인하는 데 걸린 시간은 한 시간 남짓이었습니다. 고친 것은 코드 한 줄과 <strong>배포 버전 하나</strong>였습니다.</p>
+      </div>
+      <div class="post-tags"><span class="tag">#피클</span><span class="tag">#뉴스레터</span><span class="tag">#구독</span><span class="tag">#Google Apps Script</span><span class="tag">#doPost</span><span class="tag">#no-cors</span><span class="tag">#getSheetByName</span><span class="tag">#openById</span><span class="tag">#재배포</span><span class="tag">#홈페이지</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="pickle-newsletter-dopost-redeploy-fix" data-title="&quot;[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지&quot;">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="pickle-newsletter-dopost-redeploy-fix" data-title="&quot;[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지&quot;">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-pickle-newsletter-dopost-redeploy-fix">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-pickle-newsletter-dopost-redeploy-fix" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-pickle-newsletter-dopost-redeploy-fix">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-pickle-newsletter-dopost-redeploy-fix" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 24. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/pickle-ai-side-hustle-factcheck/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; &quot;[피클 실무] '하루 5분·월 수천만 원 AI 부업' 팩트체크 — 영상 속 세 가지 착시와 진짜 자동화 전략&quot;</span></a>
+        <a class="postnav-item" href="/posts/ai-workshop-portal-guide/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; 건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리</span></a>
+      </nav>
+      <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
+  <div class="ebook-card">
+    <p class="rubric"><span class="dot"></span>부크크 출간 준비 중</p>
+    <h2 id="ebook-cta-title">📚 미지안 AI 실무 전자책 5권 시리즈</h2>
+    <p class="ebook-lead">건축 실무에 AI를 붙여 온 기록을 권별로 묶었습니다. 지금은 부크크 출간 준비(심사 대기) 중이며, <strong>출간 소식과 새 실무 사례는 아래 뉴스레터로 가장 먼저 보내드립니다.</strong></p>
+    <ol class="ebook-list"><li><span class="ebook-no">총론</span><span class="ebook-name">건축사 AI 에이전트 협업의 기술</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">1권</span><span class="ebook-name">건축물 정기점검 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">2권</span><span class="ebook-name">건축물 해체공사 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">3권</span><span class="ebook-name">건축사를 위한 클로드 업무 자동화</span><span class="ebook-price">12,900원 예정</span></li><li><span class="ebook-no">4권</span><span class="ebook-name">건축사를 위한 피클 업무 자동화 실무</span><span class="ebook-price">14,900원 예정</span></li></ol>
+    <div class="ebook-actions">
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe data-cta-slug="ebook-cta-newsletter">출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/" data-ebook-contact data-cta-slug="ebook-cta-contact">강의·컨설팅 문의</a>
+    </div>
+    <p class="ebook-note">정가와 출간 일정은 부크크 심사 결과에 따라 달라질 수 있습니다.</p>
+  </div>
+</div></section>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=1dc0097603" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>

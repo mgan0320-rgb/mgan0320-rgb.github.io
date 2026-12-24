@@ -314,6 +314,33 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bill-photo-to-calendar/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[피클 실무] 부크크 5권 시리즈 3D 표지 통일기 — 임시서재 등록부터 총론(747660) 심사 제출까지"</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-bookk-5vols-3d-cover-submit/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-bookk-5vols-3d-cover-submit/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 12월 24일, 홈페이지에 쌓아 온 기록을 묶은 부크크 전자책 5권의 3D 표지를 한 톤으로 통일하고, 실무 4권을 임시서재(747627·747630·747633·747636)에 올린 뒤, 심사 중이던 총론(747529)을 무료로 제출취소해 새 번호 747660으로 다시 표지를 입혀 심사 제출했습니다. 표지 규격·EPUB 재빌드·심사 제출 한도(동시 1권)까지 작업 기록 그대로입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bookk-5vols-3d-cover-submit/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] '하루 5분·월 수천만 원 AI 부업' 팩트체크 — 영상 속 세 가지 착시와 진짜 자동화 전략"</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-ai-side-hustle-factcheck/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-ai-side-hustle-factcheck/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 12월 24일 공유된 "하루 5분·월 수천만 원 AI 부업" 영상을 실제 가능한 범위에서 점검했습니다. 실무 자동화는 되지만, 다중 계정 어뷰징은 계정 정지로 돌아오고, 매출과 수수료는 다른 숫자이며, 로그인과 무료 한도는 봇을 막습니다. 남의 링크를 도배하는 대신 홈페이지 283편·전자책 5권·뉴스레터로 이어지는 유입 동선을 작게 시험한 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-ai-side-hustle-factcheck/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지"</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-newsletter-dopost-redeploy-fix/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-newsletter-dopost-redeploy-fix/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 12월 24일, 홈페이지 구독 폼은 "확인 메일을 보냈습니다"라고 떴지만 시트에는 행이 없고 메일도 오지 않았습니다. no-cors fetch는 응답을 읽지 못해 실패해도 성공 문구를 띄웁니다. 응답 본문에서 getSheetByName 오류를 찾아내고, 편집기에서 고친 코드가 웹앱 배포에 반영되지 않았다는 원인을 확인한 뒤 새 버전으로 재배포해 시트 기록·확인 메일까지 검증한 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-newsletter-dopost-redeploy-fix/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-workshop-portal-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-workshop-portal-guide/</guid>
@@ -339,33 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>홈페이지 글을 순서대로 쇼츠로 만들어 유튜브와 인스타그램에 올리고, AI 글을 묶어 책으로 만들어 전자책 심사에 제출한 하루를 정리했습니다. 앞으로는 Notion에 Muse 작업 기록 페이지를 만들어 계속 업데이트하고 홈페이지와 연결할 계획입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-practice-05-reference-cardnews-shorts/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㉖] 한문제 소방공무원 화면 시안 — 7아트보드 설계 기록</title>
-    <link>https://mgan0320-rgb.github.io/posts/hanmunje-fire-app-wireframes/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/hanmunje-fire-app-wireframes/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 21일 디자인 아티팩트로 남은 「한문제」 소방공무원 화면 시안 7개 아트보드 — 홈의 목표 14/20·점수 1,240·정답률 78%, 문제 풀이·세트 결과·잠금화면·'한 문제 더?'·설정·사용법을 정리했습니다. ㉔편의 앱 빌드와 이어지는 화면 설계 기록이며, 프로젝트 대화 본문은 기기 인증으로 열지 못해 구현 상태는 미확인입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/hanmunje-fire-app-wireframes/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㉗] 노션 Time Smart System 코칭 — 월별 달력과 3표 재설계</title>
-    <link>https://mgan0320-rgb.github.io/posts/notion-time-smart-system-coaching/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-time-smart-system-coaching/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 18일, 노션 달력이 페이지 중간에 묻힌 문제를 진단하고 'Time Smart System' 템플릿을 Project·Task·Daily Log 마스터 3표와 월별 달력 첫 화면으로 다시 짰습니다. 새 비공개 페이지로 재구성한 화면 구조 코칭 기록입니다. 비공개 페이지 내용과 개인 일정은 싣지 않습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-time-smart-system-coaching/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㉘] 블로그 수익화 5단계 사다리 — 기록에서 본업으로</title>
-    <link>https://mgan0320-rgb.github.io/posts/blog-monetization-5step-ladder/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/blog-monetization-5step-ladder/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 18일 홈페이지 수익 구조를 5단계 사다리로 정리했습니다. 기록(블로그) → 묶음(전자책·양식) → 강의 → 영상 → 본업·컨설팅. 광고는 자체 도메인이 먼저이고 첫해 광고 수익은 크지 않으니, 무게는 ②·③·⑤에 두라는 기획안입니다. 구독란·코드 연동 기술은 ㉑편에 담았습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/blog-monetization-5step-ladder/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>

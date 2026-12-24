@@ -16,6 +16,9 @@ const SITE_URL = 'https://mgan0320-rgb.github.io';
 const FEED_URL = SITE_URL + '/feed.xml';
 const CONTACT = '경기도 성남시 분당구 탄천상로 164, A동 457호 · 070-8211-0324 · mabc0320@gmail.com';
 const WEB_APP_URL = '';        // 배포 후 /exec 주소를 넣는다 (메일 속 확인·해지 링크에 쓰임)
+// 2026-12-24 웹앱 재배포 검증 완료 · 실제 배포본 전체와 추후 대조 권장
+// 2026-12-21 수정 반영: 컨테이너 결합(getActiveSpreadsheet)에서 독립 스크립트(openById)로 전환 — 구독자 명단 스프레드시트 ID
+const SHEET_ID = '1Jc6J484PbRCTRF2jECjDBPS5VcCjOzN_9WGXovzIOlo';  // 구독자 명단 스프레드시트 ID (independent script)
 const SHEET_NAME = '구독자';
 const HEADERS = ['이메일', '상태', '신청일', '확인일', '토큰', '신청 페이지'];
 const SUBJECT_PREFIX = '';      // 필요하면 '(광고) ' 처럼 제목 앞에 붙일 말
@@ -215,7 +218,7 @@ function activeSubscribers_() {
 }
 
 function sheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.openById(SHEET_ID);
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) sheet = ss.insertSheet(SHEET_NAME);
   if (sheet.getLastRow() === 0) {
