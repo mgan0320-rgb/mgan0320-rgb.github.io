@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&quot;[AutoCAD] 객체 뒤로 보내기·초기 화면 이동 — 드로우오더와 시작 탭, 짧은 실무 팁&quot; | 미지안 건축사사무소</title>
+<meta name="description" content="2026년 12월 14일 수집한 제미나이 최근 대화 목록에 「AutoCAD 객체 뒤로 보내기」와 「초기 화면 이동」 두 제목이 남아 있습니..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/autocad-quick-tips-draworder-start/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="&quot;[AutoCAD] 객체 뒤로 보내기·초기 화면 이동 — 드로우오더와 시작 탭, 짧은 실무 팁&quot; | 미지안 건축사사무소" />
+<meta property="og:description" content="2026년 12월 14일 수집한 제미나이 최근 대화 목록에 「AutoCAD 객체 뒤로 보내기」와 「초기 화면 이동」 두 제목이 남아 있습니..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/autocad-quick-tips-draworder-start/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/autocad-quick-tips-draworder-start/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="&quot;[AutoCAD] 객체 뒤로 보내기·초기 화면 이동 — 드로우오더와 시작 탭, 짧은 실무 팁&quot; | 미지안 건축사사무소" />
+<meta name="twitter:description" content="2026년 12월 14일 수집한 제미나이 최근 대화 목록에 「AutoCAD 객체 뒤로 보내기」와 「초기 화면 이동」 두 제목이 남아 있습니..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/autocad-quick-tips-draworder-start/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=85c06a7811" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
+      <h1 class="post-title">&quot;[AutoCAD] 객체 뒤로 보내기·초기 화면 이동 — 드로우오더와 시작 탭, 짧은 실무 팁&quot;</h1>
+      <p class="post-summary">2026년 12월 14일 수집한 제미나이 최근 대화 목록에 「AutoCAD 객체 뒤로 보내기」와 「초기 화면 이동」 두 제목이 남아 있습니다. 본문은 열지 못해, Autodesk 공식 도움말을 기준으로 드로우오더(DRAWORDER)의 네 가지와 TEXTTOFRONT·HATCHTOBACK, 시작 탭(STARTMODE·GOTOSTART)과 이전 보기(ZOOM Previous)·ViewCube Home view를 정리했습니다. 같은 공간에서만 통하고, 시작 탭을 다시 켜려면 재시작이 필요하다는 점이 자주 걸리는 곳입니다.</p>
+      <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 기록으로 확인된 두 제목</a></li><li><a href="#sec2">2. 객체가 가려질 때 — 드로우오더의 네 가지</a></li><li><a href="#sec3">3. 명령 한 줄로 끝내는 세 가지</a></li><li><a href="#sec4">4. 드로우오더가 안 먹힐 때 — 같은 공간인가</a></li><li><a href="#sec5">5. 새 객체의 순서 — 먼저 고른 객체를 닮는다</a></li><li><a href="#sec6">6. 초기 화면 이동 ① — 시작 탭</a></li><li><a href="#sec7">7. 초기 화면 이동 ② — 하던 보기로 돌아가기</a></li><li><a href="#sec8">8. 상황별 처방 다섯</a></li><li><a href="#sec9">9. 자주 하는 실수 세 가지</a></li><li><a href="#sec10">10. 숫자로 보면</a></li><li><a href="#sec11">11. 근거·한계</a></li><li><a href="#sec12">마무리 — 순서는 명령 한 줄로 돌아온다</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>캐드에서 막히는 곳은 대개 큰 기능이 아닙니다. 해치가 선을 가리고, 글자가 표에서 빠지고, 시작 탭이 사라져 있는 식입니다. 2026년 12월 14일 수집한 제미나이 최근 대화 35건의 제목 목록에는 <strong>「AutoCAD 객체 뒤로 보내기」</strong>와 <strong>「초기 화면 이동」</strong>이 나란히 남아 있습니다.</p>
+<p>두 대화의 본문은 열지 못했습니다. 그래서 이 글은 두 제목에서 출발해, <strong>Autodesk 공식 도움말이 설명하는 명령과 시스템 변수</strong>를 2026년 12월 24일 기준으로 정리했습니다. &quot;초기 화면 이동&quot;은 시작 탭으로 가는 것과 하던 보기로 돌아가는 것, 두 갈래로 읽을 수 있어 둘 다 다룹니다.</p>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-14 수집 제미나이 최근 대화 목록의 제목 두 개(「AutoCAD 객체 뒤로 보내기」, 「초기 화면 이동」)에서 출발했습니다. 대화 시점·본문·답변은 확인하지 못했습니다. 명령·옵션·시스템 변수의 값은 Autodesk AutoCAD 도움말(2026)과 Autodesk 기술 자료를 2026-12-24 확인한 내용입니다. 8절의 상황별 처방은 이 글의 정리입니다. 화면 구성과 단축키는 버전·설정에 따라 다를 수 있습니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/cover.jpg" alt="표지 — AutoCAD 객체 뒤로 보내기·초기 화면 이동" loading="lazy" decoding="async" /></button><figcaption>표지 — AutoCAD 객체 뒤로 보내기·초기 화면 이동</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-01.jpg" alt="슬라이드 1 — AutoCAD 객체 뒤로 보내기·초기 화면 이동" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — AutoCAD 객체 뒤로 보내기·초기 화면 이동</figcaption></figure>
+<h2 id="sec1">1. 기록으로 확인된 두 제목</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>출처</td><td>제미나이 최근 대화 목록(2026-12-14 수집, 35건)</td></tr><tr><td>제목 ①</td><td>「AutoCAD 객체 뒤로 보내기」</td></tr><tr><td>제목 ②</td><td>「초기 화면 이동」</td></tr><tr><td>확인한 것</td><td>제목 두 줄</td></tr><tr><td>확인하지 못한 것</td><td>대화 시점, 본문, 답변, 어떤 도면에서 막혔는지</td></tr></tbody></table></div>
+<p>제목만으로는 &quot;뒤로 보내기&quot;가 한 객체를 뒤로 보내는 이야기인지, 도면 전체의 그리기 순서를 정리하는 이야기인지 알 수 없습니다. 그래서 일반적인 경우를 모두 덮도록 정리했습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-02.jpg" alt="슬라이드 2 — 기록으로 확인된 두 제목" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 기록으로 확인된 두 제목</figcaption></figure>
+<h2 id="sec2">2. 객체가 가려질 때 — 드로우오더의 네 가지</h2>
+<p>AutoCAD는 <strong>새로 만든 객체를 기존 객체 앞에</strong> 그립니다. 그래서 해치·이미지·굵은 폴리선·채움 영역이 선이나 글자를 가리는 일이 생깁니다. 이때 쓰는 명령이 <strong>DRAWORDER(단축 DR)</strong>입니다. 그리기 순서는 화면 표시 순서이면서 <strong>플롯 순서</strong>이기도 합니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>옵션</th><th>하는 일</th></tr></thead><tbody><tr><td><strong>Front</strong> (맨 앞)</td><td>고른 객체를 도면의 맨 위로</td></tr><tr><td><strong>Back</strong> (맨 뒤)</td><td>고른 객체를 도면의 맨 아래로</td></tr><tr><td><strong>Above Objects</strong> (객체 위)</td><td>고른 객체를 <strong>지정한 참조 객체 바로 위</strong>로</td></tr><tr><td><strong>Under Objects</strong> (객체 아래)</td><td>고른 객체를 <strong>지정한 참조 객체 바로 아래</strong>로</td></tr></tbody></table></div>
+<p>쓰는 순서는 이렇습니다. ① DRAWORDER 입력 → ② 순서를 바꿀 객체 선택, Enter → ③ 옵션 선택 → ④ Above/Under는 <strong>참조 객체를 따로 선택</strong>하고 Enter. Front/Back은 ③에서 끝납니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-03.jpg" alt="슬라이드 3 — 객체가 가려질 때: 드로우오더의 네 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 객체가 가려질 때: 드로우오더의 네 가지</figcaption></figure>
+<h2 id="sec3">3. 명령 한 줄로 끝내는 세 가지</h2>
+<p>전체를 한 번에 정리할 때는 DRAWORDER의 옵션별 명령을 씁니다. 리본의 <strong>홈 › 수정 패널 › Draw Order</strong> 드롭다운에도 같은 명령이 있습니다.</p>
+<ul><li><strong>TEXTTOFRONT</strong> — 도면의 모든 문자·치수·지시선을 다른 객체 앞으로. 문자·치수·지시선 중 무엇을 올릴지도 고를 수 있습니다</li><li><strong>HATCHTOBACK</strong> (단축 <strong>HB</strong>) — 도면의 모든 해치를 다른 객체 뒤로</li><li><strong>DRAWORDER</strong> (단축 <strong>DR</strong>) — 고른 객체 하나하나의 순서를 바꿀 때</li></ul>
+<p>글자를 하나하나 고르지 않아도 됩니다. 도면 전체의 문자를 올리려면 TEXTTOFRONT 한 줄이면 됩니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-04.jpg" alt="슬라이드 4 — 명령 한 줄로 끝내는 세 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 명령 한 줄로 끝내는 세 가지</figcaption></figure>
+<h2 id="sec4">4. 드로우오더가 안 먹힐 때 — 같은 공간인가</h2>
+<p>가장 먼저 확인할 것은 <strong>모델 공간과 배치(도면 공간) 중 어디에 있느냐</strong>입니다. Autodesk 도움말은 겹치는 객체의 순서를 <strong>같은 공간 안에서만</strong> 바꿀 수 있고, 모델 공간과 배치 사이에서는 바꿀 수 없다고 적습니다. 배치에서 보이는 모델 공간 객체를 뒤로 보내려 해도 배치의 객체와는 순서를 맞출 수 없습니다.</p>
+<ul><li><strong>DRAWORDERCTL</strong> — 객체를 만들거나 편집할 때 겹침을 기본으로 어떻게 표시할지 정합니다</li><li><strong>HPDRAWORDER</strong> — 해치와 채움의 그리기 순서를 정합니다</li><li>화면이 바로 바뀌지 않으면 <strong>REGEN</strong>으로 도면을 다시 그려 봅니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-05.jpg" alt="슬라이드 5 — 드로우오더가 안 먹힐 때: 같은 공간인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 드로우오더가 안 먹힐 때: 같은 공간인가</figcaption></figure>
+<h2 id="sec5">5. 새 객체의 순서 — 먼저 고른 객체를 닮는다</h2>
+<p>FILLET이나 PEDIT처럼 <strong>여러 기존 객체로 새 객체를 만드는 명령</strong>의 결과는, <strong>먼저 고른 객체의 그리기 순서</strong>를 물려받습니다(도움말 기준). 그래서 결과물이 기대와 다른 순서로 보이면, 명령을 다시 하기 전에 <strong>어느 객체를 먼저 골랐는지</strong>를 돌아보면 됩니다. 고르는 순서를 바꾸면 결과의 순서도 바뀝니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-06.jpg" alt="슬라이드 6 — 새 객체의 순서: 먼저 고른 객체를 닮는다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 새 객체의 순서: 먼저 고른 객체를 닮는다</figcaption></figure>
+<h2 id="sec6">6. 초기 화면 이동 ① — 시작 탭</h2>
+<p>&quot;초기 화면&quot;을 <strong>AutoCAD를 열었을 때의 시작 탭</strong>으로 읽으면, 명령은 둘입니다.</p>
+<ul><li><strong>GOTOSTART</strong> — 어느 도면 탭에서든 시작 탭으로 바로 이동합니다. 버전에 따라 <strong>Ctrl+Home</strong>도 같은 일을 합니다</li><li><strong>STARTMODE</strong> — 시작 탭을 보이게 하는 시스템 변수입니다</li></ul>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>STARTMODE</th><th>결과</th></tr></thead><tbody><tr><td><strong>1</strong></td><td>시작 탭을 보인다</td></tr><tr><td><strong>0</strong></td><td>시작 탭을 숨긴다</td></tr></tbody></table></div>
+<p>주의할 점은 <strong>STARTMODE를 0에서 1로 바꿀 때</strong>입니다. 도움말과 현장 안내에 따르면 그 자리에서 바로 나타나지 않고, 명령줄에 &quot;응용프로그램을 다시 시작하면 복원된다&quot;는 안내가 나옵니다. <strong>AutoCAD를 닫았다 다시 열어야</strong> 시작 탭이 돌아옵니다. 0으로 숨기는 쪽은 즉시 반영됩니다.</p>
+<p>또 하나, STARTMODE는 <strong>도면 파일이 아니라 레지스트리에 저장</strong>되므로 모든 도면에 똑같이 적용되고 세션이 바뀌어도 유지됩니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-07.jpg" alt="슬라이드 7 — 초기 화면 이동 ①: 시작 탭" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 초기 화면 이동 ①: 시작 탭</figcaption></figure>
+<h2 id="sec7">7. 초기 화면 이동 ② — 하던 보기로 돌아가기</h2>
+<p>&quot;초기 화면&quot;을 <strong>작업 시작 때의 보기</strong>로 읽으면 ZOOM의 옵션이 답입니다.</p>
+<ul><li><strong>ZOOM Previous</strong> — 이전 보기로 한 단계씩 되돌아갑니다. <strong>Z → P</strong> 두 글자로 됩니다</li><li><strong>ZOOM Extents</strong> — 도면의 모든 객체가 보이도록 범위를 맞춥니다 (<strong>Z → E</strong>)</li><li><strong>ZOOM Window</strong> — 직사각형 영역을 지정해 그 안을 보여 줍니다 (<strong>Z → W</strong>)</li></ul>
+<p>마우스 휠도 그대로 씁니다. 휠을 누른 채 움직이면 <strong>팬</strong>, 휠을 굴리면 <strong>줌</strong>입니다. 도움말이 강조하는 것은 <strong>커서의 위치</strong>입니다. 커서를 돋보기처럼 생각하고, 보고 싶은 곳에 커서를 두고 굴리면 그 자리가 중심이 됩니다.</p>
+<p><strong>3D 뷰</strong>에서는 ViewCube의 <strong>Home view</strong>가 같은 역할을 합니다. ViewCube에 마우스를 올리면 나타나는 집 모양 아이콘을 오른쪽 클릭 → 「Set Current View as Home」으로 지금 보기를 저장하고, 집 아이콘이나 ViewCube 메뉴의 「Home」으로 돌아옵니다. Home view는 모델과 함께 저장되며, 비교적 최근 버전에서 만든 도면의 기본값은 Top/Left/Front 방향입니다. ViewCube 자체는 <strong>NAVVCUBE</strong> 명령으로 켜고 끕니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-08.jpg" alt="슬라이드 8 — 초기 화면 이동 ②: 하던 보기로 돌아가기" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 초기 화면 이동 ②: 하던 보기로 돌아가기</figcaption></figure>
+<h2 id="sec8">8. 상황별 처방 다섯</h2>
+<p><strong>아래는 이 글의 정리입니다.</strong></p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>상황</th><th>먼저 할 일</th></tr></thead><tbody><tr><td>해치가 벽선·문자를 가린다</td><td><strong>HATCHTOBACK(HB)</strong> 한 줄. 전체가 아니라면 DRAWORDER로 고른 해치만 <strong>Back</strong></td></tr><tr><td>치수·문자가 해치에 묻힌다</td><td><strong>TEXTTOFRONT</strong> 한 줄</td></tr><tr><td>해치는 선 뒤, 문자 앞에 두고 싶다</td><td>DRAWORDER → 해치 선택 → <strong>Above/Under</strong>에서 참조 객체를 문자로</td></tr><tr><td>배치에서 모델 공간 객체가 가려진다</td><td>같은 공간 안에서만 순서를 바꿀 수 있음을 확인. 배치는 배치 객체로 정리</td></tr><tr><td>시작 탭이 사라졌다</td><td><strong>STARTMODE 1</strong>을 넣고 <strong>AutoCAD를 다시 시작</strong></td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-09.jpg" alt="슬라이드 9 — 상황별 처방 다섯" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 상황별 처방 다섯</figcaption></figure>
+<h2 id="sec9">9. 자주 하는 실수 세 가지</h2>
+<ul><li><strong>Front만 쓰면 다른 게 가려진다</strong> — 맨 앞으로 보내면 그 객체가 다른 것까지 덮습니다. 중간에 두고 싶으면 <strong>Above/Under</strong>로 참조 객체를 지정합니다</li><li><strong>공간이 다르다</strong> — 모델 공간과 배치의 객체는 서로 순서를 바꿀 수 없습니다. &quot;안 먹힌다&quot;면 먼저 탭을 봅니다</li><li><strong>STARTMODE 1을 넣고 재시작을 안 한다</strong> — 0 → 1은 자리에서 반영되지 않습니다. 닫았다 다시 열어야 합니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-10.jpg" alt="슬라이드 10 — 자주 하는 실수 세 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 자주 하는 실수 세 가지</figcaption></figure>
+<h2 id="sec10">10. 숫자로 보면</h2>
+<ul><li><strong>4</strong> — DRAWORDER의 옵션(Front·Back·Above Objects·Under Objects)</li><li><strong>2</strong> — 순서를 바꿀 수 있는 공간(모델 공간·배치)</li><li><strong>0 · 1</strong> — STARTMODE 값(숨김·보임)</li><li><strong>3</strong> — ZOOM의 기본 옵션(Previous·Extents·Window)</li><li><strong>Z → P</strong> — 이전 보기로 돌아가는 두 글자</li><li><strong>DR · HB</strong> — DRAWORDER·HATCHTOBACK의 단축 별칭</li><li><strong>1</strong> — ViewCube Home view</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-11.jpg" alt="슬라이드 11 — 숫자로 보면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 숫자로 보면</figcaption></figure>
+<h2 id="sec11">11. 근거·한계</h2>
+<ul><li><strong>확인한 것</strong> — 2026-12-14 수집 제미나이 최근 대화 목록의 제목 두 개</li><li><strong>확인하지 못한 것</strong> — 두 대화의 시점·본문·답변, 어떤 도면과 버전에서 막혔는지</li><li><strong>공식 자료 기준</strong> — Autodesk AutoCAD 도움말(DRAWORDER·TEXTTOFRONT·HATCHTOBACK·DRAWORDERCTL·HPDRAWORDER·STARTMODE·ZOOM·ViewCube·NAVVCUBE), Autodesk 단축키 자료, Autodesk 2017 Tips &amp; Tricks 문서. 2026-12-24 확인</li><li><strong>이 글의 정리</strong> — 8절의 상황별 처방</li><li><strong>주의</strong> — 메뉴 이름, 단축키, 기본값은 버전과 설정에 따라 다릅니다. AutoCAD LT와 전체 버전의 차이는 확인하지 못했습니다</li><li>인명·회사명·계정은 싣지 않았습니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/autocad-quick-tips-draworder-start/slide-12.jpg" alt="슬라이드 12 — 근거·한계: 제목 두 줄과 공식 도움말까지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 근거·한계: 제목 두 줄과 공식 도움말까지</figcaption></figure>
+<h2 id="sec12">마무리 — 순서는 명령 한 줄로 돌아온다</h2>
+<p>가려진 객체는 대개 <strong>명령 한 줄</strong>로 정리됩니다. 해치 전체면 HB, 문자·치수 전체면 TEXTTOFRONT, 하나만이면 DR. 그리고 순서를 바꿔도 안 되면 <strong>같은 공간인지</strong>를 먼저 봅니다. 초기 화면도 마찬가지입니다. 시작 탭은 STARTMODE와 GOTOSTART, 하던 보기는 Z → P와 ViewCube의 집. 네 가지 이름만 기억해 두면 도면을 열자마자 막히는 일은 줄어듭니다.</p>
+<p>읽어 주셔서 감사합니다.</p>
+      </div>
+      <div class="post-tags"><span class="tag">#AutoCAD</span><span class="tag">#캐드</span><span class="tag">#DRAWORDER</span><span class="tag">#드로우오더</span><span class="tag">#TEXTTOFRONT</span><span class="tag">#HATCHTOBACK</span><span class="tag">#STARTMODE</span><span class="tag">#GOTOSTART</span><span class="tag">#ZOOM</span><span class="tag">#ViewCube</span><span class="tag">#단축키</span><span class="tag">#실무 팁</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="autocad-quick-tips-draworder-start" data-title="&quot;[AutoCAD] 객체 뒤로 보내기·초기 화면 이동 — 드로우오더와 시작 탭, 짧은 실무 팁&quot;">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="autocad-quick-tips-draworder-start" data-title="&quot;[AutoCAD] 객체 뒤로 보내기·초기 화면 이동 — 드로우오더와 시작 탭, 짧은 실무 팁&quot;">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-autocad-quick-tips-draworder-start">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-autocad-quick-tips-draworder-start" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-autocad-quick-tips-draworder-start">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-autocad-quick-tips-draworder-start" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 24. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/chatgpt-project-archive-checklist/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; &quot;[ChatGPT] 프로젝트 80개를 네 칸으로 — 목록 관리와 아카이브 기준&quot;</span></a>
+        <a class="postnav-item" href="/posts/genspark-design-dashboard-leftovers/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; &quot;[젠스파크] 슬라이드가 아니었던 세 작업 — Website from Design·업무일지 대시보드·시안 3장&quot;</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=c20b17a8e8" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
