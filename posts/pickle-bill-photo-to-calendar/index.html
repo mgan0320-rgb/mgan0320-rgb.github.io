@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[피클 사례 ㊳] 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록 | 미지안 건축사사무소</title>
+<meta name="description" content="2026-12-23, 4대보험 합산보험료 고지서 사진 한 장을 받아 납기일과 금액을 읽고, 노션 「일정관리」 DB에 행 하나를 만들자 5분..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/pickle-bill-photo-to-calendar/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[피클 사례 ㊳] 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록 | 미지안 건축사사무소" />
+<meta property="og:description" content="2026-12-23, 4대보험 합산보험료 고지서 사진 한 장을 받아 납기일과 금액을 읽고, 노션 「일정관리」 DB에 행 하나를 만들자 5분..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-bill-photo-to-calendar/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/pickle-bill-photo-to-calendar/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[피클 사례 ㊳] 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="2026-12-23, 4대보험 합산보험료 고지서 사진 한 장을 받아 납기일과 금액을 읽고, 노션 「일정관리」 DB에 행 하나를 만들자 5분..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-bill-photo-to-calendar/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=85c06a7811" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
+      <h1 class="post-title">[피클 사례 ㊳] 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록</h1>
+      <p class="post-summary">2026-12-23, 4대보험 합산보험료 고지서 사진 한 장을 받아 납기일과 금액을 읽고, 노션 「일정관리」 DB에 행 하나를 만들자 5분 뒤 캘린더 동기화가 감지해 구글 캘린더에 종일 일정으로 걸었습니다. 말과 사진이 어긋나면 사진을 기준으로 삼은 기록입니다. 금액·계좌·식별번호는 ○○로 가렸습니다.</p>
+      <p class="post-meta"><span>약 5분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 단절 — 고지서는 왔는데 일정에는 없다</a></li><li><a href="#sec2">2. 사진에서 읽은 것</a></li><li><a href="#sec3">3. 다섯 보험료가 한 장에</a></li><li><a href="#sec4">4. 말과 사진이 다르면 사진을 본다</a></li><li><a href="#sec5">5. 노션에 행 하나 — 중복 확인부터</a></li><li><a href="#sec6">6. 5분 뒤, 캘린더에 걸렸다</a></li><li><a href="#sec7">7. 일요일 납기 — 달력은 납기일 그대로</a></li><li><a href="#sec8">8. 숫자로 보면</a></li><li><a href="#sec9">9. 배운 것 — 사진 한 장을 일정으로</a></li><li><a href="#sec10">10. 지킬 선 — 금액·계좌·번호는 싣지 않는다</a></li><li><a href="#sec11">11. 근거·한계</a></li><li><a href="#sec12">12. 마무리 — 사진 한 장이 일정이 되기까지</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>매달 오는 고지서는 <strong>날짜가 정해져 있는 결제</strong>입니다. 그런데 그 날짜가 캘린더에 없으면 잊습니다. 이번 ㊳편은 2026년 12월 23일, 4대보험 고지서 <strong>사진 한 장</strong>을 받아 납기일과 금액을 읽고, 노션 「일정관리」에 행 하나를 만들어 <strong>5분 뒤 구글 캘린더에 종일 일정으로 걸기까지</strong>의 기록입니다.</p>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-23 4대보험 고지서 등록 작업 기록을 근거로 썼습니다. 실제 금액·계좌번호·전자납부번호·사업장 정보는 <code>○○</code>로 가렸고, 보험료 항목별 금액도 싣지 않았습니다. 실제 인출·납부는 사람이 확인할 일이며, 이 글은 일정 등록 과정만 다룹니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/cover.jpg" alt="표지 — 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록" loading="lazy" decoding="async" /></button><figcaption>표지 — 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-01.jpg" alt="슬라이드 1 — 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록</figcaption></figure>
+<h2 id="sec1">1. 단절 — 고지서는 왔는데 일정에는 없다</h2>
+<p>12월 23일 13시 9분, 대표가 12월 4대보험 합산보험료 고지서 캡처를 보내며 말했습니다. <strong>&quot;오전에 1월 12일에 4대 보험. 노션 1.9에, 개인 1.9에 좀 넣어 줘. 결제일 거야, 아마. 1월 달이니까 11월 10일 보면 똑같은 게 있으니까 그거 보고 첨부해서 1월 10일에 똑같이 넣어 줘.&quot;</strong></p>
+<p>고지서는 매달 같은 날 오고, 결제일도 매달 같은 날입니다. 그날이 캘린더에 없으면 이번 달도 지나가 버립니다. 노션 「일정관리」에 행을 하나 만들면 5분 동기화가 구글 캘린더에 걸어 주는 구조가 이미 있었습니다. 남은 일은 <strong>사진을 읽어 그 행을 만드는 것</strong>이었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-02.jpg" alt="슬라이드 2 — 단절: 고지서는 왔는데 일정에는 없다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 단절: 고지서는 왔는데 일정에는 없다</figcaption></figure>
+<h2 id="sec2">2. 사진에서 읽은 것</h2>
+<p>사진에서 읽은 것은 네 가지입니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>읽은 값</th></tr></thead><tbody><tr><td>납부할 금액</td><td>○○○,○○○원</td></tr><tr><td>납기내 인출일</td><td><strong>2027-01-10</strong> (일요일 — 실제 인출 다음 영업일 1/11)</td></tr><tr><td>납기후 금액</td><td>○○○,○○○원</td></tr><tr><td>계좌·전자납부번호</td><td>○○</td></tr></tbody></table></div>
+<p>사진에는 금액이 <strong>건강보험·장기요양·국민연금·고용보험·산재보험</strong> 다섯 항목으로 나뉘어 적혀 있었고, 납기후 금액까지 함께 있었습니다. 이 다섯 항목을 노션 행 본문에 그대로 옮겼습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-03.jpg" alt="슬라이드 3 — 사진에서 읽은 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 사진에서 읽은 것</figcaption></figure>
+<h2 id="sec3">3. 다섯 보험료가 한 장에</h2>
+<p>노션 API는 이미지 첨부가 안 되기 때문에, 사진 자체를 페이지에 붙일 수는 없었습니다. 대신 <strong>사진에 있는 세부 내역을 본문에 텍스트로</strong> 옮겼습니다.</p>
+<ul><li>건강보험 · 장기요양 · 국민연금 · 고용보험 · 산재보험 — 항목과 금액</li><li>납기 내 금액과 납기 후 금액</li><li>납기내 인출일과 계좌·전자납부번호는 마스킹해 기록</li></ul>
+<p>사진은 <code>첨부</code>가 아니라 <code>확인한 내용</code>으로 남겼습니다. 그 편이 나중에 검색도 됩니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-04.jpg" alt="슬라이드 4 — 다섯 보험료가 한 장에" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 다섯 보험료가 한 장에</figcaption></figure>
+<h2 id="sec4">4. 말과 사진이 다르면 사진을 본다</h2>
+<p>대표가 말한 날짜는 <strong>1월 12일</strong>이었는데, 사진에 적힌 납기내 인출일은 <strong>1월 10일</strong>이었습니다. 금액도 말로는 더듬어졌습니다. 그래서 기준을 <strong>사진의 원문</strong>으로 잡았습니다. 음성은 요약이고, 고지서는 원본입니다.</p>
+<p>또 하나, 대표가 <strong>&quot;11월 10일 보면 똑같은 게 있으니까 그거 보고&quot;</strong> 라고 했습니다. 그래서 노션에서 지난달 같은 행을 먼저 찾았습니다 — 이름은 「보험료(국민회사)」, Project는 결재, 작업자는 대표. 이번 행도 <strong>같은 이름·같은 Project</strong>로 만들었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-05.jpg" alt="슬라이드 5 — 말과 사진이 다르면 사진을 본다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 말과 사진이 다르면 사진을 본다</figcaption></figure>
+<h2 id="sec5">5. 노션에 행 하나 — 중복 확인부터</h2>
+<p>노션 정본 「일정관리」 DB에서 2027-01-10에 같은 행이 없는지 먼저 확인했습니다. 중복이 없어 새 행 <strong>「보험료(국민회사) ○○○,○○○원」</strong> 하나를 만들었습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>칸</th><th>값</th></tr></thead><tbody><tr><td>제목</td><td>보험료(국민회사) ○○○,○○○원</td></tr><tr><td>날짜</td><td>2027-01-10</td></tr><tr><td>Project</td><td>결재</td></tr><tr><td>작업자</td><td>서재원</td></tr><tr><td>본문</td><td>보험료 5항목·납기후 금액·납기내 인출일</td></tr></tbody></table></div>
+<p>만든 뒤에는 <strong>세부 내역을 본문에 모두</strong> 적고, 대표에게 카드로 보고했습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-06.jpg" alt="슬라이드 6 — 노션에 행 하나: 중복 확인부터" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 노션에 행 하나: 중복 확인부터</figcaption></figure>
+<h2 id="sec6">6. 5분 뒤, 캘린더에 걸렸다</h2>
+<p>13시 40분 36초에 대표가 앱을 닫았고, <strong>13시 42분 11초</strong> 5분 동기화가 방금 만든 행을 감지했습니다. 동기화는 세 개의 구글 캘린더에서 2027-01-09~01-11을 조회해 중복이 없음을 확인하고, <strong>사무실(행정) 캘린더에 2027-01-10 종일 일정</strong> 하나를 만들었습니다. 종료는 01-11(배타)입니다. <code>notes.md</code> 매핑 표에도 기록하고 말풍선 하나로 알렸습니다.</p>
+<p>노션에 쓰면 캘린더에 걸린다 — <a href="/posts/pickle-notion-to-calendar/">③편</a>에서 만든 구조가 이날도 그대로 돌았습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-07.jpg" alt="슬라이드 7 — 5분 뒤, 캘린더에 걸렸다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 5분 뒤, 캘린더에 걸렸다</figcaption></figure>
+<h2 id="sec7">7. 일요일 납기 — 달력은 납기일 그대로</h2>
+<p>2027년 1월 10일은 <strong>일요일</strong>입니다. 실제 인출은 다음 영업일인 1월 11일 월요일에 이뤄지지만, 달력에는 <strong>납기내 인출일(1월 10일)</strong> 을 걸었습니다. 납기일을 기준으로 하루 전에 보면 되기 때문입니다. 날짜를 임의로 옮기지 않고, 고지서에 적힌 날짜를 그대로 씁니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-08.jpg" alt="슬라이드 8 — 일요일 납기: 달력은 납기일 그대로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 일요일 납기: 달력은 납기일 그대로</figcaption></figure>
+<h2 id="sec8">8. 숫자로 보면</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>수</th></tr></thead><tbody><tr><td>사진 → 행 → 일정</td><td>1장 → 1행 → 1일정</td></tr><tr><td>동기화 주기</td><td>5분</td></tr><tr><td>행 생성 → 캘린더 반영</td><td>13:40 → 13:42 (2분)</td></tr><tr><td>보험료 항목</td><td>5개</td></tr><tr><td>납기내 인출일</td><td>2027-01-10</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-09.jpg" alt="슬라이드 9 — 숫자로 보면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 숫자로 보면</figcaption></figure>
+<h2 id="sec9">9. 배운 것 — 사진 한 장을 일정으로</h2>
+<ul><li><strong>말과 사진이 다르면 원문을 본다</strong> — 고지서가 기준입니다</li><li><strong>지난달 행에서 패턴을 찾는다</strong> — 이름·Project·작업자</li><li><strong>중복 확인 뒤 한 행만 만든다</strong> — 같은 날짜에 두 번 걸리지 않게</li><li><strong>사람이 정한 날짜와 금액만 적는다</strong> — 임의로 날을 옮기지 않습니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-10.jpg" alt="슬라이드 10 — 배운 것: 사진 한 장을 일정으로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 배운 것: 사진 한 장을 일정으로</figcaption></figure>
+<h2 id="sec10">10. 지킬 선 — 금액·계좌·번호는 싣지 않는다</h2>
+<ul><li>금액·계좌·전자납부번호·사업장 정보는 <code>○○</code></li><li>사진을 첨부하는 대신 <strong>본문에 내역</strong>을 옮깁니다</li><li>이 일은 <strong>결제 자동화가 아니라 일정 등록</strong>입니다</li><li>실제 인출·납부는 사람이 확인합니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-11.jpg" alt="슬라이드 11 — 지킬 선: 금액·계좌·번호는 싣지 않는다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 지킬 선: 금액·계좌·번호는 싣지 않는다</figcaption></figure>
+<h2 id="sec11">11. 근거·한계</h2>
+<ul><li><strong>근거</strong> — 2026-12-23 4대보험 고지서 등록 작업 기록(노션 행 생성·5분 동기화 감지)</li><li><strong>확인한 것</strong> — 납기내 인출일 2027-01-10 · 보험료 5항목 · 13:40 행 생성 · 13:42 캘린더 종일 일정 1건</li><li><strong>한계</strong> — 사진 파일은 노션 API 첨부가 안 돼 본문 텍스트로만 옮겼습니다. 실제 인출·납부는 이 글의 범위가 아닙니다</li><li><strong>비식별</strong> — 금액·계좌·전자납부번호·사업장 정보는 넣지 않았습니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bill-photo-to-calendar/slide-12.jpg" alt="슬라이드 12 — 마무리: 사진 한 장이 일정이 되기까지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 마무리: 사진 한 장이 일정이 되기까지</figcaption></figure>
+<h2 id="sec12">12. 마무리 — 사진 한 장이 일정이 되기까지</h2>
+<p>사진 한 장에서 금액과 납기일을 읽고, 노션에 행 하나를 만들면, 5분 뒤 구글 캘린더에 종일 일정이 걸립니다. 이 자동화는 결제를 대신하지 않습니다. <strong>잊지 않게 하는 일</strong>을 대신합니다. 매달 반복되는 날을 놓치지 않는 것 — 그게 고지서 사진을 일정으로 바꾸는 이유입니다.</p>
+      </div>
+      <div class="post-tags"><span class="tag">#피클</span><span class="tag">#Pickle</span><span class="tag">#고지서</span><span class="tag">#4대보험</span><span class="tag">#사진 인식</span><span class="tag">#노션</span><span class="tag">#일정관리</span><span class="tag">#구글 캘린더</span><span class="tag">#동기화</span><span class="tag">#업무 자동화</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="pickle-bill-photo-to-calendar" data-title="[피클 사례 ㊳] 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="pickle-bill-photo-to-calendar" data-title="[피클 사례 ㊳] 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-pickle-bill-photo-to-calendar">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-pickle-bill-photo-to-calendar" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-pickle-bill-photo-to-calendar">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-pickle-bill-photo-to-calendar" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 24. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/pickle-website-to-bookk-3vols/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [피클 사례 ㊲] 홈페이지 275편을 부크크 전자책 3권(558쪽)으로 — 조판·비식별·EPUB 규격 정리</span></a>
+        <a class="postnav-item" href="/posts/ai-workshop-portal-guide/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; 건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=c20b17a8e8" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>

@@ -242,6 +242,78 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notebooklm-english-building-safety-guides/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[피클 사례 ㉛] KMA 노션 433MB 통째 이관 — 132페이지·143DB·1,192행 복사와 링크 복원</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-kma-notion-zip-migration/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-kma-notion-zip-migration/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026-12-23, 433MB 노션 내보내기 zip(파일 2,441개·마크다운 1,427개)을 원본 삼아 페이지 132개·데이터베이스 143개·행 1,192개를 새 워크스페이스로 복사하고, 루트 34개 항목을 링크·아이콘으로 되살린 기록입니다. 화면 로딩에 막혀 11개만 옮긴 1차 시도, zip 전환 뒤 결과, 그리고 이미지 476·파일 326·행 본문 258 등 남은 한계까지 그대로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-kma-notion-zip-migration/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ㉜] 새 노션 워크스페이스 전환 — 5분 캘린더 동기화와 예약 감시 4개 교체</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-notion-workspace-switch/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-notion-workspace-switch/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026-12-22 오전, 연결된 노션이 옛 워크스페이스에 붙어 있어 새 워크스페이스로 갈아탔습니다. 같은 이름의 트리가 두 벌 있어 정본 「일정관리」 DB를 판정하고, 오늘 자료 2건을 다시 만든 뒤 5분 캘린더 동기화와 예약 감시 3개(모두 4개)의 DB·페이지 ID를 새 정본으로 교체해 기준선 47건으로 재가동한 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-notion-workspace-switch/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ㉝] 지메일 예약 실패 시 네이버 메일로 우회 — 기관 위원회 응모 서류 발송기</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-mail-failover-committee-apply/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-mail-failover-committee-apply/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026-12-21, ○○시 위원회 위원 응모 서류를 오후 1시 예약으로 보내려다 지메일 웹 예약이 일시 오류로 막혔습니다. 지메일 초안을 지우고 네이버 메일로 갈아타 13시 정각 발송 작업과 13시 30분 확인 작업의 이중 안전망을 걸고, 보낼 내용 카드로 사람의 확인을 받은 뒤 SMTP 250 응답과 보낸메일함까지 확인한 기록입니다. 공고문 7종과 zip 6종의 대조, 누락 서류를 그대로 보내기로 한 판단도 함께 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-mail-failover-committee-apply/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ㉞] 만료 하루 전 대용량메일 자동 확보 — 인증번호 다운로드와 드라이브 중복 확인</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-bigmail-cert-dedup/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-bigmail-cert-dedup/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026-12-23 밤 하트비트가 내일(12-24) 만료인 점검보고서 2건을 발견해, Gmail 첨부(11.7MB)와 대용량메일 링크·인증번호(75.1MB)로 내려받았습니다. 이어 구글 드라이브에 같은 바이트 크기의 파일이 이미 있는 것을 확인해 중복 업로드를 생략한 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bigmail-cert-dedup/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ㉟] 미발행 47편 발행 마라톤 — 구글 프록시 장애 우회와 275편 달성기</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-47posts-marathon-fallback/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-47posts-marathon-fallback/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 12월 22일~24일 사흘 동안 미발행 후보 47편(중 순위 29편 + 하 순위 18편)을 9개 묶음으로 전부 발행해 홈페이지가 275편이 됐습니다. 12월 24일 오전 구글 프록시 장애로 노트북LM 슬라이드가 막히자 로컬 청사진 렌더러로 갈아타 슬라이드 12장을 만들고 slides-source.md를 보존한 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-47posts-marathon-fallback/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ㊱] 외부 교안·웹앱 3종을 내 걸로 바꾸기 — 허브·체크리스트·워크북 재탄생</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-external-templates-to-mijian/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-external-templates-to-mijian/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 12월 24일, Gemini 웹앱 2종과 Claude HTML 교안 1종(47섹션·1,849블록)을 흐름과 틀만 빌려 미지안의 실제 기록으로 다시 썼습니다. 노션 3종 — 29개 카드 AI 실무 허브, 체크박스 10개 사전 준비 체크리스트, 6모듈 클로드 워크북 — 과 홈페이지 5편으로 재탄생한 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-external-templates-to-mijian/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ㊲] 홈페이지 275편을 부크크 전자책 3권(558쪽)으로 — 조판·비식별·EPUB 규격 정리</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-website-to-bookk-3vols/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-website-to-bookk-3vols/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026-12-24, 홈페이지 275편 가운데 73편을 골라 부크크(Bookk) 전자책 3권 — 제1권 정기점검×AI(30편·185쪽), 제2권 해체공사×AI(26편·209쪽), 제3권 클로드 업무 자동화(17편·164쪽) — 을 A5 미리보기 PDF로 엮었습니다. 총 558쪽·약 52.3만 자. 인사말·이미지·웹 링크를 걷어내고 내부 링크를 장 상호참조로 바꾼 조판, 비식별 grep, 무료 ISBN 승인 후 기입·BOOKK 로고 자리 비움까지 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-website-to-bookk-3vols/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 사례 ㊳] 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-bill-photo-to-calendar/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-bill-photo-to-calendar/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026-12-23, 4대보험 합산보험료 고지서 사진 한 장을 받아 납기일과 금액을 읽고, 노션 「일정관리」 DB에 행 하나를 만들자 5분 뒤 캘린더 동기화가 감지해 구글 캘린더에 종일 일정으로 걸었습니다. 말과 사진이 어긋나면 사진을 기준으로 삼은 기록입니다. 금액·계좌·식별번호는 ○○로 가렸습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bill-photo-to-calendar/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사를 위한 AI 실무활용법 — 강의·실무에서 바로 여는 AI 포털 정리</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-workshop-portal-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-workshop-portal-guide/</guid>
@@ -294,78 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>12월 16일 저녁, 피클과의 통화가 세 번 연결됐는데 말소리가 전달되지 않고 마이크 파형은 평평하게 떠 통화가 자동 종료됐습니다. 클로드에서는 음성이 됐으니 마이크 하드웨어는 정상. 다른 앱의 마이크 점유 확인 → 강제 중지 → 재부팅 → 권한 재부여·캐시 삭제 → 신고 순서로 좁힌 진단 기록입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-voice-input-mic-diagnosis/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㉚] 잠금화면 학습 앱, 플레이스토어 등록 — 개인 vs 조직 개발자 계정</title>
-    <link>https://mgan0320-rgb.github.io/posts/playstore-personal-vs-org-account/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/playstore-personal-vs-org-account/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 21일 잠금화면 학습 앱을 플레이스토어에 올릴 수 있는지, 개인 계정과 조직 계정 중 무엇이 맞는지 정리했습니다. 공식 Play Console 도움말 기준으로 등록비 US$25, 개인 신규 계정의 비공개 테스트 12명·14일, 조직 계정의 D-U-N-S 번호·조직 문서 요건을 대조했습니다(확인일 2026-12-23).</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/playstore-personal-vs-org-account/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>공무원 교육 '사례로 배우는 건축안전실무' 교안 만들기 — 53장 PPT 244곳 수정과 48쪽 시나리오</title>
-    <link>https://mgan0320-rgb.github.io/posts/lecture-building-safety-public-officials/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/lecture-building-safety-public-officials/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>11월 25일 ○○시 공무원 대상 90분 강의 '사례로 배우는 건축안전실무'. 53장 PPT에서 무량판·구조강화점검·업무대가 등 바뀐 제도를 근거와 함께 대조해 37장 244곳을 고치고, 질의 중심 정기점검 12·해체공사 8 키워드, A4 48쪽 14pt 시나리오 PDF까지 만들었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/lecture-building-safety-public-officials/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>○○권 청소년 복합시설 설계공모 분석 — 기숙형 치유시설 브리핑</title>
-    <link>https://mgan0320-rgb.github.io/posts/youth-healing-center-design-competition/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/youth-healing-center-design-competition/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>10월 14일, 정서·행동장애 청소년을 위한 기숙형 치유시설 설계공모를 브리핑으로 정리했습니다. 대지의 세 레벨, 연면적 5,550㎡의 다섯 기능군, 6명·12명 생활 유닛, 투표제 심사와 A3 10쪽 공모안 요건, 참가등록 D-6까지의 일정을 한 장씩 풀었습니다. 시설명·지역명·발주처는 ○○입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/youth-healing-center-design-competition/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>건축물 해체공사 감리 PT 제작 — 304장 감리자교육 교안을 다시 짜다</title>
-    <link>https://mgan0320-rgb.github.io/posts/demolition-supervision-lecture-pt/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/demolition-supervision-lecture-pt/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>10월 14일, ○○도 건축사회 의뢰로 해체공사 감리자 교육 PT를 다시 짰습니다. 245.3MB 원본을 'AI로 일하는 해체공사 감리' 304장으로 — PART 1~4와 감리 서식 부록, 꺽쇠 제목 180개 중앙정렬, Perplexity 한 장 추가, 링크 갱신까지. 내용과 수치는 2026년 10월 기준입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/demolition-supervision-lecture-pt/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>AI 기반 건축물관리 제도 개선방안 — 2025년 10월 제안을 2026년 기준으로 다시 읽기</title>
-    <link>https://mgan0320-rgb.github.io/posts/ai-building-management-policy-proposal/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-building-management-policy-proposal/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>2025년 10월 29일, Claude 아티팩트로 남은 「AI 기반 건축물관리 제도 정착을 위한 기술·제도·교육 통합 개선방안」. 점검·보고서 작성의 한계에서 출발해 AI 자동화, 맞춤형 교육, 생애이력관리시스템 UI 확장, 인센티브 네 축으로 정리한 제안서를 2026년 11월 확인한 제도 변화와 대조해 다시 읽었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-building-management-policy-proposal/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>외부 공공기관 교육 교안 묶음 — 해체감리·공무원 인재개발·복지시설·점검사례</title>
-    <link>https://mgan0320-rgb.github.io/posts/public-institution-lecture-bundle/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/public-institution-lecture-bundle/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>ChatGPT 프로젝트 네 갈래(해체공사 감리 강의 교안, 공무원 인재개발원 주거 강의, ○○센터 UD 모델화, 점검사례)와 NotebookLM 노트북 하나를 묶어 1년 전 외부 공공기관 교육 교안 작업을 정리했습니다. 기관명·센터명·지역명은 ○○입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/public-institution-lecture-bundle/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[클로드랑 친해지기 ⑩] 양식 다른 엑셀 5개 병합·면적 분석·PPT 보고서까지 — 코워크 멀티파일 실습 총정리</title>
-    <link>https://mgan0320-rgb.github.io/posts/claude-cowork-excel-merge-analysis/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-cowork-excel-merge-analysis/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>클로드랑 친해지기</category>
-    <description>양식이 다른 엑셀 5개(팀1~팀5, 계획안 A~E)를 하나로 합쳐 목표 대비 면적 배분을 분석하고, 같은 데이터를 다시 만들지 않고 PPT 7장 보고서까지 만드는 코워크 멀티파일 실습 총정리입니다. 열 이름(면적/㎡/전용면적(평)/규모)·날짜 형식 5종·단위(㎡/평)·팀 고유 열이 제각각인 파일을 '의미 매핑'으로 표준 열 15개에 통일하고, 깨진 수식(합계가 마지막 행을 빠뜨림, #VALUE!, 빈 달성률)까지 찾아내는 구조 파악부터 규칙 기반 병합(통합 데이터·전체 요약·팀별 요약·면적 분석), 차트와 인사이트, 엑셀→PPT 크로스 워크플로우까지 4단계로 시연했습니다. 35건 실측 결과 총 계획면적 21,232.3㎡ vs 목표 21,538.0㎡(달성률 98.6%), 부족 13·적정 11·초과 11건이며, 모든 수치·파일은 실습용 가상 데이터(비식별)입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-excel-merge-analysis/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[클로드랑 친해지기 ⑪] 커넥터: 에이전트에게 손과 발 달아 주기 — Gmail·Notion·Canva 연결과 MCP 기초</title>
-    <link>https://mgan0320-rgb.github.io/posts/claude-connectors-mcp-intro/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-connectors-mcp-intro/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>클로드랑 친해지기</category>
-    <description>⑩편까지는 로컬 폴더 안에서 파일을 넘겨받아 분석했습니다. ⑪편은 에이전트에게 '손과 발'을 달아 주는 커넥터 이야기입니다. 사람이 하던 복사·붙여넣기 병목을 없애고 Gmail·Notion·Canva 같은 외부 서비스에 직접 연결하는 개념, 커넥터 뒤의 MCP(Model Context Protocol)를 와이파이 공유기와 OAuth로 이해하기, Before/After 비교, 공식 커넥터 디렉터리와 카테고리, Claude 데스크톱 연결 4단계, 커스텀 커넥터(Add custom connector)와 카카오톡 '나에게 보내기' MCP 예고까지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-connectors-mcp-intro/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>

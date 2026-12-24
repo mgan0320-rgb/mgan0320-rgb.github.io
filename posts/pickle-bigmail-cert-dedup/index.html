@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[피클 사례 ㉞] 만료 하루 전 대용량메일 자동 확보 — 인증번호 다운로드와 드라이브 중복 확인 | 미지안 건축사사무소</title>
+<meta name="description" content="2026-12-23 밤 하트비트가 내일(12-24) 만료인 점검보고서 2건을 발견해, Gmail 첨부(11.7MB)와 대용량메일 링크·인증..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/pickle-bigmail-cert-dedup/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[피클 사례 ㉞] 만료 하루 전 대용량메일 자동 확보 — 인증번호 다운로드와 드라이브 중복 확인 | 미지안 건축사사무소" />
+<meta property="og:description" content="2026-12-23 밤 하트비트가 내일(12-24) 만료인 점검보고서 2건을 발견해, Gmail 첨부(11.7MB)와 대용량메일 링크·인증..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-bigmail-cert-dedup/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/pickle-bigmail-cert-dedup/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[피클 사례 ㉞] 만료 하루 전 대용량메일 자동 확보 — 인증번호 다운로드와 드라이브 중복 확인 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="2026-12-23 밤 하트비트가 내일(12-24) 만료인 점검보고서 2건을 발견해, Gmail 첨부(11.7MB)와 대용량메일 링크·인증..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-bigmail-cert-dedup/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=85c06a7811" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
+      <h1 class="post-title">[피클 사례 ㉞] 만료 하루 전 대용량메일 자동 확보 — 인증번호 다운로드와 드라이브 중복 확인</h1>
+      <p class="post-summary">2026-12-23 밤 하트비트가 내일(12-24) 만료인 점검보고서 2건을 발견해, Gmail 첨부(11.7MB)와 대용량메일 링크·인증번호(75.1MB)로 내려받았습니다. 이어 구글 드라이브에 같은 바이트 크기의 파일이 이미 있는 것을 확인해 중복 업로드를 생략한 기록입니다.</p>
+      <p class="post-meta"><span>약 5분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 만료 하루 전, 파일은 아직 없었다</a></li><li><a href="#sec2">2. 두 보고서, 두 경로</a></li><li><a href="#sec3">3. 인증번호 다운로드</a></li><li><a href="#sec4">4. 드라이브에 이미 있었다</a></li><li><a href="#sec5">5. 받았는지와 있는지는 다른 질문이다</a></li><li><a href="#sec6">6. 하트비트는 이렇게 확인한다</a></li><li><a href="#sec7">7. 숫자로 보면</a></li><li><a href="#sec8">8. 배운 것 — 만료 전에 받아 두는 법</a></li><li><a href="#sec9">9. 지킬 선 — 이름과 번호는 남기지 않는다</a></li><li><a href="#sec10">10. 다음에 쓸 체크리스트</a></li><li><a href="#sec11">11. 근거·한계</a></li><li><a href="#sec12">12. 마무리 — 만료 하루 전, 조용히 확보</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>점검보고서는 메일로 옵니다. 그런데 <strong>대용량 첨부 링크는 만료일이 있습니다.</strong> 만료 하루 전까지 아무도 열지 않으면, 파일은 그냥 사라집니다. 이번 ㉞편은 2026년 12월 23일 밤, 하트비트가 만료 하루 전 보고서 두 건을 찾아 내려받고, 드라이브에 이미 같은 파일이 있는지까지 확인한 기록입니다.</p>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-23 하트비트 작업 기록을 근거로 썼습니다. 업체·리조트·담당자 이름, 인증번호, 계정 주소는 모두 <code>○○</code>로 가렸고, 메일 본문이 아니라 첨부 파일의 크기·쪽수만 확인했습니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/cover.jpg" alt="표지 — 만료 하루 전 대용량메일 자동 확보" loading="lazy" decoding="async" /></button><figcaption>표지 — 만료 하루 전 대용량메일 자동 확보</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-01.jpg" alt="슬라이드 1 — 만료 하루 전 대용량메일 자동 확보" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 만료 하루 전 대용량메일 자동 확보</figcaption></figure>
+<h2 id="sec1">1. 만료 하루 전, 파일은 아직 없었다</h2>
+<p>12월 23일 21시 36분, 정기 하트비트가 돌았습니다. 하트비트는 Gmail 네 계정의 하루치 메일, 네이버 받은편지함, 구글 캘린더 이틀치를 훑습니다. 그 목록에서 <strong>12월 24일이 다운로드 기한인 점검보고서 2건</strong>이 아직 <code>downloads/</code>에 없는 것을 발견했습니다.</p>
+<p>기한까지는 <strong>하루</strong>. 이 상태로 지나면 링크가 죽고, 다시 받으려면 발주처에 요청해야 합니다. 하트비트는 그 자리에서 두 파일을 받기 시작했습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-02.jpg" alt="슬라이드 2 — 만료 하루 전, 파일은 아직 없었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 만료 하루 전, 파일은 아직 없었다</figcaption></figure>
+<h2 id="sec2">2. 두 보고서, 두 경로</h2>
+<p>두 보고서는 같은 기관에서 왔지만, 받는 길이 달랐습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>보고서</th><th>크기</th><th>받은 길</th></tr></thead><tbody><tr><td>기계설비성능점검보고서</td><td>11.7MB (11,727,114바이트)</td><td>12-17 메일의 <strong>첨부파일</strong></td></tr><tr><td>정밀안전점검 보고서</td><td>75.1MB (75,102,943바이트) · PDF 18쪽</td><td><strong>대용량메일 링크 + 인증번호</strong></td></tr></tbody></table></div>
+<p>첫 번째는 메일 첨부라서 그대로 내려받았습니다. 두 번째는 메일 본문에 링크만 있고, 실제 파일은 <strong>대용량메일 페이지</strong>에 있었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-03.jpg" alt="슬라이드 3 — 두 보고서, 두 경로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 두 보고서, 두 경로</figcaption></figure>
+<h2 id="sec3">3. 인증번호 다운로드</h2>
+<p>대용량메일은 링크만 열어서는 받을 수 없습니다. <strong>인증번호 6자리</strong>를 다운로드 요청에 함께 보내야 파일이 옵니다. 하트비트가 메일에 적힌 인증번호를 링크의 다운로드 주소로 보내, 75,102,943바이트짜리 PDF를 <code>downloads/</code>에 받았습니다. 받은 뒤에는 <strong>크기와 쪽수(18쪽)</strong> 를 확인했습니다.</p>
+<ul><li>링크만으로는 열리지 않습니다 — 인증번호를 보내야 파일이 옵니다</li><li>받은 파일은 크기로 확인합니다 — 11,727,114 · 75,102,943바이트</li><li>정밀안전점검 보고서는 <strong>PDF 18쪽</strong>이었습니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-04.jpg" alt="슬라이드 4 — 인증번호 다운로드" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 인증번호 다운로드</figcaption></figure>
+<h2 id="sec4">4. 드라이브에 이미 있었다</h2>
+<p>내려받은 다음, 구글 드라이브에서 같은 보고서가 이미 있는지 검색했습니다. 결과는 이랬습니다.</p>
+<ul><li><strong>기계설비성능점검보고서</strong> — 드라이브 「도면, 보고서, 자료」 폴더에 같은 크기(11,727,114바이트)로 이미 존재</li><li><strong>정밀안전점검 보고서</strong> — 같은 폴더에 같은 크기(75,102,943바이트)로 이미 존재</li></ul>
+<p>두 파일 모두 <strong>이미 드라이브에 있는 것</strong>과 <strong>바이트 크기가 정확히 같은 것</strong>을 확인했습니다. 그래서 업로드는 하지 않았습니다. 이미 있는 파일을 한 번 더 올리면 폴더에 사본이 쌓이고, 나중에 어느 것이 최신인지 헷갈립니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-05.jpg" alt="슬라이드 5 — 드라이브에 이미 있었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 드라이브에 이미 있었다</figcaption></figure>
+<h2 id="sec5">5. 받았는지와 있는지는 다른 질문이다</h2>
+<p>이 밤의 작업은 질문 두 개에 답한 것입니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>질문</th><th>답</th><th>한 일</th></tr></thead><tbody><tr><td>만료 전에 <strong>받았는가?</strong></td><td>아니오</td><td>첨부·대용량메일 인증번호로 내려받기</td></tr><tr><td>드라이브에 <strong>이미 있는가?</strong></td><td>예</td><td>같은 크기 확인 → 업로드 생략</td></tr><tr><td>사용자에게 <strong>알릴 일인가?</strong></td><td>아니오</td><td>조용히 넘김</td></tr></tbody></table></div>
+<p>받았는지와 있는지는 다르고, 있는 것은 올리지 않는 것이 맞습니다. 확인할 일이 없으면 알림도 없이 조용히 넘어갑니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-06.jpg" alt="슬라이드 6 — 받았는지와 있는지는 다른 질문이다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 받았는지와 있는지는 다른 질문이다</figcaption></figure>
+<h2 id="sec6">6. 하트비트는 이렇게 확인한다</h2>
+<p>하트비트는 12시간마다 도는 정기 작업입니다. 이번 회차에서 한 일은 이렇습니다.</p>
+<ol><li>Gmail 네 계정의 하루치 메일 목록을 읽는다</li><li>네이버 받은편지함과 구글 캘린더 이틀치를 확인한다</li><li><strong>기한이 가까운 첨부·다운로드 항목</strong>을 먼저 찾는다</li><li>아직 확보하지 않은 것을 받고, 이미 있는 것은 건너뛴다</li></ol>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-07.jpg" alt="슬라이드 7 — 하트비트는 이렇게 확인한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 하트비트는 이렇게 확인한다</figcaption></figure>
+<h2 id="sec7">7. 숫자로 보면</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>수</th></tr></thead><tbody><tr><td>만료 하루 전 보고서</td><td>2건</td></tr><tr><td>기계설비성능점검보고서</td><td>11.7MB</td></tr><tr><td>정밀안전점검 보고서</td><td>75.1MB · 18쪽</td></tr><tr><td>드라이브에 이미 있던 파일</td><td>2/2</td></tr><tr><td>중복 업로드</td><td>0건</td></tr><tr><td>하트비트 주기</td><td>12시간</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-08.jpg" alt="슬라이드 8 — 숫자로 보면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 숫자로 보면</figcaption></figure>
+<h2 id="sec8">8. 배운 것 — 만료 전에 받아 두는 법</h2>
+<ul><li><strong>만료일은 달력이 아니라 파일 목록으로 본다</strong> — 만료 예정 항목을 먼저 찾습니다</li><li><strong>용량이 크면 대용량메일 링크와 인증번호</strong> — 링크만으로는 열리지 않습니다</li><li><strong>올리기 전에 바이트 크기로 중복을 본다</strong> — 크기가 같으면 같은 파일입니다</li><li><strong>확인할 일이 없으면 알림도 없다</strong> — 조용히 끝내는 것도 일의 일부입니다</li></ul>
+<p>하트비트가 다른 아침 점검에서 어떻게 도는지는 <a href="/posts/pickle-lifecycle-morning-check/">⑰편</a>, 정해진 시각에 도는 감시 작업은 <a href="/posts/pickle-g2b-daily-watch/">⑮편</a>에 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-09.jpg" alt="슬라이드 9 — 배운 것: 만료 전에 받아 두는 법" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 배운 것: 만료 전에 받아 두는 법</figcaption></figure>
+<h2 id="sec9">9. 지킬 선 — 이름과 번호는 남기지 않는다</h2>
+<ul><li>인증번호·사업장·리조트 이름·담당자 이름은 <code>○○</code>로 가립니다</li><li>메일 <strong>본문이 아니라 첨부 파일</strong>을 확인합니다</li><li>받은 파일은 <code>downloads/</code>에 보관하고, 드라이브에는 중복이 없을 때만 올립니다</li><li>하트비트 주기는 12시간 그대로 유지합니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-10.jpg" alt="슬라이드 10 — 지킬 선: 이름과 번호는 남기지 않는다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 지킬 선: 이름과 번호는 남기지 않는다</figcaption></figure>
+<h2 id="sec10">10. 다음에 쓸 체크리스트</h2>
+<ul><li>□ 만료 하루 전 항목을 먼저 찾았나</li><li>□ 첨부와 대용량메일 두 경로를 모두 봤나</li><li>□ 받은 파일의 크기·쪽수를 확인했나</li><li>□ 드라이브에 같은 크기의 파일이 있는지 봤나</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-11.jpg" alt="슬라이드 11 — 다음에 쓸 체크리스트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 다음에 쓸 체크리스트</figcaption></figure>
+<h2 id="sec11">11. 근거·한계</h2>
+<ul><li><strong>근거</strong> — 2026-12-23 21:36 하트비트 작업 기록</li><li><strong>확인한 것</strong> — 기한 12-24 · 2건 · 11.7MB · 75.1MB(18쪽) · 드라이브 동일 크기 2/2 · 업로드 0건</li><li><strong>한계</strong> — 보고서 내용 자체는 열어 검토하지 않았고, 12-24 낮에 사용자에게 짧게 알리는 일이 남아 있습니다</li><li><strong>비식별</strong> — 업체·리조트·담당자 이름, 인증번호, 계정 주소는 싣지 않았습니다</li></ul>
+<h2 id="sec12">12. 마무리 — 만료 하루 전, 조용히 확보</h2>
+<p>받을 수 있을 때 받고, 이미 있으면 올리지 않습니다. <strong>&quot;받았는가&quot;와 &quot;있는가&quot;를 나눠서 답하면, 만료 하루 전의 밤은 조용히 끝납니다.</strong> 파일은 <code>downloads/</code>에, 드라이브는 사본 없이 그대로 남았습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-bigmail-cert-dedup/slide-12.jpg" alt="슬라이드 12 — 마무리: 만료 하루 전, 조용히 확보" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 마무리: 만료 하루 전, 조용히 확보</figcaption></figure>
+      </div>
+      <div class="post-tags"><span class="tag">#피클</span><span class="tag">#Pickle</span><span class="tag">#대용량메일</span><span class="tag">#인증번호</span><span class="tag">#Gmail</span><span class="tag">#구글 드라이브</span><span class="tag">#다운로드</span><span class="tag">#중복 확인</span><span class="tag">#정기점검</span><span class="tag">#하트비트</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="pickle-bigmail-cert-dedup" data-title="[피클 사례 ㉞] 만료 하루 전 대용량메일 자동 확보 — 인증번호 다운로드와 드라이브 중복 확인">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="pickle-bigmail-cert-dedup" data-title="[피클 사례 ㉞] 만료 하루 전 대용량메일 자동 확보 — 인증번호 다운로드와 드라이브 중복 확인">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-pickle-bigmail-cert-dedup">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-pickle-bigmail-cert-dedup" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-pickle-bigmail-cert-dedup">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-pickle-bigmail-cert-dedup" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 24. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/pickle-mail-failover-committee-apply/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [피클 사례 ㉝] 지메일 예약 실패 시 네이버 메일로 우회 — 기관 위원회 응모 서류 발송기</span></a>
+        <a class="postnav-item" href="/posts/pickle-47posts-marathon-fallback/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; [피클 사례 ㉟] 미발행 47편 발행 마라톤 — 구글 프록시 장애 우회와 275편 달성기</span></a>
+      </nav>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=c20b17a8e8" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
