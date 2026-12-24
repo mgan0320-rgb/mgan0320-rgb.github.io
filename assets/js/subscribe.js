@@ -6,6 +6,20 @@
 */
 (function () {
   'use strict';
+
+  // 전자책 배너의 '출간 알림 뉴스레터 구독' 버튼: 구독란으로 부드럽게 스크롤하고 이메일 칸에 포커스
+  var cta = document.querySelector('[data-ebook-subscribe]');
+  if (cta) {
+    cta.addEventListener('click', function (event) {
+      var section = document.getElementById('subscribe');
+      if (!section) return;
+      event.preventDefault();
+      section.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var input = document.getElementById('subscribe-email');
+      if (input) window.setTimeout(function () { input.focus({ preventScroll: true }); }, 450);
+    });
+  }
+
   var form = document.querySelector('.subscribe-form');
   if (!form) return;
   var api = (form.getAttribute('data-api') || '').trim();

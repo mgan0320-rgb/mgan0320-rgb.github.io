@@ -274,6 +274,47 @@ def subscribe_band():
 </div></section>'''
 
 
+# ---- 전자책 시리즈 안내 배너 (홈·글 상세 하단) ----
+# 부크크 출간 준비 중인 책이다. 구매 링크는 심사·출간 뒤에 넣는다.
+EBOOK_CTA = {
+    "eyebrow": "부크크 출간 준비 중",
+    "title": "📚 미지안 AI 실무 전자책 5권 시리즈",
+    "lead": "건축 실무에 AI를 붙여 온 기록을 권별로 묶었습니다. 지금은 부크크 출간 준비(심사 대기) 중이며, "
+            "<strong>출간 소식과 새 실무 사례는 아래 뉴스레터로 가장 먼저 보내드립니다.</strong>",
+    "books": [
+        ("총론", "건축사 AI 에이전트 협업의 기술", "14,900원 예정"),
+        ("1권", "건축물 정기점검 × AI 실무", "14,900원 예정"),
+        ("2권", "건축물 해체공사 × AI 실무", "14,900원 예정"),
+        ("3권", "건축사를 위한 클로드 업무 자동화", "12,900원 예정"),
+        ("4권", "건축사를 위한 피클 업무 자동화 실무", "14,900원 예정"),
+    ],
+    "note": "정가와 출간 일정은 부크크 심사 결과에 따라 달라질 수 있습니다.",
+}
+
+
+def ebook_cta():
+    """전자책 5권 시리즈 + 뉴스레터 구독·강의 문의 버튼이 담긴 카드형 배너."""
+    books = "".join(
+        f'<li><span class="ebook-no">{esc(no)}</span>'
+        f'<span class="ebook-name">{esc(name)}</span>'
+        f'<span class="ebook-price">{esc(price)}</span></li>'
+        for no, name, price in EBOOK_CTA["books"]
+    )
+    return f'''<section class="ebook-cta" aria-labelledby="ebook-cta-title"><div class="shell">
+  <div class="ebook-card">
+    <p class="rubric"><span class="dot"></span>{esc(EBOOK_CTA["eyebrow"])}</p>
+    <h2 id="ebook-cta-title">{esc(EBOOK_CTA["title"])}</h2>
+    <p class="ebook-lead">{EBOOK_CTA["lead"]}</p>
+    <ol class="ebook-list">{books}</ol>
+    <div class="ebook-actions">
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe>출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/">강의·컨설팅 문의</a>
+    </div>
+    <p class="ebook-note">{esc(EBOOK_CTA["note"])}</p>
+  </div>
+</div></section>'''
+
+
 def analytics_api():
     return ANALYTICS.get("api", "").strip()
 
@@ -1118,6 +1159,7 @@ def page_home(posts):
         SITE["url"] + "/", SITE["url"] + default_hero["img"],
         stylesheet="home.css",
     )
+    body = body.replace("</main>", ebook_cta() + "\n</main>", 1)
     (ROOT / "index.html").write_text(intro + field_layout(body), encoding="utf-8")
 
 
@@ -1539,6 +1581,7 @@ def page_posts(posts):
         {nav_item(prev_post, '이전 글', '&larr;')}
         {nav_item(next_post, '다음 글', '&rarr;')}
       </nav>
+      {ebook_cta()}
     </div>
   </article>
 </main>

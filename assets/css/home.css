@@ -507,3 +507,33 @@ body.lightbox-open { overflow: hidden; }
 @media (max-width: 480px) {
   .subscribe-row { flex-direction: column; }
 }
+
+/* ---- 전자책·강의 안내 배너 (홈·글 하단) ---- */
+.ebook-cta { padding-block: clamp(30px, 4.2vw, 58px) clamp(8px, 1.8vw, 22px); }
+.ebook-cta .shell { width: min(1240px, 90%); }
+.post-wrap .ebook-cta { padding-block: 20px 8px; }
+.post-wrap .ebook-cta .shell { width: 100%; }
+.ebook-card { padding: clamp(24px, 3.4vw, 44px) clamp(20px, 3.4vw, 44px); background: #fff; border: 1px solid var(--rule); border-top: 4px solid var(--accent); border-radius: 3px; }
+.ebook-card .rubric { margin-bottom: 10px; }
+.ebook-card h2 { margin: 0 0 12px; font-size: clamp(23px, 2.3vw, 31px); line-height: 1.4; letter-spacing: -.04em; }
+.ebook-lead { max-width: 46em; color: #2c3d49; font-size: 18px; line-height: 1.8; }
+.ebook-lead strong { color: var(--ink); font-weight: 700; }
+.ebook-list { margin: 24px 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.ebook-list li { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 13px 2px; border-bottom: 1px solid var(--rule); }
+.ebook-no { color: var(--accent); font-size: 14.5px; font-weight: 700; white-space: nowrap; letter-spacing: -.01em; }
+.ebook-name { color: var(--ink); font-size: 18px; font-weight: 650; line-height: 1.55; letter-spacing: -.02em; }
+.ebook-price { color: var(--muted); font-size: 15.5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ebook-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.ebook-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 24px; border: 1px solid var(--ink); border-radius: 2px; background: #fff; color: var(--ink); font-size: 17px; font-weight: 700; }
+.ebook-btn:hover { background: var(--ink); color: #fff; text-decoration: none; }
+.ebook-btn.is-primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+.ebook-btn.is-primary:hover { border-color: #87341f; background: #87341f; }
+.ebook-note { margin-top: 14px; color: var(--muted); font-size: 14px; line-height: 1.65; }
+@media (max-width: 620px) {
+  .ebook-lead { font-size: 17px; }
+  .ebook-list li { grid-template-columns: minmax(0, 1fr) auto; row-gap: 1px; }
+  .ebook-no { grid-column: 1 / -1; }
+  .ebook-name { font-size: 17.5px; }
+  .ebook-price { font-size: 14.5px; }
+  .ebook-btn { width: 100%; }
+}
