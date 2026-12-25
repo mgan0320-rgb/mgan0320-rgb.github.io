@@ -6,7 +6,52 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>"[피클 실무] 홈페이지 21편 슬라이드 리뉴얼 완결 — 정기점검 10편·AI 11편에 12장씩, 새벽 4시 32분의 마지막 5편"</title>
+    <link>https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 15일 오후 "텍스트뿐인 글"을 다듬어 달라는 요청으로 홈페이지를 전수 점검해 슬라이드가 빠진 21편(정기점검 AI 10편·AI 건축·업무 활용 11편)을 찾았습니다. 1차 10편을 끝내고 2차 11편은 6편까지 마친 뒤 제미나이 노트북 일일 한도로 멈췄고, 자정이 지나 한도가 풀린 새벽 4시 32분에 잔여 5편을 올려 21편을 완결했습니다. 편당 12장, 모두 라이브 200 확인까지 마친 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-21posts-slides-renewal/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 해체계획서 5편 비식별화와 이관 글 대정리 — 표지·첨부 PDF 81쪽까지 가리고, 21편은 지우고 14편은 다시 썼다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/website-anonymize-and-migration-cleanup/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-anonymize-and-migration-cleanup/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 14일 하루 동안 홈페이지를 대대적으로 정리했습니다. 해체계획서 5편에 남은 지명·공사금액 42곳을 ○○으로 바꾸고 슬라이드 3장을 다시 그렸으며, 첨부 발췌 PDF 5부 81쪽을 전부 렌더링해 검수하고 위성사진 1쪽도 덮었습니다. 같은 날 네이버 블로그에서 옮겨 온 글은 양성화 4편·해체 7편·AI 3편을 새로 쓰고 21편을 삭제해, 그날 저녁 기준 홈페이지가 145편(AI 43편)으로 정리됐습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-anonymize-and-migration-cleanup/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] AI 건축·업무 활용 51편을 2단 세부 탭으로 — 정기점검 15 · 해체·감리 3 · 설계공모·LLM 20 · 피클 실무 13"</title>
+    <link>https://mgan0320-rgb.github.io/posts/website-ai-category-subtabs/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-ai-category-subtabs/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 14일, 50편을 넘긴 AI 분류에서 필요한 글을 찾기 어렵다는 말에 세 가지 안을 카드로 올렸고, 대분류는 그대로 두고 AI 분류 안에만 2단 세부 탭을 두는 안으로 정해졌습니다. 51편을 정기점검 AI 15·해체·감리 AI 3·설계공모·LLM 20·피클 실무 13으로 나눠 배포하고, 홈에는 AI 분류를 눌렀을 때만 51편이 열리게 했으며, 세부분류가 빠진 글은 빌드가 멈추도록 검사를 넣었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-ai-category-subtabs/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 직접 하실 일만 추려 다섯 묶음으로 — 일정·서명·마감을 다시 조회해 만든 카드, 6쪽 인쇄용 PDF, 예약 1건"</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-owner-todo-card-print/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-owner-todo-card-print/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 12일 "내가 지금 해야 할 것만 정리해 달라"는 말에 기억으로 답하지 않고 노션과 구글 캘린더를 다시 조회했습니다. 오늘·내일, 겹친 일정, 서명·날인·확인, 직접 하셔야 하는 것, 마감 있는 미결 — 다섯 묶음으로 카드를 만들고, 말로만 한 서류 2종(각 3쪽)은 6쪽 인쇄용 PDF로 합쳐 두었습니다. 그날 조용한 점검에서 구글 사이트맵 확인 예약도 하나 걸었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-owner-todo-card-print/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 생애이력 3사 계정을 금고에 담다 — 미지안·에스에이·이립, 브라우저 인계로 로그인하고 아침 8시로 잇다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-lifecycle-3accounts-8am/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-lifecycle-3accounts-8am/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 12일, 건축물 생애이력 관리시스템의 회사 계정 세 개(미지안·에스에이·이립)를 브라우저 인계로 차례로 로그인하고, 세움터 계정까지 금고의 이름 붙인 비밀값으로 저장했습니다. 같은 날 매일 아침 8시에 세 회사의 신규 점검현황을 확인해 드라이브와 대장·배치도까지 세팅하는 예약을 걸었고, 업무·마감 보드에는 '진행 중' 상태를 더했습니다. 12월 14일 첫 실행에서 에스에이 신규 1건이 나왔습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-lifecycle-3accounts-8am/cover.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>"[대가 실무] 설계용역 산출내역서에서 건축공사 원가계산·입찰가까지 — 제안서 뒤에 숫자가 붙는 순서"</title>
     <link>https://mgan0320-rgb.github.io/posts/construction-cost-and-bid-price/</link>
@@ -321,51 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026년 12월 24일, 홈페이지에 쌓아 온 기록을 묶은 부크크 전자책 5권의 3D 표지를 한 톤으로 통일하고, 실무 4권을 임시서재(747627·747630·747633·747636)에 올린 뒤, 심사 중이던 총론(747529)을 무료로 제출취소해 새 번호 747660으로 다시 표지를 입혀 심사 제출했습니다. 표지 규격·EPUB 재빌드·심사 제출 한도(동시 1권)까지 작업 기록 그대로입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bookk-5vols-3d-cover-submit/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] '하루 5분·월 수천만 원 AI 부업' 팩트체크 — 영상 속 세 가지 착시와 진짜 자동화 전략"</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-ai-side-hustle-factcheck/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-ai-side-hustle-factcheck/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 24일 공유된 "하루 5분·월 수천만 원 AI 부업" 영상을 실제 가능한 범위에서 점검했습니다. 실무 자동화는 되지만, 다중 계정 어뷰징은 계정 정지로 돌아오고, 매출과 수수료는 다른 숫자이며, 로그인과 무료 한도는 봇을 막습니다. 남의 링크를 도배하는 대신 홈페이지 283편·전자책 5권·뉴스레터로 이어지는 유입 동선을 작게 시험한 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-ai-side-hustle-factcheck/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지"</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-newsletter-dopost-redeploy-fix/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-newsletter-dopost-redeploy-fix/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 24일, 홈페이지 구독 폼은 "확인 메일을 보냈습니다"라고 떴지만 시트에는 행이 없고 메일도 오지 않았습니다. no-cors fetch는 응답을 읽지 못해 실패해도 성공 문구를 띄웁니다. 응답 본문에서 getSheetByName 오류를 찾아내고, 편집기에서 고친 코드가 웹앱 배포에 반영되지 않았다는 원인을 확인한 뒤 새 버전으로 재배포해 시트 기록·확인 메일까지 검증한 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-newsletter-dopost-redeploy-fix/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 2027 수익화 구조와 플랫폼 7곳 수수료 비교 — 노가다 삭제·실수 방지·실무 근거에서 현금화까지"</title>
-    <link>https://mgan0320-rgb.github.io/posts/ai-2027-monetization-platform-comparison/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-2027-monetization-platform-comparison/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 24일 각 사 공개 페이지에서 확인한 수수료로 부크크·크몽·네이버 프리미엄콘텐츠·자체 홈페이지·스마트스토어·유페이퍼·탈잉 7곳을 비교했습니다. 건축 분야에서 지갑이 열리는 세 가지 — 노가다 삭제 도구, 실수·벌금 방지 알림, 바로 베껴 쓰는 실무 근거 — 를 기준으로 단품 패키지·사무소 B2B·2027년 1분기 12주 실행 순서와 중단 기준까지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-2027-monetization-platform-comparison/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 피클·ChatGPT·뮤즈 기록을 한 스키마로 — 노션 기록 DB 3종 통합과 ChatGPT 3년치 소급기"</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-three-ai-notion-record-db-sync/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-three-ai-notion-record-db-sync/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 24일, 노션 `서재원 ai` 아래에 피클·ChatGPT·뮤즈 세 AI의 기록을 같은 7개 속성 스키마로 담는 DB 3종을 만들었습니다. 피클 기록 142건(오늘 10건 + 소급 132건), ChatGPT 기록 468행(최근 대화 957건에서 선별한 387행 + 프로젝트 80행 + 첫 행), 뮤즈 기록 12행 이관. 기록 → 선별 → 발행 파이프라인과 소급 입력의 한계까지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-three-ai-notion-record-db-sync/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[양성화] 다세대주택 11번째 사전검토 — 전유 52.16 + 위반 5.00 = 57.16㎡, 이웃 세대 11㎡가 남긴 숙제"</title>
-    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-multifamily-case-11-neighbor-review/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-multifamily-case-11-neighbor-review/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>위반건축물 양성화</category>
-    <description>2026년 12월 24일 상담에서 시작해 표제부·전유부까지 확인한 다세대주택 한 세대의 양성화 사전검토입니다. 기존 전유 52.16㎡에 위반 증축 5.00㎡를 더한 57.16㎡로 다세대 세대당 85㎡ 이하 요건을 충족했고 여유는 27.84㎡입니다. 다만 같은 건물 다른 세대에도 별도 위반 증축 11㎡가 등재돼 있어 단독 양성화·건축물대장 정리 범위는 관할청 협의가 필요한 조건부 사안입니다. 지번·호수·기관·연락처는 모두 ○○로 가렸습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
