@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>개인정보처리방침 | 잠금화면 퀴즈</title>
+<meta name="description" content="잠금화면 퀴즈 앱의 개인정보처리방침. 기기에만 저장되는 학습 기록, 접근 권한의 용도, Google AdMob 광고 안내, 문의처를 담았습니다." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/privacy/lockscreen-quiz/" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="개인정보처리방침 | 잠금화면 퀴즈" />
+<meta property="og:description" content="잠금화면 퀴즈 앱의 개인정보처리방침. 기기에만 저장되는 학습 기록, 접근 권한의 용도, Google AdMob 광고 안내, 문의처를 담았습니다." />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/privacy/lockscreen-quiz/" />
+<meta property="og:locale" content="ko_KR" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<style>
+:root {
+  --ink: #172b3b;
+  --muted: #52606a;
+  --accent: #a24027;
+  --rule: #c9cfcc;
+  --paper: #f7f6f0;
+  --card: #ffffff;
+  --tint: #eef2f1;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 16px; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Pretendard Variable", Pretendard, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  font-size: 19px;
+  line-height: 1.8;
+  letter-spacing: -.012em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid #266cb4; outline-offset: 3px; }
+.wrap { width: min(880px, 90%); margin-inline: auto; }
+
+.top { border-bottom: 2px solid var(--ink); }
+.top-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-block: 16px; }
+.brand { display: inline-flex; flex-direction: column; gap: 2px; color: var(--ink); text-decoration: none; line-height: 1.25; }
+.brand b { font-size: 19px; font-weight: 760; letter-spacing: -.05em; }
+.brand small { font: 12.5px/1.2 Georgia, "Times New Roman", serif; letter-spacing: .08em; color: var(--muted); }
+.chip { display: inline-block; padding: 4px 14px; border: 1px solid var(--rule); border-radius: 999px; background: var(--card); font-size: 14px; font-weight: 650; letter-spacing: -.02em; }
+
+main { padding-block: clamp(32px, 6vw, 58px) clamp(44px, 7vw, 76px); }
+.rubric { display: flex; align-items: center; gap: 9px; margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .02em; color: var(--ink); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+h1 { margin: 14px 0 12px; font-size: clamp(32px, 6vw, 48px); line-height: 1.2; font-weight: 780; letter-spacing: -.05em; }
+.lead { margin: 0; max-width: 34em; color: var(--muted); font-size: clamp(17px, 2.4vw, 20px); line-height: 1.75; letter-spacing: -.022em; }
+
+.meta-card { margin: 26px 0 0; padding: 6px 22px; background: var(--card); border: 1px solid var(--rule); border-radius: 3px; }
+.meta-card > div { display: grid; grid-template-columns: 118px 1fr; gap: 4px 16px; padding-block: 11px; border-bottom: 1px solid #e3e6e3; }
+.meta-card > div:last-child { border-bottom: 0; }
+.meta-card dt { color: var(--muted); font-size: 15.5px; font-weight: 650; }
+.meta-card dd { margin: 0; font-size: 17px; font-weight: 600; }
+.meta-card code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; font-weight: 500; padding: 1px 6px; background: var(--tint); border-radius: 3px; }
+
+.toc { margin: 28px 0 0; padding: 18px 22px 20px; background: var(--card); border: 1px solid var(--rule); border-left: 5px solid var(--accent); border-radius: 3px; }
+.toc p { margin: 0 0 8px; font-size: 14.5px; font-weight: 700; color: var(--muted); letter-spacing: .02em; }
+.toc ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 24px; margin: 0; padding: 0; list-style: none; counter-reset: toc; font-size: 16.5px; line-height: 1.65; }
+.toc li { counter-increment: toc; }
+.toc a { display: inline-block; padding-block: 3px; color: var(--ink); text-decoration: none; }
+.toc a::before { content: counter(toc, decimal-leading-zero) " "; color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-size: .9em; margin-right: 2px; }
+.toc a:hover { text-decoration: underline; text-underline-offset: .22em; }
+
+section { margin-top: clamp(40px, 6vw, 58px); padding-top: clamp(22px, 4vw, 30px); border-top: 2px solid var(--ink); }
+h2 { display: flex; align-items: baseline; gap: 12px; margin: 0 0 14px; font-size: clamp(23px, 3.6vw, 29px); line-height: 1.35; font-weight: 760; letter-spacing: -.045em; }
+h2 .num { flex: none; color: var(--accent); font: 700 .82em/1 Georgia, "Times New Roman", serif; letter-spacing: 0; font-variant-numeric: lining-nums; }
+section p { margin: 0 0 12px; }
+section p:last-child, section ul:last-child { margin-bottom: 0; }
+h3 { margin: 22px 0 8px; font-size: 20px; line-height: 1.45; font-weight: 720; letter-spacing: -.035em; }
+ul { margin: 4px 0 14px; padding-left: 1.25em; }
+li { margin-block: 5px; }
+li::marker { color: var(--accent); }
+li b { font-weight: 700; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; padding: 1px 6px; background: var(--tint); border-radius: 3px; overflow-wrap: anywhere; }
+
+.key { margin: 18px 0 6px; padding: 18px 22px; background: var(--card); border: 1px solid var(--rule); border-left: 5px solid var(--accent); border-radius: 3px; }
+.key p { margin: 0; font-weight: 650; }
+
+.table-wrap { margin: 12px 0 10px; overflow-x: auto; border: 1px solid var(--rule); border-radius: 3px; background: var(--card); }
+table { width: 100%; border-collapse: collapse; font-size: 17px; line-height: 1.65; }
+th, td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid #e3e6e3; }
+thead th { background: var(--tint); font-size: 15px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; }
+tbody tr:last-child td { border-bottom: 0; }
+td:first-child { font-weight: 700; }
+td code { white-space: normal; word-break: break-all; }
+
+.contact-card { margin: 12px 0 0; padding: 6px 22px; background: var(--card); border: 1px solid var(--rule); border-radius: 3px; }
+.contact-card > div { display: grid; grid-template-columns: 150px 1fr; gap: 4px 16px; padding-block: 11px; border-bottom: 1px solid #e3e6e3; }
+.contact-card > div:last-child { border-bottom: 0; }
+.contact-card dt { color: var(--muted); font-size: 15.5px; font-weight: 650; }
+.contact-card dd { margin: 0; font-size: 17.5px; font-weight: 600; }
+
+.small { font-size: 16px; color: var(--muted); line-height: 1.75; }
+.effective { margin-top: 30px; padding: 14px 0 0; border-top: 1px solid var(--rule); font-size: 16.5px; font-weight: 650; color: var(--muted); }
+
+footer { border-top: 2px solid var(--ink); background: var(--card); }
+.foot { padding-block: 26px 34px; font-size: 15.5px; line-height: 1.7; color: var(--muted); }
+.foot p { margin: 4px 0 0; }
+.foot .back { display: inline-flex; align-items: center; min-height: 44px; font-size: 17px; font-weight: 700; color: var(--ink); }
+.foot .back::before { content: "←"; margin-right: 8px; color: var(--accent); }
+.foot > .foot p:first-of-type { margin-top: 10px; }
+.foot .copy { margin-top: 14px; font-size: 14px; }
+
+@media (max-width: 640px) {
+  body { font-size: 17.5px; }
+  .wrap { width: min(880px, 91%); }
+  .meta-card, .contact-card { padding-inline: 16px; }
+  .meta-card > div, .contact-card > div { grid-template-columns: 1fr; gap: 0; padding-block: 10px; }
+  .meta-card dt, .contact-card dt { font-size: 14px; }
+  .meta-card dd, .contact-card dd { font-size: 16.5px; }
+  .toc { padding-inline: 16px; }
+  .toc ol { grid-template-columns: 1fr; }
+  .key { padding: 15px 16px; }
+  .table-wrap { overflow-x: visible; border: 0; background: transparent; }
+  table, thead, tbody, tr, th, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { margin-bottom: 12px; padding: 12px 14px; background: var(--card); border: 1px solid var(--rule); border-radius: 3px; }
+  tbody td { padding: 6px 0; border-bottom: 1px dashed #dfe3df; font-size: 16.5px; }
+  tbody tr td:last-child { border-bottom: 0; }
+  tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; color: var(--muted); font-size: 13.5px; font-weight: 700; letter-spacing: .01em; }
+  tbody td:first-child { font-size: 18px; }
+  h3 { font-size: 19px; }
+}
+
+@media print {
+  body { background: #fff; font-size: 11.5pt; }
+  .top, .toc { display: none; }
+  section { break-inside: avoid-page; }
+  a { color: inherit; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="https://mgan0320-rgb.github.io/"><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></a>
+    <span class="chip">잠금화면 퀴즈 · 개인정보처리방침</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="rubric"><span class="dot"></span>Privacy Policy</p>
+  <h1>개인정보처리방침</h1>
+  <p class="lead">「잠금화면 퀴즈」 앱이 어떤 정보를 처리하고, 어떤 정보를 처리하지 않는지 알기 쉽게 안내합니다.</p>
+
+  <dl class="meta-card">
+    <div><dt>적용 대상</dt><dd>잠금화면 퀴즈 — Android 앱 (Google Play 스토어 제공)</dd></div>
+    <div><dt>패키지 이름</dt><dd><code>com.mijian.lockscreenquiz</code></dd></div>
+    <div><dt>제공·운영</dt><dd>미지안 건축사사무소 (MIGIAN Architects)</dd></div>
+    <div><dt>시행일</dt><dd>2026년 12월 25일</dd></div>
+  </dl>
+
+  <nav class="toc" aria-label="목차">
+    <p>목차</p>
+    <ol>
+      <li><a href="#s1">개요</a></li>
+      <li><a href="#s2">기기 안에만 저장하는 정보</a></li>
+      <li><a href="#s3">수집하지 않는 정보</a></li>
+      <li><a href="#s4">접근 권한과 사용 목적</a></li>
+      <li><a href="#s5">광고와 제3자 서비스</a></li>
+      <li><a href="#s6">정보의 보관과 파기</a></li>
+      <li><a href="#s7">이용자의 권리와 행사 방법</a></li>
+      <li><a href="#s8">아동의 개인정보</a></li>
+      <li><a href="#s9">방침의 변경</a></li>
+      <li><a href="#s10">문의처</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <h2><span class="num">01</span>개요</h2>
+    <p>미지안 건축사사무소(이하 “회사”)는 Google Play 스토어에서 제공하는 모바일 앱 「잠금화면 퀴즈」(패키지 이름 <code>com.mijian.lockscreenquiz</code>, 이하 “앱”)를 운영하며, 이용자의 개인정보를 소중하게 생각합니다. 이 개인정보처리방침은 앱이 정보를 어떻게 처리하는지 이용자가 쉽게 확인할 수 있도록 안내합니다.</p>
+    <p>「잠금화면 퀴즈」는 화면을 켤 때마다 잠금화면에 기출·학습 문제를 한 문제씩 띄워 주는 학습 앱입니다. 문제 데이터는 앱 안에 내장되어 있습니다.</p>
+    <div class="key">
+      <p>잠금화면 퀴즈는 회원가입과 로그인이 없고, 회사가 운영하는 서버가 없습니다. 학습 기록은 이용자의 기기 안에만 저장되며 회사로 전송되지 않습니다. 다만 앱에 광고가 포함되는 경우에는 5항의 Google AdMob 관련 내용이 적용됩니다.</p>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2><span class="num">02</span>기기 안에만 저장하는 정보</h2>
+    <p>앱은 학습 기능을 제공하기 위해 아래 정보를 이용자의 기기 안에만 저장합니다. 회사는 이 정보를 수집하거나 외부로 전송하지 않습니다.</p>
+    <ul>
+      <li><b>학습 기록</b> — 오늘 푼 문제 수, 오늘 맞힌 문제 수, 전체 누적 푼 문제 수와 맞힌 문제 수(정답률 계산에 이용)</li>
+      <li><b>기능 설정</b> — 잠금화면 퀴즈를 켜 둔 상태인지 여부(켜기·끄기 상태)</li>
+    </ul>
+    <p>이 정보는 앱 전용 저장 공간(Android <code>SharedPreferences</code>)에 저장되며, 앱 밖으로 나가지 않습니다. 앱은 문제를 내려받거나 학습 기록을 보내기 위해 인터넷을 사용하지 않습니다. 현재 앱은 인터넷 접근 권한을 요청하지 않습니다. (앱에 광고가 포함되면 광고 게재를 위해 인터넷 접근 권한이 추가될 수 있습니다.)</p>
+    <h3>기기 백업 기능에 관하여</h3>
+    <p>이용자의 기기에서 Android의 자동 백업 기능을 켜 둔 경우, 위 설정과 학습 기록이 이용자 본인의 Google 계정 백업에 포함될 수 있습니다. 이는 Android 기기가 제공하는 백업 기능이며, 회사는 그 내용에 접근할 수 없습니다.</p>
+  </section>
+
+  <section id="s3">
+    <h2><span class="num">03</span>수집하지 않는 정보</h2>
+    <p>앱은 아래 정보를 수집하지 않습니다.</p>
+    <ul>
+      <li>이름, 이메일, 전화번호, 주소 등 계정·신원 정보 (회원가입과 로그인 절차가 없습니다)</li>
+      <li>위치 정보, 연락처, 사진·동영상, 파일, 통화·문자 기록, 마이크·카메라</li>
+      <li>앱 이용 기록의 외부 전송 (회사 서버가 없으며, 앱 분석 도구도 넣지 않았습니다)</li>
+    </ul>
+    <p>다만 앱에 광고가 포함되는 경우에는 아래 5항에 적은 정보가 Google AdMob을 통해 처리될 수 있습니다.</p>
+  </section>
+
+  <section id="s4">
+    <h2><span class="num">04</span>접근 권한과 사용 목적</h2>
+    <p>앱은 잠금화면에 문제를 띄우는 기능을 제공하기 위해 아래 Android 권한을 요청합니다. 모든 권한은 해당 기능을 위한 목적으로만 사용합니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">권한</th><th scope="col">Android 권한 이름</th><th scope="col">사용 목적</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="권한">다른 앱 위에 표시</td>
+            <td data-label="Android 권한 이름"><code>SYSTEM_ALERT_WINDOW</code></td>
+            <td data-label="사용 목적">잠금화면 위에 학습 문제 카드를 표시하기 위해 사용합니다. 이 권한을 허용하지 않으면 잠금화면 퀴즈 기능을 사용할 수 없습니다.</td>
+          </tr>
+          <tr>
+            <td data-label="권한">알림</td>
+            <td data-label="Android 권한 이름"><code>POST_NOTIFICATIONS</code></td>
+            <td data-label="사용 목적">퀴즈 모드가 켜져 있는 동안 상태 알림을 표시하기 위해 사용합니다. 알림에는 앱을 끄는 버튼이 함께 있습니다.</td>
+          </tr>
+          <tr>
+            <td data-label="권한">포그라운드 서비스</td>
+            <td data-label="Android 권한 이름"><code>FOREGROUND_SERVICE</code><br /><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
+            <td data-label="사용 목적">화면이 켜지는 것을 확인해 잠금화면에 문제를 띄우는 서비스를 실행하고 유지하기 위해 사용합니다.</td>
+          </tr>
+          <tr>
+            <td data-label="권한">화면 유지</td>
+            <td data-label="Android 권한 이름"><code>WAKE_LOCK</code></td>
+            <td data-label="사용 목적">문제를 표시할 때 화면을 켜고 유지하기 위해 사용합니다.</td>
+          </tr>
+          <tr>
+            <td data-label="권한">재부팅 후 시작</td>
+            <td data-label="Android 권한 이름"><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td data-label="사용 목적">기기를 다시 켰을 때, 이용자가 퀴즈 모드를 켜 두었던 경우에 한해 서비스를 자동으로 다시 시작하기 위해 사용합니다.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>앱은 위 권한을 다른 목적으로 사용하거나, 권한을 통해 다른 앱의 정보를 수집하지 않습니다. 권한은 Android 기기 설정에서 이용자가 언제든 허용하거나 해제할 수 있으며, 권한을 해제하면 해당 기능이 동작하지 않습니다.</p>
+  </section>
+
+  <section id="s5">
+    <h2><span class="num">05</span>광고와 제3자 서비스</h2>
+    <p>회사는 앱에 광고를 포함할 수 있으며, 이 경우 Google AdMob(Google LLC)을 광고 서비스로 이용할 수 있습니다. 앱에 광고가 포함되는 시점부터 이 항목이 적용됩니다.</p>
+    <ul>
+      <li><b>수집·이용될 수 있는 정보</b> — Google AdMob은 광고 게재와 광고 성과 측정을 위해 광고 ID(광고 식별자), 기기 정보(기기 모델, 운영체제 버전, 언어 설정 등), IP 주소, 광고 노출·클릭 기록 등을 수집·이용할 수 있습니다.</li>
+      <li><b>처리 주체</b> — 회사는 광고 ID 등을 직접 수집하거나 보관하지 않으며, Google이 수집한 정보는 Google의 개인정보처리방침에 따라 처리됩니다.</li>
+      <li><b>자세한 내용</b> — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 광고 기술 안내</a></li>
+    </ul>
+    <h3>광고 ID 재설정·삭제 방법</h3>
+    <p>이용자는 Android 기기 설정의 ‘광고’ 메뉴에서 광고 ID를 재설정하거나 삭제할 수 있고, 맞춤형 광고를 사용 중지할 수 있습니다. 경로는 기기와 Android 버전에 따라 다르며, 예를 들어 <b>설정 &gt; Google &gt; 모든 서비스 &gt; 광고</b> 또는 <b>설정 &gt; 개인정보 보호 &gt; 광고</b>에서 찾을 수 있습니다.</p>
+  </section>
+
+  <section id="s6">
+    <h2><span class="num">06</span>정보의 보관과 파기</h2>
+    <ul>
+      <li><b>기기 안의 정보</b> — 앱을 삭제하거나 Android 설정에서 앱 데이터를 삭제하면 학습 기록과 설정이 함께 삭제됩니다. 회사는 이 정보를 별도로 보관하지 않으므로, 회사가 보관하는 기기 내 정보의 보관 기간이나 파기 절차는 따로 없습니다.</li>
+      <li><b>문의로 받은 정보</b> — 이용자가 문의처로 전화나 이메일을 보낸 경우, 문의 확인과 답변에 필요한 범위에서만 그 내용을 처리하고 목적을 달성한 뒤 지체 없이 파기합니다. 이용자가 삭제를 요청하면 지체 없이 파기합니다.</li>
+      <li><b>광고 관련 정보</b> — Google AdMob을 통해 처리되는 정보의 보관과 파기는 Google의 개인정보처리방침에 따릅니다.</li>
+    </ul>
+  </section>
+
+  <section id="s7">
+    <h2><span class="num">07</span>이용자의 권리와 행사 방법</h2>
+    <ul>
+      <li>이용자는 기기 안에 저장된 학습 기록과 설정을 앱 삭제 또는 앱 데이터 삭제로 언제든 직접 삭제할 수 있습니다.</li>
+      <li>광고 ID는 Android 기기 설정의 ‘광고’ 메뉴에서 재설정하거나 삭제할 수 있습니다.</li>
+      <li>앱은 계정이 없으므로 회원 탈퇴 절차가 없으며, 앱을 삭제하면 기기 안의 모든 기록이 삭제됩니다.</li>
+      <li>회사가 보유한 정보(문의 과정에서 받은 연락처와 문의 내용 등)에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 아래 10항의 문의처로 연락하시면 지체 없이 조치합니다.</li>
+    </ul>
+  </section>
+
+  <section id="s8">
+    <h2><span class="num">08</span>아동의 개인정보</h2>
+    <p>앱은 만 14세 미만 아동을 주된 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다. 앱에는 회원가입이 없고 이름·이메일 등 개인정보를 입력하는 곳이 없으므로, 아동이 앱을 통해 개인정보를 제공할 방법은 없습니다.</p>
+    <p>문의 과정에서 아동의 개인정보가 제공된 사실을 알게 된 경우에는 지체 없이 삭제합니다. 만 14세 미만 아동의 법정대리인은 아래 문의처로 아동의 정보 삭제를 요청할 수 있습니다.</p>
+  </section>
+
+  <section id="s9">
+    <h2><span class="num">09</span>방침의 변경</h2>
+    <p>법령, Google Play 정책, 앱 기능의 변경(광고 도입 등)에 따라 이 개인정보처리방침을 개정할 수 있습니다. 개정할 때에는 바뀐 내용과 시행일을 이 페이지에 게시하며, 이용자의 권리에 중요한 변경은 시행일 전에 앱 내 공지 또는 이 페이지를 통해 알립니다.</p>
+    <p>이 방침은 아래 시행일부터 적용됩니다.</p>
+    <p class="effective">시행일: 2026년 12월 25일</p>
+  </section>
+
+  <section id="s10">
+    <h2><span class="num">10</span>문의처</h2>
+    <p>개인정보 처리에 관한 문의, 불만, 피해 구제 요청은 아래로 연락해 주세요.</p>
+    <dl class="contact-card">
+      <div><dt>상호</dt><dd>미지안 건축사사무소 (MIGIAN Architects)</dd></div>
+      <div><dt>개인정보 보호책임자</dt><dd>대표 건축사 서재원</dd></div>
+      <div><dt>주소</dt><dd>경기도 성남시 분당구 탄천상로 164, A동 4층 457호</dd></div>
+      <div><dt>이메일</dt><dd><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></dd></div>
+      <div><dt>전화</dt><dd><a href="tel:070-8211-0324">070-8211-0324</a> <span class="small">(평일 09:00~18:00, 토·일·공휴일 휴무)</span></dd></div>
+    </dl>
+    <h3>권익침해 구제 방법</h3>
+    <p class="small">개인정보 침해에 대한 신고나 상담이 필요하면 아래 기관에 문의할 수 있습니다.</p>
+    <ul class="small">
+      <li>개인정보침해신고센터 — privacy.kisa.or.kr / 국번 없이 118</li>
+      <li>개인정보분쟁조정위원회 — www.kopico.go.kr / 1833-6972</li>
+      <li>대검찰청 — www.spo.go.kr / 1301</li>
+      <li>경찰청 — cyberbureau.police.go.kr / 국번 없이 182</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="back" href="https://mgan0320-rgb.github.io/">미지안 건축사사무소</a> <span>홈페이지로 돌아가기</span>
+    <p>미지안 건축사사무소 (MIGIAN Architects) · 대표 건축사 서재원 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p>
+    <p class="copy">© 2026 MIGIAN Architects · 잠금화면 퀴즈 개인정보처리방침 · 시행일 2026년 12월 25일</p>
+  </div>
+</footer>
+</body>
+</html>
