@@ -6,7 +6,16 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>[건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ①편. 랜드북은 지도에서 필지를 누르면 도시계획 결정도와 용적률·건폐율·높이 한도를 근거 고시 원문까지 보여 주는 스페이스워크의 AI 서비스입니다. 비로그인으로 공개된 화면을 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(Free 0원부터)과 기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-01-landbook/cover.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
@@ -357,15 +366,6 @@
     <category>학술·연구 아카이브</category>
     <description>2026년 12월 14일 수집한 NotebookLM 노트북 목록(약 252개)에 영문 제목으로 세 개의 노트북이 있습니다. 「Building Safety Maintenance: A Guide for Owners and Managers」(출처 20), 「Building Dismantling Safety Management and Review Guidebook」(출처 1), 「AI Building Management: Technology, Policy, and Education Integration」(출처 1)입니다. 제목과 출처 수만 확인했기 때문에 본문 요약 대신, 영문 용어를 한국 건축물관리법의 정기점검·해체계획서·감리 제도와 영국 Building Safety Act의 고위험 건축물·accountable person·golden thread에 대응시켜 읽는 지도를 만들었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notebooklm-english-building-safety-guides/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㉛] KMA 노션 433MB 통째 이관 — 132페이지·143DB·1,192행 복사와 링크 복원</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-kma-notion-zip-migration/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-kma-notion-zip-migration/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026-12-23, 433MB 노션 내보내기 zip(파일 2,441개·마크다운 1,427개)을 원본 삼아 페이지 132개·데이터베이스 143개·행 1,192개를 새 워크스페이스로 복사하고, 루트 34개 항목을 링크·아이콘으로 되살린 기록입니다. 화면 로딩에 막혀 11개만 옮긴 1차 시도, zip 전환 뒤 결과, 그리고 이미지 476·파일 326·행 본문 258 등 남은 한계까지 그대로 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-kma-notion-zip-migration/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
