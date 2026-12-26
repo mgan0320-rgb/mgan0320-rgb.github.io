@@ -52,7 +52,7 @@
       <div class="post-body">
         <p>안녕하세요, 미지안 건축사사무소입니다.</p>
 <p>&quot;AI로 현상설계를 어떻게 할 수 있을까.&quot; 2026년 12월 26일 오전 10시 15분, 대표님이 이 질문을 던지셨습니다. 당선된 공모 사례를 찾고, 제출을 어떤 방식으로 하는지, 설계는 어떤 방향으로 가야 하는지, 그리고 클로드와 MCP로 스케치업·캐드를 연결해 자동화하는 방법까지 한 번에 구축해 달라는 요청이었습니다. 오후 1시에 함께 검토할 예정이라고 하셨습니다.</p>
-<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-26 오전에 정리한 리서치 다섯 갈래(전체 프로세스·툴체인, 당선작 사례조사, 샘플·RFP, AI·MCP 자동화 리서치, 기존 수상자료 검토)와 각 공모의 지침서 원문을 근거로 썼습니다. 공모명·학교명·기관명·업체명은 ○○으로 가렸고, 비공개 링크는 싣지 않았습니다. 가격·저장소 별점·수치는 2026-12-26 조회값입니다.</p></blockquote>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-26 오전에 정리한 리서치 다섯 갈래(전체 프로세스·툴체인, 당선작 사례조사, 샘플·RFP, AI·MCP 자동화 리서치, 기존 수상자료 검토)와 각 공모의 지침서 원문을 근거로 썼습니다. 공모명·학교명·기관명·업체명은 ○○으로 가렸고, 비공개 링크는 싣지 않았습니다. 가격·저장소 별(★) 수·수치는 2026-12-26 조회값입니다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-design-competition-research-mcp/cover.jpg" alt="표지 — AI 현상설계 8단계 툴체인" loading="lazy" decoding="async" /></button><figcaption>표지 — AI 현상설계 8단계 툴체인</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-design-competition-research-mcp/slide-01.jpg" alt="슬라이드 1 — AI 현상설계 8단계 툴체인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — AI 현상설계 8단계 툴체인</figcaption></figure>
 <h2 id="sec1">1. &quot;AI로 현상설계를 어떻게 할 수 있을까&quot;</h2>
@@ -93,12 +93,12 @@
 <p>깃허브 저장소를 2026-12-26 직접 확인해 비교한 결과입니다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>도구</th><th>규모(2026-12-26)</th><th>라이선스</th><th>하는 일</th></tr></thead><tbody><tr><td>SketchUp MCP</td><td>v1.10.0 · 43★</td><td>MIT</td><td>40개 도구: 모델 읽기, 박스·방 만들기, 물량 CSV, 장면 PNG, Ruby 실행</td></tr><tr><td>sketchup-mcp2</td><td>115★</td><td>MIT</td><td>Python MCP 서버 + Ruby 확장(TCP), eval_ruby, 내보내기</td></tr><tr><td>Plomada</td><td>12★</td><td>MIT</td><td>DXF/DWG → SketchUp 벽·개구부·계단·지붕·대지, 31개 도구</td></tr><tr><td>AutoCAD MCP</td><td>v1.10.0 · 21★</td><td>MIT</td><td>95개 도구: 평면·입면·단면·물량·PDF, run_lisp</td></tr><tr><td>ezdxf</td><td>Python 3.11+</td><td>MIT</td><td>DXF 생성·읽기·검증(헤드리스), CLI로 PNG 미리보기·audit</td></tr><tr><td>rhinomcp</td><td>1,282★</td><td>MIT</td><td>Rhino 8 + Grasshopper</td></tr></tbody></table></div>
 <ul><li>SketchUp MCP: <code>.mcpb</code> 하나로 설치, Python·Node 불필요</li><li>Plomada: DXF→집 모델 p50 0.91초(저장소 표기)</li><li>AutoCAD 라이선스가 없으면 ezdxf로 대신</li><li>브리지는 127.0.0.1 전용, 코드 실행 도구는 주의</li></ul>
-<p>한국 실전 사례도 확인했습니다. 국내 BIM 학회 공개 영상에 나온 두 사무소는 &quot;지침서 AI 분석 → 관계도·버블 → 매스·배치 자동 탐색 → 자연어 모델링&quot; 단계까지 와 있었고, <strong>정밀 도면·법규 검토는 아직 사람</strong>이라는 결론이었습니다. 국가 R&amp;D 사업도 법규 자동검토 90%를 내놓았지만 연구단계 플랫폼이라, 중소사무소가 오늘 바로 쓰는 도구는 아니었습니다.</p>
+<p>한국 실전 사례도 확인했습니다. 국내 BIM 학회 공개 영상에 나온 두 사무소는 &quot;지침서 AI 분석 → 관계도·버블 → 매스·배치 자동 탐색 → 자연어 모델링&quot; 단계까지 와 있었고, <strong>정밀 도면·법규 검토는 아직 사람</strong>이라는 결론이었습니다. 국가 R&amp;D 사업도 10층 이하 제2종 근린생활시설의 적법성 검토 약 90% 자동화를 내놓았지만 연구단계 플랫폼이라, 중소사무소가 오늘 바로 쓰는 도구는 아니었습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-design-competition-research-mcp/slide-08.jpg" alt="슬라이드 8 — MCP·자동화 도구 조사" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — MCP·자동화 도구 조사</figcaption></figure>
 <h2 id="sec8">8. 기존 수상 실적도 다시 읽었다 — 1차 7:6, 2차 5:2</h2>
 <p>새 사례만 본 것이 아니라 우리 기록도 다시 열었습니다. 2021년 공동수급으로 당선된 증축 공모의 평가결과 PDF와 교육청 실적확인 공문을 확인했습니다.</p>
 <ul><li>증축 연면적 1,383㎡(지상 2층), 대지 고저차 약 2m</li><li>1차 투표(7명): <strong>7표 대 6표</strong>로 1위</li><li>2차 대결 투표(7명): <strong>5표 대 2표</strong>로 당선</li><li>결정적이었던 것은 개념의 일관성 — 기존 건물 연결·커뮤니티 데크·주민 별도 출입</li></ul>
-<p>협력 사무소의 공개 아카이브도 확인해 수상 8건(1등 4건)을 정리했습니다. 4,000㎡를 넘는 공모는 공동응모가 현실이고, 소규모 사무소의 승산 구간은 1,000~3,000㎡라는 것도 함께 적어 두었습니다.</p>
+<p>협력 사무소의 공개 아카이브도 확인해 수상 8건(1등 4건)을 정리했습니다. 4,000㎡ 이상 공모는 공동응모·규모 있는 사무소와의 경쟁 구도이고, 소규모 사무소의 승산 구간은 1,000~3,000㎡라는 것도 함께 적어 두었습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-design-competition-research-mcp/slide-09.jpg" alt="슬라이드 9 — 기존 수상 실적, 1차 7:6 2차 5:2" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 기존 수상 실적, 1차 7:6 2차 5:2</figcaption></figure>
 <h2 id="sec9">9. 샘플은 ○○초등학교 신축으로</h2>
 <p>오전 10시 28분, 대표님이 샘플 공모를 확정하셨습니다. &quot;(가칭)○○초등학교 신축 일반 설계공모&quot;입니다.</p>
