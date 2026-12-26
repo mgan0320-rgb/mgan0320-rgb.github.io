@@ -62,6 +62,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/hanmunje-series-source-review/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[피클 실무] 발행과 원문 보존은 별개다 — 버드로 옮긴 블로그가 깨지고, 뮤즈는 6초에 15자를 쳤다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/bird-muse-naver-blog-migration/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bird-muse-naver-blog-migration/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026-12-21~26 버드로 홈페이지 글을 네이버 블로그로 옮긴 작업을 9쪽 종합 리포트와 실제 블로그 화면으로 대조한 기록입니다. 기록상 '전체공개 발행'이 끝난 글도 표지·슬라이드가 전부 생략되고 표는 텍스트로 붕괴했으며, 해시태그 잘림·카테고리 오분류·문장·숫자 누락(47개/19칸/15칸)과 미발행 초안 7건 이상이 남았습니다. 뮤즈(Meta Muse)는 6초 동안 약 15자만 한 글자씩 타이핑했고, 수습은 진행 중입니다. 자동 이관은 5단계 검증이 끝나야 완료라고 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bird-muse-naver-blog-migration/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"[피클 실무] 홈페이지 21편 슬라이드 리뉴얼 완결 — 정기점검 10편·AI 11편에 12장씩, 새벽 4시 32분의 마지막 5편"</title>
     <link>https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026-12-22 오전, 연결된 노션이 옛 워크스페이스에 붙어 있어 새 워크스페이스로 갈아탔습니다. 같은 이름의 트리가 두 벌 있어 정본 「일정관리」 DB를 판정하고, 오늘 자료 2건을 다시 만든 뒤 5분 캘린더 동기화와 예약 감시 3개(모두 4개)의 DB·페이지 ID를 새 정본으로 교체해 기준선 47건으로 재가동한 기록입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-notion-workspace-switch/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㉝] 지메일 예약 실패 시 네이버 메일로 우회 — 기관 위원회 응모 서류 발송기</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-mail-failover-committee-apply/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-mail-failover-committee-apply/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026-12-21, ○○시 위원회 위원 응모 서류를 오후 1시 예약으로 보내려다 지메일 웹 예약이 일시 오류로 막혔습니다. 지메일 초안을 지우고 네이버 메일로 갈아타 13시 정각 발송 작업과 13시 30분 확인 작업의 이중 안전망을 걸고, 보낼 내용 카드로 사람의 확인을 받은 뒤 SMTP 250 응답과 보낸메일함까지 확인한 기록입니다. 공고문 7종과 zip 6종의 대조, 누락 서류를 그대로 보내기로 한 판단도 함께 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-mail-failover-committee-apply/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
