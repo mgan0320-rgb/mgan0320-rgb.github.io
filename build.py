@@ -322,6 +322,25 @@ def analytics_api():
     return ANALYTICS.get("api", "").strip()
 
 
+# ---- 한문제 소방 3종 (피클 미니앱) 안내 배너 (홈, 전자책 배너 바로 위) ----
+# 소개 페이지는 /hanmunje/ (hanmunje/index.html, 직접 관리하는 정적 페이지).
+HANMUNJE_URL = "/hanmunje/"
+
+
+def hanmunje_band():
+    """홈의 전자책·강의 배너 위에 붙는 '한문제 소방 3종 → /hanmunje/' 띠."""
+    return f'''<section class="hanmunje-band" aria-labelledby="hanmunje-band-title"><div class="shell">
+  <div class="hanmunje-card">
+    <div class="hanmunje-copy">
+      <p class="rubric"><span class="dot"></span>피클 미니앱 · 미지안 디지털랩</p>
+      <h2 id="hanmunje-band-title">한문제 소방 3종</h2>
+      <p>소방공무원 597 · 소방설비기사 534 · 소방시설관리사 1,380문항 — 설치·가입 없이 브라우저에서도 바로 풀어 봅니다.</p>
+    </div>
+    <a class="hanmunje-btn" href="{HANMUNJE_URL}">한문제 소방 3종 <i aria-hidden="true">&rarr;</i></a>
+  </div>
+</div></section>'''
+
+
 def post_widget(post):
     """글 하단 조회수·좋아요 위젯. 배포 주소가 없으면 아무 것도 넣지 않는다."""
     api = analytics_api()
@@ -1162,7 +1181,7 @@ def page_home(posts):
         SITE["url"] + "/", SITE["url"] + default_hero["img"],
         stylesheet="home.css",
     )
-    body = body.replace("</main>", ebook_cta() + "\n</main>", 1)
+    body = body.replace("</main>", hanmunje_band() + ebook_cta() + "\n</main>", 1)
     (ROOT / "index.html").write_text(intro + field_layout(body), encoding="utf-8")
 
 
@@ -1659,6 +1678,7 @@ def page_misc(posts):
         (f"{SITE['url']}/blog/", last, "0.9"),
         (f"{SITE['url']}/about/", last, "0.7"),
         (f"{SITE['url']}/contact/", last, "0.7"),
+        (f"{SITE['url']}{HANMUNJE_URL}", last, "0.7"),
     ]
     body_urls = "".join(
         f"  <url><loc>{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>\n"

@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>한문제 소방 3종 — 소방공무원·소방설비기사·소방시설관리사 문제 풀이 미니앱 | 미지안 디지털랩</title>
+<meta name="description" content="소방공무원 597문항, 소방설비기사 534문항, 소방시설관리사 1,380문항. 피클 미니앱 '한문제 소방 3종'을 설치·가입 없이 브라우저에서 바로 풀어 보세요." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/hanmunje/" />
+<meta name="theme-color" content="#172b3b" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 디지털랩" />
+<meta property="og:title" content="한문제 소방 3종 — 소방공무원·소방설비기사·소방시설관리사 문제 풀이 미니앱" />
+<meta property="og:description" content="소방공무원 597문항, 소방설비기사 534문항, 소방시설관리사 1,380문항. 설치·가입 없이 브라우저에서 바로 풀어 보세요." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/hanmunje/og.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/hanmunje/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="한문제 소방 3종 — 소방 시험 문제 풀이 미니앱" />
+<meta name="twitter:description" content="소방공무원 597 · 소방설비기사 534 · 소방시설관리사 1,380문항. 설치·가입 없이 브라우저에서." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/hanmunje/og.jpg" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<style>
+/* 한문제 소방 3종 — 미지안 건축사사무소 사이트 팔레트 (paper / ink / accent) */
+:root {
+  --paper: #f7f6f0;
+  --ink: #172b3b;
+  --muted: #52606a;
+  --accent: #a24027;
+  --rule: #c9cfcc;
+  --card: #ffffff;
+  --app-bg: #f6f2ea;
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+          "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 20px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 19px;
+  line-height: 1.75;
+  letter-spacing: -.012em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: inherit; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+i { font: normal 1.1em/1 Arial, sans-serif; }
+:focus-visible { outline: 3px solid #266cb4; outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.wrap { width: min(1180px, 92%); margin-inline: auto; }
+.skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.skip:focus { position: fixed; z-index: 50; left: 12px; top: 12px; padding: 10px 14px; background: #fff; border: 2px solid var(--ink); }
+
+/* 머리 */
+.top { border-bottom: 2px solid var(--ink); background: var(--paper); }
+.top-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 18px; min-height: 76px; padding-block: 10px; }
+.brand { display: inline-flex; flex-direction: column; text-decoration: none; line-height: 1.2; }
+.brand b { font-size: 21px; font-weight: 800; letter-spacing: -.05em; }
+.brand small { margin-top: 3px; font: 12.5px/1.2 Georgia, "Times New Roman", serif; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
+.top-nav { display: flex; align-items: center; gap: 18px; }
+.top-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15.5px; font-weight: 650; text-decoration: none; }
+.top-nav a:hover { text-decoration: underline; text-underline-offset: .24em; }
+
+/* 첫 화면 */
+.hero { padding-block: clamp(34px, 5.6vw, 72px) clamp(22px, 3vw, 36px); }
+.rubric { display: flex; align-items: center; gap: 9px; font-size: 14.5px; font-weight: 700; letter-spacing: .01em; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+.hero h1 { margin: 14px 0 16px; font-size: clamp(40px, 6.4vw, 70px); line-height: 1.08; font-weight: 800; letter-spacing: -.055em; }
+.lead { max-width: 42em; font-size: clamp(18px, 1.9vw, 22px); line-height: 1.72; letter-spacing: -.02em; color: #2c3d49; }
+.lead strong { color: var(--ink); font-weight: 750; }
+.stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; padding: 0; list-style: none; }
+.stats li { display: flex; align-items: baseline; gap: 8px; padding: 9px 18px; background: var(--card); border: 1px solid var(--rule); border-radius: 3px; }
+.stats b { font-size: 24px; font-weight: 800; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.stats span { font-size: 15.5px; font-weight: 600; color: var(--muted); }
+.hero-note { display: flex; gap: 10px; max-width: 52em; margin-top: 22px; padding: 14px 18px; background: #fff; border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 3px; font-size: 17.5px; line-height: 1.65; color: #2c3d49; }
+.hero-note b { color: var(--ink); font-weight: 750; }
+
+/* 3종 카드 */
+.apps { padding-block: clamp(16px, 2.4vw, 28px) clamp(34px, 5vw, 62px); }
+.app-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
+.app {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--card); border: 1px solid var(--rule); border-top: 6px solid var(--c); border-radius: 4px;
+}
+.app-media { display: flex; justify-content: center; padding: 24px 22px 0; background: var(--app-bg); }
+.app-media img {
+  display: block; width: min(100%, 236px); height: 392px;
+  object-fit: cover; object-position: top center;
+  background: #fff; border: 1px solid var(--c-line); border-bottom: 0; border-radius: 18px 18px 0 0;
+  box-shadow: 0 16px 30px -20px rgba(23, 43, 59, .55);
+}
+.app-body { display: flex; flex: 1; flex-direction: column; padding: 22px clamp(18px, 2vw, 26px) 26px; }
+.app-tag { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 750; color: var(--c); letter-spacing: .01em; }
+.app-tag span { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; height: 24px; padding: 0 6px; border-radius: 3px; background: var(--c-soft); font-size: 13px; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.app h2 { margin: 8px 0 6px; font-size: clamp(25px, 2.4vw, 31px); line-height: 1.25; font-weight: 800; letter-spacing: -.045em; }
+.app-line { font-size: 17px; line-height: 1.62; color: var(--muted); }
+.facts { margin-top: 18px; border-top: 2px solid var(--ink); }
+.facts > div { display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 10px; padding: 10px 0; border-bottom: 1px solid #e3e6e3; }
+.facts dt { font-size: 14.5px; font-weight: 750; line-height: 1.85; color: var(--c); }
+.facts dd { font-size: 16.5px; line-height: 1.6; }
+.facts dd b { font-weight: 750; }
+.facts em { font-style: normal; font-weight: 700; color: var(--c); }
+.feats { display: grid; gap: 8px; margin: 16px 0 22px; padding: 0; list-style: none; }
+.feats li { position: relative; padding-left: 20px; font-size: 16.5px; line-height: 1.62; }
+.feats li::before { content: ""; position: absolute; left: 2px; top: .66em; width: 7px; height: 7px; border-radius: 50%; background: var(--c); }
+.feats em { font-style: normal; font-weight: 700; color: var(--c); }
+.go {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 54px; margin-top: auto; padding: 12px 18px; border-radius: 3px;
+  background: var(--c); color: #fff; font-size: 17.5px; font-weight: 750; letter-spacing: -.02em; text-decoration: none;
+  transition: filter .15s ease;
+}
+.go:hover { filter: brightness(.88); text-decoration: none; }
+
+/* 세 앱 공통 */
+.band { background: #fff; border-block: 1px solid var(--rule); }
+.common { padding-block: clamp(38px, 5vw, 64px); }
+.sec-head h2 { margin-top: 10px; font-size: clamp(27px, 3vw, 38px); line-height: 1.25; font-weight: 800; letter-spacing: -.05em; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; margin-top: 28px; padding: 0; list-style: none; }
+.tiles li { padding-top: 14px; border-top: 2px solid var(--ink); }
+.tiles b { display: block; font-size: 19px; font-weight: 750; letter-spacing: -.03em; }
+.tiles p { margin-top: 6px; font-size: 16.5px; line-height: 1.65; color: var(--muted); }
+
+/* 체험 방법 */
+.howto { padding-block: clamp(36px, 5vw, 60px); }
+.howto h2 { font-size: clamp(25px, 2.8vw, 34px); line-height: 1.3; font-weight: 800; letter-spacing: -.05em; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 24px; padding: 0; list-style: none; counter-reset: step; }
+.steps li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: start; padding: 16px 18px; background: #fff; border: 1px solid var(--rule); border-radius: 3px; }
+.steps b { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 16px; font-weight: 750; font-variant-numeric: tabular-nums; }
+.steps p { font-size: 16.5px; line-height: 1.65; }
+.steps strong { font-weight: 750; }
+
+/* 준비 중 */
+.soon { padding-bottom: clamp(40px, 5.5vw, 70px); }
+.soon-card { padding: clamp(24px, 3.2vw, 40px); background: #fff; border: 1px solid var(--rule); border-top: 4px solid var(--ink); border-radius: 3px; }
+.soon-card h2 { margin: 10px 0 12px; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.3; font-weight: 800; letter-spacing: -.045em; }
+.soon-card p { max-width: 46em; font-size: 17.5px; line-height: 1.72; color: #2c3d49; }
+.soon-card strong { color: var(--ink); font-weight: 750; }
+.soon-links { margin-top: 14px !important; }
+.soon-links a { font-size: 16px; font-weight: 700; color: var(--accent); text-decoration: underline; text-underline-offset: .22em; }
+
+/* 바닥 */
+.foot { background: var(--ink); color: #f8f8f4; }
+.foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px 24px; padding-block: 26px; }
+.foot b { font-size: 18px; letter-spacing: -.03em; }
+.foot p { margin-top: 3px; font-size: 14.5px; line-height: 1.6; color: #c9d4d7; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.foot nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 650; text-decoration: none; }
+.foot nav a:hover { text-decoration: underline; text-underline-offset: .24em; }
+
+@media (max-width: 1000px) {
+  .app-grid { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
+  .app-media img { width: min(100%, 250px); }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  body { font-size: 18.5px; }
+  .wrap { width: 92%; }
+  .top-nav { gap: 14px; }
+  .top-nav a { font-size: 14.5px; }
+  .stats li { padding: 8px 14px; }
+  .app-media { padding: 20px 18px 0; }
+  .app-media img { width: min(100%, 212px); height: 350px; }
+  .go { width: 100%; }
+  .tiles { grid-template-columns: 1fr; gap: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .go { transition: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#apps">앱 3종으로 건너뛰기</a>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="./" aria-label="한문제 소방 3종 첫 화면">
+      <b>한문제 소방 3종</b>
+      <small>Mijian Digital Lab</small>
+    </a>
+    <nav class="top-nav" aria-label="관련 링크">
+      <a href="https://mgan0320-rgb.github.io/">미지안 홈 <i aria-hidden="true">↗</i></a>
+      <a href="https://mgan0320-rgb.github.io/blog/">사례·블로그 <i aria-hidden="true">↗</i></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" aria-labelledby="page-title">
+    <p class="rubric"><span class="dot"></span>피클 미니앱 · 미지안 디지털랩</p>
+    <h1 id="page-title">한문제 소방 3종</h1>
+    <p class="lead">소방공무원·소방설비기사·소방시설관리사, 세 시험의 문제를 한 문제씩 풀고 정답과 해설을 바로 확인하는 피클 미니앱입니다. 세 앱을 합쳐 <strong>2,511문항</strong>과 <strong>그림 74장</strong>을 담았습니다.</p>
+    <ul class="stats" aria-label="한문제 소방 3종 숫자">
+      <li><b>3</b><span>앱</span></li>
+      <li><b>2,511</b><span>문항</span></li>
+      <li><b>74</b><span>그림</span></li>
+    </ul>
+    <p class="hero-note"><span aria-hidden="true">ℹ</span><span><b>설치·가입 없이 브라우저에서도 체험할 수 있습니다.</b> 아래 각 카드의 <strong>피클에서 바로 풀어 보기</strong>를 누르면 피클 미니앱이 새 탭으로 열립니다.</span></p>
+  </section>
+
+  <section class="apps wrap" id="apps" aria-label="앱 3종">
+    <div class="app-grid">
+
+      <article class="app" style="--c:#D93025; --c-soft:#fbe9e7; --c-line:#f0c1bc;">
+        <figure class="app-media">
+          <img src="img/hanmunje-fire.webp" width="640" height="1776" alt="한문제 소방공무원 홈 화면 — 오늘의 목표 12/20문제, 누적 점수 205, 정답률 73%, 과목별 실력 막대" loading="lazy" decoding="async" />
+        </figure>
+        <div class="app-body">
+          <p class="app-tag"><span>01</span>소방공무원 공채</p>
+          <h2>한문제 소방공무원</h2>
+          <p class="app-line">2018~2026 공채 9회분 기출 597문항과 전 문항 해설, 하루 한 세트씩</p>
+          <dl class="facts">
+            <div><dt>문항</dt><dd><b>597문항</b> · 2018 하반기~2026 공채 9회분 기출</dd></div>
+            <div><dt>과목</dt><dd>소방학개론 198 · 소방관계법규 199 · 행정법총론 200</dd></div>
+            <div><dt>그림</dt><dd>10장</dd></div>
+          </dl>
+          <ul class="feats">
+            <li>소방청 공개 문제지와 최종정답을 그대로 담은 기출 597문항</li>
+            <li>문항마다 회차·번호와 해설, 옛 기준 문항은 <em>출제 당시 기준</em> 배지로 구분</li>
+            <li>그림 문항 10개 — 그림을 누르면 원본 크기로 크게 열려요</li>
+          </ul>
+          <a class="go" href="https://pickle.com/s/iMtbNNv39rIJL7IFEOUwyg" target="_blank" rel="noopener noreferrer">피클에서 바로 풀어 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="app" style="--c:#6D4AFF; --c-soft:#ede8ff; --c-line:#c9bcff;">
+        <figure class="app-media">
+          <img src="img/hanmunje-equipment.webp" width="640" height="1385" alt="한문제 소방설비기사 문제 풀이 화면 — 소방관계법규 가공 문제, 정답 ②와 해설, 검증 근거" loading="lazy" decoding="async" />
+        </figure>
+        <div class="app-body">
+          <p class="app-tag"><span>02</span>소방설비기사·산업기사</p>
+          <h2>한문제 소방설비기사</h2>
+          <p class="app-line">기사·산업기사 기계·전기 연습문제 534문항, 틈틈이 한 문제씩</p>
+          <dl class="facts">
+            <div><dt>문항</dt><dd><b>534문항</b> · 현행 기준으로 만든 가공(연습) 문제</dd></div>
+            <div><dt>자격</dt><dd>기사·기계 319 · 기사·전기 326 · 산업기사·기계 287 · 산업기사·전기 287문항</dd></div>
+            <div><dt>과목</dt><dd>소방원론 · 소방유체역학 · 소방전기일반 · 소방관계법규 · 소방기계시설의 구조 및 원리 · 소방전기시설의 구조 및 원리</dd></div>
+          </dl>
+          <ul class="feats">
+            <li>기사·산업기사 × 기계·전기, 내 자격에 맞는 문항만 골라 풀이</li>
+            <li>실제 기출이 아닌, 현행 화재안전기술기준과 법령으로 만든 <em>가공 문제</em>임을 앱에 표시</li>
+            <li>문항마다 확인 근거(검증)를 해설 아래에 함께 표기</li>
+          </ul>
+          <a class="go" href="https://pickle.com/s/uj9HysuT2FPKOrU_c-2_0w" target="_blank" rel="noopener noreferrer">피클에서 바로 풀어 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="app" style="--c:#1E3A8A; --c-soft:#e3eaf9; --c-line:#b9c6e6;">
+        <figure class="app-media">
+          <img src="img/hanmunje-facility.webp" width="640" height="1538" alt="한문제 소방시설관리사 문제 풀이 화면 — 소방안전관리론 기출 2023년 제23회 76번, 정답 ①과 해설" loading="lazy" decoding="async" />
+        </figure>
+        <div class="app-body">
+          <p class="app-tag"><span>03</span>소방시설관리사</p>
+          <h2>한문제 소방시설관리사</h2>
+          <p class="app-line">2014~2026 기출 1,319문항 + 예상문제 61문항, 2027년 4과목 체계</p>
+          <dl class="facts">
+            <div><dt>문항</dt><dd><b>1,380문항</b> = 기출 1,319 + 예상문제 61</dd></div>
+            <div><dt>과목</dt><dd>2027년 4과목 — 소방안전관리론 539 · 소방기계 점검실무 379 · 소방전기 점검실무 230 · 소방 관계 법령 232</dd></div>
+            <div><dt>그림</dt><dd>64장</dd></div>
+          </dl>
+          <ul class="feats">
+            <li>2014~2026년 1차 기출 1,319문항 + 2027년 출제범위 예상문제 61문항</li>
+            <li>2027년 4과목 체계로 나눠 담고, 옛 기준 문항 78개는 <em>출제 당시 기준</em> 배지로 표시</li>
+            <li>그림 문항 64개, 복수정답 문항은 정답 보기를 모두 표시</li>
+          </ul>
+          <a class="go" href="https://pickle.com/s/geVJ3_68WBFPVzETpjL-kQ" target="_blank" rel="noopener noreferrer">피클에서 바로 풀어 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="common-title">
+    <div class="wrap common">
+      <div class="sec-head">
+        <p class="rubric"><span class="dot"></span>세 앱 공통</p>
+        <h2 id="common-title">세 앱에 똑같이 들어 있는 것</h2>
+      </div>
+      <ul class="tiles">
+        <li><b>하루 목표 · 세트</b><p>5·10·20문제 중 골라 세트로 풀고, 하루 목표는 10·20·30문제로 정합니다.</p></li>
+        <li><b>오답노트 · 북마크</b><p>틀린 문제만 모아 다시 풀고, 북마크한 문제는 따로 모아 봅니다.</p></li>
+        <li><b>다크 모드 · 큰 글자</b><p>보통·크게·아주 크게 3단계 글자 크기와 다크 모드를 지원합니다.</p></li>
+        <li><b>기록은 기기에만</b><p>가입·로그인 없이, 점수와 오답 기록은 그 기기의 브라우저 저장소에만 남습니다.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap howto" aria-labelledby="howto-title">
+    <h2 id="howto-title">설치·가입 없이 브라우저에서도 체험할 수 있습니다</h2>
+    <ol class="steps">
+      <li><b aria-hidden="true">1</b><p>카드의 <strong>피클에서 바로 풀어 보기</strong>를 누르면 피클 미니앱 페이지가 새 탭으로 열립니다.</p></li>
+      <li><b aria-hidden="true">2</b><p>세트 문항 수(5·10·20문제)를 고르고 풀기 시작합니다.</p></li>
+      <li><b aria-hidden="true">3</b><p>고른 답이 맞았는지 바로 확인하고 해설을 읽은 뒤, 틀린 문제는 오답노트에서 다시 풉니다.</p></li>
+    </ol>
+  </section>
+
+  <section class="soon" aria-labelledby="soon-title">
+    <div class="wrap">
+      <div class="soon-card">
+        <p class="rubric"><span class="dot"></span>준비 중</p>
+        <h2 id="soon-title">Play Store 정식 앱도 준비하고 있습니다</h2>
+        <p>잠금화면에서도 한 문제씩 풀 수 있는 <strong>잠금화면 퀴즈 버전</strong>을 Google Play에 출시할 준비 중입니다. 출시 전까지는 위의 피클 미니앱 3종을 브라우저에서 그대로 쓸 수 있습니다.</p>
+        <p class="soon-links"><a href="/privacy/lockscreen-quiz/">잠금화면 퀴즈 개인정보처리방침</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <b>미지안 디지털랩</b>
+      <p>건축 실무와 공부에 쓰는 작은 도구를 만듭니다.</p>
+    </div>
+    <nav aria-label="미지안 사이트 링크">
+      <a href="https://mgan0320-rgb.github.io/">미지안 홈 <i aria-hidden="true">↗</i></a>
+      <a href="https://mgan0320-rgb.github.io/blog/">사례·블로그 <i aria-hidden="true">↗</i></a>
+      <a href="/privacy/lockscreen-quiz/">개인정보처리방침</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
