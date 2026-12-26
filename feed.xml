@@ -6,7 +6,16 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>미지안건축사사무소가 미지안(피클)·뮤즈·챗GPT 닷츠·클로드 듀엣·제미나이를 AI델꼬 업무방 하나에 연결해 첫 협업을 했습니다. '피클 미니앱(건축 관련 학습 앱)' 사례를 한 방에서 목표를 공유하고 역할을 나눠 초안·검수·취합을 거쳐 사람이 승인하는 과정으로 정리했습니다. 쇼츠·릴스 대본은 부록에만 담았고, 외부 게시는 아직 하지 않았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-delkko-first-collaboration/cover.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>"[피클 실무] 홈페이지 21편 슬라이드 리뉴얼 완결 — 정기점검 10편·AI 11편에 12장씩, 새벽 4시 32분의 마지막 5편"</title>
     <link>https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</link>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026-12-23, 4대보험 합산보험료 고지서 사진 한 장을 받아 납기일과 금액을 읽고, 노션 「일정관리」 DB에 행 하나를 만들자 5분 뒤 캘린더 동기화가 감지해 구글 캘린더에 종일 일정으로 걸었습니다. 말과 사진이 어긋나면 사진을 기준으로 삼은 기록입니다. 금액·계좌·식별번호는 ○○로 가렸습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bill-photo-to-calendar/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 부크크 5권 시리즈 3D 표지 통일기 — 임시서재 등록부터 총론(747660) 심사 제출까지"</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-bookk-5vols-3d-cover-submit/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-bookk-5vols-3d-cover-submit/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 24일, 홈페이지에 쌓아 온 기록을 묶은 부크크 전자책 5권의 3D 표지를 한 톤으로 통일하고, 실무 4권을 임시서재(747627·747630·747633·747636)에 올린 뒤, 심사 중이던 총론(747529)을 무료로 제출취소해 새 번호 747660으로 다시 표지를 입혀 심사 제출했습니다. 표지 규격·EPUB 재빌드·심사 제출 한도(동시 1권)까지 작업 기록 그대로입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bookk-5vols-3d-cover-submit/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
