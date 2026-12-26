@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[건축AI 도구 탐구 ⑪] Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어 | 미지안 건축사사무소</title>
+<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑪편. Autodesk Forma Site Design은 AI 자동화로 대지·매스를..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-11-forma/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[건축AI 도구 탐구 ⑪] Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어 | 미지안 건축사사무소" />
+<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑪편. Autodesk Forma Site Design은 AI 자동화로 대지·매스를..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-11-forma/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-11-forma/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[건축AI 도구 탐구 ⑪] Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑪편. Autodesk Forma Site Design은 AI 자동화로 대지·매스를..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-11-forma/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=fb39110ef4" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
+      <h1 class="post-title">[건축AI 도구 탐구 ⑪] Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어</h1>
+      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑪편. Autodesk Forma Site Design은 AI 자동화로 대지·매스를 만들고 일조·바람·소음·탄소 등 10가지 환경 분석을 제공하는 오토데스크의 클라우드 소프트웨어입니다. 공식 페이지·요금 페이지·앱 로그인 화면 실사 캡처 4장과 함께, 연 US$700·월 US$85·Flex US$99/33토큰 요금, 30일 무료 체험, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      <p class="post-meta"><span>약 12분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 Autodesk Forma Site Design</a></li><li><a href="#sec2">2. Forma Site Design은 무엇인가</a></li><li><a href="#sec3">3. 사이트 컨텍스트 — 대지 정보부터</a></li><li><a href="#sec4">4. 3D 모델링 — AI 자동화로 매스 작성</a></li><li><a href="#sec5">5. 환경 분석 10가지</a></li><li><a href="#sec6">6. Forma Board와 다른 도구 연동</a></li><li><a href="#sec7">7. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec8">8. 유료인가요, 무료인가요?</a></li><li><a href="#sec9">9. 한국 실무에 쓸 수 있나 — 초기 대지 검토용, 법규 검토 도구는 아닙니다</a></li><li><a href="#sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec11">11. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec12">12. 정리 — 숫자로 보는 Autodesk Forma Site Design</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑪편은 <strong>Autodesk Forma Site Design(오토데스크 포르마 사이트 디자인)</strong> 입니다.</p>
+<p>2026년 12월 27일 공식 페이지의 첫 제목은 이렇습니다.</p>
+<blockquote><p><strong>&quot;Autodesk Forma Site Design: Plan every site with confidence&quot;</strong><br /><strong>&quot;Your go-to AI-powered cloud software for site planning and analysis.&quot;</strong></p></blockquote>
+<p>이 시리즈는 세 부분으로 씁니다. <strong>① 쉬운 설명 → ② 실사 캡처로 화면 짚어보기 → ③ 제미나이(NotebookLM) 슬라이드.</strong> Autodesk Forma Site Design은 <strong>클라우드 소프트웨어</strong>라서 실제 작업 화면은 <strong>Autodesk 계정 로그인</strong>이 있어야 들어갑니다. 이 글에서는 <strong>제품 소개 페이지·환경 분석 섹션·요금 페이지·로그인 화면</strong>까지 직접 열어 캡처했고, 앱(<code>app.autodeskforma.com</code>)은 <strong>로그인 화면에서 멈췄다</strong>는 점을 정직하게 밝혀 둡니다.</p>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-27 04:08~04:12(KST) 무렵 브라우저로 직접 연 Autodesk Forma Site Design 공식 페이지(autodesk.com/products/forma-site-design/overview), 구매·요금 페이지(buy), 앱 주소(app.autodeskforma.com)를 근거로 썼습니다. 앱 주소는 <strong>signin.autodesk.com 로그인 화면</strong>으로 넘어갔습니다. 로그인·결제·무료 체험 신청은 하지 않았습니다. 가격·기능은 바뀔 수 있어 도입 전 공식 페이지를 다시 확인하시길 권합니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/cover.jpg" alt="표지 — 건축AI 도구 탐구 ⑪편 Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어" loading="lazy" decoding="async" /></button><figcaption>표지 — 건축AI 도구 탐구 ⑪편 Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-01.jpg" alt="슬라이드 1 — 건축AI 도구 탐구 ⑪ Autodesk Forma Site Design" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 건축AI 도구 탐구 ⑪ Autodesk Forma Site Design</figcaption></figure>
+<h2 id="sec1">1. 한눈에 보는 Autodesk Forma Site Design</h2>
+<p>먼저 Autodesk Forma Site Design을 한 장의 표로 정리했습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>이름</td><td>Autodesk Forma Site Design (오토데스크 포르마 사이트 디자인)</td></tr><tr><td>운영</td><td>Autodesk (오토데스크)</td></tr><tr><td>분야</td><td>AI 기반 클라우드 <strong>대지 계획·분석</strong> 소프트웨어</td></tr><tr><td>언어</td><td>영어 서비스 (글로벌 사이트)</td></tr><tr><td>요금</td><td>연 구독 월 US$59(연 US$700, 3년 US$2,100) · 월 구독 US$85 · Flex US$99/33토큰 · <strong>30일 무료 체험</strong></td></tr><tr><td>사이트</td><td>https://www.autodesk.com/products/forma-site-design/overview</td></tr><tr><td>확인일</td><td>2026-12-27 (KST)</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-02.jpg" alt="슬라이드 2 — 한눈에 보는 Autodesk Forma Site Design" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 한눈에 보는 Autodesk Forma Site Design</figcaption></figure>
+<h2 id="sec2">2. Forma Site Design은 무엇인가</h2>
+<p>쉽게 말하면 <strong>&quot;대지의 지형·주변 건물을 불러오고, AI로 배치 대안(매스)을 만들고, 일조·바람·소음 같은 환경 성능을 한 클라우드에서 비교하는 소프트웨어&quot;</strong> 입니다.</p>
+<p>홈페이지는 세 가지로 소개합니다.</p>
+<ul><li><strong>Create your site and massing in minutes with design automations</strong> — 설계 자동화로 몇 분 만에 대지와 매스를 만듭니다</li><li><strong>Understand the full picture of your site earlier with AI-powered analyses</strong> — AI 분석으로 대지의 전체 그림을 더 일찍 파악합니다</li><li><strong>Coordinate design reviews with your team in one shared workspace</strong> — 하나의 공유 작업 공간에서 팀과 설계 검토를 맞춥니다</li></ul>
+<p>FAQ에 따르면 Forma Site Design은 <strong>&quot;대지 설계와 분석을 위한 데이터 기반 소프트웨어&quot;</strong> 로, <strong>AEC Collection(건축·엔지니어링·건설 컬렉션)의 얼리 페이즈 도구</strong>이자 <strong>단독 구독</strong>으로도 쓸 수 있습니다. 대상은 <strong>건축가·도시계획가·부동산 개발자</strong>입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-03.jpg" alt="슬라이드 3 — Forma Site Design은 무엇인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — Forma Site Design은 무엇인가</figcaption></figure>
+<h2 id="sec3">3. 사이트 컨텍스트 — 대지 정보부터</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>기능</th><th>내용</th></tr></thead><tbody><tr><td><strong>Site context</strong></td><td>지형(terrain)·건물·도로 등 컨텍스트 데이터로 대지 설정</td></tr><tr><td><strong>Forma Data Marketplace</strong></td><td>대지 위치에 맞는 고품질 컨텍스트 데이터 주문(자동 추가)</td></tr><tr><td><strong>Terrain editing tools</strong></td><td>지형 주문·가져오기·재형성, <strong>성토량(pad volume)·토량 균형(mass balance)</strong> 확인</td></tr><tr><td><strong>Import IFC/OBJ</strong></td><td>IFC·OBJ 모델 가져오기</td></tr><tr><td><strong>Geolocation</strong></td><td>지도·좌표·주소로 대지 위치 지정</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-04.jpg" alt="슬라이드 4 — 사이트 컨텍스트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 사이트 컨텍스트</figcaption></figure>
+<h2 id="sec4">4. 3D 모델링 — AI 자동화로 매스 작성</h2>
+<ul><li><strong>3D Sketch</strong> — 솔리드 폴리서페이스 모델링으로 매스 작성</li><li><strong>Site Automation</strong> — 배치 대안을 즉시 생성·평가하는 <strong>AI 기반 도구</strong></li><li><strong>Housing tool</strong> — 저밀도 주택 배치(간격·방향·배치 조정)</li><li><strong>Line buildings</strong> — 선을 그으면 건물을 생성(구간 길이·층수 조정)</li><li><strong>Parking tool</strong> — 평면에 주차를 채워 주차 면적·요구량을 미리 파악</li><li><strong>Floor plans and units</strong> — 유닛·코어·복도·주차 평면 도구</li></ul>
+<p>Revit·Rhino에서 지오메트리를 가져올 수 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-05.jpg" alt="슬라이드 5 — 3D 모델링" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 3D 모델링</figcaption></figure>
+<h2 id="sec5">5. 환경 분석 10가지</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>분석</th><th>무엇을 보나</th></tr></thead><tbody><tr><td><strong>Area analysis</strong></td><td>면적 지표 자동 갱신</td></tr><tr><td><strong>Sun hours analysis</strong></td><td>외피·지면에 드는 <strong>일조 시간</strong></td></tr><tr><td><strong>Daylight potential analysis</strong></td><td><strong>Sky Component</strong> 점수로 채광 성능 평가</td></tr><tr><td><strong>Wind analysis</strong></td><td>풍속·풍향·보행자 쾌적 — 빠른 ML 예측과 정밀 시뮬레이션</td></tr><tr><td><strong>Microclimate analysis</strong></td><td>일조·채광·바람 + 지역 기상 → <strong>체감 외기온</strong></td></tr><tr><td><strong>Total carbon analysis</strong></td><td>내재·운영·총 탄소 — <strong>미국 허브에서만 제공</strong></td></tr><tr><td><strong>Noise analysis</strong></td><td>소음 — 빠른 AI 예측·정밀 시뮬레이션</td></tr><tr><td><strong>Solar energy analysis</strong></td><td>연간 태양광 잠재량</td></tr><tr><td><strong>Shadow study</strong></td><td>일정 기간·날짜·간격의 <strong>그림자</strong></td></tr><tr><td><strong>View analysis</strong></td><td>시점 간 가시성·조망</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-06.jpg" alt="슬라이드 6 — 환경 분석 10가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 환경 분석 10가지</figcaption></figure>
+<h2 id="sec6">6. Forma Board와 다른 도구 연동</h2>
+<ul><li><strong>Forma Board</strong> — 실시간 설계 검토(여러 명이 동시에 편집), 마크업·주석, <strong>고급 프레젠테이션 모드</strong>, 드래그 앤 드롭, <strong>맥락 속 AI 렌더링</strong>(렌더 한도는 다를 수 있음)</li><li><strong>BIM 연동</strong> — Forma Data Management와 Revit의 뷰·시트·모델을 Board로 가져오기</li><li><strong>Revit</strong> — 대지 설계안을 <strong>지오로케이션된 Revit 모델</strong>로 보내기</li><li><strong>Rhino</strong> — Rhino to Forma 확장으로 지오메트리 가져오기 · <strong>Dynamo</strong> 시각 스크립팅</li><li><strong>Forma Building Design</strong> — 대지 설계안을 이어서 건축 설계로</li><li><strong>AEC Collection</strong> — 개별 연 라이선스 대비 <strong>최대 80% 절감</strong>한다고 홈페이지에 적혀 있습니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-07.jpg" alt="슬라이드 7 — Forma Board와 다른 도구 연동" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — Forma Board와 다른 도구 연동</figcaption></figure>
+<h2 id="sec7">7. 실사 캡처로 화면 짚어보기</h2>
+<p>2026년 12월 27일 새벽에 브라우저로 <strong>Autodesk Forma Site Design 공식 페이지·요금 페이지·앱 주소를 직접 열어</strong> 캡처했습니다. 로그인과 결제는 하지 않았습니다.</p>
+<h3>캡처 ① 메인 화면 — &quot;Plan every site with confidence&quot;</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/capture-home.jpg" alt="캡처 1 — Autodesk Forma Site Design 공식 페이지 첫 화면. 상단 AUTODESK 로고·Products·Support·Learn·Community·Education·Small business 메뉴와 US·Sign in, 가운데 「Autodesk Forma Site Design: Plan every site with confidence」 제목과 「Your go-to AI-powered cloud software for site planning and analysis.」 부제, 아래 「Starting at $59 / month」「Free trial」「Pricing Options」「Contact Sales」 버튼" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — Autodesk Forma Site Design 공식 페이지 첫 화면. 상단 AUTODESK 로고·Products·Support·Learn·Community·Education·Small business 메뉴와 US·Sign in, 가운데 「Autodesk Forma Site Design: Plan every site with confidence」 제목과 「Your go-to AI-powered cloud software for site planning and analysis.」 부제, 아래 「Starting at $59 / month」「Free trial」「Pricing Options」「Contact Sales」 버튼</figcaption></figure>
+<p>첫 화면은 <strong>&quot;Plan every site with confidence&quot;</strong> 라는 제목과 <strong>&quot;Your go-to AI-powered cloud software for site planning and analysis.&quot;</strong> 부제로 시작합니다. 아래에 <strong>「Starting at $59 / month」 · 「Free trial」 · 「Pricing Options」 · 「Contact Sales」</strong> 버튼이 있습니다. 상단에는 <strong>Sign in</strong> 만 있고, 페이지 자체는 로그인 없이 볼 수 있습니다.</p>
+<h3>캡처 ② 환경 분석 — Environmental analysis in Forma Site Design</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/capture-environment.jpg" alt="캡처 2 — Autodesk Forma Site Design 페이지의 「Environmental analysis in Forma Site Design」 섹션. 왼쪽에 「Compare design options with AI analyses. Improve building performance using analysis tools for sun, wind, noise, carbon and more.」 문장, 오른쪽에 모니터로 보는 3D 대지 모델의 환경 분석 화면(건물 매스 위 색상별 일조·바람 분석 지도와 범례)" loading="lazy" decoding="async" /></button><figcaption>캡처 2 — Autodesk Forma Site Design 페이지의 「Environmental analysis in Forma Site Design」 섹션. 왼쪽에 「Compare design options with AI analyses. Improve building performance using analysis tools for sun, wind, noise, carbon and more.」 문장, 오른쪽에 모니터로 보는 3D 대지 모델의 환경 분석 화면(건물 매스 위 색상별 일조·바람 분석 지도와 범례)</figcaption></figure>
+<p>「Environmental analysis in Forma Site Design」 섹션은 <strong>&quot;AI 분석으로 설계 대안을 비교하고, 일조·바람·소음·탄소 등 분석 도구로 건물 성능을 높이세요&quot;</strong> 라고 안내합니다. 오른쪽 그림은 대지 모델 위에 색상으로 표시된 환경 분석 화면입니다.</p>
+<h3>캡처 ③ 요금 — Annual US$59/월(연 US$700), Monthly US$85, Flex US$99/33토큰</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/capture-pricing.jpg" alt="캡처 3 — Autodesk Forma Site Design 구매 페이지(buy). 「Select a subscription plan」 아래 세 카드: Annual subscription $59/month Paid annually(Best value), Monthly subscription $85 Paid monthly, Flex $99/33 tokens (minimum) 6 tokens/day for this product. 아래 기간 선택 1 year·3 years와 「$700 /year for 1 user (pay annually)」「Add to cart」 버튼, 하단 「Up to 30-day money back guarantee」" loading="lazy" decoding="async" /></button><figcaption>캡처 3 — Autodesk Forma Site Design 구매 페이지(buy). 「Select a subscription plan」 아래 세 카드: Annual subscription $59/month Paid annually(Best value), Monthly subscription $85 Paid monthly, Flex $99/33 tokens (minimum) 6 tokens/day for this product. 아래 기간 선택 1 year·3 years와 「$700 /year for 1 user (pay annually)」「Add to cart」 버튼, 하단 「Up to 30-day money back guarantee」</figcaption></figure>
+<p>「Pricing Options」를 누르면 <strong>구매 페이지</strong>로 넘어갑니다. <strong>Annual subscription US$59/월</strong>(연 일시납), <strong>Monthly subscription US$85</strong>, <strong>Flex US$99/33토큰(최소)</strong> 세 카드가 있습니다. 기간을 <strong>1년</strong>으로 고르면 <strong>US$700 /year for 1 user (pay annually)</strong> 로 표시됩니다. 아래 8절 표에 옮겼습니다.</p>
+<h3>캡처 ④ 앱 주소 — 로그인 화면에서 멈춥니다</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/capture-signin.jpg" alt="캡처 4 — app.autodeskforma.com 주소를 열면 나오는 Autodesk 로그인 화면(signin.autodesk.com). 「로그인」 제목, 「Autodesk를 처음 사용하십니까? 계정 작성」, 이메일 입력란과 「다음」 버튼, 「또는」 아래 Google(으)로 계속·Apple(으)로 계속·Microsoft(으)로 계속·Facebook(으)로 계속 버튼" loading="lazy" decoding="async" /></button><figcaption>캡처 4 — app.autodeskforma.com 주소를 열면 나오는 Autodesk 로그인 화면(signin.autodesk.com). 「로그인」 제목, 「Autodesk를 처음 사용하십니까? 계정 작성」, 이메일 입력란과 「다음」 버튼, 「또는」 아래 Google(으)로 계속·Apple(으)로 계속·Microsoft(으)로 계속·Facebook(으)로 계속 버튼</figcaption></figure>
+<p>앱 주소(<strong>app.autodeskforma.com</strong>)를 열면 곧바로 <strong>Autodesk 로그인 화면(signin.autodesk.com)</strong> 으로 넘어갑니다. 이메일 또는 Google·Apple·Microsoft·Facebook 계정으로 로그인해야 실제 대지·매스·분석 화면에 들어갈 수 있습니다. <strong>여기까지가 비로그인으로 확인한 범위</strong>입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-08.jpg" alt="슬라이드 8 — 비로그인으로 직접 해 본 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 비로그인으로 직접 해 본 것</figcaption></figure>
+<h2 id="sec8">8. 유료인가요, 무료인가요?</h2>
+<p>결론부터 말하면 <strong>유료 구독(미국 달러)</strong> 이고, <strong>30일 무료 체험</strong>이 있습니다. 2026년 12월 27일 공식 구매·FAQ 페이지 기준입니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>상품</th><th>가격</th><th>내용</th></tr></thead><tbody><tr><td><strong>Annual subscription</strong></td><td><strong>US$59/월 · 연 US$700</strong> (1인, 연 일시납)</td><td>1년 또는 3년 기간 — <strong>3년 US$2,100</strong>, 월 구독 대비 33% 절감</td></tr><tr><td><strong>Monthly subscription</strong></td><td><strong>US$85/월</strong></td><td>매월 결제, 약정 없음</td></tr><tr><td><strong>Flex</strong></td><td><strong>US$99 / 33토큰(최소)</strong> — 이 제품 하루 6토큰</td><td>토큰을 사서 필요할 때 쓰는 종량형</td></tr><tr><td><strong>30일 무료 체험</strong></td><td>무료</td><td>&quot;Try Forma Site Design for free for 30 days on your own projects&quot;</td></tr><tr><td><strong>AEC Collection</strong></td><td>월 US$460 · 연 US$3,675 · 3년 US$11,030</td><td>Forma Site Design이 포함된 건축·엔지니어링·건설 컬렉션</td></tr><tr><td><strong>학생·교사</strong></td><td>무료</td><td>Autodesk 학생·교사용 교육 소프트웨어</td></tr></tbody></table></div>
+<ul><li><strong>환불 보장</strong> — &quot;연·다년 구독 30일, 월 구독 15일 환불 정책&quot;이라고 페이지에 적혀 있습니다</li><li><strong>구독·Flex에는 지원 혜택</strong> — 8×5 지원, 싱글 사인온(SSO), 사용량 보고</li><li><strong>가격·구성은 바뀔 수 있습니다.</strong> 도입 전 공식 페이지의 가격을 다시 확인하시길 권합니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-09.jpg" alt="슬라이드 9 — 요금제: 유료인가요, 무료인가요?" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 요금제: 유료인가요, 무료인가요?</figcaption></figure>
+<h2 id="sec9">9. 한국 실무에 쓸 수 있나 — 초기 대지 검토용, 법규 검토 도구는 아닙니다</h2>
+<ul><li><strong>쓸 수 있는 부분</strong> — 대지 배치·매스·<strong>일조·바람·소음·그림자·조망</strong>의 초기 검토, Revit·Rhino·IFC/OBJ 연동</li><li><strong>법규 검토가 아닙니다</strong> — 한국 건축법·조례를 자동으로 검토해 주는 서비스가 아닙니다. 법규 판단은 별도로 건축사가 해야 합니다</li><li><strong>데이터 제공 지역이 다릅니다</strong> — FAQ: &quot;자동 데이터는 국가마다 제공되는 소스가 다릅니다&quot;. <strong>총 탄소 분석은 미국 허브에서만</strong> 가능</li><li><strong>언어</strong> — 영어 서비스입니다</li><li><strong>최종 인허가 판단</strong> — 건축사가 국내 법령·조례 원문으로 확인해야 합니다</li></ul>
+<p><strong>결론: 초기 대지 검토와 설계 대안 비교에는 유용하지만, 한국 인허가용 법규 검토 도구는 아닙니다.</strong></p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-10.jpg" alt="슬라이드 10 — 한국 실무에 쓸 수 있나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 한국 실무에 쓸 수 있나</figcaption></figure>
+<h2 id="sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</h2>
+<p>처음 들어간 건축사·일반 사용자가 그대로 따라 할 수 있도록, 공식 페이지 기준으로 다섯 단계를 정리했습니다. <strong>이 글의 실행 범위는 1단계(로그인 화면)까지</strong>입니다.</p>
+<p><strong>1단계 — 오토데스크 계정 준비.</strong> 공식 페이지에서 <strong>「Free trial」</strong>(30일 무료 체험) 또는 구독으로 시작합니다. 앱(<code>app.autodeskforma.com</code>)은 Autodesk 계정 로그인이 필요합니다.</p>
+<p><strong>2단계 — 대지 위치 지정.</strong> 지도·좌표·주소로 대지를 정하고, 컨텍스트 데이터(지형·건물·도로)를 불러옵니다.</p>
+<p><strong>3단계 — 3D 매스 작성.</strong> 직접 모델링하거나 <strong>Site Automation(AI)</strong> 으로 배치 대안을 생성·평가합니다.</p>
+<p><strong>4단계 — 환경 분석.</strong> 일조·채광·바람·소음·그림자·조망 등 분석으로 대안을 비교합니다.</p>
+<p><strong>5단계 — 검토·연동.</strong> <strong>Forma Board</strong>로 팀 검토를 하고, Revit·Rhino·Forma Building Design으로 이어서 설계합니다. 최종 인허가 판단은 건축사가 국내 법규 원문으로 확인합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-11.jpg" alt="슬라이드 11 — 기본 사용법 5단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 기본 사용법 5단계</figcaption></figure>
+<h2 id="sec11">11. 좋은 점과 주의할 점·한계</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>좋은 점</th><th>주의할 점·한계</th></tr></thead><tbody><tr><td><strong>AI 기반 대지 계획·분석 클라우드</strong> — 매스·환경 분석·설계 검토를 한곳에서</td><td><strong>앱은 Autodesk 계정 로그인 필요</strong> — 이 글에서는 로그인 화면까지만 확인</td></tr><tr><td><strong>환경 분석 10가지</strong> — 일조·채광·바람·소음·그림자·조망 등</td><td><strong>한국 법규 검토 도구 아님</strong> — 법규 판단은 별도</td></tr><tr><td><strong>Site Automation(AI)</strong> 으로 배치 대안 생성</td><td><strong>데이터 제공 국가별 차이</strong> — 총 탄소는 미국 허브만</td></tr><tr><td><strong>Revit·Rhino·IFC/OBJ·Dynamo 연동</strong></td><td><strong>유료(US$)</strong> — 연 US$700, 월 US$85, Flex US$99/33토큰</td></tr><tr><td><strong>30일 무료 체험</strong> · 30일 환불 보장</td><td><strong>영어 서비스</strong></td></tr><tr><td><strong>Forma Board</strong>로 실시간 설계 검토</td><td>실제 작업 화면·결과는 <strong>로그인·체험 후</strong>에 확인 가능</td></tr></tbody></table></div>
+<p><strong>실무 체크리스트</strong> — Autodesk Forma Site Design을 검토한다면, 다음 일곱 가지를 그대로 확인하시길 권합니다.</p>
+<ul><li>[ ] <strong>Autodesk 계정</strong>과 <strong>30일 무료 체험</strong> 자격을 확인했다</li><li>[ ] 우리 대지 위치의 <strong>자동 데이터 제공 여부</strong>를 확인했다(국가별 차이)</li><li>[ ] <strong>총 탄소 분석</strong>은 미국 허브만 된다는 점을 확인했다</li><li>[ ] <strong>연 US$700·월 US$85·Flex US$99/33토큰</strong> 중 맞는 요금제를 따져 봤다</li><li>[ ] <strong>Revit·Rhino·IFC/OBJ</strong> 중 우리 사무소 도구와의 연동을 확인했다</li><li>[ ] <strong>한국 건축법·조례 검토는 별도</strong>임을 전제했다</li><li>[ ] 최종 인허가 판단은 <strong>건축사·행정청 확인</strong>으로 남겨 두었다</li></ul>
+<h2 id="sec12">12. 정리 — 숫자로 보는 Autodesk Forma Site Design</h2>
+<ul><li>Autodesk Forma Site Design은 <strong>AI 자동화로 대지·매스를 만들고 일조·바람·소음·탄소 등 환경 분석을 한 클라우드에서 제공하는</strong> 오토데스크의 소프트웨어입니다</li><li><strong>요금</strong> — Annual <strong>US$59/월·연 US$700</strong>(3년 US$2,100) · Monthly <strong>US$85</strong> · Flex <strong>US$99/33토큰</strong> · <strong>30일 무료 체험</strong> · AEC Collection 연 US$3,675</li><li><strong>환경 분석 10가지</strong> · <strong>3D 모델링 도구 6가지</strong> · Forma Board · Revit·Rhino·Dynamo 연동</li><li><strong>직접 해 본 것(비로그인)</strong> — 공식 페이지·환경 분석 섹션·구매 페이지·<strong>Autodesk 로그인 화면</strong>까지. 앱은 <strong>로그인 필요</strong>에서 멈춤</li><li><strong>한국 실무</strong> — 초기 대지 검토·대안 비교에 유용. <strong>한국 법규 검토 도구는 아님</strong>(데이터 국가별 차이, 총 탄소 미국 허브만)</li></ul>
+<p>이것이 3부 <strong>기획·평면·도면·모델링</strong>의 세 번째 편입니다. 다음 ⑫편에서는 <strong>비드래프트 Building(FloorPlan AI)</strong> 을 같은 형식으로 열어 보겠습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-11-forma/slide-12.jpg" alt="슬라이드 12 — 정리: 숫자로 보는 Autodesk Forma Site Design" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 숫자로 보는 Autodesk Forma Site Design</figcaption></figure>
+<p>관련 글: <a href="/posts/ai-tool-explore-10-glazir/">건축AI 도구 탐구 ⑩ Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토</a> · <a href="/posts/ai-tool-explore-09-flexity/">건축AI 도구 탐구 ⑨ 플렉시티 — 전문 건축사 수준의 기획설계를 1분 만에</a> · <a href="/posts/ai-tool-explore-08-codecomply/">건축AI 도구 탐구 ⑧ CodeComply.AI — 도면을 읽고 미국 건축 코드로 검토하는 AI</a></p>
+      </div>
+      <div class="post-tags"><span class="tag">#건축AI</span><span class="tag">#건축AI 도구 탐구</span><span class="tag">#AutodeskForma</span><span class="tag">#FormaSiteDesign</span><span class="tag">#오토데스크</span><span class="tag">#포르마</span><span class="tag">#대지계획</span><span class="tag">#매스</span><span class="tag">#환경분석</span><span class="tag">#일조분석</span><span class="tag">#풍환경</span><span class="tag">#탄소</span><span class="tag">#FormaBoard</span><span class="tag">#Revit</span><span class="tag">#AECCollection</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-tool-explore-11-forma" data-title="[건축AI 도구 탐구 ⑪] Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-tool-explore-11-forma" data-title="[건축AI 도구 탐구 ⑪] Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-tool-explore-11-forma">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-tool-explore-11-forma" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-tool-explore-11-forma">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-tool-explore-11-forma" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 27. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/ai-tool-explore-10-glazir/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토</span></a>
+        <span class="postnav-item is-empty"></span>
+      </nav>
+      <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
+  <div class="ebook-card">
+    <p class="rubric"><span class="dot"></span>부크크 출간 준비 중</p>
+    <h2 id="ebook-cta-title">📚 미지안 AI 실무 전자책 5권 시리즈</h2>
+    <p class="ebook-lead">건축 실무에 AI를 붙여 온 기록을 권별로 묶었습니다. 지금은 부크크 출간 준비(심사 대기) 중이며, <strong>출간 소식과 새 실무 사례는 아래 뉴스레터로 가장 먼저 보내드립니다.</strong></p>
+    <ol class="ebook-list"><li><span class="ebook-no">총론</span><span class="ebook-name">건축사 AI 에이전트 협업의 기술</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">1권</span><span class="ebook-name">건축물 정기점검 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">2권</span><span class="ebook-name">건축물 해체공사 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">3권</span><span class="ebook-name">건축사를 위한 클로드 업무 자동화</span><span class="ebook-price">12,900원 예정</span></li><li><span class="ebook-no">4권</span><span class="ebook-name">건축사를 위한 피클 업무 자동화 실무</span><span class="ebook-price">14,900원 예정</span></li></ol>
+    <div class="ebook-actions">
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe data-cta-slug="ebook-cta-newsletter">출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/" data-ebook-contact data-cta-slug="ebook-cta-contact">강의·컨설팅 문의</a>
+    </div>
+    <p class="ebook-note">정가와 출간 일정은 부크크 심사 결과에 따라 달라질 수 있습니다.</p>
+  </div>
+</div></section>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=1dc0097603" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="/hanmunje/">한문제 6종</a><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
