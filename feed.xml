@@ -62,6 +62,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-06-alris/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑦] 로키텍트(LAWCHITECT) — 내 프로젝트에 적용되는 건축 법규를 선별하는 AI</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-07-lawchitect/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-07-lawchitect/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑦편. 로키텍트는 주소와 설계조건을 입력하면 내 프로젝트에 적용되는 건축법·주차장법·지자체 조례·질의회신을 선별해 근거와 함께 보여 주는 국내 건축 법규 검토 AI입니다. 비로그인으로 직접 열어 본 홈페이지·앱 게스트 화면·체크리스트 소개 등 실사 캡처 4장과 함께, 무료 체험·로그인 경계, 유료 요금제 미공개, 기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-07-lawchitect/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026년 9월 21일, Claude 개인 계정에 「건축사 겸 강사를 위한 AI 활용 종합 보고서(2026년 9월 기준)」·「AI 강사 2027 전략 지도」·「AI 강사 2027 통합 리서치」가 같은 날 만들어졌습니다. 이 글은 그 제목과 날짜만 확인한 상태에서 출발해, 강사가 AI를 어디에 쓰는지·2027 지도에 무엇이 들어가야 하는지를 정리하고, 그 뒤 12월까지 실제 공개 글로 남은 강의 작업의 수치를 함께 놓았습니다. 보고서와 지도의 본문은 확인하지 못했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/architect-lecturer-ai-strategy-2027/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[소방 Q&amp;A] 별표 2·비상경보설비·소방시설 검토 — ChatGPT에 남은 소방 질문 세 개"</title>
-    <link>https://mgan0320-rgb.github.io/posts/fire-safety-qa-three-questions/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/fire-safety-qa-three-questions/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축 설계</category>
-    <description>2026년 12월 14일 ChatGPT 최근 대화 목록에 「별표 2 유의사항」·「비상경보설비 설치 기준」·「소방시설 검토 내용」 세 제목이 남아 있습니다. 날짜와 본문은 확인하지 못한 기록이라, 이 글은 세 제목에서 출발해 특정소방대상물(별표 2) → 설치해야 할 소방시설(별표 4) → 비상경보설비의 배치(NFPC·NFTC 201) → 면제(별표 5) 순서를 2026년 12월 현행 법령으로 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/fire-safety-qa-three-questions/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
