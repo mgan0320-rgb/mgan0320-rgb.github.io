@@ -80,6 +80,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-08-codecomply/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑨] 플렉시티 — 전문 건축사 수준의 기획설계를 1분 만에</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-09-flexity/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-09-flexity/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑨편. 플렉시티는 지도에서 토지를 고르면 법규를 반영한 3D 기획설계안과 사업성 검토 리포트를 만들어 주는 국내 AI 기획설계 서비스입니다. 비로그인으로 직접 해 본 토지 정보·실거래 정보 조회 화면과 요금(스탠다드 19,800원/건·프로 66,000원/건) 캡처 4장, 유료·무료 구분, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-09-flexity/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>ChatGPT 최근 대화 목록에 「홈페이지 홍보 전략」이라는 제목이 남아 있습니다(2026-12-14 수집). 본문은 열지 못해, 사무소 홈페이지가 실제로 갖춘 장치 — 사이트맵·robots.txt·RSS·새 글 알림 구독·무료 진단 — 를 확인하고, 검색 등록(Google Search Console·네이버 서치어드바이저)과 다섯 유입 경로, 측정 지표를 공개 도움말 기준으로 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-promotion-strategy/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[설계 제안] 친환경 주상복합 용적률 최대화 — 법정 상한·인센티브·설계 한계를 가르는 다섯 단계"</title>
-    <link>https://mgan0320-rgb.github.io/posts/green-mixed-use-far-maximization/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/green-mixed-use-far-maximization/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축 설계</category>
-    <description>2026년 10월 13일, Claude 개인 계정에 대화 「친환경 주상복합 건축 제안」과 슬라이드 아티팩트 「친환경 주상복합 용적률 최대화 제안」이 같은 날 남아 있습니다. 이 글은 대화와 슬라이드의 제목·날짜만 확인한 상태에서 출발해, 용적률이 어디서 정해지고 어떤 인센티브로 얼마나 완화되는지, 그리고 용적률을 올려도 높이·건폐율·일조에서 다시 막히는 자리를 2026년 12월 현행 법령 기준으로 정리했습니다. 이번 제안서의 실제 내용은 확인하지 못했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/green-mixed-use-far-maximization/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
