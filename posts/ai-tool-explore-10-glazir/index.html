@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 | 미지안 건축사사무소</title>
+<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pi..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-10-glazir/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 | 미지안 건축사사무소" />
+<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pi..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-10-glazir/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-10-glazir/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pi..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-10-glazir/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=fb39110ef4" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
+      <h1 class="post-title">[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토</h1>
+      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pilot과 설계 기준으로 건축 법규까지 검토하는 웹 기반 2D·3D CAD입니다. 비로그인 Community로 새 도면을 만들어 본 실사 캡처 4장과 함께, Community 무료·Pro 연 US$100·Agent 연 US$170·TEAM 1인 연 US$200 요금, 한국 실무 적용 범위, 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      <p class="post-meta"><span>약 13분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 Glazir Draft</a></li><li><a href="#sec2">2. Glazir Draft는 무엇인가 — 브라우저 기반 2D·3D CAD</a></li><li><a href="#sec3">3. Community(무료)로 할 수 있는 것</a></li><li><a href="#sec4">4. AI 자동 작도 — AI Pilot</a></li><li><a href="#sec5">5. 건축 법규 검토 — 설계 기준과 도면 대조</a></li><li><a href="#sec6">6. Pro·Team에서 더 되는 것</a></li><li><a href="#sec7">7. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec8">8. 유료인가요, 무료인가요?</a></li><li><a href="#sec9">9. 한국 실무에 쓸 수 있나 — 한국어·국내 기준 포함</a></li><li><a href="#sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec11">11. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec12">12. 정리 — 숫자로 보는 Glazir Draft</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑩편은 <strong>Glazir Draft(글래지어 드래프트)</strong> 입니다.</p>
+<p>Glazir Draft 공식 홈페이지의 첫 제목은 이렇습니다.</p>
+<blockquote><p><strong>&quot;웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요&quot;</strong><br /><strong>&quot;Glazir Draft는 브라우저 기반 2D·3D CAD입니다.&quot;</strong></p></blockquote>
+<p>2026년 12월 27일 윈드소프트(Windsoft)의 Glazir Draft 공식 페이지(windsoft.co.kr/glazir-draft.html)에 적혀 있던 말입니다.</p>
+<p>이 시리즈는 세 부분으로 씁니다. <strong>① 쉬운 설명 → ② 실사 캡처로 화면 짚어보기 → ③ 제미나이(NotebookLM) 슬라이드.</strong> Glazir Draft는 <strong>로그인 없이 Community 모드</strong>로 앱(draft.windsoft.co.kr)이 바로 열렸고, <strong>새 도면을 만들어 템플릿을 고르고 설계 기준 화면까지</strong> 직접 열어 볼 수 있었습니다. 다만 <strong>AI Pilot(자연어 작도·법규 검사)</strong> 은 Windows용 <strong>Glazir Pilot Agent</strong> 프로그램과 AI 계정 연결이 필요해 실행하지 못했으므로, 그 범위를 정직하게 밝혀 두었습니다.</p>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-27 03:43~04:07(KST) 무렵 브라우저로 직접 연 Glazir Draft 공식 페이지(windsoft.co.kr/glazir-draft.html), 사용 설명서(Glazir-draft-manual.html), 앱(draft.windsoft.co.kr)을 근거로 썼습니다. 앱은 <strong>로그인 없이</strong> 열어 파일 메뉴 → 새로 만들기 → 국가·지역·용도·기준일 입력 → 템플릿(아파트 세대 평면) 선택 → 도면 만들기 → AI Pilot의 설계 기준 화면까지 직접 진행했습니다. AI Pilot 연결과 AI 자동 작도·법규 검사 실행, 유료 가입은 하지 않았습니다. 가격·기능은 바뀔 수 있어 도입 전 공식 페이지를 다시 확인하시길 권합니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/cover.jpg" alt="표지 — 건축AI 도구 탐구 ⑩편 Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토" loading="lazy" decoding="async" /></button><figcaption>표지 — 건축AI 도구 탐구 ⑩편 Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-01.jpg" alt="슬라이드 1 — 건축AI 도구 탐구 ⑩ Glazir Draft" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 건축AI 도구 탐구 ⑩ Glazir Draft</figcaption></figure>
+<h2 id="sec1">1. 한눈에 보는 Glazir Draft</h2>
+<p>먼저 Glazir Draft를 한 장의 표로 정리했습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>이름</td><td>Glazir Draft (글래지어 드래프트) — 웹 3D 작도 도구</td></tr><tr><td>운영</td><td>윈드소프트(Windsoft) — Querydog·Glazir Draft 개발, windsoft@windsoft.co.kr</td></tr><tr><td>분야</td><td>웹 기반 2D·3D CAD + AI 자동 작도(AI Pilot) + 건축 법규 검토</td></tr><tr><td>버전</td><td>v0.97 (앱 화면 표기)</td></tr><tr><td>요금</td><td>Community 무료 · Glazir Draft(Pro) 연 US$100 · Glazir Agent 연 US$170 · Glazir TEAM 1인 연 US$200</td></tr><tr><td>사이트</td><td>https://windsoft.co.kr/glazir-draft.html · 앱 https://draft.windsoft.co.kr</td></tr><tr><td>확인일</td><td>2026-12-27 (KST)</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-02.jpg" alt="슬라이드 2 — 한눈에 보는 Glazir Draft" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 한눈에 보는 Glazir Draft</figcaption></figure>
+<h2 id="sec2">2. Glazir Draft는 무엇인가 — 브라우저 기반 2D·3D CAD</h2>
+<p>쉽게 말하면 <strong>&quot;설치 없이 브라우저에서 도면을 그리고 3D 모델로 만들며, AI에게 말로 요청해 도면을 만들고 건축 법규까지 대조하는 웹 CAD&quot;</strong> 입니다.</p>
+<p>홈페이지는 이렇게 소개합니다. &quot;평면도를 직접 그리거나 <strong>AI Pilot</strong>에 <strong>&quot;방 3개, 욕실 2개인 집을 그려줘&quot;</strong> 라고 요청하세요. 제안된 배치를 확인한 뒤 <strong>2D 도면이나 3D 모델로 적용</strong>할 수 있습니다.&quot;</p>
+<p>이 도구가 다른 CAD와 구별되는 점은 세 가지입니다.</p>
+<ul><li><strong>브라우저 기반</strong> — 설치 없이 웹에서 도면 작도·편집 (Revit 모델은 Glazir Exporter로 GLZ로 내보낸 뒤 열기)</li><li><strong>AI 자동 작도(AI Pilot)</strong> — 자연어로 요청하면 배치를 제안하고, 확인 후 도면에 적용</li><li><strong>건축 법규 검토</strong> — 설계 기준과 도면 치수를 항목별로 대조</li></ul>
+<p><strong>Community는 기본 기능이 무료이고 가입 없이 시작</strong>합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-03.jpg" alt="슬라이드 3 — Glazir Draft는 무엇인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — Glazir Draft는 무엇인가</figcaption></figure>
+<h2 id="sec3">3. Community(무료)로 할 수 있는 것</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>기능</th><th>내용</th></tr></thead><tbody><tr><td><strong>도면 열기·작도·편집</strong></td><td>DXF 가져오기, 그리기·편집·치수·주석·레드라인, 보기·단면·레이어·격리·렌더 모드</td></tr><tr><td><strong>로컬 저장</strong></td><td>GLZ 로컬 저장·암호 저장, 로컬 도면·3D 모델 열기, Google Drive 파일 열기</td></tr><tr><td><strong>2D를 3D로</strong></td><td>벽 윤곽선을 닫아 면을 만들고 밀기·당기기로 입체 벽 (스케치업 방식)</td></tr><tr><td><strong>웹 Revit 뷰어</strong></td><td>Revit에서 Glazir Exporter로 GLZ를 내보낸 뒤 Draft에서 열어 보기</td></tr><tr><td><strong>4D·물량</strong></td><td>4D 시공 순서 시뮬레이션 재생, 물량 화면 조회</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-04.jpg" alt="슬라이드 4 — 무료(Community)로 할 수 있는 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 무료(Community)로 할 수 있는 것</figcaption></figure>
+<h2 id="sec4">4. AI 자동 작도 — AI Pilot</h2>
+<ul><li><strong>AI Pilot에 자연어로 요청</strong> — 예: &quot;방 3개, 욕실 2개인 집을 그려줘&quot;</li><li><strong>제안된 배치를 확인한 뒤</strong> 2D 도면이나 3D 모델로 적용</li><li><strong>연결 방법</strong> — <strong>Windows용 Glazir Pilot Agent</strong>를 설치하고, 트레이에서 사용할 AI 계정(<strong>ChatGPT·Claude·Gemini</strong>)을 연결합니다</li><li><strong>Pro·Team</strong> — 설계 기준 파일(<strong>PDF·XLSX·CSV</strong>)을 첨부해 도면 초안 작성</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-05.jpg" alt="슬라이드 5 — AI 자동 작도: AI Pilot" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — AI 자동 작도: AI Pilot</figcaption></figure>
+<h2 id="sec5">5. 건축 법규 검토 — 설계 기준과 도면 대조</h2>
+<p>홈페이지는 &quot;AI Pilot에서 <strong>설계 기준 → 도면 전체 법규 검사 → 전체 검사</strong>를 선택하세요. 지원하는 항목별로 도면의 측정값과 기준값을 비교하며, 적용 조건이 부족하면 <strong>입력이 필요한 항목</strong>을 표시합니다.&quot;라고 안내합니다.</p>
+<ul><li><strong>설계 기준</strong> — 프로젝트의 <strong>국가·지역, 건물 용도, 기준일</strong>을 선택하면 등록된 기본 기준으로 검사</li><li><strong>예시</strong> — 한국 일반형 직각 주차구획의 폭·길이, 뉴욕시 기준으로 생성한 아파트의 주방 통로 폭</li><li><strong>데이터베이스</strong> — &quot;<strong>2026년 11월 25일 기준 DB에는 규칙 586건</strong>이 있습니다. 매뉴얼은 실제 도면 검토 기능을 <strong>한국 7개·미국 9개 주제</strong>로 정리합니다&quot;</li><li><strong>발코니 난간 예시</strong> — 해당 층이나 출입 가능 여부가 빠져 있으면 '입력 필요'로 표시</li><li><strong>사람이 검토해야 하는 조문</strong> — &quot;검색 가능한 조문 중에는 사람이 검토해야 하는 조문도 있습니다&quot;</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-06.jpg" alt="슬라이드 6 — 건축 법규 검토: 설계 기준과 도면 대조" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 건축 법규 검토: 설계 기준과 도면 대조</figcaption></figure>
+<h2 id="sec6">6. Pro·Team에서 더 되는 것</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>등급</th><th>추가 기능</th></tr></thead><tbody><tr><td><strong>Pro</strong></td><td>벽·문·창 자동 인식, PDF 벡터 가져오기, IFC·3D 교환 형식 내보내기, 도면 공유 링크 발급, 물량 Excel 내보내기, 설계 기준 파일 첨부(PDF·XLSX·CSV)</td></tr><tr><td><strong>Team</strong></td><td>팀 생성·참여, 세트 공동 작업, 수정 요청 공유 및 진행 상황 확인, 변경 이력 서버 공유, 사내 파일 서버(Agent) — <strong>3인부터 신청</strong></td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-07.jpg" alt="슬라이드 7 — Pro·Team에서 더 되는 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — Pro·Team에서 더 되는 것</figcaption></figure>
+<h2 id="sec7">7. 실사 캡처로 화면 짚어보기</h2>
+<p>2026년 12월 27일 새벽에 브라우저로 <strong>Glazir Draft 공식 페이지와 앱을 직접 열어</strong> 캡처했습니다. 로그인과 결제는 하지 않았습니다.</p>
+<h3>캡처 ① 메인 화면 — &quot;웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요&quot;</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/capture-home.jpg" alt="캡처 1 — Glazir Draft 공식 홈페이지 첫 화면. 상단 Windsoft 로고와 메뉴 Home·Product·App·Service·Order·Contact·ENG/KOR·로그인, 가운데 「웹 3D 작도 도구」 표시와 「웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요」 제목, 소개 문장, 「무료로 시작하기」·「사용 설명서」·「Glazir Draft GitHub 저장소」 링크, 「Community 기본 기능 무료 · 가입 없이 시작」 문구, 아래에 앱 화면 미리보기(Glazir Draft v0.97, 탐색기 이 기기, 아파트 세대 평면, Community 표시와 로그인 버튼)" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — Glazir Draft 공식 홈페이지 첫 화면. 상단 Windsoft 로고와 메뉴 Home·Product·App·Service·Order·Contact·ENG/KOR·로그인, 가운데 「웹 3D 작도 도구」 표시와 「웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요」 제목, 소개 문장, 「무료로 시작하기」·「사용 설명서」·「Glazir Draft GitHub 저장소」 링크, 「Community 기본 기능 무료 · 가입 없이 시작」 문구, 아래에 앱 화면 미리보기(Glazir Draft v0.97, 탐색기 이 기기, 아파트 세대 평면, Community 표시와 로그인 버튼)</figcaption></figure>
+<p>첫 화면은 <strong>&quot;웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요&quot;</strong> 라는 제목과 <strong>「Community 기본 기능 무료 · 가입 없이 시작」</strong> 문구, <strong>「무료로 시작하기」</strong> 버튼으로 시작합니다. 「무료로 시작하기」를 누르면 로그인 없이 바로 <strong>앱(draft.windsoft.co.kr)</strong> 이 열립니다.</p>
+<h3>캡처 ② 앱 — 로그인 없이 Community로 새 도면 만들기</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/capture-app.jpg" alt="캡처 2 — Glazir Draft 앱(draft.windsoft.co.kr)의 「새 도면」 2/2 단계. 왼쪽 탐색기에 Demo Drive(Glazir Demo: basic_sample1~4.glz, Glazir Works: Work_sample1·Work_sample6), 가운데 「새 도면 — 2/2 · 템플릿 선택」 창: 법규검토 체험용 샘플 · 서울특별시 · 공동주택 · 아파트 · 메인 도면. 템플릿 8종(빈 도면, 아파트 세대 평면(선택), 지하주차장, 아파트 기준층 평면, 단독주택, 대지 배치도, 사무실 층 평면, 근린생활시설·상가), 도면 이름 「아파트 세대 평면」, 「도면 만들기」 버튼. 오른쪽 위에 Community 표시와 로그인 버튼" loading="lazy" decoding="async" /></button><figcaption>캡처 2 — Glazir Draft 앱(draft.windsoft.co.kr)의 「새 도면」 2/2 단계. 왼쪽 탐색기에 Demo Drive(Glazir Demo: basic_sample1~4.glz, Glazir Works: Work_sample1·Work_sample6), 가운데 「새 도면 — 2/2 · 템플릿 선택」 창: 법규검토 체험용 샘플 · 서울특별시 · 공동주택 · 아파트 · 메인 도면. 템플릿 8종(빈 도면, 아파트 세대 평면(선택), 지하주차장, 아파트 기준층 평면, 단독주택, 대지 배치도, 사무실 층 평면, 근린생활시설·상가), 도면 이름 「아파트 세대 평면」, 「도면 만들기」 버튼. 오른쪽 위에 Community 표시와 로그인 버튼</figcaption></figure>
+<p>앱을 열면 왼쪽 위에 <strong>Demo Drive</strong> 예제 파일이 보이고, 오른쪽 위에는 <strong>Community</strong> 표시와 <strong>로그인</strong> 버튼이 있습니다. 파일 메뉴(☰) → <strong>새로 만들기</strong>를 누르면 <strong>「새 도면」</strong> 창이 열립니다.</p>
+<ul><li><strong>1/2 단계</strong> — 프로젝트 이름, <strong>국가(대한민국)</strong>, <strong>지역(서울특별시)</strong>, <strong>주용도(공동주택·아파트)</strong>, <strong>법규 기준일(2026-12-27)</strong></li><li><strong>2/2 단계 — 템플릿 8종</strong> — 빈 도면 · <strong>아파트 세대 평면</strong> · 지하주차장 · 아파트 기준층 평면 · 단독주택 · 대지 배치도 · 사무실 층 평면 · 근린생활시설·상가</li><li>「아파트 세대 평면」을 고르고 <strong>「도면 만들기」</strong>를 누르면 <strong>평면도 뷰</strong>가 열립니다 — 로그인 없이 진행됐습니다</li></ul>
+<h3>캡처 ③ AI Pilot — 설계 기준 화면과 &quot;PilotAgent&quot; 안내</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/capture-criteria.jpg" alt="캡처 3 — Glazir Draft 앱의 오른쪽 AI Pilot 탭과 「설계 기준」 창. 오른쪽 패널에 「현재 도면: 열린 도면 없음」「선택 객체: 선택 없음」「AI 연결」과 안내문 「PilotAgent를 실행하고 브라우저의 로컬 네트워크 접근을 허용한 뒤 다시 연결하세요.」. 가운데 「설계 기준」 창: 건물 위치 대한민국, 법규·설계기준 원문 검색, 법규·설계지침 검토 후보, 도면 전체 법규 검사, 주·도/시 전국, 적용 기준 국가 기본안·v2, 아파트 평면 사례 공급면적, 노대·발코니 위치, 사업 일반, 확인 버튼" loading="lazy" decoding="async" /></button><figcaption>캡처 3 — Glazir Draft 앱의 오른쪽 AI Pilot 탭과 「설계 기준」 창. 오른쪽 패널에 「현재 도면: 열린 도면 없음」「선택 객체: 선택 없음」「AI 연결」과 안내문 「PilotAgent를 실행하고 브라우저의 로컬 네트워크 접근을 허용한 뒤 다시 연결하세요.」. 가운데 「설계 기준」 창: 건물 위치 대한민국, 법규·설계기준 원문 검색, 법규·설계지침 검토 후보, 도면 전체 법규 검사, 주·도/시 전국, 적용 기준 국가 기본안·v2, 아파트 평면 사례 공급면적, 노대·발코니 위치, 사업 일반, 확인 버튼</figcaption></figure>
+<p>AI Pilot 탭을 열면 <strong>「PilotAgent를 실행하고 브라우저의 로컬 네트워크 접근을 허용한 뒤 다시 연결하세요.」</strong> 라는 안내가 뜹니다. <strong>AI 자동 작도와 법규 검사</strong>는 Windows용 <strong>Glazir Pilot Agent</strong>를 실행하고 AI 계정을 연결해야 실제로 돌아간다는 뜻입니다.</p>
+<p>그 옆의 <strong>「설계 기준」</strong> 창에서는 <strong>건물 위치(대한민국)</strong>, <strong>주·도/시(전국)</strong>, <strong>적용 기준(국가 기본안·v2)</strong>, <strong>아파트 평면 사례(공급면적)</strong>, <strong>노대·발코니 위치</strong>, <strong>사업(일반)</strong> 을 고를 수 있었고, <strong>「법규·설계기준 원문 검색」 · 「법규·설계지침 검토 후보」 · 「도면 전체 법규 검사」</strong> 항목이 있었습니다. 이 화면까지가 <strong>비로그인으로 직접 확인한 범위</strong>입니다.</p>
+<h3>캡처 ④ 요금 — Community 무료, Pro 연 US$100, Agent 연 US$170, TEAM 1인 연 US$200</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/capture-pricing.jpg" alt="캡처 4 — Glazir Draft 공식 페이지의 「나에게 맞는 방식으로 시작하세요」 요금 절. Community 무료(기본 작도·편집·모델 검토·로컬 저장), Glazir Draft 연 US$100(Pro 기능: 자동 인식·PDF 가져오기·IFC 내보내기), Glazir Agent 연 US$170(도면 파일 서버와 설계 업무 연동), Glazir TEAM 1인 연 US$200(Glazir Draft+Agent·3인 이상·3인 기준 연 US$600). 아래에 연간 요금은 12개월 일시납·부가세 별도 안내와 30일 Team 체험 안내" loading="lazy" decoding="async" /></button><figcaption>캡처 4 — Glazir Draft 공식 페이지의 「나에게 맞는 방식으로 시작하세요」 요금 절. Community 무료(기본 작도·편집·모델 검토·로컬 저장), Glazir Draft 연 US$100(Pro 기능: 자동 인식·PDF 가져오기·IFC 내보내기), Glazir Agent 연 US$170(도면 파일 서버와 설계 업무 연동), Glazir TEAM 1인 연 US$200(Glazir Draft+Agent·3인 이상·3인 기준 연 US$600). 아래에 연간 요금은 12개월 일시납·부가세 별도 안내와 30일 Team 체험 안내</figcaption></figure>
+<p>「나에게 맞는 방식으로 시작하세요」 절에는 <strong>Community · Glazir Draft · Glazir Agent · Glazir TEAM</strong> 네 등급 카드가 나란히 있습니다. 아래 8절 표에 옮겼습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-08.jpg" alt="슬라이드 8 — 비로그인으로 직접 해 본 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 비로그인으로 직접 해 본 것</figcaption></figure>
+<h2 id="sec8">8. 유료인가요, 무료인가요?</h2>
+<p>결론부터 말하면 <strong>Community는 무료(가입 없이 시작), 유료 등급은 연 구독(US$)</strong> 입니다. 2026년 12월 27일 공식 페이지 기준, 통화는 <strong>미국 달러(USD)</strong> 이고 <strong>연간 요금은 12개월 일시납이며 부가세 별도</strong>입니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>등급</th><th>가격</th><th>대상</th><th>포함 내용</th></tr></thead><tbody><tr><td><strong>Community</strong></td><td><strong>무료</strong></td><td>가입 없이 시작</td><td>기본 작도·편집·모델 검토·로컬 저장, DXF 가져오기, 2D→3D, 4D 재생, 물량 화면 조회</td></tr><tr><td><strong>Glazir Draft (Pro)</strong></td><td><strong>연 US$100</strong></td><td>Pro 기능이 필요한 개인</td><td>위 + 벽·문·창 자동 인식, PDF 벡터 가져오기, IFC·3D 내보내기, 도면 공유 링크, 물량 Excel 내보내기, 설계 기준 파일 첨부</td></tr><tr><td><strong>Glazir Agent</strong></td><td><strong>연 US$170</strong></td><td>Revit에서 AI 작도·법규 검토가 필요한 팀</td><td>도면 파일 서버와 설계 업무 연동 (Agent는 개발 중, 별도 조건)</td></tr><tr><td><strong>Glazir TEAM</strong></td><td><strong>1인 연 US$200</strong> (3인부터 신청 · 3인 기준 연 US$600)</td><td>팀</td><td>Glazir Draft + Agent, 팀 공동 작업, 수정 요청 공유, 변경 이력 서버, 사내 파일 서버(Agent)</td></tr></tbody></table></div>
+<p>읽는 데 필요한 몇 가지를 덧붙입니다.</p>
+<ul><li><strong>30일 Team 체험</strong> — &quot;가입·로그인만으로 체험이 시작되지 않습니다. 로그인 후 <strong>내 계정 → 1개월 체험 신청 → 체험 시작</strong>을 누르면 신청 시점부터 30일간 Team 기능을 1좌석으로 체험할 수 있습니다&quot;</li><li><strong>사내 설치형</strong> — 설치·교육·고객별 시스템 연동 비용은 별도 견적으로 안내합니다</li><li><strong>AI 사용료</strong> — AI 사용료와 개별 프로젝트의 법규 검토 용역은 별도 견적이라고 페이지에 적혀 있습니다</li><li><strong>가격·구성은 바뀔 수 있습니다.</strong> 도입 전 공식 페이지의 요금 절을 다시 확인하시길 권합니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-09.jpg" alt="슬라이드 9 — 요금제: 유료인가요, 무료인가요?" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 요금제: 유료인가요, 무료인가요?</figcaption></figure>
+<h2 id="sec9">9. 한국 실무에 쓸 수 있나 — 한국어·국내 기준 포함</h2>
+<p>Glazir Draft는 <strong>한국어 서비스</strong>이고, 국내 기준과 미국 기준을 모두 다룹니다.</p>
+<ul><li><strong>국내 기준</strong> — 프로젝트의 국가·지역·용도·기준일을 골라 검사합니다. 예시로 <strong>한국 일반형 직각 주차구획</strong>의 폭·길이를 확인할 수 있습니다</li><li><strong>미국 기준</strong> — 예: <strong>뉴욕시 기준</strong>으로 생성한 아파트의 주방 통로 폭</li><li><strong>검토 규모</strong> — 2026년 11월 25일 기준 <strong>DB 규칙 586건</strong>, 매뉴얼 <strong>한국 7개·미국 9개 주제</strong></li><li><strong>사람이 검토할 조문</strong> — &quot;검색 가능한 조문 중에는 사람이 검토해야 하는 조문도 있습니다&quot;</li><li><strong>Pro·Team</strong> — 발주처나 사내 규칙(예: LH 설계지침)을 <strong>PDF·XLSX·CSV 파일</strong>로 첨부해 기준에 넣을 수 있습니다</li></ul>
+<p><strong>결론: 한국어 서비스로 국내 기준 검토에 쓸 수 있습니다.</strong> 다만 AI 검토는 <strong>참고</strong>이고, <strong>최종 인허가 판단은 건축사가 법령·조례 원문으로 다시 확인</strong>해야 합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-10.jpg" alt="슬라이드 10 — 한국 실무에 쓸 수 있나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 한국 실무에 쓸 수 있나</figcaption></figure>
+<h2 id="sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</h2>
+<p>처음 들어간 건축사·일반 사용자가 그대로 따라 할 수 있도록, 앱 화면 순서대로 다섯 단계로 정리했습니다. <strong>1~2단계는 직접 해 본 범위, 3~5단계는 공식 페이지·설명서 기준</strong>입니다.</p>
+<p><strong>1단계 — 접속.</strong> <code>draft.windsoft.co.kr</code>을 엽니다. <strong>Community는 가입 없이</strong> 바로 시작할 수 있습니다.</p>
+<p><strong>2단계 — 새 도면 설정.</strong> 파일 메뉴(☰) → <strong>새로 만들기</strong> → 프로젝트 이름, <strong>국가·지역·주용도·법규 기준일</strong>을 입력 → <strong>템플릿 8종</strong> 중 하나를 고르고 「도면 만들기」. 빈 도면에서 직접 그리거나 템플릿(아파트 세대 평면 등)으로 시작합니다.</p>
+<p><strong>3단계 — 작도.</strong> 직접 평면도를 그리거나(그리기·편집·치수), <strong>AI Pilot에 자연어로 요청</strong>합니다. 예: &quot;한국 기본 설계 기준으로 방 3개, 욕실 2개인 아파트를 그려줘. 발코니는 거실 앞과 안방 쪽에 하나씩, 외벽선 안에 넣어줘.&quot; (AI Pilot은 Windows용 <strong>Pilot Agent</strong>와 AI 계정 연결이 필요합니다)</p>
+<p><strong>4단계 — 법규 검사.</strong> AI Pilot → <strong>설계 기준</strong> → <strong>도면 전체 법규 검사</strong> → <strong>전체 검사</strong>. 항목별로 도면 측정값과 기준값을 비교하고, 조건이 부족하면 <strong>'입력 필요'</strong> 로 표시합니다.</p>
+<p><strong>5단계 — 저장·내보내기.</strong> <strong>GLZ 로컬 저장</strong>(암호 저장)으로 보관하고, Pro 이상은 <strong>IFC·물량 Excel</strong>로 내보냅니다. 다만 <strong>최종 인허가 판단은 건축사가 법령·조례 원문으로 다시 확인</strong>해야 합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-11.jpg" alt="슬라이드 11 — 기본 사용법 5단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 기본 사용법 5단계</figcaption></figure>
+<h2 id="sec11">11. 좋은 점과 주의할 점·한계</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>좋은 점</th><th>주의할 점·한계</th></tr></thead><tbody><tr><td><strong>브라우저에서 설치 없이</strong> 2D·3D CAD</td><td><strong>AI 작도·법규 검사는 Pilot Agent(Windows)와 AI 계정 연결 필요</strong></td></tr><tr><td><strong>Community 무료 · 가입 없이 시작</strong></td><td>유료 등급은 <strong>연 구독(US$100~200), 부가세 별도</strong></td></tr><tr><td><strong>한국어·국내 기준</strong> + 미국 기준, 규칙 586건</td><td><strong>AI 검토는 참고</strong> — 사람이 검토할 조문이 있음</td></tr><tr><td><strong>AI Pilot 설계 기준</strong> — 국가·지역·용도·기준일, LH 설계지침 첨부(Pro)</td><td>이 글에서는 <strong>Pilot Agent 미연결</strong>로 AI 작도·법규 검사 실행은 못 함</td></tr><tr><td><strong>DXF·GLZ·IFC·물량 Excel</strong>, Revit Exporter로 연동</td><td><strong>RVT 직접 열기는 미지원</strong> — GLZ로 변환 후 열기</td></tr><tr><td><strong>팀 공동 작업·수정 요청 공유(Team)</strong></td><td>최종 인허가 판단은 <strong>건축사·행정청 원문 확인</strong>으로</td></tr></tbody></table></div>
+<p>그 밖에 실무에서 알아 둘 것을 몇 가지 더 적습니다.</p>
+<ul><li><strong>RVT 파일</strong> — &quot;RVT 직접 열기는 지원하지 않습니다. Revit에서 Glazir Exporter로 GLZ를 만든 뒤 Draft에서 확인하세요&quot;</li><li><strong>30일 Team 체험</strong> — 로그인 후 내 계정에서 신청해야 시작됩니다</li><li><strong>사내 설치형</strong> — 설치·교육·연동 비용은 별도 견적</li><li><strong>문의</strong> — windsoft@windsoft.co.kr (평일 09:00~18:00)</li></ul>
+<p><strong>실무 체크리스트</strong> — Glazir Draft를 검토한다면, 다음 일곱 가지를 그대로 확인하시길 권합니다.</p>
+<ul><li>[ ] 우리 프로젝트의 <strong>국가·지역·용도·기준일</strong>을 설계 기준에 맞게 넣었다</li><li>[ ] AI Pilot을 쓰려면 <strong>Windows용 Pilot Agent와 AI 계정</strong>이 준비됐는지 확인했다</li><li>[ ] <strong>법규 검사 항목의 근거 조문</strong>을 법령·조례 원문에서 직접 확인했다</li><li>[ ] <strong>발주처·사내 기준(LH 설계지침 등)</strong> 파일을 Pro·Team으로 첨부했다</li><li>[ ] <strong>RVT는 GLZ로 변환</strong>해 열어야 한다는 점을 확인했다</li><li>[ ] <strong>가격(Community 무료, Pro 연 US$100~TEAM 1인 연 US$200)</strong> 과 팀 규모를 따져 봤다</li><li>[ ] 최종 인허가 판단은 <strong>건축사·행정청 확인</strong>으로 남겨 두었다</li></ul>
+<h2 id="sec12">12. 정리 — 숫자로 보는 Glazir Draft</h2>
+<ul><li>Glazir Draft는 <strong>브라우저에서 도면을 그리고 3D로 만들며 AI Pilot과 설계 기준으로 건축 법규까지 대조하는</strong> 웹 기반 2D·3D CAD입니다</li><li><strong>요금</strong> — <strong>Community 무료</strong>(가입 없이 시작) · <strong>Glazir Draft(Pro) 연 US$100</strong> · <strong>Glazir Agent 연 US$170</strong> · <strong>Glazir TEAM 1인 연 US$200</strong>(3인 기준 연 US$600), 12개월 일시납·부가세 별도, <strong>30일 Team 체험</strong></li><li><strong>직접 해 본 것(비로그인)</strong> — 앱 열기(Community) → <strong>새 도면</strong>(대한민국·서울특별시·공동주택·아파트·2026-12-27) → <strong>템플릿 8종</strong> 중 「아파트 세대 평면」으로 도면 생성 → <strong>AI Pilot 설계 기준</strong> 화면까지. AI 작도·법규 검사는 <strong>Pilot Agent 연결</strong>에서 멈춤</li><li><strong>숫자</strong> — <strong>템플릿 8종</strong> · <strong>규칙 586건</strong>(2026-11-25 기준) · 매뉴얼 <strong>한국 7개·미국 9개 주제</strong> · <strong>30일</strong> Team 체험</li><li><strong>한국 실무</strong> — 한국어 서비스·국내 기준 포함. AI 검토는 참고, 최종 인허가 판단은 건축사·행정청 원문 확인으로</li></ul>
+<p>이것이 3부 <strong>기획·평면·도면·모델링</strong>의 두 번째 편입니다. 다음 ⑪편에서는 <strong>Autodesk Forma Site Design</strong>을 같은 형식으로 열어 보겠습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-12.jpg" alt="슬라이드 12 — 정리: 숫자로 보는 Glazir Draft" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 숫자로 보는 Glazir Draft</figcaption></figure>
+<p>관련 글: <a href="/posts/ai-tool-explore-09-flexity/">건축AI 도구 탐구 ⑨ 플렉시티 — 전문 건축사 수준의 기획설계를 1분 만에</a> · <a href="/posts/ai-tool-explore-08-codecomply/">건축AI 도구 탐구 ⑧ CodeComply.AI — 도면을 읽고 미국 건축 코드로 검토하는 AI</a> · <a href="/posts/ai-tool-explore-05-archbox/">건축AI 도구 탐구 ⑤ 아키박스(ARCHBOX) — 지자체 조례까지 대조하는 건축 실무 포털</a></p>
+      </div>
+      <div class="post-tags"><span class="tag">#건축AI</span><span class="tag">#건축AI 도구 탐구</span><span class="tag">#GlazirDraft</span><span class="tag">#글래지어드래프트</span><span class="tag">#윈드소프트</span><span class="tag">#Windsoft</span><span class="tag">#웹CAD</span><span class="tag">#3DCAD</span><span class="tag">#AIPilot</span><span class="tag">#건축법규검토</span><span class="tag">#KS</span><span class="tag">#LH설계지침</span><span class="tag">#BIM</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-tool-explore-10-glazir" data-title="[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-tool-explore-10-glazir" data-title="[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-tool-explore-10-glazir">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-tool-explore-10-glazir" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-tool-explore-10-glazir">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-tool-explore-10-glazir" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 27. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/ai-tool-explore-09-flexity/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [건축AI 도구 탐구 ⑨] 플렉시티 — 전문 건축사 수준의 기획설계를 1분 만에</span></a>
+        <span class="postnav-item is-empty"></span>
+      </nav>
+      <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
+  <div class="ebook-card">
+    <p class="rubric"><span class="dot"></span>부크크 출간 준비 중</p>
+    <h2 id="ebook-cta-title">📚 미지안 AI 실무 전자책 5권 시리즈</h2>
+    <p class="ebook-lead">건축 실무에 AI를 붙여 온 기록을 권별로 묶었습니다. 지금은 부크크 출간 준비(심사 대기) 중이며, <strong>출간 소식과 새 실무 사례는 아래 뉴스레터로 가장 먼저 보내드립니다.</strong></p>
+    <ol class="ebook-list"><li><span class="ebook-no">총론</span><span class="ebook-name">건축사 AI 에이전트 협업의 기술</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">1권</span><span class="ebook-name">건축물 정기점검 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">2권</span><span class="ebook-name">건축물 해체공사 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">3권</span><span class="ebook-name">건축사를 위한 클로드 업무 자동화</span><span class="ebook-price">12,900원 예정</span></li><li><span class="ebook-no">4권</span><span class="ebook-name">건축사를 위한 피클 업무 자동화 실무</span><span class="ebook-price">14,900원 예정</span></li></ol>
+    <div class="ebook-actions">
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe data-cta-slug="ebook-cta-newsletter">출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/" data-ebook-contact data-cta-slug="ebook-cta-contact">강의·컨설팅 문의</a>
+    </div>
+    <p class="ebook-note">정가와 출간 일정은 부크크 심사 결과에 따라 달라질 수 있습니다.</p>
+  </div>
+</div></section>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=1dc0097603" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="/hanmunje/">한문제 6종</a><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>

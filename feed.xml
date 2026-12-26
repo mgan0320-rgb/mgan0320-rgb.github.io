@@ -89,6 +89,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-09-flexity/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-10-glazir/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-10-glazir/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pilot과 설계 기준으로 건축 법규까지 검토하는 웹 기반 2D·3D CAD입니다. 비로그인 Community로 새 도면을 만들어 본 실사 캡처 4장과 함께, Community 무료·Pro 연 US$100·Agent 연 US$170·TEAM 1인 연 US$200 요금, 한국 실무 적용 범위, 기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-10-glazir/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026년 7월 24일 업무분장, 7월 25일 홍보물, 7월 29일 지명원, 10월 31일 지명원 기본판 — Claude 개인 대화와 아티팩트에 남은 네 기록을 묶었습니다. 본문은 열지 못해, 위반건축물 양성화 사무소가 고객에게 내미는 홍보물, 안에서 나누는 업무분장, 공모에서 보여 주는 지명원을 2026-12-24 현행 특별조치법 기준으로 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-pr-roles-credentials/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[홈페이지] 홈페이지 홍보 전략 — 검색에 걸리게 하고, 다시 오게 하는 다섯 갈래"</title>
-    <link>https://mgan0320-rgb.github.io/posts/website-promotion-strategy/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-promotion-strategy/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>ChatGPT 최근 대화 목록에 「홈페이지 홍보 전략」이라는 제목이 남아 있습니다(2026-12-14 수집). 본문은 열지 못해, 사무소 홈페이지가 실제로 갖춘 장치 — 사이트맵·robots.txt·RSS·새 글 알림 구독·무료 진단 — 를 확인하고, 검색 등록(Google Search Console·네이버 서치어드바이저)과 다섯 유입 경로, 측정 지표를 공개 도움말 기준으로 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-promotion-strategy/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
