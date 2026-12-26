@@ -17,6 +17,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-01-landbook/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ②] 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-02-valueupmap/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-02-valueupmap/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ②편. 밸류맵은 지도에서 토지·건물·상가·공장의 실거래를 누르면 토지정보·건축물대장은 물론 AI 시세(AVM)와 AI 건축설계까지 이어지는 국내 부동산 빅데이터 플랫폼입니다. 비로그인으로 공개된 지도·실거래 상세·AI건축설계 상업지역 샘플을 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(멤버십 월 19,000원)과 기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-02-valueupmap/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026년 10월 19일부터 12월 10일까지 젠스파크에 남긴 작업 21건 가운데 슬라이드가 아니었던 세 작업이 있습니다. 「Website from Design」(12.10), 「사무소 업무일지 대시보드」(11.5), 「시안 3장」(10.19)입니다. 기존 「AI 실무 ㉓」이 슬라이드 17건을 다뤘다면, 이 글은 남은 세 작업의 제목에서 출발해 젠스파크 Design 공개 도움말의 캔버스·참고자료·Build it(웹 코드 인계) 흐름과, 업무일지 대시보드·시안 3장에 붙일 질문 틀을 정리했습니다. 작업 내용과 결과물은 확인하지 못했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/genspark-design-dashboard-leftovers/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[연구 아카이브 ⑧] NotebookLM 영문 자료 3종 — 유지관리·해체 안전·AI 건축물 관리"</title>
-    <link>https://mgan0320-rgb.github.io/posts/notebooklm-english-building-safety-guides/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notebooklm-english-building-safety-guides/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>학술·연구 아카이브</category>
-    <description>2026년 12월 14일 수집한 NotebookLM 노트북 목록(약 252개)에 영문 제목으로 세 개의 노트북이 있습니다. 「Building Safety Maintenance: A Guide for Owners and Managers」(출처 20), 「Building Dismantling Safety Management and Review Guidebook」(출처 1), 「AI Building Management: Technology, Policy, and Education Integration」(출처 1)입니다. 제목과 출처 수만 확인했기 때문에 본문 요약 대신, 영문 용어를 한국 건축물관리법의 정기점검·해체계획서·감리 제도와 영국 Building Safety Act의 고위험 건축물·accountable person·golden thread에 대응시켜 읽는 지도를 만들었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notebooklm-english-building-safety-guides/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>

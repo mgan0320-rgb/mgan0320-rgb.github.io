@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[건축AI 도구 탐구 ②] 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지 | 미지안 건축사사무소</title>
+<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ②편. 밸류맵은 지도에서 토지·건물·상가·공장의 실거래를 누르면 토지정보·건축물대장은..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-02-valueupmap/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[건축AI 도구 탐구 ②] 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지 | 미지안 건축사사무소" />
+<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ②편. 밸류맵은 지도에서 토지·건물·상가·공장의 실거래를 누르면 토지정보·건축물대장은..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-02-valueupmap/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-02-valueupmap/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[건축AI 도구 탐구 ②] 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ②편. 밸류맵은 지도에서 토지·건물·상가·공장의 실거래를 누르면 토지정보·건축물대장은..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-02-valueupmap/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=9cff67f1ba" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
+      <h1 class="post-title">[건축AI 도구 탐구 ②] 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지</h1>
+      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ②편. 밸류맵은 지도에서 토지·건물·상가·공장의 실거래를 누르면 토지정보·건축물대장은 물론 AI 시세(AVM)와 AI 건축설계까지 이어지는 국내 부동산 빅데이터 플랫폼입니다. 비로그인으로 공개된 지도·실거래 상세·AI건축설계 상업지역 샘플을 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(멤버십 월 19,000원)과 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      <p class="post-meta"><span>약 20분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 밸류맵</a></li><li><a href="#sec2">2. 밸류맵은 무엇인가 — 지도 위에 올려 놓은 토지·건물 거래 장부</a></li><li><a href="#sec3">3. 핵심 기능 다섯 가지 — 쉽게 풀어보기</a></li><li><a href="#sec4">4. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec5">5. 홈페이지 공개 샘플 — 상업지역 10개 설계안 직접 열어 본 순서</a></li><li><a href="#sec6">6. 유료인가요, 무료인가요?</a></li><li><a href="#sec7">7. 로그인과 확인 범위 — 어디까지 열어 봤나</a></li><li><a href="#sec8">8. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec9">9. 실무에서는 이 순서로 씁니다 — 5단계 흐름</a></li><li><a href="#sec10">10. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec11">11. 어떤 분께 먼저 추천하나</a></li><li><a href="#sec12">12. 정리 — 지도에서 실거래, 그 위에 AI 시세와 AI 설계</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ②편은 <strong>밸류맵(ValueUpMap)</strong>입니다.</p>
+<p>밸류맵 첫 화면의 문장은 이렇습니다.</p>
+<blockquote><p><strong>&quot;토지건물 거래는 밸류맵&quot;</strong></p></blockquote>
+<p>&quot;투명하고 믿을 수 있는 부동산 시장, 그 진화의 시작&quot; — 2026년 12월 27일 밸류맵 공식 홈페이지(valueupmap.com) 고객센터 첫머리에 적혀 있던 말입니다.</p>
+<p>이 시리즈는 세 부분으로 씁니다. <strong>① 쉬운 설명 → ② 실사 캡처로 화면 짚어보기 → ③ 제미나이(NotebookLM) 슬라이드.</strong> ①~㉒편 모두 이 순서를 지킵니다. ①편에서 다룬 랜드북이 '도시계획·법규의 근거 원문'을 읽는 도구였다면, ②편 밸류맵은 <strong>'땅과 건물이 실제로 얼마에 거래되었는가'</strong>를 지도에서 읽는 도구입니다.</p>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-27 01:40~01:50(KST) 무렵 브라우저로 직접 연 밸류맵 공식 홈페이지(valueupmap.com)와 회사소개·TECH·AI건축설계 랜딩·멤버십·스토어·고객센터 FAQ, 그리고 홈페이지에 공개된 AI건축설계 '상업지역 샘플'(10개 설계안 목록·결과보기·도면)을 근거로 썼습니다. 지도의 실거래 마커를 눌러 상세 페이지까지 직접 열어 보았고, 상업지역 샘플의 설계안 카드와 결과보기 화면도 직접 눌러 보며 캡처했습니다. 회원가입·로그인·결제는 하지 않았으므로 멤버십 전용 정보(밸류맵 시세·과거 매물 호가·현재 대출금액·등기 열람)와 내 필지의 AI 건축설계 실행은 확인하지 못했고, 그 범위는 본문에 밝혀 두었습니다. 가격·기능은 바뀔 수 있어 결제 전 공식 페이지를 다시 확인하시길 권합니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/cover.jpg" alt="표지 — 건축AI 도구 탐구 ②편 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지" loading="lazy" decoding="async" /></button><figcaption>표지 — 건축AI 도구 탐구 ②편 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-01.jpg" alt="슬라이드 1 — 건축AI 도구 탐구 ② 밸류맵(ValueUpMap)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 건축AI 도구 탐구 ② 밸류맵(ValueUpMap)</figcaption></figure>
+<h2 id="sec1">1. 한눈에 보는 밸류맵</h2>
+<p>먼저 밸류맵을 한 장의 표로 정리했습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>이름</td><td>밸류맵 (ValueUpMap)</td></tr><tr><td>운영</td><td>주식회사 밸류맵 (대표 김범진, 2015년 4월 설립)</td></tr><tr><td>분야</td><td>토지·건물·상가·공장 실거래가, 매물, 경매, AI 시세(AVM), AI 건축설계</td></tr><tr><td>언어</td><td>한국어 전용 (국내 실거래·공부 데이터 기반)</td></tr><tr><td>요금</td><td>기본 무료 · 멤버십 정기구독 월 19,000원 · AI건축설계 설계권 1회 50,000원(정가 150,000원)</td></tr><tr><td>무료 범위</td><td>비로그인 지도 탐색·실거래 마커·실거래 상세 기본 정보·AI건축설계 공개 샘플</td></tr><tr><td>로그인</td><td>구글·카카오·애플 간편 가입 (일반회원), 중개전문가회원 별도</td></tr><tr><td>사이트</td><td>https://www.valueupmap.com/</td></tr><tr><td>확인일</td><td>2026-12-27 (KST)</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-02.jpg" alt="슬라이드 2 — 한눈에 보는 밸류맵" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 한눈에 보는 밸류맵</figcaption></figure>
+<h2 id="sec2">2. 밸류맵은 무엇인가 — 지도 위에 올려 놓은 토지·건물 거래 장부</h2>
+<p>쉽게 말하면 <strong>지도 위에 토지와 건물의 실거래 장부를 펼쳐 놓은 도구</strong>입니다.</p>
+<p>아파트 시세는 여러 앱에서 볼 수 있지만, 토지·상업업무용 건물·공장·상가의 거래는 정보가 여기저기 흩어져 있습니다. 밸류맵은 국토교통부가 공개하는 실거래가를 지도 위에 마커로 붙이고, 마커를 누르면 <strong>거래금액부터 토지정보·건축물대장까지 한 화면에</strong> 보여 줍니다. 회사는 스스로를 이렇게 소개합니다.</p>
+<blockquote><p>&quot;밸류맵은 전국의 토지건물 정보를 빅데이터와 AI 기술을 바탕으로 제공하는 서비스입니다. 실거래가, 실매물, 실중개사례 뿐만 아니라 AI건축설계, 검색트렌드, AI가치추정 등 다양한 프롭테크 서비스를 제공하고 있습니다.&quot; — 밸류맵 고객센터 자주 묻는 질문</p></blockquote>
+<p>운영사는 <strong>주식회사 밸류맵</strong>입니다. 2015년 4월 '밸류업시스템즈'로 설립해 2022년 사명을 바꿨고, 대표는 감정평가사 출신의 김범진 대표입니다. 서울 중구 한강대로 416(서울스퀘어 13층)에 있습니다. 회사소개에는 &quot;월 100만 명이 방문하는 국내 대표 부동산 플랫폼&quot;이라고 적혀 있고, 앱스토어 소개에는 &quot;월 60만 명이 밸류맵으로 다양한 문제를 해결&quot;이라고 적혀 있습니다.</p>
+<p>한 가지 먼저 짚어 둘 점이 있습니다. 밸류맵의 실거래가가 <strong>모든 부동산을 다 보여 주는 것은 아닙니다.</strong> FAQ에 적힌 제공 범위는 이렇습니다.</p>
+<ul><li><strong>제공</strong>: 토지(지분·일부거래 제외), 단독주택, 다가구주택, 상업업무용 건물, 공장, 상가(단지내 상가 제외)</li><li><strong>미제공</strong>: 그 밖의 집합건물·공동주택(아파트, 다세대주택 빌라, 오피스텔, 지식산업센터 등)의 실거래 — 다만 경매 정보(지지옥션 제휴)는 집합건물·공동주택을 포함합니다</li></ul>
+<p>지도 위 마커도 색으로 구분합니다. <strong>파란색 마커</strong>는 실거래(토지·단독/다가구·상업업무, 토지는 지목을 표기), <strong>보라색</strong>은 집합건물 상가 실거래, <strong>남색</strong>은 공장·창고 실거래, <strong>초록색</strong>은 경매 낙찰·감정, <strong>분홍색</strong>은 중개전문가·소유주가 등록한 실매물입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-03.jpg" alt="슬라이드 3 — 밸류맵은 무엇인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 밸류맵은 무엇인가</figcaption></figure>
+<h2 id="sec3">3. 핵심 기능 다섯 가지 — 쉽게 풀어보기</h2>
+<h3>① 지도 위 실거래 — 마커를 누르면 숫자가 나옵니다</h3>
+<p>첫 화면은 말 그대로 <strong>지도</strong>입니다. 위쪽에 실거래 · 매매 · 임대 · 경매 레이어와 필터가 있고, 지도에는 거래된 필지마다 가격이 적힌 마커가 붙습니다. 필터는 <strong>거래년도</strong>(2006년부터), <strong>부동산유형</strong>(토지·단독/다가구·상업업무·공장/창고·상가), <strong>지목</strong>, <strong>용도지역</strong>, <strong>거래총액</strong>(실거래 거래총액·매물 매매가·경매 감정가), <strong>면적</strong> 등으로 좁힐 수 있습니다. 왼쪽 목록에는 해당 동의 매물이 카드로 나열됩니다. 예를 들어 강남구 역삼동 화면에서는 &quot;매매 631억 · 일반건물 · 대지면적 287.3평 · 연면적 1,219.4평 · 규모 6F/B2 · 노후도 42년 9개월&quot; 같은 카드가 먼저 보였습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-04.jpg" alt="슬라이드 4 — ① 지도 위 실거래" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — ① 지도 위 실거래</figcaption></figure>
+<h3>② 실거래 상세와 토지·건축물 정보 — 한 화면에</h3>
+<p>마커를 누르면 <strong>실거래 상세</strong> 페이지가 열립니다. 위쪽에 거래금액·거래시점·부동산 유형이 뜨고, 바로 아래에 <strong>대지면적과 연면적, 규모(층수), 노후도, 토지·건물의 평당 단가</strong>가 나옵니다. 이어서 <strong>토지정보</strong>(지목, 이용상황, 도로조건, 용도지역, 형상, 지세, 공시지가, 토지이용계획)와 <strong>건축물대장</strong>(용적률·건폐율·주용도·구조·층수·주차대수·사용승인일)이 같은 페이지에 정리됩니다. 건축사가 대지 검토 첫머리에 보는 숫자들이 한 화면에 모여 있는 셈입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-05.jpg" alt="슬라이드 5 — ② 실거래 상세와 토지·건축물 정보" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — ② 실거래 상세와 토지·건축물 정보</figcaption></figure>
+<h3>③ AI 시세 — 3세대 토지 평가 모형(AVM)</h3>
+<p>밸류맵의 TECH 페이지는 <strong>AI 시세</strong>를 '토지 AVM'(자동가치평가모형, Automated Valuation Model — 사람이 감정하지 않고 데이터와 알고리즘으로 가치를 추정하는 모형)이라고 부르며, 세대별로 이렇게 설명합니다.</p>
+<ul><li><strong>1세대 통계모형</strong> — 과거 데이터의 기술적 분석을 통한 다중회귀모형. 반복매매 사례와 군집화가 쉬운 집합건물(APT, 오피스텔)에 주로 적용</li><li><strong>2세대 비교모형</strong> — 유사한 거래 사례를 골라 가치 형성 요인을 비교. 비교적 사례 추출이 쉬운 다가구·소형 빌딩에 주로 적용</li><li><strong>3세대 토지 평가 모형</strong> — 현실의 토지 모양, 이용상황, 도로 모양 등을 인식하고 매물호가, 검색 데이터 등을 포괄적으로 학습해 사람과 유사하게 토지를 평가. 토지 등 비정형 부동산 평가가 가능</li></ul>
+<p>여기에 <strong>토지 형상 인식</strong>(토지를 26개의 기본 Shape로 분류해 비율·편차·경계점 좌표 등을 분석), <strong>연접도로 인식</strong>(전국의 모든 도로에 1m 간격으로 인식 포인트를 찍어 접한 도로와 각도를 인식), <strong>검색 데이터 반영</strong>이 더해집니다. 회사는 &quot;가격생성 AI가 가격을 생성하면 판별 AI가 이를 다시 검증하는 과정을 반복&quot;한다고 설명하며, &quot;매물의 실거래가 예측 시 90% 이상의 예측력을 보이고 있다&quot;고 밝힙니다. 이 90%는 <strong>회사가 밝힌 수치</strong>이고, 밸류맵 약관은 AI 가치추정이 감정평가법상 '감정평가'가 아니며 금융기관 대출 등에 활용할 수 없다고 명시합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-06.jpg" alt="슬라이드 6 — ③ AI 시세, 3세대 토지 평가 모형" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — ③ AI 시세, 3세대 토지 평가 모형</figcaption></figure>
+<h3>④ AI 건축설계 — 최대 10개 설계안과 CAD</h3>
+<p>건축사에게 가장 반가운 기능은 <strong>AI 건축설계</strong>입니다. 내 필지에 어떤 건물을, 얼마의 규모로 앉힐 수 있는지 법규·규모 검토부터 도면과 CAD까지 한 번에 뽑아 줍니다. 홈페이지(AI건축설계 랜딩)에 적힌 내용은 이렇습니다.</p>
+<ul><li><strong>9가지 부동산 유형을 한 번에</strong>: 다세대 주택, 다가구 주택, 상가주택, 연립주택, 아파트, 주상복합아파트, 근린생활시설, 오피스텔, 업무시설</li><li><strong>최대 1,000평(3,300㎡)까지 합필</strong></li><li><strong>한 번의 설계로 최대 10개의 설계안</strong></li><li><strong>100% CAD 파일 다운로드</strong>, 주차도면 + 배치도 + 층별 평면도</li><li><strong>설계검토 보고서</strong>도 한 번에</li><li>두 가지 방식: <strong>설계조건 직접설정</strong>과 <strong>AI 자동추천 설계</strong></li></ul>
+<p>범위와 한계도 FAQ에 분명히 적혀 있습니다. 서비스 대상 면적은 <strong>70~3,300㎡</strong>이고, 유통상업지역·전용공업지역·일반공업지역·보전녹지지역은 제외 대상 용도지역입니다. <strong>지구단위계획 정보는 자동으로 반영되지 않으므로</strong> 직접설정 방식에서 법규 사항을 지구단위계획 정보로 수정하라고 안내합니다. 그리고 &quot;밸류맵 설계안은 건축 가능한 범위 내에서의 다양한 설계안을 제안하는 서비스&quot;이며 <strong>인허가 여부는 별도의 설계사무소 검토가 필요</strong>하다고 밝힙니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-07.jpg" alt="슬라이드 7 — ④ AI 건축설계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — ④ AI 건축설계</figcaption></figure>
+<h3>⑤ 그 밖의 부가 기능</h3>
+<p>이 밖에도 밸류맵에는 <strong>등기열람·문서열람</strong>(지적도·토지대장·건축물대장), <strong>경매</strong>(지지옥션 제휴), <strong>매물 등록</strong>(중개전문가·소유주), 소유주와 직접 대화하는 <strong>톡</strong>, 중개사례 등록 등이 있습니다. 이 글의 주제(대지·사업성)에 맞춰, 건축사 실무와 바로 닿는 실거래·토지정보·AI 시세·AI 건축설계 네 가지를 중심으로 정리했습니다.</p>
+<h2 id="sec4">4. 실사 캡처로 화면 짚어보기</h2>
+<p>글로만 읽으면 아직 감이 안 오실 수 있어, 2026년 12월 27일 새벽에 브라우저로 밸류맵 공식 홈페이지와 공개된 샘플 화면을 <strong>직접 열고, 지도의 실거래 마커와 AI건축설계 상업지역 샘플을 눌러 보며</strong> 캡처했습니다. 회원가입과 결제는 하지 않았습니다.</p>
+<h3>캡처 ① 메인 화면 — 지도에 실거래 마커가 먼저 보입니다</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/capture-home.jpg" alt="캡처 1 — 밸류맵 공식 홈페이지 첫 화면. 상단 메뉴 DB검색·동가열람·건축설계·상속증여진단·모듈러홈·STO·TECH·스토어·토지개발, 왼쪽에 주소·지번 검색창과 실거래·매매·임대·경매 버튼, 필터, 아래 역삼동 매물 카드(매매 631억, 일반건물, 대지면적 287.3평, 연면적 1,219.4평, 규모 6F/B2, 노후도 42년 9개월), 가운데 지도에는 파란색·분홍색 실거래 마커와 「역삼동 신규 실거래 12.16」 표시가 떠 있다" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 밸류맵 공식 홈페이지 첫 화면. 상단 메뉴 DB검색·동가열람·건축설계·상속증여진단·모듈러홈·STO·TECH·스토어·토지개발, 왼쪽에 주소·지번 검색창과 실거래·매매·임대·경매 버튼, 필터, 아래 역삼동 매물 카드(매매 631억, 일반건물, 대지면적 287.3평, 연면적 1,219.4평, 규모 6F/B2, 노후도 42년 9개월), 가운데 지도에는 파란색·분홍색 실거래 마커와 「역삼동 신규 실거래 12.16」 표시가 떠 있다</figcaption></figure>
+<p>첫 화면은 설명 대신 <strong>지도</strong>가 먼저 나옵니다. 왼쪽 위 검색창에 &quot;동+지번 or 도로명 or 지하철역&quot;을 넣고, 그 아래 <strong>실거래 / 매매 / 임대 / 경매</strong> 버튼과 필터(실거래/매매/경매 필터, 임대 필터)로 결과를 좁힙니다. 왼쪽 아래에는 &quot;역삼동 · 총 309개&quot; 매물 카드가 세로로 쌓입니다. 지도에는 가격이 적힌 마커가 빽빽하게 붙어 있고, 위쪽에 &quot;역삼동 신규 실거래 12.16&quot; 같은 새 거래 알림이 뜹니다. 상단 메뉴에는 <strong>AI 건축설계</strong>, 상속증여진단, 모듈러홈, STO, TECH, 스토어, 토지개발까지 나란히 놓여 있습니다.</p>
+<h3>캡처 ② 실거래 상세 — 토지정보와 건축물대장을 눌러 보니</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/capture-detail.jpg" alt="캡처 2 — 밸류맵 실거래 상세 페이지의 토지정보·건축물대장 절. 서울 강남구 역삼동의 한 상업업무용 건물로, 상단에 거래시점 15.11, 매매 23.5억, 대지면적 47.52평, 토지단가 49,450,001원/평, 연면적 94.21평, 건물단가 24,944,916원/평, 용도지역 3종일반주거, 사용승인일 1990.08.22가 보인다. 토지정보에는 지목 대, 이용상황 상업용, 도로 세로(가), 용도지역 3종일반주거, 형상 사다리형, 지세 평지, 면적 47.52평, 공시지가 47,438,015원/평, 현재 시세 멤버십 전용 표시가 있고, 건축물대장에는 주용도 제2종근린생활시설, 규모 지상 3층/지하 1층, 용적률 137.98%, 건폐율 49.99%, 주차 2대가 보인다" loading="lazy" decoding="async" /></button><figcaption>캡처 2 — 밸류맵 실거래 상세 페이지의 토지정보·건축물대장 절. 서울 강남구 역삼동의 한 상업업무용 건물로, 상단에 거래시점 15.11, 매매 23.5억, 대지면적 47.52평, 토지단가 49,450,001원/평, 연면적 94.21평, 건물단가 24,944,916원/평, 용도지역 3종일반주거, 사용승인일 1990.08.22가 보인다. 토지정보에는 지목 대, 이용상황 상업용, 도로 세로(가), 용도지역 3종일반주거, 형상 사다리형, 지세 평지, 면적 47.52평, 공시지가 47,438,015원/평, 현재 시세 멤버십 전용 표시가 있고, 건축물대장에는 주용도 제2종근린생활시설, 규모 지상 3층/지하 1층, 용적률 137.98%, 건폐율 49.99%, 주차 2대가 보인다</figcaption></figure>
+<p>지도에서 마커를 눌러 연 <strong>실거래 상세</strong> 페이지입니다. 이 화면은 로그인 없이 열렸습니다. 상단에 거래시점(15.11)과 매매가(23.5억), 대지면적 47.52평, 연면적 94.21평, 토지단가 49,450,001원/평, 건물단가 24,944,916원/평, 용도지역(3종일반주거), 사용승인일(1990.08.22)이 나옵니다. 그 아래 <strong>토지정보</strong>에는 지목 대, 이용상황 상업용, 도로조건 세로(가), 형상 사다리형, 지세 평지, 면적 47.52평, <strong>공시지가 47,438,015원/평</strong>이, <strong>건축물대장</strong>에는 주용도 제2종근린생활시설, 규모 지상 3층/지하 1층, <strong>용적률 137.98%, 건폐율 49.99%</strong>, 주차 2대가 적혀 있습니다. &quot;현재 시세&quot;는 <strong>멤버십 전용</strong>으로 잠겨 있어 비로그인으로는 열리지 않았습니다.</p>
+<h3>캡처 ③ AI건축설계 샘플 — 상업지역 10개 설계안</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/capture-buildit.jpg" alt="캡처 3 — 밸류맵 AI건축설계의 공개 샘플인 상업지역 샘플 화면. 대지면적 1,172.6㎡, 허용 건폐율 60%, 허용 용적률 800%, 지목 대, 도로조건 광대소각을 조건으로 「최대 10개의 최적 설계결과」가 카드로 나열된다. 1번 오피스텔은 용적률 799.97%, 주차대수 104, 세대수 104, 근생 연면적 451.46㎡, 2번 업무시설은 용적률 799.8%, 주차대수 90, 세대수 0, 근생 연면적 1,155.62㎡, 각 카드에 배치도 그림과 결과보기 버튼이 있다" loading="lazy" decoding="async" /></button><figcaption>캡처 3 — 밸류맵 AI건축설계의 공개 샘플인 상업지역 샘플 화면. 대지면적 1,172.6㎡, 허용 건폐율 60%, 허용 용적률 800%, 지목 대, 도로조건 광대소각을 조건으로 「최대 10개의 최적 설계결과」가 카드로 나열된다. 1번 오피스텔은 용적률 799.97%, 주차대수 104, 세대수 104, 근생 연면적 451.46㎡, 2번 업무시설은 용적률 799.8%, 주차대수 90, 세대수 0, 근생 연면적 1,155.62㎡, 각 카드에 배치도 그림과 결과보기 버튼이 있다</figcaption></figure>
+<p>AI건축설계 랜딩 화면의 <strong>「상업지역 샘플」</strong> 링크를 눌러 들어갔습니다. 이 샘플은 <strong>로그인 없이</strong> 열립니다. 조건은 대지면적 1,172.6㎡, 허용 건폐율 60%, 허용 용적률 800%, 지목 대, 도로조건 광대소각이고, 그 아래 <strong>「최대 10개의 최적 설계결과」</strong>가 카드로 나열됩니다. 1번은 <strong>오피스텔</strong>(용적률 799.97%, 주차대수 104, 세대수 104, 근생 연면적 451.46㎡), 2번은 <strong>업무시설</strong>(용적률 799.8%, 주차대수 90, 세대수 0, 근생 연면적 1,155.62㎡), 3번 오피스텔(용적률 799.19%, 주차대수 131, 세대수 144)이 이어집니다. 각 카드에는 <strong>배치도</strong> 그림과 <strong>「결과보기」</strong> 버튼이 있습니다. 결과보기를 누르면 <strong>3D 뷰어</strong>와 함께 설계개요가 열렸는데, 용적률 799.97%(도시조례 800%), 건폐율 58.07%(도시조례 60%), 연면적 13,332.47㎡, 건축면적 680.95㎡ 같은 숫자가 표로 정리돼 있었습니다. 화면 아래 차트에는 <strong>AI 추천 투표 결과</strong>(오피스텔 양호해요 5건 50%, 업무시설 양호해요 4건 40%, 근린생활시설 무난해요 1건 10%)도 그래프로 나왔습니다.</p>
+<h3>캡처 ④ 멤버십 요금 — 정기구독 월 19,000원</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/capture-pricing.jpg" alt="캡처 4 — 밸류맵 멤버십 시작하기 화면. 지도 위에 멤버십 플랜 정기구독 월 19,000원이 표시되고, 「멤버십이라면 누구나!」 아래 매월 등기열람권 10개 지급, 매월 문서열람권 100개 지급이 카드로 놓여 있으며, 아래에 멤버십 가입하고 혜택받기 버튼이 있다" loading="lazy" decoding="async" /></button><figcaption>캡처 4 — 밸류맵 멤버십 시작하기 화면. 지도 위에 멤버십 플랜 정기구독 월 19,000원이 표시되고, 「멤버십이라면 누구나!」 아래 매월 등기열람권 10개 지급, 매월 문서열람권 100개 지급이 카드로 놓여 있으며, 아래에 멤버십 가입하고 혜택받기 버튼이 있다</figcaption></figure>
+<p>멤버십 화면 오른쪽에는 <strong>「멤버십 플랜 — 정기구독 월 19,000원」</strong>이 떠 있고, 그 아래 &quot;매월 등기열람권 10개 지급&quot;, &quot;매월 문서열람권 100개 지급&quot; 카드와 &quot;멤버십 가입하고 혜택받기&quot; 버튼이 있습니다. 이 버튼은 로그인(가입)으로 이어지므로 여기서 멈췄습니다.</p>
+<h2 id="sec5">5. 홈페이지 공개 샘플 — 상업지역 10개 설계안 직접 열어 본 순서</h2>
+<p>AI건축설계 랜딩의 공개 샘플은 로그인 없이 <strong>AI 건축설계가 어떤 결과를 내놓는지</strong> 미리 보게 해 줍니다. 제가 눌러 본 차례대로 적었습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>화면</th><th>보이는 것</th></tr></thead><tbody><tr><td>1</td><td>AI건축설계 랜딩</td><td>설계 방식(설계조건 직접설정 / AI 자동추천 설계), 9가지 부동산 유형, 최대 1,000평 합필, 최대 10개 설계안, CAD 파일, 설계보고서 안내</td></tr><tr><td>2</td><td>샘플 선택</td><td>상업지역 샘플 / 주거지역 샘플</td></tr><tr><td>3</td><td>상업지역 샘플</td><td>대지면적 1,172.6㎡, 허용 건폐율 60%, 허용 용적률 800%, 지목 대, 도로조건 광대소각</td></tr><tr><td>4</td><td>최대 10개의 최적 설계결과</td><td>1번 오피스텔 799.97%(주차 104, 세대 104) · 2번 업무시설 799.8%(주차 90) · 3번 오피스텔 799.19%(주차 131, 세대 144) … 배치도 그림</td></tr><tr><td>5</td><td>결과보기</td><td>3D 뷰어, 설계개요(용적률 799.97%, 건폐율 58.07%, 연면적 13,332.47㎡, 건축면적 680.95㎡), 도면 및 면적 탭</td></tr><tr><td>6</td><td>비교 차트</td><td>연면적 비교, AI 추천 투표 결과(오피스텔 50% · 업무시설 40% · 근린생활시설 10%), 세대수 비교, 용적률 비교</td></tr></tbody></table></div>
+<p>큰 흐름은 <strong>&quot;대지 조건 → 10개 안 비교 → 1개 고르기 → 3D·도면·면적표로 확인&quot;</strong>입니다. 같은 대지에 오피스텔·업무시설·근린생활시설을 각각 다른 층수·주차 계획으로 앉혀 놓고 숫자를 나란히 비교하는 모습이 인상적이었습니다. 참고로 샘플 화면의 주소는 실제 주소가 아니라 &quot;주소가 노출됩니다&quot;로 가려져 있고, 지도도 비워져 있었습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-08.jpg" alt="슬라이드 8 — 홈페이지 공개 샘플, 상업지역 10개 설계안" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 홈페이지 공개 샘플, 상업지역 10개 설계안</figcaption></figure>
+<h2 id="sec6">6. 유료인가요, 무료인가요?</h2>
+<p>결론부터 말하면 <strong>부분 무료</strong>입니다. 지도와 실거래 상세의 기본 정보는 로그인 없이 무료로 볼 수 있고, <strong>밸류맵 시세·과거 매물 호가·현재 대출금액·등기 열람</strong>은 멤버십에서 열립니다. 2026년 12월 27일 공식 멤버십 화면과 스토어 화면 기준입니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>구분</th><th>가격</th><th>무엇을 할 수 있나</th></tr></thead><tbody><tr><td><strong>기본 (비회원)</strong></td><td>무료</td><td>지도 탐색, 실거래 마커, 실거래 상세 기본 정보(거래금액·면적·단가·토지정보·건축물대장), AI건축설계 공개 샘플과 결과보기</td></tr><tr><td><strong>멤버십 정기구독</strong></td><td><strong>월 19,000원</strong> (매월 자동결제)</td><td>밸류맵 시세, 과거 매물 호가, 현재 대출금액, 경매 정보 조회, 실거래 정보 검색, 최신 실거래 간편 열람, 약 30만 개 기존 등기 무제한 열람, 매월 등기열람권 10개, 매월 문서열람권 100개, 관심부동산·관심지역 동향 알림</td></tr><tr><td><strong>AI건축설계 설계권</strong></td><td>1회 50,000원 (정가 150,000원) · 3회 132,000원 (정가 450,000원) · 5회 210,000원 (정가 750,000원)</td><td>AI 건축설계 1회, 3회, 5회 (법규·규모 검토, 최대 10개 설계안, CAD 파일)</td></tr><tr><td><strong>등기열람권</strong></td><td>1회권 1,500원 · 10회권 15,000원 · 50회권 75,000원</td><td>등기열람</td></tr><tr><td><strong>문서열람권</strong></td><td>10회권 11,000원 · 30회권 33,000원 · 100회권 89,000원</td><td>지적도·토지대장·건축물대장 열람</td></tr><tr><td><strong>톡 이용권</strong></td><td>1회권 19,000원 · 5회권 76,000원 (정가 95,000원) · 10회권 133,000원 (정가 190,000원) · 멤버십 혜택 1회권 5,000원 (정가 19,000원)</td><td>소유주와 직접 대화</td></tr><tr><td><strong>소유주 매물등록권</strong></td><td>1개월권 150,000원 · 3개월권 260,000원 (정가 450,000원)</td><td>소유주 매물 등록</td></tr></tbody></table></div>
+<p>읽는 데 필요한 몇 가지를 덧붙입니다.</p>
+<ul><li><strong>멤버십 혜택은 화면에 그대로 적힌 그대로</strong> 옮겼습니다. &quot;약 30만 개 기존 등기 무제한 열람&quot;은 <strong>기존 등기 자료</strong> 열람이고, 새 등기는 별도 등기열람권(월 10개 지급, 추가 시 1회 1,500원 등)으로 봅니다</li><li><strong>AI건축설계는 멤버십이 아니라 별도 설계권</strong>입니다. 스토어에서 정가에서 할인된 가격(1회 50,000원)으로 팔리고 있고, 할인은 사전 예고 없이 바뀌거나 끝날 수 있다고 상품 화면에 적혀 있습니다</li><li><strong>결제 후 7일 이내 서비스 이용 내역이 없으면 환불</strong>이 가능하다고 스토어 상품 안내에 적혀 있습니다</li><li><strong>무료로 어디까지</strong> — 지도와 실거래 상세, AI건축설계 공개 샘플과 결과보기, 도면 탭까지는 로그인 없이 열렸습니다. 다만 <strong>&quot;현재 시세&quot;·&quot;과거 호가&quot;·&quot;등기상 대출금액&quot;</strong>은 상세 페이지에서도 &quot;멤버십 전용&quot;으로 잠겨 있었습니다</li><li><strong>확인 못 한 것</strong> — 멤버십 기간권(1일권·6개월권·12개월권)의 웹 가격은 이번에 멤버십 화면에서 보지 못했습니다(앱스토어 인앱결제 목록에는 '스탠다드 멤버십 19,000원', '멤버십 기간권(1일 이용권) 10,000원' 등이 표시). 정확한 금액은 가입·결제 화면에서 확인하시길 권합니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-09.jpg" alt="슬라이드 9 — 요금제: 유료인가요, 무료인가요?" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 요금제: 유료인가요, 무료인가요?</figcaption></figure>
+<h2 id="sec7">7. 로그인과 확인 범위 — 어디까지 열어 봤나</h2>
+<p>밸류맵은 <strong>일반회원</strong>과 <strong>중개전문가회원</strong>으로 가입합니다. FAQ에 따르면 일반회원은 모든 사용자(구글·카카오·애플 간편 가입), 중개전문가회원은 대표·소속 공인중개사, 중개보조원 또는 컨설턴트(중개등록증·사업자등록증 첨부)입니다.</p>
+<blockquote><p><strong>어디까지 열어 봤나.</strong> 저는 2026-12-27 01:40~01:50(KST) 무렵 로그인·결제 없이 브라우저로 <strong>홈페이지 첫 화면(지도), 실거래 상세(토지정보·건축물대장), TECH 페이지, AI건축설계 랜딩과 상업지역 샘플(10개 설계안·결과보기·도면 탭), 멤버십 시작하기 화면, 스토어</strong>까지만 열어 보았습니다. 회원가입·로그인·결제는 하지 않았으므로 <strong>멤버십 전용 정보(밸류맵 시세·과거 매물 호가·현재 대출금액·등기 열람)와 내 필지에 대한 AI 건축설계 실행·CAD 다운로드는 하지 못했습니다.</strong> 그 아래 8절의 3~4단계 중 멤버십·AI 설계 부분은 공개 화면과 공식 FAQ를 기준으로 정리한 것입니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-10.jpg" alt="슬라이드 10 — 로그인과 확인 범위" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 로그인과 확인 범위</figcaption></figure>
+<h2 id="sec8">8. 어떻게 쓰나요? — 기본 사용법 5단계</h2>
+<p>처음 들어간 건축사·일반 사용자가 그대로 따라 할 수 있도록, 화면에서 본 순서대로 다섯 단계로 정리했습니다. <strong>1~3단계는 직접 해 본 범위(비로그인), 4~5단계는 공개 샘플과 공식 안내 기준</strong>입니다.</p>
+<p><strong>1단계 — 접속.</strong> 주소창에 <code>valueupmap.com</code>을 입력합니다. 첫 화면이 지도로 열립니다. 왼쪽 위 검색창에 주소·지번·도로명·지하철역을 넣거나, 지도를 끌어 원하는 동으로 갑니다.</p>
+<p><strong>2단계 — 지도에서 실거래 찾기.</strong> 위쪽 <strong>실거래 / 매매 / 임대 / 경매</strong> 중 하나를 고르고, <strong>필터</strong>에서 거래년도·부동산유형·지목·용도지역·금액·면적을 좁힙니다. 지도 위 마커(파란색 실거래, 분홍색 실매물 등)를 누르면 상세 페이지가 열립니다.</p>
+<p><strong>3단계 — 실거래 상세에서 숫자 읽기.</strong> 상단에서 거래금액·거래시점·대지면적·연면적·단가를 보고, <strong>토지정보</strong>(지목·이용상황·도로조건·용도지역·형상·지세·공시지가)와 <strong>건축물대장</strong>(용적률·건폐율·주용도·규모·주차)을 확인합니다.</p>
+<p><strong>4단계 — 시세와 AI 건축설계.</strong> &quot;현재 시세&quot;를 보려면 <strong>멤버십</strong>(정기구독 월 19,000원)에 가입합니다. 대지 규모와 배치 검토는 AI건축설계 랜딩에서 조건을 넣고, <strong>설계조건 직접설정</strong> 또는 <strong>AI 자동추천 설계</strong>로 진행합니다(설계권 1회 50,000원). 용도 유형 9가지 중 고르고, 필요하면 합필(최대 1,000평)과 법규 조건을 조정해 최대 10개 설계안을 받습니다.</p>
+<p><strong>5단계 — 도면·CAD 확인과 검증.</strong> 마음에 드는 안의 <strong>결과보기</strong>에서 3D·배치도·층별 도면·면적표를 보고 <strong>CAD 파일</strong>과 <strong>설계검토 보고서</strong>를 내려받습니다. 숫자는 반드시 건축법·조례·지구단위계획 원문과 현장에서 다시 확인합니다. 밸류맵 스스로도 &quot;인허가 여부는 별도의 설계사무소 검토가 필요하다&quot;고 밝히고 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-11.jpg" alt="슬라이드 11 — 기본 사용법 5단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 기본 사용법 5단계</figcaption></figure>
+<h2 id="sec9">9. 실무에서는 이 순서로 씁니다 — 5단계 흐름</h2>
+<p>밸류맵의 기능을 실무의 다섯 단계로 묶으면 이렇게 됩니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>하는 일</th><th>화면에서 보는 것</th><th>결과</th></tr></thead><tbody><tr><td>①</td><td>대상지 주변 실거래 찾기 — 지도 검색, 실거래 레이어</td><td>마커 가격, 거래연도·유형·지목·금액 필터</td><td>주변 시세의 뼈대</td></tr><tr><td>②</td><td>거래 사례 상세 읽기 — 마커 클릭</td><td>대지·연면적, 평당 단가, 토지정보, 건축물대장</td><td>토지·건물의 조건과 가격</td></tr><tr><td>③</td><td>시세·호가·대출·등기 확인 — 멤버십</td><td>밸류맵 시세(AVM), 과거 매물 호가, 현재 대출금액, 등기</td><td>현재 값의 범위</td></tr><tr><td>④</td><td>규모·배치 검토 — AI 건축설계</td><td>9가지 용도, 최대 10개 설계안, 배치도·층별 도면·주차</td><td>대안 비교표</td></tr><tr><td>⑤</td><td>확인 — CAD·보고서 → 법규·현장·감정</td><td>설계검토 보고서, 공부(公簿), 현장</td><td>검토서·상담 자료</td></tr></tbody></table></div>
+<p>특히 ④에서 멈추지 말고 ⑤까지 가는 것이 중요합니다. 밸류맵이 보여 주는 AI 설계안은 <strong>&quot;건축 가능한 범위 안의 다양한 제안&quot;</strong>이고, 최종 판단은 조례·지구단위계획·현장·허가권자 확인으로 이어져야 합니다.</p>
+<h2 id="sec10">10. 좋은 점과 주의할 점·한계</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>좋은 점</th><th>주의할 점·한계</th></tr></thead><tbody><tr><td><strong>지도에서 실거래를 한눈에</strong> — 마커를 누르면 거래금액·면적·단가가 나온다</td><td>실거래가는 <strong>과거 거래</strong>다. 현재 시세·호가는 멤버십에서 확인해야 한다</td></tr><tr><td><strong>토지·건물 정보가 한 화면</strong> — 토지정보·건축물대장까지 상세 페이지에 정리</td><td>아파트·오피스텔 등 <strong>집합건물 실거래는 제공하지 않는다</strong>(경매만)</td></tr><tr><td><strong>AI 시세(AVM)의 근거가 설명돼 있다</strong> — 3세대 토지 평가 모형, 형상·연접도로·검색 데이터</td><td>90% 예측력은 <strong>회사가 밝힌 수치</strong>이고, 약관상 감정평가가 아니며 대출에 쓸 수 없다</td></tr><tr><td><strong>AI 건축설계가 한국 법규 기반</strong> — 9가지 용도, 최대 10개 안, CAD·보고서</td><td><strong>지구단위계획은 자동 반영되지 않는다.</strong> 대상 70~3,300㎡, 제외 용도지역 있음</td></tr><tr><td><strong>요금이 명확하다</strong> — 멤버십 월 19,000원, 설계권 단품 가격 공개</td><td>멤버십과 설계권이 <strong>따로</strong>다. AI 설계는 1회 50,000원(할인가) 별도</td></tr><tr><td><strong>한국어·국내 데이터 전용</strong></td><td>해외 부동산에는 쓸 수 없다</td></tr></tbody></table></div>
+<p>그 밖에 실무에서 알아 둘 것을 몇 가지 더 적습니다.</p>
+<ul><li><strong>최종 인허가 판단이 아닙니다.</strong> AI 설계안은 &quot;건축 가능한 범위 내의 제안&quot;이고, 인허가 여부는 별도 설계사무소 검토가 필요합니다(AI건축설계 FAQ)</li><li><strong>평당 단가는 단순 나눗셈입니다.</strong> FAQ는 &quot;총액을 토지면적 또는 건물연면적으로 단순히 나눈 금액&quot;이며 &quot;정보 왜곡 가능성이 있어 건물의 가치를 따로 산정하지 않는다&quot;고 밝힙니다</li><li><strong>부가세 포함 여부</strong>: 실거래가는 부동산거래신고법에 따라 대부분 부가세 제외로 신고된 금액입니다(FAQ)</li><li><strong>도면·면적 탭의 도면</strong>: 결과보기의 도면은 배치도·층별 평면도이며, 아파트·오피스텔 등 지하주차장은 주차도면이 제공되지 않을 수 있습니다</li><li><strong>가격·구성은 바뀔 수 있습니다.</strong> 2026-12-27 공식 화면 기준입니다</li></ul>
+<p><strong>실무 체크리스트</strong> — 밸류맵 화면을 보았다면, 다음 일곱 가지를 그대로 확인하시길 권합니다.</p>
+<ul><li>[ ] 실거래 사례가 대상지와 같은 지목·용도지역·도로조건인지 확인했다</li><li>[ ] 평당 단가가 토지·건물 중 어느 면적으로 나눈 값인지 확인했다</li><li>[ ] 실거래 상세의 공시지가·건축물대장(용적률·건폐율·규모)을 공부(公簿) 원본과 대조했다</li><li>[ ] AI 시세는 참고값으로만 보고, 감정평가가 아님을 기억했다</li><li>[ ] AI 건축설계의 용도지역·면적(70~3,300㎡)·제외 지역에 해당하지 않는지 확인했다</li><li>[ ] 지구단위계획·조례 조건을 직접 입력하거나 원문으로 확인했다</li><li>[ ] 최종 판단은 건축사·허가권자·감정평가사 확인으로 남겨 두었다</li></ul>
+<h2 id="sec11">11. 어떤 분께 먼저 추천하나</h2>
+<ul><li><strong>토지·건물을 사거나 팔려는 건축주</strong> — 주변 실거래와 공시지가·건축물대장을 먼저 확인하고 싶은 분</li><li><strong>건축사사무소</strong> — 대지 검토 첫머리에 주변 사례·단가·건축물대장을 한 번에 떼어 보고 싶을 때</li><li><strong>상업용 부동산 투자자·개발 검토자</strong> — 지도에서 실거래·실매물·경매를 겹쳐 보고 시세를 가늠할 때</li><li><strong>신축 예비검토 건축주</strong> — AI 건축설계로 9가지 용도·최대 10개 안을 사전에 비교해 보고 싶은 분</li></ul>
+<p>반대로, 최종 설계·인허가·감정평가 도구로 바로 쓰기는 어렵습니다. 그 자리는 여전히 건축사·감정평가사의 검토와 책임입니다.</p>
+<h2 id="sec12">12. 정리 — 지도에서 실거래, 그 위에 AI 시세와 AI 설계</h2>
+<ul><li>밸류맵은 <strong>토지·건물·상가·공장 실거래를 지도에서 읽고, 토지정보·건축물대장·AI 시세·AI 건축설계까지 이어지는</strong> 국내 부동산 빅데이터 플랫폼입니다</li><li>핵심은 <strong>&quot;마커 하나로 거래금액 → 토지정보 → 건축물대장 → 시세 → 설계안&quot;</strong> 이 한 줄로 이어진다는 점입니다</li><li><strong>부분 무료</strong> — 지도·실거래 상세는 무료, 멤버십 정기구독 월 19,000원, AI건축설계 설계권 1회 50,000원(정가 150,000원)</li><li><strong>로그인 필요</strong> — 시세·호가·대출·등기·내 필지 AI 설계는 로그인(멤버십·설계권) 후. 공개 샘플(상업지역 10개 설계안)은 비로그인으로 열립니다</li><li><strong>최종 판단은 사람의 몫</strong> — 실거래는 과거 거래, AI 시세는 감정평가가 아니고, AI 설계안은 인허가용이 아닙니다</li></ul>
+<p>앞서 다룬 랜드북이 &quot;이 땅에 어떤 규칙이 걸려 있는지&quot;를 고시 원문으로 읽는 도구였다면, 밸류맵은 &quot;이 땅과 건물이 얼마에 거래되었고 무엇을 지을 수 있는지&quot;를 실거래와 설계안으로 보여 주는 도구입니다. 두 도구를 나란히 쓰면 <strong>규칙(랜드북) + 가격(밸류맵)</strong>으로 대지 검토의 양쪽 면이 채워집니다.</p>
+<p>다음 ③편에서는 미국 댈러스의 TestFit을 같은 형식(쉬운 설명 → 실사 캡처 → 제미나이 슬라이드)으로 열어 보겠습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-02-valueupmap/slide-12.jpg" alt="슬라이드 12 — 정리: 숫자로 보는 밸류맵" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 숫자로 보는 밸류맵</figcaption></figure>
+<p>관련 글: <a href="/posts/ai-tool-explore-01-landbook/">건축AI 도구 탐구 ① 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기</a> · <a href="/posts/meodaeno-ai-architect-3min-design/">3분 14초 만에 다가구 도면 세트까지 — '머대노' 실전 시연</a> · <a href="/posts/scan-floorplan-to-dxf-draft/">스캔 평면도 → DXF 초안 — 치수체인으로 평균 4.72~5.64mm</a></p>
+      </div>
+      <div class="post-tags"><span class="tag">#건축AI</span><span class="tag">#건축AI 도구 탐구</span><span class="tag">#밸류맵</span><span class="tag">#ValueUpMap</span><span class="tag">#실거래가</span><span class="tag">#상업용부동산</span><span class="tag">#AI건축설계</span><span class="tag">#AVM</span><span class="tag">#토지</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-tool-explore-02-valueupmap" data-title="[건축AI 도구 탐구 ②] 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-tool-explore-02-valueupmap" data-title="[건축AI 도구 탐구 ②] 밸류맵(ValueUpMap) — 토지·건물 실거래를 지도에서 읽고, AI로 시세와 건축설계까지">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-tool-explore-02-valueupmap">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-tool-explore-02-valueupmap" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-tool-explore-02-valueupmap">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-tool-explore-02-valueupmap" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 27. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/ai-tool-explore-01-landbook/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기</span></a>
+        <span class="postnav-item is-empty"></span>
+      </nav>
+      <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
+  <div class="ebook-card">
+    <p class="rubric"><span class="dot"></span>부크크 출간 준비 중</p>
+    <h2 id="ebook-cta-title">📚 미지안 AI 실무 전자책 5권 시리즈</h2>
+    <p class="ebook-lead">건축 실무에 AI를 붙여 온 기록을 권별로 묶었습니다. 지금은 부크크 출간 준비(심사 대기) 중이며, <strong>출간 소식과 새 실무 사례는 아래 뉴스레터로 가장 먼저 보내드립니다.</strong></p>
+    <ol class="ebook-list"><li><span class="ebook-no">총론</span><span class="ebook-name">건축사 AI 에이전트 협업의 기술</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">1권</span><span class="ebook-name">건축물 정기점검 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">2권</span><span class="ebook-name">건축물 해체공사 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">3권</span><span class="ebook-name">건축사를 위한 클로드 업무 자동화</span><span class="ebook-price">12,900원 예정</span></li><li><span class="ebook-no">4권</span><span class="ebook-name">건축사를 위한 피클 업무 자동화 실무</span><span class="ebook-price">14,900원 예정</span></li></ol>
+    <div class="ebook-actions">
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe data-cta-slug="ebook-cta-newsletter">출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/" data-ebook-contact data-cta-slug="ebook-cta-contact">강의·컨설팅 문의</a>
+    </div>
+    <p class="ebook-note">정가와 출간 일정은 부크크 심사 결과에 따라 달라질 수 있습니다.</p>
+  </div>
+</div></section>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=1dc0097603" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="/hanmunje/">한문제 5종</a><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
