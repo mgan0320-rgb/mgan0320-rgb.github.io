@@ -44,6 +44,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-04-archistar/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑤] 아키박스(ARCHBOX) — 지자체 조례까지 대조하는 건축 실무 포털</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-05-archbox/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-05-archbox/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑤편. 아키박스는 지자체 도시계획 조례까지 대조해 법규 검토·사업성과 규모 산정·건축계획·렌더링·적산·작업일보를 한 프로젝트 안에서 처리하는 국내 건축 실무 포털입니다. 비로그인으로 직접 눌러 본 사업성·규모 검토 체험(롯데월드타워·시흥 한돌건축사사무소)과 법규 물어보기 예시 화면 등 실사 캡처 4장, 유료·무료 구분(월 9,900원~299,000원·가입 무료 체험), 기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-05-archbox/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026년 12월 14일 NotebookLM 전체 목록(약 252개)에서 건축방재학·소방학개론·재난관리실무·소방경보시스템설계 강의 노트북 아홉 개가 확인됩니다. 출처 수를 합치면 137개입니다. 이 글은 노트북 제목과 출처 수만 확인한 상태에서, 아홉 개를 네 묶음으로 정리하고, 이름에 소방·방재가 들어간 노트북 전체(39개·출처 503개)를 세어, 강의에 쓰기 전에 정리할 것들을 짚었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/fire-disaster-lecture-notebooks/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[ChatGPT] 프로젝트 80개를 네 칸으로 — 목록 관리와 아카이브 기준"</title>
-    <link>https://mgan0320-rgb.github.io/posts/chatgpt-project-archive-checklist/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/chatgpt-project-archive-checklist/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 14일 ChatGPT 프로젝트 목록 80개를 최근 업데이트순으로 읽었습니다. 1년 이상 업데이트가 없는 프로젝트가 32개, 이름에 '(중복)'이 붙은 것이 4개, 이름만 있고 대화·산출물이 확인되지 않은 것이 5개입니다. 목록을 네 갈래와 숫자로 먼저 세고, 공식 도움말의 핀·대화 보관·프로젝트 삭제·프로젝트 전용 메모리·파일 한도를 곁들여 아카이브 판정표 다섯 문항을 만들었습니다. 프로젝트 안의 대화 본문은 열지 못했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/chatgpt-project-archive-checklist/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
