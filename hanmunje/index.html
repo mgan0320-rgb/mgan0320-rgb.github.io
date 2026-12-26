@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>한문제 소방 3종 — 소방공무원·소방설비기사·소방시설관리사 문제 풀이 미니앱 | 미지안 디지털랩</title>
-<meta name="description" content="소방공무원 597문항, 소방설비기사 534문항, 소방시설관리사 1,380문항. 피클 미니앱 '한문제 소방 3종'을 설치·가입 없이 브라우저에서 바로 풀어 보세요." />
+<title>한문제 4종 — 소방공무원·소방설비기사·소방시설관리사·건축기사 문제 풀이 미니앱 | 미지안 디지털랩</title>
+<meta name="description" content="소방공무원 597문항, 소방설비기사 586문항, 소방시설관리사 1,380문항, 건축기사 563문항. 피클 미니앱 '한문제 4종'을 설치·가입 없이 브라우저에서 바로 풀어 보세요." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/hanmunje/" />
 <meta name="theme-color" content="#172b3b" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 디지털랩" />
-<meta property="og:title" content="한문제 소방 3종 — 소방공무원·소방설비기사·소방시설관리사 문제 풀이 미니앱" />
-<meta property="og:description" content="소방공무원 597문항, 소방설비기사 534문항, 소방시설관리사 1,380문항. 설치·가입 없이 브라우저에서 바로 풀어 보세요." />
+<meta property="og:title" content="한문제 4종 — 소방공무원·소방설비기사·소방시설관리사·건축기사 문제 풀이 미니앱" />
+<meta property="og:description" content="소방공무원 597문항, 소방설비기사 586문항, 소방시설관리사 1,380문항, 건축기사 563문항. 설치·가입 없이 브라우저에서 바로 풀어 보세요." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/hanmunje/og.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/hanmunje/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="한문제 소방 3종 — 소방 시험 문제 풀이 미니앱" />
-<meta name="twitter:description" content="소방공무원 597 · 소방설비기사 534 · 소방시설관리사 1,380문항. 설치·가입 없이 브라우저에서." />
+<meta name="twitter:title" content="한문제 4종 — 소방·건축 시험 문제 풀이 미니앱" />
+<meta name="twitter:description" content="소방공무원 597 · 소방설비기사 586 · 소방시설관리사 1,380 · 건축기사 563문항. 설치·가입 없이 브라우저에서." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/hanmunje/og.jpg" />
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <style>
-/* 한문제 소방 3종 — 미지안 건축사사무소 사이트 팔레트 (paper / ink / accent) */
+/* 한문제 4종 — 미지안 건축사사무소 사이트 팔레트 (paper / ink / accent) */
 :root {
   --paper: #f7f6f0;
   --ink: #172b3b;
@@ -80,21 +80,21 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
 .hero-note { display: flex; gap: 10px; max-width: 52em; margin-top: 22px; padding: 14px 18px; background: #fff; border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 3px; font-size: 17.5px; line-height: 1.65; color: #2c3d49; }
 .hero-note b { color: var(--ink); font-weight: 750; }
 
-/* 3종 카드 */
+/* 4종 카드 */
 .apps { padding-block: clamp(16px, 2.4vw, 28px) clamp(34px, 5vw, 62px); }
-.app-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
+.app-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
 .app {
   display: flex; flex-direction: column; overflow: hidden;
   background: var(--card); border: 1px solid var(--rule); border-top: 6px solid var(--c); border-radius: 4px;
 }
-.app-media { display: flex; justify-content: center; padding: 24px 22px 0; background: var(--app-bg); }
+.app-media { display: flex; justify-content: center; padding: 24px 14px 0; background: var(--app-bg); }
 .app-media img {
   display: block; width: min(100%, 236px); height: 392px;
   object-fit: cover; object-position: top center;
   background: #fff; border: 1px solid var(--c-line); border-bottom: 0; border-radius: 18px 18px 0 0;
   box-shadow: 0 16px 30px -20px rgba(23, 43, 59, .55);
 }
-.app-body { display: flex; flex: 1; flex-direction: column; padding: 22px clamp(18px, 2vw, 26px) 26px; }
+.app-body { display: flex; flex: 1; flex-direction: column; padding: 22px clamp(15px, 1.5vw, 22px) 24px; }
 .app-tag { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 750; color: var(--c); letter-spacing: .01em; }
 .app-tag span { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; height: 24px; padding: 0 6px; border-radius: 3px; background: var(--c-soft); font-size: 13px; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
 .app h2 { margin: 8px 0 6px; font-size: clamp(25px, 2.4vw, 31px); line-height: 1.25; font-weight: 800; letter-spacing: -.045em; }
@@ -117,7 +117,7 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
 }
 .go:hover { filter: brightness(.88); text-decoration: none; }
 
-/* 세 앱 공통 */
+/* 네 앱 공통 */
 .band { background: #fff; border-block: 1px solid var(--rule); }
 .common { padding-block: clamp(38px, 5vw, 64px); }
 .sec-head h2 { margin-top: 10px; font-size: clamp(27px, 3vw, 38px); line-height: 1.25; font-weight: 800; letter-spacing: -.05em; }
@@ -153,9 +153,10 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
 .foot nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 650; text-decoration: none; }
 .foot nav a:hover { text-decoration: underline; text-underline-offset: .24em; }
 
-@media (max-width: 1000px) {
-  .app-grid { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
-  .app-media img { width: min(100%, 250px); }
+@media (max-width: 1060px) {
+  .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 760px; margin-inline: auto; }
+  .app-media { padding: 24px 18px 0; }
+  .app-media img { width: min(100%, 236px); }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: 1fr; }
 }
@@ -165,6 +166,7 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
   .top-nav { gap: 14px; }
   .top-nav a { font-size: 14.5px; }
   .stats li { padding: 8px 14px; }
+  .app-grid { grid-template-columns: 1fr; max-width: 480px; }
   .app-media { padding: 20px 18px 0; }
   .app-media img { width: min(100%, 212px); height: 350px; }
   .go { width: 100%; }
@@ -177,12 +179,12 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
 </style>
 </head>
 <body>
-<a class="skip" href="#apps">앱 3종으로 건너뛰기</a>
+<a class="skip" href="#apps">앱 4종으로 건너뛰기</a>
 
 <header class="top">
   <div class="wrap top-inner">
-    <a class="brand" href="./" aria-label="한문제 소방 3종 첫 화면">
-      <b>한문제 소방 3종</b>
+    <a class="brand" href="./" aria-label="한문제 4종 첫 화면">
+      <b>한문제 4종</b>
       <small>Mijian Digital Lab</small>
     </a>
     <nav class="top-nav" aria-label="관련 링크">
@@ -195,17 +197,17 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
 <main>
   <section class="hero wrap" aria-labelledby="page-title">
     <p class="rubric"><span class="dot"></span>피클 미니앱 · 미지안 디지털랩</p>
-    <h1 id="page-title">한문제 소방 3종</h1>
-    <p class="lead">소방공무원·소방설비기사·소방시설관리사, 세 시험의 문제를 한 문제씩 풀고 정답과 해설을 바로 확인하는 피클 미니앱입니다. 세 앱을 합쳐 <strong>2,511문항</strong>과 <strong>그림 74장</strong>을 담았습니다.</p>
-    <ul class="stats" aria-label="한문제 소방 3종 숫자">
-      <li><b>3</b><span>앱</span></li>
-      <li><b>2,511</b><span>문항</span></li>
-      <li><b>74</b><span>그림</span></li>
+    <h1 id="page-title">한문제 4종</h1>
+    <p class="lead">소방공무원·소방설비기사·소방시설관리사·건축기사, 네 시험의 문제를 한 문제씩 풀고 정답과 해설을 바로 확인하는 피클 미니앱입니다. 네 앱을 합쳐 <strong>3,126문항</strong>과 <strong>그림 134장</strong>을 담았습니다.</p>
+    <ul class="stats" aria-label="한문제 4종 숫자">
+      <li><b>4</b><span>앱</span></li>
+      <li><b>3,126</b><span>문항</span></li>
+      <li><b>134</b><span>그림</span></li>
     </ul>
     <p class="hero-note"><span aria-hidden="true">ℹ</span><span><b>설치·가입 없이 브라우저에서도 체험할 수 있습니다.</b> 아래 각 카드의 <strong>피클에서 바로 풀어 보기</strong>를 누르면 피클 미니앱이 새 탭으로 열립니다.</span></p>
   </section>
 
-  <section class="apps wrap" id="apps" aria-label="앱 3종">
+  <section class="apps wrap" id="apps" aria-label="앱 4종">
     <div class="app-grid">
 
       <article class="app" style="--c:#D93025; --c-soft:#fbe9e7; --c-line:#f0c1bc;">
@@ -237,16 +239,18 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
         <div class="app-body">
           <p class="app-tag"><span>02</span>소방설비기사·산업기사</p>
           <h2>한문제 소방설비기사</h2>
-          <p class="app-line">기사·산업기사 기계·전기 연습문제 534문항, 틈틈이 한 문제씩</p>
+          <p class="app-line">기사·산업기사 기계·전기 연습문제 586문항, 틈틈이 한 문제씩</p>
           <dl class="facts">
-            <div><dt>문항</dt><dd><b>534문항</b> · 현행 기준으로 만든 가공(연습) 문제</dd></div>
-            <div><dt>자격</dt><dd>기사·기계 319 · 기사·전기 326 · 산업기사·기계 287 · 산업기사·전기 287문항</dd></div>
+            <div><dt>문항</dt><dd><b>586문항</b> · 현행 기준으로 만든 가공(연습) 문제</dd></div>
+            <div><dt>자격</dt><dd>기사·기계 344 · 기사·전기 357 · 산업기사·기계 310 · 산업기사·전기 311문항</dd></div>
             <div><dt>과목</dt><dd>소방원론 · 소방유체역학 · 소방전기일반 · 소방관계법규 · 소방기계시설의 구조 및 원리 · 소방전기시설의 구조 및 원리</dd></div>
+            <div><dt>그림</dt><dd>52장</dd></div>
           </dl>
           <ul class="feats">
             <li>기사·산업기사 × 기계·전기, 내 자격에 맞는 문항만 골라 풀이</li>
             <li>실제 기출이 아닌, 현행 화재안전기술기준과 법령으로 만든 <em>가공 문제</em>임을 앱에 표시</li>
             <li>문항마다 확인 근거(검증)를 해설 아래에 함께 표기</li>
+            <li>그림 문항 52개 — 그림을 누르면 크게 볼 수 있어요</li>
           </ul>
           <a class="go" href="https://pickle.com/s/uj9HysuT2FPKOrU_c-2_0w" target="_blank" rel="noopener noreferrer">피클에서 바로 풀어 보기 <span aria-hidden="true">→</span></a>
         </div>
@@ -274,14 +278,37 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
         </div>
       </article>
 
+      <article class="app" style="--c:#A84A24; --c-soft:#f7e7dd; --c-line:#e3b49c;">
+        <figure class="app-media">
+          <img src="img/hanmunje-arch.webp" width="640" height="2471" alt="한문제 건축기사 홈 화면 — 건축기사·건축산업기사 선택, 오늘의 목표 1/20문제, 누적 점수 10, 정답률 100%, 과목별 실력 막대" loading="lazy" decoding="async" />
+        </figure>
+        <div class="app-body">
+          <p class="app-tag"><span>04</span>건축기사·건축산업기사</p>
+          <h2>한문제 건축기사</h2>
+          <p class="app-line">가공 250문항 + 기출 313문항, 2027년 개편 건축기사 4과목·건축산업기사 3과목 체계</p>
+          <dl class="facts">
+            <div><dt>문항</dt><dd><b>563문항</b> = 가공 250 + 기출 313</dd></div>
+            <div><dt>자격</dt><dd>건축기사 4과목(건축계획 및 설계·건축시공·건축구조·건축설비) · 건축산업기사 3과목(건축계획 및 설비·건축시공·건축구조)</dd></div>
+            <div><dt>과목</dt><dd>건축설비 160 · 건축시공 144 · 건축구조 139 · 건축계획·건축사·도면 70 · 건축법규 50</dd></div>
+            <div><dt>그림</dt><dd>8장</dd></div>
+          </dl>
+          <ul class="feats">
+            <li>2027년 개편 과목 체계로 건축기사·건축산업기사에 맞춰 과목별로 골라 풀이</li>
+            <li>직접 새로 만든 <em>가공 문제</em> 250문항과 기출 313문항 — 기출은 건축기사가 아닌 <em>주택관리사보 1차 기출</em>임을 앱에 표시</li>
+            <li>그림 문항 8개 — 그림을 누르면 크게 볼 수 있어요</li>
+          </ul>
+          <a class="go" href="https://pickle.com/s/x94Fr-h_eCFmsqVny421Mg" target="_blank" rel="noopener noreferrer">피클에서 바로 풀어 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
     </div>
   </section>
 
   <section class="band" aria-labelledby="common-title">
     <div class="wrap common">
       <div class="sec-head">
-        <p class="rubric"><span class="dot"></span>세 앱 공통</p>
-        <h2 id="common-title">세 앱에 똑같이 들어 있는 것</h2>
+        <p class="rubric"><span class="dot"></span>네 앱 공통</p>
+        <h2 id="common-title">네 앱에 똑같이 들어 있는 것</h2>
       </div>
       <ul class="tiles">
         <li><b>하루 목표 · 세트</b><p>5·10·20문제 중 골라 세트로 풀고, 하루 목표는 10·20·30문제로 정합니다.</p></li>
@@ -306,7 +333,7 @@ i { font: normal 1.1em/1 Arial, sans-serif; }
       <div class="soon-card">
         <p class="rubric"><span class="dot"></span>준비 중</p>
         <h2 id="soon-title">Play Store 정식 앱도 준비하고 있습니다</h2>
-        <p>잠금화면에서도 한 문제씩 풀 수 있는 <strong>잠금화면 퀴즈 버전</strong>을 Google Play에 출시할 준비 중입니다. 출시 전까지는 위의 피클 미니앱 3종을 브라우저에서 그대로 쓸 수 있습니다.</p>
+        <p>잠금화면에서도 한 문제씩 풀 수 있는 <strong>잠금화면 퀴즈 버전</strong>을 Google Play에 출시할 준비 중입니다. 출시 전까지는 위의 피클 미니앱 4종을 브라우저에서 그대로 쓸 수 있습니다.</p>
         <p class="soon-links"><a href="/privacy/lockscreen-quiz/">잠금화면 퀴즈 개인정보처리방침</a></p>
       </div>
     </div>
