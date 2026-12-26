@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[건축AI 도구 탐구 ⑫] 비드래프트 Building(FloorPlan AI) — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI | 미지안 건축사사무소</title>
+<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑫편. 비드래프트 Building(FloorPlan AI)은 한글 문장 하나로 KS..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-12-bidraft/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="[건축AI 도구 탐구 ⑫] 비드래프트 Building(FloorPlan AI) — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI | 미지안 건축사사무소" />
+<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑫편. 비드래프트 Building(FloorPlan AI)은 한글 문장 하나로 KS..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-12-bidraft/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-12-bidraft/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="[건축AI 도구 탐구 ⑫] 비드래프트 Building(FloorPlan AI) — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI | 미지안 건축사사무소" />
+<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑫편. 비드래프트 Building(FloorPlan AI)은 한글 문장 하나로 KS..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-12-bidraft/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","해체계획서","석면 감리","해체·공사 감리","건축물 정기점검","설계 경제성 검토(VE)","건축 설계","AI 건축·업무 활용","클로드랑 친해지기","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체계획서"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"석면 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·공사 감리"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계 경제성 검토(VE)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축 설계"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI 건축·업무 활용"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"클로드랑 친해지기"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=fb39110ef4" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI 건축·업무 활용<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
+      <h1 class="post-title">[건축AI 도구 탐구 ⑫] 비드래프트 Building(FloorPlan AI) — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI</h1>
+      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑫편. 비드래프트 Building(FloorPlan AI)은 한글 문장 하나로 KS F 1501 표기 평면도 초안 3개를 만들고 대지 지번으로 3D 매스와 개산 공사비를 계산하는 AI입니다. 비로그인으로 직접 실행해 본 도면 생성(84m² 국민평형 3룸)·건축법 약식 검토·대지 설계 화면 캡처 4장과 함께, 요금·한국 실무 적용 범위·기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      <p class="post-meta"><span>약 11분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 비드래프트 Building</a></li><li><a href="#sec2">2. Building은 무엇인가 — 세 가지 탭</a></li><li><a href="#sec3">3. 세대 설계 — 한글 한 문장, 프리셋 6종</a></li><li><a href="#sec4">4. Best-of-3 생성과 13개 기능</a></li><li><a href="#sec5">5. 자동 검증 6종 — 조문 인용과 함께</a></li><li><a href="#sec6">6. 도면 규격과 내보내기</a></li><li><a href="#sec7">7. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec8">8. 유료인가요, 무료인가요?</a></li><li><a href="#sec9">9. 한국 실무에 쓸 수 있나 — 국내 기준에 맞춘 서비스입니다</a></li><li><a href="#sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec11">11. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec12">12. 정리 — 숫자로 보는 비드래프트 Building</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑫편은 <strong>비드래프트 Building(빌딩) — FloorPlan AI</strong> 입니다.</p>
+<p>2026년 7월 10일 지디넷코리아 기사 제목은 이렇습니다.</p>
+<blockquote><p><strong>&quot;비드래프트, 건축 설계 AI '빌딩' 무료 공개&quot;</strong><br /><strong>&quot;오픈 리서치 프리뷰…자연어 입력으로 KS 표준 평면도 등 자동 설계&quot;</strong></p></blockquote>
+<p>이 시리즈는 세 부분으로 씁니다. <strong>① 쉬운 설명 → ② 실사 캡처로 화면 짚어보기 → ③ 제미나이(NotebookLM) 슬라이드.</strong> 이번 편은 다른 편과 달리 <strong>비로그인으로 실제 도면을 생성</strong>해 보았습니다. 「도면 생성」을 누르고 <strong>3~5분</strong>을 기다리자 <strong>84m² 국민평형 3룸 LDK</strong> 평면 초안 3개가 나왔고, <strong>건축법 약식 검토</strong>와 <strong>대지 설계(3D 매스)</strong> 까지 직접 실행했습니다. 그 화면을 그대로 담았습니다.</p>
+<blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-27 04:16~04:23(KST) 무렵 브라우저로 직접 연 FloorPlan AI 공식 사이트(building.vidraft.net)에서 <strong>비로그인으로 도면 생성·건축법 약식 검토·대지 설계를 실행</strong>하고 쓴 글입니다. 회사·서비스 소개는 ZDNet(지디넷코리아) 2026-07-10 보도 기사를 참고했습니다. 공식 사이트에는 요금·로그인 안내가 없었고, 회원가입·결제도 하지 않았습니다. 기능·가격은 바뀔 수 있어 도입 전 공식 사이트를 다시 확인하시길 권합니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/cover.jpg" alt="표지 — 건축AI 도구 탐구 ⑫편 비드래프트 Building — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI" loading="lazy" decoding="async" /></button><figcaption>표지 — 건축AI 도구 탐구 ⑫편 비드래프트 Building — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-01.jpg" alt="슬라이드 1 — 건축AI 도구 탐구 ⑫ 비드래프트 Building" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 건축AI 도구 탐구 ⑫ 비드래프트 Building</figcaption></figure>
+<h2 id="sec1">1. 한눈에 보는 비드래프트 Building</h2>
+<p>먼저 비드래프트 Building을 한 장의 표로 정리했습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>이름</td><td>비드래프트 Building (FloorPlan AI — 건축설계 도면 자동생성)</td></tr><tr><td>운영</td><td>비드래프트(Vidraft) · 대표 김민식 · AI 전문기업</td></tr><tr><td>표기</td><td>AI 설계 엔진 v2 · <strong>KS F 1501</strong> 표기 체계 적용 · AI 검수 루프</td></tr><tr><td>구성</td><td>🏠 세대 설계 · 🏢 대지 설계 · 🗺️ 지적 병합(신규)</td></tr><tr><td>요금</td><td>공식 사이트에 요금·회원가입·로그인 안내 없음 — <strong>비로그인 무료 실행 확인</strong></td></tr><tr><td>사이트</td><td>https://building.vidraft.net</td></tr><tr><td>확인일</td><td>2026-12-27 (KST)</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-02.jpg" alt="슬라이드 2 — 한눈에 보는 비드래프트 Building" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 한눈에 보는 비드래프트 Building</figcaption></figure>
+<h2 id="sec2">2. Building은 무엇인가 — 세 가지 탭</h2>
+<p>쉽게 말하면 <strong>&quot;한글 문장 하나로 평면도 초안 3개를 만들고, 지번 하나로 대지에 올릴 3D 매스와 공사비를 계산하는 AI&quot;</strong> 입니다.</p>
+<p>사이트에는 탭이 세 개 있습니다.</p>
+<ul><li><strong>🏠 세대 설계</strong> — 한글 문장 하나로 평면 설계도 자동 생성</li><li><strong>🏢 대지 설계</strong> — 지번 주소 하나로 용도지역·공시지가 조회 → 법규를 반영한 3D 매스</li><li><strong>🗺️ 지적 병합(신규)</strong> — 수치지형도 DXF에 <strong>연속지적(필지 경계·지번)</strong> 을 같은 좌표계로 병합</li></ul>
+<p>ZDNet 기사에 따르면 비드래프트는 자체 AI 모델 <strong>'Darwin-398B'</strong> 로 구동되는 건축 설계 AI 서비스 <strong>'Building(빌딩)'</strong> 의 <strong>오픈 리서치 프리뷰 버전을 무료</strong>로 제공한다고 밝혔습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-03.jpg" alt="슬라이드 3 — Building은 무엇인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — Building은 무엇인가</figcaption></figure>
+<h2 id="sec3">3. 세대 설계 — 한글 한 문장, 프리셋 6종</h2>
+<p>입력란에는 Korean 문장으로 요구사항을 적습니다. 사이트에 미리 들어 있던 예시는 이렇습니다.</p>
+<blockquote><p><strong>&quot;84m² 국민평형 3룸 아파트, 거실(남향), 주방 오픈형, 안방 드레스룸+전용욕실, 작은방 2개, 공용욕실, 현관, 다용도실, 발코니 확장&quot;</strong></p></blockquote>
+<p>빠르게 시작할 수 있는 <strong>프리셋 6종</strong>도 있습니다 — <strong>원룸(33m²) · 투룸(59m²) · 국민평형(84m²) · 대형(120m²) · 소형 사무실 · 카페 인테리어</strong>. 사진·DWG·DXF를 올려 평면도로 바꾸는 기능도 있습니다(DWG·DXF는 원본 기하를 그대로 두고 비파괴로 수정).</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-04.jpg" alt="슬라이드 4 — 세대 설계: 한글 한 문장, 프리셋 6종" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 세대 설계: 한글 한 문장, 프리셋 6종</figcaption></figure>
+<h2 id="sec4">4. Best-of-3 생성과 13개 기능</h2>
+<p>이 서비스의 특징은 <strong>초안을 3개 병렬로 설계</strong>하고 <strong>AI 비평가가 점수화</strong>해 가장 좋은 안을 자동 채택하는 <strong>Best-of-3</strong> 방식입니다. 기능 가이드는 기능을 13개로 정리합니다.</p>
+<ul><li><strong>생성</strong> — Best-of-3 생성, 대화형 편집(&quot;주방을 1m 넓혀줘&quot;), 위층 생성(계단실 위치를 아래층과 수직 정렬)</li><li><strong>화면</strong> — 2D 도면(KS F 1501 표기), 3D 뷰 + 걷기 모드(WASD), 일조 시뮬레이션(서울 기준), 실사 렌더(스타일 4종), DWG/DXF 가져오기, 연속지적 얹기(중부·동부·서부·UTM-K 자동 판별)</li><li><strong>분석</strong> — 설계 지표, 공간배치 품질(규칙 기반 점수), 건축법 약식검토, 소방·화재안전, BF 접근성, 개산 공사비, 검수 리포트</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-05.jpg" alt="슬라이드 5 — Best-of-3 생성과 13개 기능" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — Best-of-3 생성과 13개 기능</figcaption></figure>
+<h2 id="sec5">5. 자동 검증 6종 — 조문 인용과 함께</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>검증</th><th>내용</th></tr></thead><tbody><tr><td><strong>설계 지표</strong></td><td>실사용률·복도 비율·채광률·남향 창·동선 깊이 + 실별 면적표</td></tr><tr><td><strong>공간배치 품질</strong></td><td>조닝·프라이버시·남향 노출·동선 효율·실 비례 — AI 자기평가가 아닌 <strong>규칙(결정론) 점수</strong></td></tr><tr><td><strong>건축법 약식검토</strong></td><td>채광 1/10 · 환기 1/20 · 복도폭 · 최저주거기준 등 조문 인용 판정 (참고용)</td></tr><tr><td><strong>소방·화재안전</strong></td><td>단독경보형 감지기 수, 소화기 보행거리 20m, 피난거리 30m, 대피공간 2㎡(4층↑), 침실 피난로 주방 미관통</td></tr><tr><td><strong>BF 접근성</strong></td><td>휠체어 회전반경 1.5m · 문폭 · 복도폭 무장애 기준</td></tr><tr><td><strong>개산 공사비</strong></td><td>벽·바닥·창호·설비 물량 자동 산출 × 단가 (참고용 ±30%)</td></tr></tbody></table></div>
+<p>그 밖에 초안별 AI 비평 점수·지적사항·자동 교정 내역을 담은 <strong>검수 리포트</strong>가 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-06.jpg" alt="슬라이드 6 — 자동 검증 6종" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 자동 검증 6종</figcaption></figure>
+<h2 id="sec6">6. 도면 규격과 내보내기</h2>
+<ul><li><strong>도면 규격</strong> — <strong>KS F 1501</strong> 건축제도통칙 표기 · <strong>단위 mm</strong> · <strong>축척 1:100</strong> · 외벽 200 / 내벽 120</li><li><strong>내보내기 4종</strong></li><li><strong>DXF</strong> — AutoCAD 도면 (레이어 8종 분리, mm 단위, R2010 포맷)</li><li><strong>PDF</strong> — A3 도면 시트 (평면도 + 면적표 + BF 판정 + 개산 공사비)</li><li><strong>IFC</strong> — BIM 모델 (Revit·ArchiCAD 등 호환)</li><li><strong>XLSX</strong> — 물량산출서(적산) (실별·벽체·개구부·마감 물량 + 산출근거 + 공사비)</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-07.jpg" alt="슬라이드 7 — 도면 규격과 내보내기" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 도면 규격과 내보내기</figcaption></figure>
+<h2 id="sec7">7. 실사 캡처로 화면 짚어보기</h2>
+<p>2026년 12월 27일 새벽에 브라우저로 <strong>FloorPlan AI 사이트를 직접 열고, 로그인 없이 도면을 생성하고 대지 설계까지 실행</strong>했습니다.</p>
+<h3>캡처 ① 첫 화면 — &quot;FloorPlan AI — 건축설계 도면 자동생성&quot;</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/capture-home.jpg" alt="캡처 1 — FloorPlan AI 공식 사이트 첫 화면. 상단 탭 「🏠 세대 설계」「🏢 대지 설계」「🗺️ 지적 병합 NEW」, 왼쪽 검은 패널 「평면 설계의 새로운 기준」과 설명, 오른쪽 입력 카드 「설계 요구사항」에 84m² 국민평형 3룸 아파트 문장, 프리셋 6종(원룸 33m², 투룸 59m², 국민평형 84m², 대형 120m², 소형 사무실, 카페 인테리어), 「도면 생성」 버튼" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — FloorPlan AI 공식 사이트 첫 화면. 상단 탭 「🏠 세대 설계」「🏢 대지 설계」「🗺️ 지적 병합 NEW」, 왼쪽 검은 패널 「평면 설계의 새로운 기준」과 설명, 오른쪽 입력 카드 「설계 요구사항」에 84m² 국민평형 3룸 아파트 문장, 프리셋 6종(원룸 33m², 투룸 59m², 국민평형 84m², 대형 120m², 소형 사무실, 카페 인테리어), 「도면 생성」 버튼</figcaption></figure>
+<p>첫 화면에는 <strong>세대 설계 · 대지 설계 · 지적 병합(NEW)</strong> 세 탭이 있고, 세대 설계 입력 카드에 <strong>&quot;84m² 국민평형 3룸 아파트&quot;</strong> 예시와 <strong>프리셋 6종</strong>, <strong>「도면 생성」</strong> 버튼이 있습니다. 이 화면에도 <strong>로그인·회원가입 버튼이 없습니다.</strong></p>
+<h3>캡처 ② 직접 실행 — 「도면 생성」을 누르자 84m² 국민평형 3룸 LDK가 나왔습니다</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/capture-generated.jpg" alt="캡처 2 — 「도면 생성」 실행 결과 화면. 「도면 생성 완료 — 84m² 국민평형 3룸 LDK」, 초안 1: 83점 채택 / 초안 2: 58점 / 초안 3: 58점, 실별 면적(거실 18.5㎡, 안방 11.2㎡, 작은방1 7.5㎡, 작은방2 7.5㎡, 주방 5.2㎡, 발코니 9.9㎡ 등), 총 치수 11,000 × 8,200 mm, 표제란(공사명 84m² 국민평형 3룸 LDK, 도면번호 A-01, 평면도(PLAN), 축척 1:100, 설계 FloorPlan AI, 2026-12-26)" loading="lazy" decoding="async" /></button><figcaption>캡처 2 — 「도면 생성」 실행 결과 화면. 「도면 생성 완료 — 84m² 국민평형 3룸 LDK」, 초안 1: 83점 채택 / 초안 2: 58점 / 초안 3: 58점, 실별 면적(거실 18.5㎡, 안방 11.2㎡, 작은방1 7.5㎡, 작은방2 7.5㎡, 주방 5.2㎡, 발코니 9.9㎡ 등), 총 치수 11,000 × 8,200 mm, 표제란(공사명 84m² 국민평형 3룸 LDK, 도면번호 A-01, 평면도(PLAN), 축척 1:100, 설계 FloorPlan AI, 2026-12-26)</figcaption></figure>
+<p>「도면 생성」을 누르고 <strong>3~5분</strong> 기다리자 <strong>「도면 생성 완료 — 84m² 국민평형 3룸 LDK」</strong> 화면이 떴습니다.</p>
+<ul><li><strong>초안 1: 83점 채택</strong> · 초안 2: 58점 · 초안 3: 58점</li><li>실별 면적: 거실 <strong>18.5㎡</strong> · 안방 <strong>11.2㎡</strong> · 작은방 7.5㎡×2 · 주방 5.2㎡ · 발코니 9.9㎡ 등</li><li>총 치수 <strong>11,000 × 8,200 mm</strong> · 표제란 <strong>평면도(PLAN) 1:100</strong> · 설계 FloorPlan AI</li></ul>
+<h3>캡처 ③ 약식 검토 — 건축법 약식 검토와 BF 검사가 항목별로 나옵니다</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/capture-legal.jpg" alt="캡처 3 — 도면 생성 결과의 「법규·BF」 탭. 「건축법 약식 검토 적합(약식)」: 채광창(작은방1 3.4㎡·작은방2 1.8㎡·안방 2.6㎡·거실 3.9㎡) — 건축법 시행령 §51, 거실 환기창 3.9㎡, 복도 유효폭 1.4m, 면적 최저주거기준(≥7.0㎡) 7.5/7.5/11.2, 현관까지 동선 깊이 4단계, 발코니 깊이 0.9m(≤1.5m) 모두 PASS. 「접근성(BF) 검사 BF 우수」: 침실 회전반경 2.6m·2.6m, 안방 3.3m, 거실 3.3m(≥1.5m), 현관 유효폭 1.7m, 욕실 활동공간 1.4m·1.6m, 복도 유효폭 1.4m, 출입문 유효폭 0.9m×9개" loading="lazy" decoding="async" /></button><figcaption>캡처 3 — 도면 생성 결과의 「법규·BF」 탭. 「건축법 약식 검토 적합(약식)」: 채광창(작은방1 3.4㎡·작은방2 1.8㎡·안방 2.6㎡·거실 3.9㎡) — 건축법 시행령 §51, 거실 환기창 3.9㎡, 복도 유효폭 1.4m, 면적 최저주거기준(≥7.0㎡) 7.5/7.5/11.2, 현관까지 동선 깊이 4단계, 발코니 깊이 0.9m(≤1.5m) 모두 PASS. 「접근성(BF) 검사 BF 우수」: 침실 회전반경 2.6m·2.6m, 안방 3.3m, 거실 3.3m(≥1.5m), 현관 유효폭 1.7m, 욕실 활동공간 1.4m·1.6m, 복도 유효폭 1.4m, 출입문 유효폭 0.9m×9개</figcaption></figure>
+<p><strong>「법규·BF」</strong> 탭에는 <strong>건축법 약식 검토</strong>와 <strong>BF(무장애) 검사</strong>가 항목별로 펼쳐집니다. 모두 <strong>PASS(적합·BF 우수)</strong> 로 나왔고, 각 항목에 <strong>조문(건축법 시행령 §51 등)</strong> 과 측정값이 함께 붙습니다.</p>
+<h3>캡처 ④ 대지 설계 — 지번 하나로 3D 매스와 공사비</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/capture-site.jpg" alt="캡처 4 — FloorPlan AI의 「🏢 대지 설계」 탭에서 「상업지 예시」(서울특별시 강남구 역삼동 736-1)를 불러온 화면. 왼쪽 패널: 일반상업지역, 테헤란로 142, 건폐율 ≤80%, 용적률 ≤1300%, 대지면적 4,149.8㎡, 공시지가 6,444만원/㎡, 대지가액(공시 기준) 2,674억원, 용적률 슬라이더 1300%, 연면적 53,947.4㎡, 건축면적 3,319.8㎡, 17층·51m, 개산 공사비 1,403억원, 조망 개방률 63%. 오른쪽 3D 뷰에 주변 건물과 함께 세워진 매스. 아래 규모 연동 법규: 건폐율 80.0% PASS, 용적률 1300.0% PASS, 스프링클러 17층 전층 설치 대상 WARN, 승용승강기 17층 설치 대상 WARN, 비상용승강기 높이 51m 설치 대상 WARN" loading="lazy" decoding="async" /></button><figcaption>캡처 4 — FloorPlan AI의 「🏢 대지 설계」 탭에서 「상업지 예시」(서울특별시 강남구 역삼동 736-1)를 불러온 화면. 왼쪽 패널: 일반상업지역, 테헤란로 142, 건폐율 ≤80%, 용적률 ≤1300%, 대지면적 4,149.8㎡, 공시지가 6,444만원/㎡, 대지가액(공시 기준) 2,674억원, 용적률 슬라이더 1300%, 연면적 53,947.4㎡, 건축면적 3,319.8㎡, 17층·51m, 개산 공사비 1,403억원, 조망 개방률 63%. 오른쪽 3D 뷰에 주변 건물과 함께 세워진 매스. 아래 규모 연동 법규: 건폐율 80.0% PASS, 용적률 1300.0% PASS, 스프링클러 17층 전층 설치 대상 WARN, 승용승강기 17층 설치 대상 WARN, 비상용승강기 높이 51m 설치 대상 WARN</figcaption></figure>
+<p><strong>「대지 설계」</strong> 탭에서는 지번 주소를 넣으면 <strong>V-World 공공데이터</strong>로 용도지역·대지면적·공시지가·대지가액을 조회하고, <strong>건폐율·용적률 법정 상한</strong>이 적용된 <strong>3D 매스</strong>를 세웁니다.</p>
+<ul><li><strong>서울특별시 강남구 역삼동 736-1</strong> — 일반상업지역, 테헤란로 142</li><li>건폐율 ≤80% · 용적률 ≤1300% · 대지면적 <strong>4,149.8㎡</strong> · 공시지가 <strong>6,444만원/㎡</strong> · 대지가액(공시 기준) <strong>2,674억원</strong></li><li>용적률 <strong>1300%</strong> → <strong>연면적 53,947.4㎡ · 건축면적 3,319.8㎡ · 17층·51m</strong> · <strong>개산 공사비 1,403억원</strong> · 조망 개방률 63%</li><li><strong>규모 연동 법규</strong>: 건폐율 80.0% PASS · 용적률 1300.0% PASS · <strong>스프링클러 17층 전층 설치 대상 WARN · 승용승강기 17층 설치 대상 WARN · 비상용승강기 높이 51m 설치 대상 WARN</strong></li></ul>
+<p>용적률 슬라이더를 움직이면 연면적·층수·개산 공사비가 실시간으로 다시 계산됩니다. 아래 안내는 <strong>&quot;V-World 공공데이터 기반 참고 정보 — 공시지가는 시세가 아니며, 건폐율·용적률은 법정 상한(실제 한도는 지자체 조례 확인 필수).&quot;</strong> 이고, 화면 곳곳에 <strong>&quot;⚠ AI 개념설계안 — 법적 효력 없음. 인허가·시공 전 건축사 검토 필수&quot;</strong> 경고가 붙어 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-08.jpg" alt="슬라이드 8 — 비로그인 직접 실행: 도면 생성" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 비로그인 직접 실행: 도면 생성</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-09.jpg" alt="슬라이드 9 — 비로그인 직접 실행: 약식 검토와 대지 설계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 비로그인 직접 실행: 약식 검토와 대지 설계</figcaption></figure>
+<h2 id="sec8">8. 유료인가요, 무료인가요?</h2>
+<p>결론부터 말하면 <strong>공식 사이트에 요금·회원가입·로그인 안내가 없습니다.</strong> 2026년 12월 27일 기준, <strong>로그인 없이 도면 생성·대지 설계·약식 검토를 모두 실제로 실행</strong>했습니다. ZDNet 기사(2026-07-10)는 &quot;<strong>오픈 리서치 프리뷰 버전을 무료 제공</strong>&quot;한다고 보도했습니다.</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>구분</th><th>내용 (2026-12-27 확인)</th></tr></thead><tbody><tr><td><strong>세대 설계 · 대지 설계 · 지적 병합</strong></td><td><strong>비로그인 실행 확인</strong> — 도면 생성(3~5분), 건축법 약식 검토, 대지 3D 매스, 개산 공사비</td></tr><tr><td><strong>요금·유료 플랜</strong></td><td><strong>홈페이지 미공개</strong> (요금·결제 페이지 없음) — 추후 확인 필요</td></tr><tr><td><strong>언론 보도</strong></td><td>ZDNet 2026-07-10 — &quot;오픈 리서치 프리뷰 버전을 무료 제공&quot;</td></tr><tr><td><strong>내보내기</strong></td><td>DXF · PDF · IFC · XLSX (사이트에 안내, 이 글에서는 실행하지 않음)</td></tr></tbody></table></div>
+<ul><li><strong>오픈 리서치 프리뷰</strong>는 테스트 참여자에게 피드백을 받는 단계라고 기사에 적혀 있습니다. 무료 기간·유료 전환 시점은 공개되지 않았습니다</li><li><strong>회원가입·결제를 하지 않았으므로</strong> 계정 기능은 확인하지 못했습니다</li><li>가격·이용 조건은 바뀔 수 있어 도입 전 공식 사이트를 다시 확인하시길 권합니다</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-10.jpg" alt="슬라이드 10 — 요금제: 유료인가요, 무료인가요?" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 요금제: 유료인가요, 무료인가요?</figcaption></figure>
+<h2 id="sec9">9. 한국 실무에 쓸 수 있나 — 국내 기준에 맞춘 서비스입니다</h2>
+<ul><li><strong>KS F 1501</strong> 건축제도통칙 표기, <strong>단위 mm</strong>, <strong>축척 1:100</strong> — 국내 도면 표기</li><li><strong>건축법 시행령 §51(채광·환기), 최저주거기준, 소방·BF</strong> 등 국내 기준을 조문 인용과 함께 검토</li><li><strong>V-World 공공데이터</strong>로 용도지역·대지면적·공시지가 조회, <strong>국토계획법 시행령</strong> 법정 건폐율·용적률 상한 적용</li><li><strong>한계</strong> — 화면에 <strong>&quot;AI 개념설계안 — 법적 효력 없음. 인허가·시공 전 건축사 검토 필수&quot;</strong> 라고 명시. 건폐율·용적률은 <strong>법정 상한</strong> 기준이므로 실제 한도는 <strong>지자체 조례</strong>를 확인해야 합니다</li><li><strong>약식 검토는 참고</strong> — 조문 인용 판정은 참고용으로 표시돼 있습니다</li></ul>
+<p><strong>결론: 한국 실무의 초기 기획·개념설계 단계에서 충분히 쓸 수 있습니다.</strong> 다만 산출물은 <strong>개념설계 참고자료</strong>이고, <strong>최종 인허가 판단은 건축사가 법령·조례 원문으로 확인</strong>해야 합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-11.jpg" alt="슬라이드 11 — 한국 실무와 기본 사용법 5단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 한국 실무와 기본 사용법 5단계</figcaption></figure>
+<h2 id="sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</h2>
+<p><strong>1단계 — 접속.</strong> <code>building.vidraft.net</code>을 엽니다. <strong>로그인 없이</strong> 바로 시작합니다.</p>
+<p><strong>2단계 — 프리셋 선택·요구사항 입력.</strong> 🏠 세대 설계에서 프리셋(원룸·투룸·국민평형·대형·소형 사무실·카페)을 고르거나, &quot;84m² 국민평형 3룸 아파트, 거실(남향), 주방 오픈형…&quot;처럼 <strong>한글 문장</strong>으로 적습니다.</p>
+<p><strong>3단계 — 도면 생성.</strong> 「도면 생성」을 누르고 <strong>3~5분</strong> 기다리면 <strong>초안 3개(점수 포함)</strong> 가 나옵니다.</p>
+<p><strong>4단계 — 초안 비교·편집.</strong> 상단 카드에서 다른 초안으로 바꾸고, &quot;주방을 1m 넓혀줘&quot; 같은 <strong>대화형 편집</strong>으로 다듬습니다. 법규·BF 탭에서 약식 검토를 확인합니다.</p>
+<p><strong>5단계 — 내보내기.</strong> <strong>DXF · PDF(A3 도면 시트) · IFC · XLSX(물량산출서)</strong> 로 내려받습니다. 대지 설계는 지번 입력 → 용적률 조절 → 3D 매스 확인 순서로 진행합니다.</p>
+<h2 id="sec11">11. 좋은 점과 주의할 점·한계</h2>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>좋은 점</th><th>주의할 점·한계</th></tr></thead><tbody><tr><td><strong>비로그인으로 도면 생성·대지 설계까지 실제 실행</strong></td><td><strong>운영 단계가 오픈 리서치 프리뷰</strong> — 기능·조건이 바뀔 수 있음</td></tr><tr><td><strong>한글 문장 하나로 초안 3개(Best-of-3)</strong> — 3~5분</td><td><strong>요금·유료 플랜 미공개</strong> — 추후 확인 필요</td></tr><tr><td><strong>KS F 1501·mm·1:100</strong> 국내 도면 표기</td><td>산출물은 <strong>AI 개념설계안 — 법적 효력 없음</strong></td></tr><tr><td><strong>건축법 약식 검토·BF·소방을 조문 인용과 함께</strong></td><td>약식 검토는 <strong>참고용</strong> — 건축사 확인 필요</td></tr><tr><td><strong>대지 설계</strong> — V-World 공공데이터, 건폐율·용적률 상한 3D 매스, 개산 공사비</td><td>건폐율·용적률은 <strong>법정 상한</strong> 기준 — <strong>지자체 조례 확인 필수</strong></td></tr><tr><td><strong>DXF·PDF·IFC·XLSX 내보내기</strong></td><td>이 글에서는 <strong>내보내기·편집은 실행하지 않음</strong></td></tr></tbody></table></div>
+<p><strong>실무 체크리스트</strong> — 비드래프트 Building을 검토한다면, 다음 일곱 가지를 그대로 확인하시길 권합니다.</p>
+<ul><li>[ ] 결과물이 <strong>개념설계 참고자료(법적 효력 없음)</strong> 임을 전제했다</li><li>[ ] <strong>약식 검토의 조문 인용</strong>을 법령 원문에서 직접 확인했다</li><li>[ ] <strong>건폐율·용적률</strong>을 지자체 조례로 다시 계산했다</li><li>[ ] <strong>대지 설계의 공시지가·대지가액</strong>을 실제 시세·감정과 비교했다</li><li>[ ] 초안 점수(예: 83점)를 <strong>설계 품질의 보증으로 오해하지 않았다</strong></li><li>[ ] 내보낸 <strong>DXF·IFC를 실제 CAD·BIM에서 열어 레이어·단위</strong>를 확인했다</li><li>[ ] 최종 인허가 판단은 <strong>건축사·행정청 확인</strong>으로 남겨 두었다</li></ul>
+<h2 id="sec12">12. 정리 — 숫자로 보는 비드래프트 Building</h2>
+<ul><li>비드래프트 Building(FloorPlan AI)은 <strong>한글 문장 하나로 KS F 1501 평면도 초안 3개</strong>를 만들고, <strong>지번 하나로 대지 3D 매스와 개산 공사비</strong>를 계산하는 AI입니다</li><li><strong>직접 실행(비로그인)</strong> — 「도면 생성」 → 3~5분 → <strong>84m² 국민평형 3룸 LDK</strong>, 초안 1 <strong>83점</strong> 채택 · 초안 2·3 <strong>58점</strong>, 총 치수 <strong>11,000 × 8,200 mm</strong></li><li><strong>자동 검증 6종</strong> — 설계 지표 · 공간배치 품질 · 건축법 약식검토 · 소방·화재안전 · BF 접근성 · 개산 공사비</li><li><strong>대지 설계</strong> — 역삼동 736-1, 일반상업지역 <strong>4,149.8㎡</strong>, 용적률 <strong>1300%</strong> → <strong>17층·51m</strong>, 연면적 <strong>53,947.4㎡</strong>, 개산 공사비 <strong>1,403억원</strong></li><li><strong>요금</strong> — 공식 사이트에 <strong>요금·로그인 안내 없음</strong>(오픈 리서치 프리뷰 무료 제공 보도) · 내보내기 <strong>4종(DXF·PDF·IFC·XLSX)</strong> · <strong>법적 효력 없음</strong> 안내 명시</li></ul>
+<p>이것이 3부 <strong>기획·평면·도면·모델링</strong>의 네 번째 편입니다. 다음 ⑬편에서는 <strong>하우빌드 스케치</strong>를 같은 형식으로 열어 보겠습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-12-bidraft/slide-12.jpg" alt="슬라이드 12 — 정리: 숫자로 보는 비드래프트 Building" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 숫자로 보는 비드래프트 Building</figcaption></figure>
+<p>관련 글: <a href="/posts/ai-tool-explore-11-forma/">건축AI 도구 탐구 ⑪ Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어</a> · <a href="/posts/ai-tool-explore-10-glazir/">건축AI 도구 탐구 ⑩ Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토</a> · <a href="/posts/ai-tool-explore-09-flexity/">건축AI 도구 탐구 ⑨ 플렉시티 — 전문 건축사 수준의 기획설계를 1분 만에</a></p>
+      </div>
+      <div class="post-tags"><span class="tag">#건축AI</span><span class="tag">#건축AI 도구 탐구</span><span class="tag">#비드래프트</span><span class="tag">#Vidraft</span><span class="tag">#FloorPlanAI</span><span class="tag">#Building</span><span class="tag">#KS F 1501</span><span class="tag">#도면자동생성</span><span class="tag">#평면도AI</span><span class="tag">#대지설계</span><span class="tag">#건축법약식검토</span><span class="tag">#BF</span><span class="tag">#DXF</span><span class="tag">#IFC</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-tool-explore-12-bidraft" data-title="[건축AI 도구 탐구 ⑫] 비드래프트 Building(FloorPlan AI) — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-tool-explore-12-bidraft" data-title="[건축AI 도구 탐구 ⑫] 비드래프트 Building(FloorPlan AI) — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-tool-explore-12-bidraft">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-tool-explore-12-bidraft" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-tool-explore-12-bidraft">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-tool-explore-12-bidraft" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 27. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/ai-tool-explore-11-forma/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; [건축AI 도구 탐구 ⑪] Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어</span></a>
+        <span class="postnav-item is-empty"></span>
+      </nav>
+      <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
+  <div class="ebook-card">
+    <p class="rubric"><span class="dot"></span>부크크 출간 준비 중</p>
+    <h2 id="ebook-cta-title">📚 미지안 AI 실무 전자책 5권 시리즈</h2>
+    <p class="ebook-lead">건축 실무에 AI를 붙여 온 기록을 권별로 묶었습니다. 지금은 부크크 출간 준비(심사 대기) 중이며, <strong>출간 소식과 새 실무 사례는 아래 뉴스레터로 가장 먼저 보내드립니다.</strong></p>
+    <ol class="ebook-list"><li><span class="ebook-no">총론</span><span class="ebook-name">건축사 AI 에이전트 협업의 기술</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">1권</span><span class="ebook-name">건축물 정기점검 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">2권</span><span class="ebook-name">건축물 해체공사 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">3권</span><span class="ebook-name">건축사를 위한 클로드 업무 자동화</span><span class="ebook-price">12,900원 예정</span></li><li><span class="ebook-no">4권</span><span class="ebook-name">건축사를 위한 피클 업무 자동화 실무</span><span class="ebook-price">14,900원 예정</span></li></ol>
+    <div class="ebook-actions">
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe data-cta-slug="ebook-cta-newsletter">출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/" data-ebook-contact data-cta-slug="ebook-cta-contact">강의·컨설팅 문의</a>
+    </div>
+    <p class="ebook-note">정가와 출간 일정은 부크크 심사 결과에 따라 달라질 수 있습니다.</p>
+  </div>
+</div></section>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI 건축·업무 활용");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=1dc0097603" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="/hanmunje/">한문제 6종</a><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>

@@ -107,6 +107,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-11-forma/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑫] 비드래프트 Building(FloorPlan AI) — 한글 한 문장으로 KS 표준 평면도와 대지 3D 매스를 만드는 AI</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-12-bidraft/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-12-bidraft/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑫편. 비드래프트 Building(FloorPlan AI)은 한글 문장 하나로 KS F 1501 표기 평면도 초안 3개를 만들고 대지 지번으로 3D 매스와 개산 공사비를 계산하는 AI입니다. 비로그인으로 직접 실행해 본 도면 생성(84m² 국민평형 3룸)·건축법 약식 검토·대지 설계 화면 캡처 4장과 함께, 요금·한국 실무 적용 범위·기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-12-bidraft/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026년 12월 15일 Claude 개인 대화 「피클 갤럭시 탭 동기화」는 갤럭시 탭에 피클을 같이 쓰는 방법을 묻고 일반 안내로 답한 짧은 대화입니다. 본문은 열지 못해, 피클 앱이 안내하는 기기 범위(휴대폰 iOS·Android, 컴퓨터 Mac·Windows, 웹 없음)와 같은 계정으로 이어지는 것(대화·기억·할 일·사용량), 폰에 남는 기능을 제품 안내 기준으로 정리하고 갤럭시 탭에서 확인할 순서를 제안했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-galaxy-tab-sync-guide/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[회사소개] 미지안 사무소 회사소개 제안 — 한 장 소개서에 담는 여섯 칸"</title>
-    <link>https://mgan0320-rgb.github.io/posts/office-company-intro-proposal/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/office-company-intro-proposal/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 10월 28일 Claude 개인 대화 「미지안 사무소 회사소개 제안」은 프로젝트 「(지명원)미지안」에 남은 대화 1건입니다. 대화 본문은 열지 못했으므로, 회사소개서·지명원·제안서가 각각 무엇을 답하는 문서인지 가르고, 한 장 회사소개서의 여섯 칸과 지명원의 형식 제약, AI에게 맡길 순서를 공개 공모 지침서와 소개 페이지를 참고해 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/office-company-intro-proposal/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
