@@ -53,6 +53,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-05-archbox/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑥] ALRIS(알리스) — 건축 법령을 묻고 근거를 각주로 남기는 AI</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-06-alris/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-06-alris/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑥편. ALRIS(알리스)는 건축공간연구원이 만든 인공지능 기반 건축법령 해석 시스템으로, 질문하면 건축법령과 국토교통부 질의회신·해석사례·판례를 찾아 읽고 근거를 각주로 남깁니다. 로그인 없이 무료로 실제 질문(공사 도중 시공자 포기 시 감리계약)을 던져 28.5초 만에 각주 6개의 답변을 받은 실사 캡처 4장과 함께, 확인 범위·연구 배경·주의사항·기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-06-alris/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>건축 설계</category>
     <description>2026년 12월 14일 ChatGPT 최근 대화 목록에 「별표 2 유의사항」·「비상경보설비 설치 기준」·「소방시설 검토 내용」 세 제목이 남아 있습니다. 날짜와 본문은 확인하지 못한 기록이라, 이 글은 세 제목에서 출발해 특정소방대상물(별표 2) → 설치해야 할 소방시설(별표 4) → 비상경보설비의 배치(NFPC·NFTC 201) → 면제(별표 5) 순서를 2026년 12월 현행 법령으로 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/fire-safety-qa-three-questions/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[강의 아카이브] 건축방재학·소방학개론·재난관리실무 — 소방·방재 강의 노트북 아홉 개, 출처 137개"</title>
-    <link>https://mgan0320-rgb.github.io/posts/fire-disaster-lecture-notebooks/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/fire-disaster-lecture-notebooks/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 14일 NotebookLM 전체 목록(약 252개)에서 건축방재학·소방학개론·재난관리실무·소방경보시스템설계 강의 노트북 아홉 개가 확인됩니다. 출처 수를 합치면 137개입니다. 이 글은 노트북 제목과 출처 수만 확인한 상태에서, 아홉 개를 네 묶음으로 정리하고, 이름에 소방·방재가 들어간 노트북 전체(39개·출처 503개)를 세어, 강의에 쓰기 전에 정리할 것들을 짚었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/fire-disaster-lecture-notebooks/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
