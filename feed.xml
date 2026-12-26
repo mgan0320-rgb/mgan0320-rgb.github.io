@@ -71,6 +71,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-07-lawchitect/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑧] CodeComply.AI — 도면을 읽고 미국 건축 코드로 검토하는 AI</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-08-codecomply/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-08-codecomply/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑧편. CodeComply.AI는 도면 PDF를 벡터화해 방·문·계단·재실 부하를 구조화된 데이터로 읽고, IBC·NFPA·ADA·FHA와 지역 조례로 검토하는 미국의 AI 컴플라이언스 서비스입니다. 비로그인으로 직접 열어 본 공개 인터랙티브 투어(Egress Capacity Fail 화면)를 포함한 실사 캡처 4장과 함께, 무료 플랜 없음·단일 사용자 라이선스 월 250달러부터, 한국 건축법에는 쓸 수 없는 이유, 기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-08-codecomply/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>건축 설계</category>
     <description>2026년 10월 13일, Claude 개인 계정에 대화 「친환경 주상복합 건축 제안」과 슬라이드 아티팩트 「친환경 주상복합 용적률 최대화 제안」이 같은 날 남아 있습니다. 이 글은 대화와 슬라이드의 제목·날짜만 확인한 상태에서 출발해, 용적률이 어디서 정해지고 어떤 인센티브로 얼마나 완화되는지, 그리고 용적률을 올려도 높이·건폐율·일조에서 다시 막히는 자리를 2026년 12월 현행 법령 기준으로 정리했습니다. 이번 제안서의 실제 내용은 확인하지 못했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/green-mixed-use-far-maximization/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[강사 전략] 건축사 겸 강사의 AI 활용 보고서와 「AI 강사 2027 전략 지도」 — 9월 21일 하루에 남은 세 장"</title>
-    <link>https://mgan0320-rgb.github.io/posts/architect-lecturer-ai-strategy-2027/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/architect-lecturer-ai-strategy-2027/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 9월 21일, Claude 개인 계정에 「건축사 겸 강사를 위한 AI 활용 종합 보고서(2026년 9월 기준)」·「AI 강사 2027 전략 지도」·「AI 강사 2027 통합 리서치」가 같은 날 만들어졌습니다. 이 글은 그 제목과 날짜만 확인한 상태에서 출발해, 강사가 AI를 어디에 쓰는지·2027 지도에 무엇이 들어가야 하는지를 정리하고, 그 뒤 12월까지 실제 공개 글로 남은 강의 작업의 수치를 함께 놓았습니다. 보고서와 지도의 본문은 확인하지 못했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/architect-lecturer-ai-strategy-2027/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
