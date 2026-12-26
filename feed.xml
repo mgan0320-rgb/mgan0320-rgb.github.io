@@ -17,6 +17,51 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-delkko-first-collaboration/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[피클 실무] AI 현상설계 8단계 툴체인 — 공모별 AI·렌더링 제한부터, 당선작 사례 5+1건과 MCP 조사"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-design-competition-research-mcp/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-design-competition-research-mcp/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 26일 오전, AI로 설계공모(현상설계)를 준비하는 방법을 찾기 위해 공모별 AI·렌더링 규정을 지침서 원문으로 확인하고, 공고 발굴부터 제출 검수까지 8단계 프로세스와 툴체인을 정리했습니다. 최근 공모가 흑백만·3차원 이미지 금지·렌더링 2쪽 제한 등으로 갈려 '지침서 파싱 → 버블 → DXF → 3D 모델' 흐름이 안전하다는 결론과 함께 당선작 사례 5+1건, MCP 서버 6종 비교, 기존 수상 실적의 평가결과 분석을 담았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-research-mcp/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] AI만으로 모의 제출본 v1~v5 — 스케치업 없이 19쪽 A3 PDF, 가정 대지 위 다섯 번의 수정"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-design-competition-simulation-v1-v5/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-design-competition-simulation-v1-v5/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 26일, ○○초등학교 신축 공모 형식을 빌려 AI만으로 모의 제출본을 v1부터 v5까지 다섯 번 만들었습니다. 실제 참가는 아닌 시뮬레이션이고 대지 치수는 공개 경계를 보정한 가정입니다. 지침서 66쪽 파싱으로 157실 14,142.00㎡를 맞춘 v1, 스케치업 없이 자체 3D 렌더러로 만든 19쪽 A3 PDF·공개이미지·OBJ v2, AI 리터치 v3, 라인아트 표지 v4, 당선 발표자료 양식으로 전면 개편한 v5를 정리했습니다. 규격·익명성 검사 10개 항목을 모든 판에서 통과했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-simulation-v1-v5/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] AI 현상설계의 벽과 도구 로드맵 — 8단계 격차 해부, 소규모 사무소 B안 연 약 176만 원"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-design-competition-limit-roadmap/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-design-competition-limit-roadmap/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>○○초 모의 제출본 v1~v5와 스캔→DXF 실측을 근거로, AI 현상설계가 8단계 중 어디까지 되는지와 무엇을 더해야 하는지 정리한 리포트입니다. 단계별 수준은 지침서·QA 90%에서 대지 45%·평면 50%·입단면 30%·3D 35%로 갈렸고, 병목은 3D 모델 원본이었습니다. 무료 A안, 소규모 최적 B안(SketchUp Pro+MCP/Plomada+D5 Render Pro+GstarCAD+Affinity, 연 약 176만 원), BIM C안을 비교하고 도입 순서를 제안했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-limit-roadmap/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 스캔 평면도 → DXF 초안 — 치수체인으로 평균 4.72~5.64mm, 그러나 \"버튼 한 번\"은 아니었다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/scan-floorplan-to-dxf-draft/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/scan-floorplan-to-dxf-draft/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 26일, 스캔한 평면도 한 장과 27쪽 이미지 PDF의 1층·2·3층 평면도를 구조화 레이어 DXF 초안으로 바꿔 보았습니다. 치수선 위치를 최소자승으로 맞춰 mm/px을 구하고 벽·문·창·계단·치수를 ezdxf로 다시 그리는 반자동 방식입니다. 스캔 한 장은 평균 13mm, 이미지 PDF는 평균 4.72~5.64mm(audit 오류 0)로 원본 위에 얹혔습니다. Hough 자동 트레이스는 도면으로 쓸 수 없어 OFF 레이어로 두었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/scan-floorplan-to-dxf-draft/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 한문제 4종·3,126문항 — 공식 법령 원문으로 검수하다, 정답 오류 0건과 새로 찾은 복수정답 1건"</title>
+    <link>https://mgan0320-rgb.github.io/posts/hanmunje-series-source-review/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/hanmunje-series-source-review/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>12월 26일, 피클 미니앱 「한문제」 시리즈가 소방공무원·소방설비기사·소방시설관리사·건축기사 네 종(3,126문항·그림 134장)으로 스토어에 올라갔습니다. 같은 날 570문항(건축기사 250·주택관리사보 320)과 소방 별표 14·이론 75문항을 국가법령정보센터 원문으로 전수 검수해 정답 오류 0건을 확인했고, 원 검토표가 놓친 복수정답 1건(JG2016-17)과 기준 변경으로 빠져야 할 1건(JG2016-29), 누락된 그림 8장을 찾아냈습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/hanmunje-series-source-review/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"[피클 실무] 홈페이지 21편 슬라이드 리뉴얼 완결 — 정기점검 10편·AI 11편에 12장씩, 새벽 4시 32분의 마지막 5편"</title>
     <link>https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</guid>
@@ -321,51 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026-12-21, ○○시 위원회 위원 응모 서류를 오후 1시 예약으로 보내려다 지메일 웹 예약이 일시 오류로 막혔습니다. 지메일 초안을 지우고 네이버 메일로 갈아타 13시 정각 발송 작업과 13시 30분 확인 작업의 이중 안전망을 걸고, 보낼 내용 카드로 사람의 확인을 받은 뒤 SMTP 250 응답과 보낸메일함까지 확인한 기록입니다. 공고문 7종과 zip 6종의 대조, 누락 서류를 그대로 보내기로 한 판단도 함께 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-mail-failover-committee-apply/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㉞] 만료 하루 전 대용량메일 자동 확보 — 인증번호 다운로드와 드라이브 중복 확인</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-bigmail-cert-dedup/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-bigmail-cert-dedup/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026-12-23 밤 하트비트가 내일(12-24) 만료인 점검보고서 2건을 발견해, Gmail 첨부(11.7MB)와 대용량메일 링크·인증번호(75.1MB)로 내려받았습니다. 이어 구글 드라이브에 같은 바이트 크기의 파일이 이미 있는 것을 확인해 중복 업로드를 생략한 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bigmail-cert-dedup/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㉟] 미발행 47편 발행 마라톤 — 구글 프록시 장애 우회와 275편 달성기</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-47posts-marathon-fallback/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-47posts-marathon-fallback/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 22일~24일 사흘 동안 미발행 후보 47편(중 순위 29편 + 하 순위 18편)을 9개 묶음으로 전부 발행해 홈페이지가 275편이 됐습니다. 12월 24일 오전 구글 프록시 장애로 노트북LM 슬라이드가 막히자 로컬 청사진 렌더러로 갈아타 슬라이드 12장을 만들고 slides-source.md를 보존한 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-47posts-marathon-fallback/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㊱] 외부 교안·웹앱 3종을 내 걸로 바꾸기 — 허브·체크리스트·워크북 재탄생</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-external-templates-to-mijian/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-external-templates-to-mijian/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 24일, Gemini 웹앱 2종과 Claude HTML 교안 1종(47섹션·1,849블록)을 흐름과 틀만 빌려 미지안의 실제 기록으로 다시 썼습니다. 노션 3종 — 29개 카드 AI 실무 허브, 체크박스 10개 사전 준비 체크리스트, 6모듈 클로드 워크북 — 과 홈페이지 5편으로 재탄생한 기록입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-external-templates-to-mijian/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㊲] 홈페이지 275편을 부크크 전자책 3권(558쪽)으로 — 조판·비식별·EPUB 규격 정리</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-website-to-bookk-3vols/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-website-to-bookk-3vols/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026-12-24, 홈페이지 275편 가운데 73편을 골라 부크크(Bookk) 전자책 3권 — 제1권 정기점검×AI(30편·185쪽), 제2권 해체공사×AI(26편·209쪽), 제3권 클로드 업무 자동화(17편·164쪽) — 을 A5 미리보기 PDF로 엮었습니다. 총 558쪽·약 52.3만 자. 인사말·이미지·웹 링크를 걷어내고 내부 링크를 장 상호참조로 바꾼 조판, 비식별 grep, 무료 ISBN 승인 후 기입·BOOKK 로고 자리 비움까지 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-website-to-bookk-3vols/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[피클 사례 ㊳] 고지서 사진 한 장 → 노션 일정·구글 캘린더 자동 등록</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-bill-photo-to-calendar/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-bill-photo-to-calendar/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026-12-23, 4대보험 합산보험료 고지서 사진 한 장을 받아 납기일과 금액을 읽고, 노션 「일정관리」 DB에 행 하나를 만들자 5분 뒤 캘린더 동기화가 감지해 구글 캘린더에 종일 일정으로 걸었습니다. 말과 사진이 어긋나면 사진을 기준으로 삼은 기록입니다. 금액·계좌·식별번호는 ○○로 가렸습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-bill-photo-to-calendar/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
