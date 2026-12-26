@@ -116,6 +116,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-12-bidraft/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑬] 하우빌드 스케치 — 건축 가능 규모부터 예상 공사비까지 3초 만에</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-13-howbuild/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-13-howbuild/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑬편. 하우빌드 스케치는 주소만 넣으면 조례상 건폐율·용적률로 건축 가능 규모와 예상 공사비를 3초 만에 보여 주는 무료 3D 규모 검토 서비스입니다. 비로그인으로 직접 해 본 주소 검색·용도 선택 화면 캡처 4장과 함께, 무료 스케치와 유료 원스톱 PM(300만 원+공사비 1.5~3%)·CM(0.3~3%) 요금, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-13-howbuild/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>2026년 12월 18일 Claude 개인 대화 「Notion 최애 페이지 편집」에서 「미지안 &amp; ○○ 프로필」 공개 노션 페이지를 만들고, 이어 MY NOTION HOME에 12월 일정을 넣으려다 데스크톱 앱 브라우저가 연결되지 않아 3~5주 일정은 미완으로 남았습니다. 대화 본문은 열지 못해, 노션의 두 가지 공개 방식(링크 공유·게시)과 게시 전에 볼 것, 무료 요금제의 범위를 노션 공식 도움말(2026-12-24 확인)로 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-public-profile-page/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 갤럭시 탭에서도 피클을 — 같은 계정으로 이어지는 것과 폰에 남는 것"</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-galaxy-tab-sync-guide/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-galaxy-tab-sync-guide/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026년 12월 15일 Claude 개인 대화 「피클 갤럭시 탭 동기화」는 갤럭시 탭에 피클을 같이 쓰는 방법을 묻고 일반 안내로 답한 짧은 대화입니다. 본문은 열지 못해, 피클 앱이 안내하는 기기 범위(휴대폰 iOS·Android, 컴퓨터 Mac·Windows, 웹 없음)와 같은 계정으로 이어지는 것(대화·기억·할 일·사용량), 폰에 남는 기능을 제품 안내 기준으로 정리하고 갤럭시 탭에서 확인할 순서를 제안했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-galaxy-tab-sync-guide/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
