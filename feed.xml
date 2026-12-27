@@ -305,6 +305,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-18-veras/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[법규 Q&amp;A] 계단 난간 높이 규정 분석 — 2025년 5월 ChatGPT 대화 한 줄, 그리고 피난규칙 제15조의 숫자들"</title>
+    <link>https://mgan0320-rgb.github.io/posts/chatgpt-stair-handrail-height-250511/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/chatgpt-stair-handrail-height-250511/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축 설계</category>
+    <description>2025년 5월 11일 ChatGPT 대화 목록에는 「계단 난간 높이 규정 분석」 한 줄이 남아 있습니다. "계단 난간 높이 규정(건축법·피난규칙)을 분석한 대화 — 이후 기준 수치 연구의 소재"라는 요약만 있고 대화 본문은 확인하지 못했습니다. 대신 2026년 12월 27일 국가법령정보센터 원문에서 현행 규정을 확인했습니다. 피난규칙 제15조의 손잡이 높이 85센티미터·지름 3.2~3.8센티미터, 난간 설치 의무(높이 1미터를 넘는 계단), 그리고 "1.2미터 이상 난간"이 붙는 자리(건축법 시행령 제40조·피난규칙 제17조)를 갈라 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/chatgpt-stair-handrail-height-250511/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>12월 26일, 피클 미니앱 「한문제」 시리즈가 소방공무원·소방설비기사·소방시설관리사·건축기사 네 종(3,126문항·그림 134장)으로 스토어에 올라갔습니다. 같은 날 570문항(건축기사 250·주택관리사보 320)과 소방 별표 14·이론 75문항을 국가법령정보센터 원문으로 전수 검수해 정답 오류 0건을 확인했고, 원 검토표가 놓친 복수정답 1건(JG2016-17)과 기준 변경으로 빠져야 할 1건(JG2016-29), 누락된 그림 8장을 찾아냈습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/hanmunje-series-source-review/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 발행과 원문 보존은 별개다 — 버드로 옮긴 블로그가 깨지고, 뮤즈는 6초에 15자를 쳤다"</title>
-    <link>https://mgan0320-rgb.github.io/posts/bird-muse-naver-blog-migration/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bird-muse-naver-blog-migration/</guid>
-    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>2026-12-21~26 버드로 홈페이지 글을 네이버 블로그로 옮긴 작업을 9쪽 종합 리포트와 실제 블로그 화면으로 대조한 기록입니다. 기록상 '전체공개 발행'이 끝난 글도 표지·슬라이드가 전부 생략되고 표는 텍스트로 붕괴했으며, 해시태그 잘림·카테고리 오분류·문장·숫자 누락(47개/19칸/15칸)과 미발행 초안 7건 이상이 남았습니다. 뮤즈(Meta Muse)는 6초 동안 약 15자만 한 글자씩 타이핑했고, 수습은 진행 중입니다. 자동 이관은 5단계 검증이 끝나야 완료라고 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bird-muse-naver-blog-migration/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
