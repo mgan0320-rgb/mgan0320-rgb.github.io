@@ -197,6 +197,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-5plus1-two-bids-1216/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[피클 실무] 기프티콘 만료 30일 전 알림의 첫 실행 — 그리고 2박 3일 여행 확정까지"</title>
+    <link>https://mgan0320-rgb.github.io/posts/gifticon-expiry-alert-trip-1128-1201/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/gifticon-expiry-alert-trip-1128-1201/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 11월 28일과 12월 1일 피클 기록 두 줄은 사무실 밖의 일을 피클이 챙긴 기록입니다. M포인트를 네이버페이로 바꾸고 카카오 기프티콘을 확인하며 일본 이시카와현 2박 3일을 료칸으로 확정하고 항공·숙소 견적을 다시 조회해 전달했고(11-28), 사흘 뒤에는 12월 23일 만료 예정이던 기프티콘 1건을 22일 전에 알리고 연장·환불 방법을 안내했습니다(12-01). '만료 30일 전 알림'의 첫 실행 기록을 두 줄로 묶었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/gifticon-expiry-alert-trip-1128-1201/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>건축물 정기점검</category>
     <description>2026년 12월 14일 기준 회사 Claude의 「정기점검 보고서 검토 및 입력」 프로젝트에는 대화 21건이 현장별로 남아 있었습니다. 그중 일곱 현장은 아직 글로 다루지 않았습니다. 이 글은 대화 제목·날짜·생성 파일 수만으로 21건의 지형(11월 3일~12월 14일, 최대 50개 파일)을 그리고, 프로젝트 지침의 세 원칙 — 대화 하나가 현장 하나, 시작 전 현장 정보 확인, 기억이 아니라 폴더로 답한다 — 을 정리했습니다. 건물명·지번·동명·점검자명은 모두 ○○ 처리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-field-records-nov-dec-2026/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"증명·여권사진 규정 맞춤 제작 — 용도별 규격과 AI 보정의 경계"</title>
-    <link>https://mgan0320-rgb.github.io/posts/id-photo-passport-photo-rules/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/id-photo-passport-photo-rules/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 2일 젠스파크에 「여권사진 규정 제작」을 맡겼고, 제미나이에는 「증명사진·여권사진 보정」과 「여권 사진 생성」이라는 대화가 남아 있습니다. 기존 글 「AI 실무 ㉓」이 이 작업을 한 줄로 언급했으므로, 이 글은 용도별 사진 규격을 공식 기준으로 다시 정리하고 AI 보정·생성이 허용되는 선을 확인했습니다. 기준 확인일은 2026년 12월 24일입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/id-photo-passport-photo-rules/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
