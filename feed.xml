@@ -278,6 +278,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-inspection-points-penalty-checklist-1207/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[피클 실무] ○○ 경진대회 우수사례 원고와 수상내역서 — 12월 1일, 발표 자료와 같은 날의 기록"</title>
+    <link>https://mgan0320-rgb.github.io/posts/contest-award-documents-1201/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/contest-award-documents-1201/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 12월 1일, 피클 기록 DB에는 경진대회 우수사례 한글 원고와 수상내역서를 작성해 드라이브에 업로드하고 예약 메일에 첨부하도록 준비했다는 한 줄이 남아 있습니다. 같은 날 경진대회 발표 자료가 있었다는 기존 공개 글(12-22, ○○ 경진대회의 기관명은 같은 기준으로 ○○ 처리)과 9월 신청서부터 12월 사례집까지의 기록표를 맥락으로 붙이고, 원고·수상내역서의 본문은 확인하지 못했다는 한계를 밝혔습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/contest-award-documents-1201/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>12월 15일 오후 "텍스트뿐인 글"을 다듬어 달라는 요청으로 홈페이지를 전수 점검해 슬라이드가 빠진 21편(정기점검 AI 10편·AI 건축·업무 활용 11편)을 찾았습니다. 1차 10편을 끝내고 2차 11편은 6편까지 마친 뒤 제미나이 노트북 일일 한도로 멈췄고, 자정이 지나 한도가 풀린 새벽 4시 32분에 잔여 5편을 올려 21편을 완결했습니다. 편당 12장, 모두 라이브 200 확인까지 마친 기록입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-21posts-slides-renewal/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 해체계획서 5편 비식별화와 이관 글 대정리 — 표지·첨부 PDF 81쪽까지 가리고, 21편은 지우고 14편은 다시 썼다"</title>
-    <link>https://mgan0320-rgb.github.io/posts/website-anonymize-and-migration-cleanup/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-anonymize-and-migration-cleanup/</guid>
-    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 14일 하루 동안 홈페이지를 대대적으로 정리했습니다. 해체계획서 5편에 남은 지명·공사금액 42곳을 ○○으로 바꾸고 슬라이드 3장을 다시 그렸으며, 첨부 발췌 PDF 5부 81쪽을 전부 렌더링해 검수하고 위성사진 1쪽도 덮었습니다. 같은 날 네이버 블로그에서 옮겨 온 글은 양성화 4편·해체 7편·AI 3편을 새로 쓰고 21편을 삭제해, 그날 저녁 기준 홈페이지가 145편(AI 43편)으로 정리됐습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-anonymize-and-migration-cleanup/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
