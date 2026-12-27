@@ -215,6 +215,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/visually-impaired-welfare-fire-evacuation-slides/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[제미나이] 위반건축물 양성화 블로그 연재의 시작 — 2026년 8월의 기획과 포스팅 초안"</title>
+    <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-blog-planning-gemini-0811/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-blog-planning-gemini-0811/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>제미나이 기록 DB에는 2026년 8월 11일(날짜 근사)로 잡힌 위반건축물 양성화 블로그 기록이 두 줄 있습니다. 「위반건축물 양성화 블로그 기획」과 「위반건축물 양성화 블로그 포스팅 초안」입니다. 대화 본문은 열지 못해 제목과 한 줄 요약만으로 쓰고, 이 홈페이지에 공개된 위반건축물 양성화 분류 글 27편과 특별조치법 가이드를 맥락으로 붙였습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-blog-planning-gemini-0811/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>건축물 정기점검</category>
     <description>2025년 말 ChatGPT 프로젝트 「집합건축물관리」에 남은 자문 대화 두 건과, 2026년 11월 23일 Claude 개인 계정의 「○○도 집합건축물 우수관 공용부분 분쟁」 대화 제목을 단서로 삼아, 집합건물에서 우수관 같은 공용부분 설비에 문제가 생겼을 때 거치는 다섯 관문 — 전유인가 공용인가, 흠은 어디에 있는가, 누가 결정하는가, 비용은 누가 부담하는가, 어떻게 수리하고 기록하는가 — 를 정리했습니다. 조문은 국가법령정보센터 현행 집합건물법 원문과 대조했고, 대화 본문은 확인하지 못한 범위로 밝혔습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/jiphap-building-common-part-dispute/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[정기점검 협업] 외부 구조사무소와 함께하는 점검·보고서 — ○○구조와의 한 건, 그리고 남겨야 할 여섯 문서"</title>
-    <link>https://mgan0320-rgb.github.io/posts/external-structure-office-inspection-collab/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/external-structure-office-inspection-collab/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>2026년 12월 14일 ChatGPT 프로젝트 목록에 「○○구조 ○○ 대표」 프로젝트가 최근 5개월 전 업데이트로, 그 안에 「건축물 점검 및 보고서」 대화가 6개월 전 기록으로 남아 있습니다. 대화 본문은 확인하지 못한 기록이라, 이 글은 외부 구조사무소와 함께 하는 건축물 점검·보고서를 한 건의 협업으로 놓고 범위·자료·현장·검토서·합본·보완을 오가는 여섯 문서의 틀을 정리했습니다. 상호·대표 실명·현장명은 ○○로 가렸습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/external-structure-office-inspection-collab/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
