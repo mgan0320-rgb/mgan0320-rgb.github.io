@@ -260,6 +260,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-schedule-51-dashboard-reorg-1128-1212/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[피클 실무] 노트북LM 슬라이드와 블로그 초안, 그리고 막힌 두 개의 업로드 — 12월 4일·8일 기록"</title>
+    <link>https://mgan0320-rgb.github.io/posts/gemini-notebook-slides-blog-drafts-1204-1208/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/gemini-notebook-slides-blog-drafts-1204-1208/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 12월 4일과 8일, 피클 기록 DB에는 구분이 '홈페이지·블로그'인 두 줄이 남아 있습니다. 제미나이 노트북으로 위반건축물 5건의 슬라이드와 블로그 초안을 만들어 드라이브에 저장했지만 네이버 로그인이 자동입력방지문자·QR 두 차례 모두 차단돼 초안만 전달했고(12-04), 비식별 PPTX를 노트북LM 슬라이드 10장으로 만들고 비식별을 직접 검사한 뒤에는 노션 API로 이미지 업로드가 되지 않아 드라이브 링크 방식으로 방향을 바꿨습니다(12-08). 두 줄을 한 편으로 묶고, 이미 공개된 '아직 남은 단절'·KMA 노션 이관 글과 견주어 읽었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/gemini-notebook-slides-blog-drafts-1204-1208/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>12월 14일, 50편을 넘긴 AI 분류에서 필요한 글을 찾기 어렵다는 말에 세 가지 안을 카드로 올렸고, 대분류는 그대로 두고 AI 분류 안에만 2단 세부 탭을 두는 안으로 정해졌습니다. 51편을 정기점검 AI 15·해체·감리 AI 3·설계공모·LLM 20·피클 실무 13으로 나눠 배포하고, 홈에는 AI 분류를 눌렀을 때만 51편이 열리게 했으며, 세부분류가 빠진 글은 빌드가 멈추도록 검사를 넣었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-ai-category-subtabs/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 직접 하실 일만 추려 다섯 묶음으로 — 일정·서명·마감을 다시 조회해 만든 카드, 6쪽 인쇄용 PDF, 예약 1건"</title>
-    <link>https://mgan0320-rgb.github.io/posts/pickle-owner-todo-card-print/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-owner-todo-card-print/</guid>
-    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 12일 "내가 지금 해야 할 것만 정리해 달라"는 말에 기억으로 답하지 않고 노션과 구글 캘린더를 다시 조회했습니다. 오늘·내일, 겹친 일정, 서명·날인·확인, 직접 하셔야 하는 것, 마감 있는 미결 — 다섯 묶음으로 카드를 만들고, 말로만 한 서류 2종(각 3쪽)은 6쪽 인쇄용 PDF로 합쳐 두었습니다. 그날 조용한 점검에서 구글 사이트맵 확인 예약도 하나 걸었습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-owner-todo-card-print/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
