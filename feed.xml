@@ -332,6 +332,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-ai-practice-lecture1-toc-261018/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[ChatGPT] 인공지능 시대 비판적 리터러시 — 2025년 4월 18일 대화 한 줄, 강의 소재로 남은 기록"</title>
+    <link>https://mgan0320-rgb.github.io/posts/chatgpt-critical-literacy-250418/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/chatgpt-critical-literacy-250418/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2025년 4월 18일 ChatGPT 대화 목록에는 「인공지능 시대 비판적 리터러시」 한 줄이 남아 있습니다. "인공지능 시대 비판적 리터러시 관련 강의 소재 정리"라는 요약만 있고 대화 본문은 확인하지 못했습니다. 12월에 공개한 강의 오프닝(AI리터러시), AI 실무 ① 질문 설계, AI 강사 2027 전략 글의 '안전판', 기준 연구 ①의 근거 표기 비율을 맥락으로 붙였습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/chatgpt-critical-literacy-250418/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>12월 26일, ○○초등학교 신축 공모 형식을 빌려 AI만으로 모의 제출본을 v1부터 v5까지 다섯 번 만들었습니다. 실제 참가는 아닌 시뮬레이션이고 대지 치수는 공개 경계를 보정한 가정입니다. 지침서 66쪽 파싱으로 157실 14,142.00㎡를 맞춘 v1, 스케치업 없이 자체 3D 렌더러로 만든 19쪽 A3 PDF·공개이미지·OBJ v2, AI 리터치 v3, 라인아트 표지 v4, 당선 발표자료 양식으로 전면 개편한 v5를 정리했습니다. 규격·익명성 검사 10개 항목을 모든 판에서 통과했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-simulation-v1-v5/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] AI 현상설계의 벽과 도구 로드맵 — 8단계 격차 해부, 소규모 사무소 B안 연 약 176만 원"</title>
-    <link>https://mgan0320-rgb.github.io/posts/ai-design-competition-limit-roadmap/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-design-competition-limit-roadmap/</guid>
-    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>○○초 모의 제출본 v1~v5와 스캔→DXF 실측을 근거로, AI 현상설계가 8단계 중 어디까지 되는지와 무엇을 더해야 하는지 정리한 리포트입니다. 단계별 수준은 지침서·QA 90%에서 대지 45%·평면 50%·입단면 30%·3D 35%로 갈렸고, 병목은 3D 모델 원본이었습니다. 무료 A안, 소규모 최적 B안(SketchUp Pro+MCP/Plomada+D5 Render Pro+GstarCAD+Affinity, 연 약 176만 원), BIM C안을 비교하고 도입 순서를 제안했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-limit-roadmap/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
