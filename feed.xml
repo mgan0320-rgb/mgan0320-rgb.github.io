@@ -350,6 +350,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/chatgpt-ai-agent-slides-261021/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑲] mnml.ai — 브라우저와 BIM 플러그인으로 쓰는 건축AI 렌더링 스튜디오</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-19-mnml/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-19-mnml/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑲편. mnml.ai는 브라우저와 SketchUp·Revit·Rhino·Archicad·Blender 무료 플러그인, Claude·ChatGPT 등 MCP 커넥터로 스케치·사진·3D 뷰를 포토리얼 렌더로 바꾸는 건축AI 렌더링 스튜디오입니다. 요금은 월간 Lite $29·Plus $49·Studio $119, 연간 $24·$41·$99/월(2개월 무료)이고, 가입 시 100 무료 크레딧(카드 불필요)을 주며 Fast render는 10크레딧입니다. 비로그인으로 Exterior AI 화면까지 직접 열어 Try the example → Send가 가입 페이지로 넘어가는 것까지 확인한 실사 캡처 4장과 기본 사용법 5단계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-19-mnml/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>미지안건축사사무소가 미지안(피클)·뮤즈·챗GPT 닷츠·클로드 듀엣·제미나이를 AI델꼬 업무방 하나에 연결해 첫 협업을 했습니다. '피클 미니앱(건축 관련 학습 앱)' 사례를 한 방에서 목표를 공유하고 역할을 나눠 초안·검수·취합을 거쳐 사람이 승인하는 과정으로 정리했습니다. 쇼츠·릴스 대본은 부록에만 담았고, 외부 게시는 아직 하지 않았습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-delkko-first-collaboration/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] AI 현상설계 8단계 툴체인 — 공모별 AI·렌더링 제한부터, 당선작 사례 5+1건과 MCP 조사"</title>
-    <link>https://mgan0320-rgb.github.io/posts/ai-design-competition-research-mcp/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-design-competition-research-mcp/</guid>
-    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 26일 오전, AI로 설계공모(현상설계)를 준비하는 방법을 찾기 위해 공모별 AI·렌더링 규정을 지침서 원문으로 확인하고, 공고 발굴부터 제출 검수까지 8단계 프로세스와 툴체인을 정리했습니다. 최근 공모가 흑백만·3차원 이미지 금지·렌더링 2쪽 제한 등으로 갈려 '지침서 파싱 → 버블 → DXF → 3D 모델' 흐름이 안전하다는 결론과 함께 당선작 사례 5+1건, MCP 서버 6종 비교, 기존 수상 실적의 평가결과 분석을 담았습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-research-mcp/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
