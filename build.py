@@ -967,7 +967,7 @@ def thumb_html(post, alt=None):
 
 
 def record_card(post, topic, title, place, summary, badge, extra=False):
-    """홈 '과거와 현재의 기록' 카드 한 장. extra 는 AI 분류를 골랐을 때만 드러나는 카드다."""
+    """홈 '과거와 현재의 기록' 카드 한 장. extra 는 대분류를 골랐을 때만 드러나는 카드다(「전체」 기본 화면에는 숨김)."""
     extra_attr = ' data-extra="1" hidden' if extra else ""
     place_html = f'<p class="record-place">{esc(place)}</p>' if place else ""
     return f"""<article class="record-card" data-topic="{esc(topic)}" data-subtopic="{esc(post['sub_category'])}"{extra_attr}>
@@ -1072,9 +1072,10 @@ def page_home(posts):
         for item in home_items
     ]
     # 대분류를 골랐을 때는 그 분류의 전체 글을 보여 준다. 기본 화면(전체)에는 나오지 않고,
-    # 세부 탭으로 걸러 볼 수 있게 숨김 카드로만 실어 둔다(대분류당 4편인 홈 구성을 그대로 두기 위해서).
+    # 대분류를 고르거나 세부 탭으로 걸러 볼 때만 드러나도록 숨김 카드로만 실어 둔다
+    # (대분류당 4편인 홈 구성을 그대로 두기 위해서). 세부 탭이 없는 분류도 빠짐없이 싣는다.
     shown_slugs = {item["post"]["slug"] for item in home_items}
-    for cat in SUB_TABS:
+    for cat in categories:
         for post in posts:
             if post["category"] != cat or post["slug"] in shown_slugs:
                 continue
