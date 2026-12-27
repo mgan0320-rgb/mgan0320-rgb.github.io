@@ -224,6 +224,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-blog-planning-gemini-0811/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑮] 빌드잇(BUILDIT) — 필지 선택만으로 아파트 단지 배치안을 30분 만에</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-15-buildit/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-15-buildit/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑮편. 빌드잇(BUILDIT)은 필지 선택만으로 아파트·다세대주택·오피스텔 배치안 10개를 도출해 CAD 도면·3D 모델·환경 분석·건축 개요를 주는 AI 건축설계 플랫폼입니다. 비로그인으로 직접 연 샘플 프로젝트(용적률 249.97%, 591세대, 최고 29층) 캡처 4장과 함께, Education 월 1만 원~Premium 월 55만 원 요금제, 기본·종합 컨설팅, 공동주택 실무 적용 범위와 기본 사용법 5단계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-15-buildit/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>해체·공사 감리</category>
     <description>2026년 12월 14일 ChatGPT 프로젝트 목록에 「○○동 해체감리 비용 청구」가 최근 7개월 전 업데이트로 남아 있습니다. 대화 본문은 확인하지 못한 기록이라, 이 글은 프로젝트 제목 하나에서 출발해 해체감리 비용을 청구할 때 무엇을 어떤 순서로 계산하고 어떤 문서로 남기는지를 정리했습니다. 금액·조항·당사자는 확인된 것만 쓰고, 절차와 산식은 기존 게시글과 공개 기준의 일반 구조로 썼습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/demolition-supervision-fee-claim/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[집합건축물] 우수관은 누구의 것인가 — 공용부분 분쟁의 다섯 관문과 집합건물 자문 기록"</title>
-    <link>https://mgan0320-rgb.github.io/posts/jiphap-building-common-part-dispute/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/jiphap-building-common-part-dispute/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>2025년 말 ChatGPT 프로젝트 「집합건축물관리」에 남은 자문 대화 두 건과, 2026년 11월 23일 Claude 개인 계정의 「○○도 집합건축물 우수관 공용부분 분쟁」 대화 제목을 단서로 삼아, 집합건물에서 우수관 같은 공용부분 설비에 문제가 생겼을 때 거치는 다섯 관문 — 전유인가 공용인가, 흠은 어디에 있는가, 누가 결정하는가, 비용은 누가 부담하는가, 어떻게 수리하고 기록하는가 — 를 정리했습니다. 조문은 국가법령정보센터 현행 집합건물법 원문과 대조했고, 대화 본문은 확인하지 못한 범위로 밝혔습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/jiphap-building-common-part-dispute/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
