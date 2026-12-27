@@ -233,6 +233,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-15-buildit/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑯] PlanReviewer(플랜리뷰어) — 2D 도면을 공간으로 이해하고 체크리스트를 검토하는 AI</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-16-planreviewer/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-16-planreviewer/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑯편. PlanReviewer(플랜리뷰어)는 PDF 도면에서 3D 모델을 만들고 공간의 연결과 설계개요를 분석해 체크리스트와 판정 근거를 도면 위에 보여 주는 AI입니다. 비로그인으로 직접 누른 판단 근거 4단계(계단 설치 통합 검토·조경 의무 설치) 캡처 4장과 함께, Free~Enterprise(월 89,000~389,000원) 요금, 망 분리 온프레미스·LH 실증, 한국 실무 적용 범위와 기본 사용법 5단계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-16-planreviewer/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>건축 설계</category>
     <description>2026년 10월 9일과 13일, Claude 개인 계정에는 설계용역 산출내역서 두 건과 건축공사 원가계산·입찰가 한 건이 남아 있습니다. 이 글은 대화 목록의 제목·날짜만 근거로, 용역 대가와 공사 원가가 각각 어떤 비목으로 이루어지는지, 그리고 입찰가가 그 위에서 어떻게 만들어지는지를 정리했습니다. 단지명·금액은 싣지 않았고, 비목 구조는 공개 기준의 일반 산식을 '일반 구조'로 표시했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/construction-cost-and-bid-price/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[해체감리] 감리비는 어떻게 청구하는가 — ○○동 해체감리 비용 청구 기록과 '청구의 네 칸'"</title>
-    <link>https://mgan0320-rgb.github.io/posts/demolition-supervision-fee-claim/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/demolition-supervision-fee-claim/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>해체·공사 감리</category>
-    <description>2026년 12월 14일 ChatGPT 프로젝트 목록에 「○○동 해체감리 비용 청구」가 최근 7개월 전 업데이트로 남아 있습니다. 대화 본문은 확인하지 못한 기록이라, 이 글은 프로젝트 제목 하나에서 출발해 해체감리 비용을 청구할 때 무엇을 어떤 순서로 계산하고 어떤 문서로 남기는지를 정리했습니다. 금액·조항·당사자는 확인된 것만 쓰고, 절차와 산식은 기존 게시글과 공개 기준의 일반 구조로 썼습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/demolition-supervision-fee-claim/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
