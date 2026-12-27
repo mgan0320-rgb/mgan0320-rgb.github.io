@@ -367,5 +367,185 @@
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑳편. LookX는 2023년 LA에서 시작한 LookX AI, Inc의 건축 전용 AI 플랫폼으로, RealTime 렌더·영상 생성·전용 모델 학습(Train Custom Models)·SketchUp·Rhino 플러그인·Style Adapter·업스케일을 제공합니다. 요금은 Basic 무료(100 X-points), Monthly $20/월, Annual $199/년(17% 절약), Team $269/월(5 seats·3,000 X-points 공유)이며 유료 플랜은 7일 무료 체험, 구독자는 이미지 무제한 생성에 580 X-points/월입니다. 비로그인으로 앱 화면(/pc/home)과 로그인 모달까지 직접 캡처한 4장과 기본 사용법 5단계를 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-20-lookx/cover.jpg" type="image/jpeg" length="0" />
   </item>
+  <item>
+    <title>[건축AI 도구 탐구 ㉑] Midjourney — 건축가들이 무드보드·컨셉 이미지에 가장 널리 쓰는 이미지 생성 AI</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-21-midjourney/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-21-midjourney/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ㉑편. Midjourney는 커뮤니티 후원으로 운영되는 60명 규모 연구소가 만든 이미지·영상 생성 AI로, 2026-12-09부터 V9이 기본 버전입니다. 요금은 Basic $10/월(연 $96)·Standard $30/월($288)·Pro $60/월($576)·Mega $120/월($1,152)이고 연간 결제는 20% 할인, Discord와 midjourney.com에는 무료 체험이 없습니다. Pro·Mega만 Stealth(비공개) 모드를 씁니다. 비로그인으로 홈·요금 페이지·탐색(Explore)·로그인 모달을 직접 캡처한 4장과 기본 사용법 5단계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-21-midjourney/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[건축AI 도구 탐구 ㉒] 건축 AI 지도(아키핏 ArchiFit) — 건축 AI 도구 142개를 다섯 분야로 모은 디렉토리, 22편을 마치며</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-22-archifit/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-22-archifit/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재의 마지막 ㉒편. 건축 AI 지도(archifit.kr/archimap)는 아키핏(ArchiFit)이 운영하는 무료 디렉토리로, 설계·렌더링·BIM·법규·시공 다섯 분야에 142개 도구를 소개합니다(국내 운영 47 · 해외 95 · 무료로 써볼 수 있음 75 · 유료 67). 분야·운영·요금 필터와 검색, 5문항 '맞는 도구 찾기' 진단을 제공하고, 목록·소개는 가입·비용 없이 보며 도구 사이트로 이동할 때만 로그인(무료 베타)합니다. 국내 적합성은 4축 중 47개 국내 서비스만 일부를 확인했고 95개는 평가 대기입니다. 비로그인으로 직접 조작·캡처한 4장과 1~22편 4부 색인을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-22-archifit/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>미지안건축사사무소가 미지안(피클)·뮤즈·챗GPT 닷츠·클로드 듀엣·제미나이를 AI델꼬 업무방 하나에 연결해 첫 협업을 했습니다. '피클 미니앱(건축 관련 학습 앱)' 사례를 한 방에서 목표를 공유하고 역할을 나눠 초안·검수·취합을 거쳐 사람이 승인하는 과정으로 정리했습니다. 쇼츠·릴스 대본은 부록에만 담았고, 외부 게시는 아직 하지 않았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-delkko-first-collaboration/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] AI 현상설계 8단계 툴체인 — 공모별 AI·렌더링 제한부터, 당선작 사례 5+1건과 MCP 조사"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-design-competition-research-mcp/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-design-competition-research-mcp/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 26일 오전, AI로 설계공모(현상설계)를 준비하는 방법을 찾기 위해 공모별 AI·렌더링 규정을 지침서 원문으로 확인하고, 공고 발굴부터 제출 검수까지 8단계 프로세스와 툴체인을 정리했습니다. 최근 공모가 흑백만·3차원 이미지 금지·렌더링 2쪽 제한 등으로 갈려 '지침서 파싱 → 버블 → DXF → 3D 모델' 흐름이 안전하다는 결론과 함께 당선작 사례 5+1건, MCP 서버 6종 비교, 기존 수상 실적의 평가결과 분석을 담았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-research-mcp/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] AI만으로 모의 제출본 v1~v5 — 스케치업 없이 19쪽 A3 PDF, 가정 대지 위 다섯 번의 수정"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-design-competition-simulation-v1-v5/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-design-competition-simulation-v1-v5/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 26일, ○○초등학교 신축 공모 형식을 빌려 AI만으로 모의 제출본을 v1부터 v5까지 다섯 번 만들었습니다. 실제 참가는 아닌 시뮬레이션이고 대지 치수는 공개 경계를 보정한 가정입니다. 지침서 66쪽 파싱으로 157실 14,142.00㎡를 맞춘 v1, 스케치업 없이 자체 3D 렌더러로 만든 19쪽 A3 PDF·공개이미지·OBJ v2, AI 리터치 v3, 라인아트 표지 v4, 당선 발표자료 양식으로 전면 개편한 v5를 정리했습니다. 규격·익명성 검사 10개 항목을 모든 판에서 통과했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-simulation-v1-v5/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] AI 현상설계의 벽과 도구 로드맵 — 8단계 격차 해부, 소규모 사무소 B안 연 약 176만 원"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-design-competition-limit-roadmap/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-design-competition-limit-roadmap/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>○○초 모의 제출본 v1~v5와 스캔→DXF 실측을 근거로, AI 현상설계가 8단계 중 어디까지 되는지와 무엇을 더해야 하는지 정리한 리포트입니다. 단계별 수준은 지침서·QA 90%에서 대지 45%·평면 50%·입단면 30%·3D 35%로 갈렸고, 병목은 3D 모델 원본이었습니다. 무료 A안, 소규모 최적 B안(SketchUp Pro+MCP/Plomada+D5 Render Pro+GstarCAD+Affinity, 연 약 176만 원), BIM C안을 비교하고 도입 순서를 제안했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-design-competition-limit-roadmap/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 스캔 평면도 → DXF 초안 — 치수체인으로 평균 4.72~5.64mm, 그러나 \"버튼 한 번\"은 아니었다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/scan-floorplan-to-dxf-draft/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/scan-floorplan-to-dxf-draft/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 26일, 스캔한 평면도 한 장과 27쪽 이미지 PDF의 1층·2·3층 평면도를 구조화 레이어 DXF 초안으로 바꿔 보았습니다. 치수선 위치를 최소자승으로 맞춰 mm/px을 구하고 벽·문·창·계단·치수를 ezdxf로 다시 그리는 반자동 방식입니다. 스캔 한 장은 평균 13mm, 이미지 PDF는 평균 4.72~5.64mm(audit 오류 0)로 원본 위에 얹혔습니다. Hough 자동 트레이스는 도면으로 쓸 수 없어 OFF 레이어로 두었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/scan-floorplan-to-dxf-draft/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 한문제 4종·3,126문항 — 공식 법령 원문으로 검수하다, 정답 오류 0건과 새로 찾은 복수정답 1건"</title>
+    <link>https://mgan0320-rgb.github.io/posts/hanmunje-series-source-review/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/hanmunje-series-source-review/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 26일, 피클 미니앱 「한문제」 시리즈가 소방공무원·소방설비기사·소방시설관리사·건축기사 네 종(3,126문항·그림 134장)으로 스토어에 올라갔습니다. 같은 날 570문항(건축기사 250·주택관리사보 320)과 소방 별표 14·이론 75문항을 국가법령정보센터 원문으로 전수 검수해 정답 오류 0건을 확인했고, 원 검토표가 놓친 복수정답 1건(JG2016-17)과 기준 변경으로 빠져야 할 1건(JG2016-29), 누락된 그림 8장을 찾아냈습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/hanmunje-series-source-review/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 발행과 원문 보존은 별개다 — 버드로 옮긴 블로그가 깨지고, 뮤즈는 6초에 15자를 쳤다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/bird-muse-naver-blog-migration/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/bird-muse-naver-blog-migration/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>2026-12-21~26 버드로 홈페이지 글을 네이버 블로그로 옮긴 작업을 9쪽 종합 리포트와 실제 블로그 화면으로 대조한 기록입니다. 기록상 '전체공개 발행'이 끝난 글도 표지·슬라이드가 전부 생략되고 표는 텍스트로 붕괴했으며, 해시태그 잘림·카테고리 오분류·문장·숫자 누락(47개/19칸/15칸)과 미발행 초안 7건 이상이 남았습니다. 뮤즈(Meta Muse)는 6초 동안 약 15자만 한 글자씩 타이핑했고, 수습은 진행 중입니다. 자동 이관은 5단계 검증이 끝나야 완료라고 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/bird-muse-naver-blog-migration/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>[피클 실무] 3분 14초 만에 다가구 도면 세트까지 — '머대노' 실전 시연과 "건축사는 뭐 먹고 살지?"</title>
+    <link>https://mgan0320-rgb.github.io/posts/meodaeno-ai-architect-3min-design/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/meodaeno-ai-architect-3min-design/</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>머대노 PC 앱 v0.4.20에 3층 다가구주택을 요청하자 35초 만에 법령이 층수를 제동했고, 2층·필로티로 바꾸자 3분 14초에 어긋남 0과 도면 세트 10장이 나왔습니다. 같은 땅의 실제 단독주택 설계는 162일·6개 안이었습니다. 초안의 속도와 최종 확인·책임의 경계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/meodaeno-ai-architect-3min-design/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 홈페이지 21편 슬라이드 리뉴얼 완결 — 정기점검 10편·AI 11편에 12장씩, 새벽 4시 32분의 마지막 5편"</title>
+    <link>https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-21posts-slides-renewal/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 15일 오후 "텍스트뿐인 글"을 다듬어 달라는 요청으로 홈페이지를 전수 점검해 슬라이드가 빠진 21편(정기점검 AI 10편·AI 건축·업무 활용 11편)을 찾았습니다. 1차 10편을 끝내고 2차 11편은 6편까지 마친 뒤 제미나이 노트북 일일 한도로 멈췄고, 자정이 지나 한도가 풀린 새벽 4시 32분에 잔여 5편을 올려 21편을 완결했습니다. 편당 12장, 모두 라이브 200 확인까지 마친 기록입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-21posts-slides-renewal/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 해체계획서 5편 비식별화와 이관 글 대정리 — 표지·첨부 PDF 81쪽까지 가리고, 21편은 지우고 14편은 다시 썼다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/website-anonymize-and-migration-cleanup/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-anonymize-and-migration-cleanup/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 14일 하루 동안 홈페이지를 대대적으로 정리했습니다. 해체계획서 5편에 남은 지명·공사금액 42곳을 ○○으로 바꾸고 슬라이드 3장을 다시 그렸으며, 첨부 발췌 PDF 5부 81쪽을 전부 렌더링해 검수하고 위성사진 1쪽도 덮었습니다. 같은 날 네이버 블로그에서 옮겨 온 글은 양성화 4편·해체 7편·AI 3편을 새로 쓰고 21편을 삭제해, 그날 저녁 기준 홈페이지가 145편(AI 43편)으로 정리됐습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-anonymize-and-migration-cleanup/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] AI 건축·업무 활용 51편을 2단 세부 탭으로 — 정기점검 15 · 해체·감리 3 · 설계공모·LLM 20 · 피클 실무 13"</title>
+    <link>https://mgan0320-rgb.github.io/posts/website-ai-category-subtabs/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/website-ai-category-subtabs/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 14일, 50편을 넘긴 AI 분류에서 필요한 글을 찾기 어렵다는 말에 세 가지 안을 카드로 올렸고, 대분류는 그대로 두고 AI 분류 안에만 2단 세부 탭을 두는 안으로 정해졌습니다. 51편을 정기점검 AI 15·해체·감리 AI 3·설계공모·LLM 20·피클 실무 13으로 나눠 배포하고, 홈에는 AI 분류를 눌렀을 때만 51편이 열리게 했으며, 세부분류가 빠진 글은 빌드가 멈추도록 검사를 넣었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/website-ai-category-subtabs/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 직접 하실 일만 추려 다섯 묶음으로 — 일정·서명·마감을 다시 조회해 만든 카드, 6쪽 인쇄용 PDF, 예약 1건"</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-owner-todo-card-print/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-owner-todo-card-print/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 12일 "내가 지금 해야 할 것만 정리해 달라"는 말에 기억으로 답하지 않고 노션과 구글 캘린더를 다시 조회했습니다. 오늘·내일, 겹친 일정, 서명·날인·확인, 직접 하셔야 하는 것, 마감 있는 미결 — 다섯 묶음으로 카드를 만들고, 말로만 한 서류 2종(각 3쪽)은 6쪽 인쇄용 PDF로 합쳐 두었습니다. 그날 조용한 점검에서 구글 사이트맵 확인 예약도 하나 걸었습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-owner-todo-card-print/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[피클 실무] 생애이력 3사 계정을 금고에 담다 — 미지안·에스에이·이립, 브라우저 인계로 로그인하고 아침 8시로 잇다"</title>
+    <link>https://mgan0320-rgb.github.io/posts/pickle-lifecycle-3accounts-8am/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-lifecycle-3accounts-8am/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>12월 12일, 건축물 생애이력 관리시스템의 회사 계정 세 개(미지안·에스에이·이립)를 브라우저 인계로 차례로 로그인하고, 세움터 계정까지 금고의 이름 붙인 비밀값으로 저장했습니다. 같은 날 매일 아침 8시에 세 회사의 신규 점검현황을 확인해 드라이브와 대장·배치도까지 세팅하는 예약을 걸었고, 업무·마감 보드에는 '진행 중' 상태를 더했습니다. 12월 14일 첫 실행에서 에스에이 신규 1건이 나왔습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-lifecycle-3accounts-8am/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[대가 실무] 설계용역 산출내역서에서 건축공사 원가계산·입찰가까지 — 제안서 뒤에 숫자가 붙는 순서"</title>
+    <link>https://mgan0320-rgb.github.io/posts/construction-cost-and-bid-price/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/construction-cost-and-bid-price/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>설계·실무</category>
+    <description>2026년 10월 9일과 13일, Claude 개인 계정에는 설계용역 산출내역서 두 건과 건축공사 원가계산·입찰가 한 건이 남아 있습니다. 이 글은 대화 목록의 제목·날짜만 근거로, 용역 대가와 공사 원가가 각각 어떤 비목으로 이루어지는지, 그리고 입찰가가 그 위에서 어떻게 만들어지는지를 정리했습니다. 단지명·금액은 싣지 않았고, 비목 구조는 공개 기준의 일반 산식을 '일반 구조'로 표시했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/construction-cost-and-bid-price/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[해체감리] 감리비는 어떻게 청구하는가 — ○○동 해체감리 비용 청구 기록과 '청구의 네 칸'"</title>
+    <link>https://mgan0320-rgb.github.io/posts/demolition-supervision-fee-claim/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/demolition-supervision-fee-claim/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>해체·석면</category>
+    <description>2026년 12월 14일 ChatGPT 프로젝트 목록에 「○○동 해체감리 비용 청구」가 최근 7개월 전 업데이트로 남아 있습니다. 대화 본문은 확인하지 못한 기록이라, 이 글은 프로젝트 제목 하나에서 출발해 해체감리 비용을 청구할 때 무엇을 어떤 순서로 계산하고 어떤 문서로 남기는지를 정리했습니다. 금액·조항·당사자는 확인된 것만 쓰고, 절차와 산식은 기존 게시글과 공개 기준의 일반 구조로 썼습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/demolition-supervision-fee-claim/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[집합건축물] 우수관은 누구의 것인가 — 공용부분 분쟁의 다섯 관문과 집합건물 자문 기록"</title>
+    <link>https://mgan0320-rgb.github.io/posts/jiphap-building-common-part-dispute/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/jiphap-building-common-part-dispute/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축물 정기점검</category>
+    <description>2025년 말 ChatGPT 프로젝트 「집합건축물관리」에 남은 자문 대화 두 건과, 2026년 11월 23일 Claude 개인 계정의 「○○도 집합건축물 우수관 공용부분 분쟁」 대화 제목을 단서로 삼아, 집합건물에서 우수관 같은 공용부분 설비에 문제가 생겼을 때 거치는 다섯 관문 — 전유인가 공용인가, 흠은 어디에 있는가, 누가 결정하는가, 비용은 누가 부담하는가, 어떻게 수리하고 기록하는가 — 를 정리했습니다. 조문은 국가법령정보센터 현행 집합건물법 원문과 대조했고, 대화 본문은 확인하지 못한 범위로 밝혔습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/jiphap-building-common-part-dispute/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[정기점검 협업] 외부 구조사무소와 함께하는 점검·보고서 — ○○구조와의 한 건, 그리고 남겨야 할 여섯 문서"</title>
+    <link>https://mgan0320-rgb.github.io/posts/external-structure-office-inspection-collab/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/external-structure-office-inspection-collab/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축물 정기점검</category>
+    <description>2026년 12월 14일 ChatGPT 프로젝트 목록에 「○○구조 ○○ 대표」 프로젝트가 최근 5개월 전 업데이트로, 그 안에 「건축물 점검 및 보고서」 대화가 6개월 전 기록으로 남아 있습니다. 대화 본문은 확인하지 못한 기록이라, 이 글은 외부 구조사무소와 함께 하는 건축물 점검·보고서를 한 건의 협업으로 놓고 범위·자료·현장·검토서·합본·보완을 오가는 여섯 문서의 틀을 정리했습니다. 상호·대표 실명·현장명은 ○○로 가렸습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/external-structure-office-inspection-collab/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>"[정기점검 현장 기록] 대화 하나가 현장 하나 — 아직 글이 되지 않은 21건의 점검 현장"</title>
+    <link>https://mgan0320-rgb.github.io/posts/inspection-field-records-nov-dec-2026/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-field-records-nov-dec-2026/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축물 정기점검</category>
+    <description>2026년 12월 14일 기준 회사 Claude의 「정기점검 보고서 검토 및 입력」 프로젝트에는 대화 21건이 현장별로 남아 있었습니다. 그중 일곱 현장은 아직 글로 다루지 않았습니다. 이 글은 대화 제목·날짜·생성 파일 수만으로 21건의 지형(11월 3일~12월 14일, 최대 50개 파일)을 그리고, 프로젝트 지침의 세 원칙 — 대화 하나가 현장 하나, 시작 전 현장 정보 확인, 기억이 아니라 폴더로 답한다 — 을 정리했습니다. 건물명·지번·동명·점검자명은 모두 ○○ 처리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-field-records-nov-dec-2026/cover.jpg" type="image/jpeg" length="0" />
+  </item>
 </channel>
 </rss>

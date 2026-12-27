@@ -1566,7 +1566,7 @@ def page_posts(posts):
 
 # ---------------------------------------------------------------- 기타 파일
 
-def write_feed(ordered, limit=40):
+def write_feed(ordered, limit=60):
     """feed.xml (RSS 2.0). RSS 리더 구독과 새 글 알림 메일 발송(Apps Script)이 함께 읽는다."""
     from email.utils import format_datetime
     from datetime import datetime, timedelta, timezone
