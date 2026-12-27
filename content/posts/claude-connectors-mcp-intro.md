@@ -1,7 +1,8 @@
 ---
 title: [클로드랑 친해지기 ⑪] 커넥터: 에이전트에게 손과 발 달아 주기 — Gmail·Notion·Canva 연결과 MCP 기초
 date: 2026-12-23
-category: 클로드랑 친해지기
+category: AI·자동화
+sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, 커넥터, Connectors, MCP, ModelContextProtocol, OAuth, Gmail, Notion, Canva, GoogleDrive, Microsoft365, ClaudeCowork, 코워크, AI에이전트, 업무자동화, 예약작업, 커스텀커넥터
 summary: ⑩편까지는 로컬 폴더 안에서 파일을 넘겨받아 분석했습니다. ⑪편은 에이전트에게 '손과 발'을 달아 주는 커넥터 이야기입니다. 사람이 하던 복사·붙여넣기 병목을 없애고 Gmail·Notion·Canva 같은 외부 서비스에 직접 연결하는 개념, 커넥터 뒤의 MCP(Model Context Protocol)를 와이파이 공유기와 OAuth로 이해하기, Before/After 비교, 공식 커넥터 디렉터리와 카테고리, Claude 데스크톱 연결 4단계, 커스텀 커넥터(Add custom connector)와 카카오톡 '나에게 보내기' MCP 예고까지 정리했습니다.
 cover: assets/posts/claude-connectors-mcp-intro/cover.jpg

@@ -1,7 +1,8 @@
 ---
 title: [AI 실무 ③] 코딩 없이 홈페이지·미니앱·계산기 — 마크다운과 GitHub Pages, 그리고 건폐율·용적률 계산기
 date: 2026-12-13
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: 홈페이지만들기, GitHubPages, 마크다운, 미니앱, GeminiCanvas, Claude, ChatGPT, 건폐율, 용적률, 건축사AI
 summary: 2026년 12월 9일 밤, 네이버 블로그 발행이 막히자 미지안은 그날 밤 자체 홈페이지를 만들기 시작했습니다. 코딩을 배워서가 아니라 AI에게 요구사항을 정확히 넘기는 방식으로요. 마크다운 한 장이 글이 되는 구조, GitHub Pages 무료 배포, 미니앱과 업무 보드, 그리고 건폐율·용적률 계산기 코드까지 실제 경험으로 정리했습니다.
 cover: assets/posts/ai-practice-03-web-miniapp-calculator/cover.jpg

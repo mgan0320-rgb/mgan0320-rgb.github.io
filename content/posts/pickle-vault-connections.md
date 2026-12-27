@@ -2,7 +2,8 @@
 title: ④ 로그인을 저장한다는 것
 date: 2026-12-11
 order: 4
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 피클 실무
 tags: 피클, Pickle, AI 비서, 금고, 보안 로그인, ChatGPT, 클로드, 제미나이, 정부24, 업무 자동화
 summary: AI에게 일을 맡기려 할 때마다 "아이디를 입력하세요"에서 멈추던 문제를 해결한 이야기입니다. 비밀번호가 대화창을 거치지 않고 금고로 바로 들어가는 구조 덕분에, 관공서·쇼핑몰부터 여러 AI 도구까지 한 번에 이어 둘 수 있었습니다.
 cover: assets/posts/pickle-vault-connections/cover.jpg

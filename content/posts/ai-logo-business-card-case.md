@@ -1,7 +1,8 @@
 ---
 title: "로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록"
 date: 2026-12-10
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: AI 활용, 로고 디자인, 명함, Claude, 젠스파크, ChatGPT, 브랜딩, 인쇄
 summary: 미지안 건축사사무소의 새 로고와 명함을 AI와 함께 만든 과정입니다. 지명원으로 시작한 로고 시안이 '나이키처럼' 10안을 거쳐 결국 예전에 쓰던 연필 큐브로 돌아오고, 도면 같은 명함이 되기까지. 젠스파크 v1~v8과 Claude를 오가며, 특히 '2포인트 키워 달라'가 실제로는 1pt였다는 걸 알아챈 순간까지 버전별로 정리했습니다.
 cover: assets/posts/ai-logo-business-card-case/cover.jpg

@@ -1,7 +1,8 @@
 ---
 title: [클로드랑 친해지기 ⑮] Fireflies 연동과 커넥터 총정리 — 회의 녹음·전사·액션 아이템 자동화와 스킬 예고
 date: 2026-12-23
-category: 클로드랑 친해지기
+category: AI·자동화
+sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, Fireflies, 파이어플라이즈, Fireflies커넥터, 회의록, 전사, Transcription, 회의녹음, 액션아이템, Notion, Gmail, Canva, 커넥터, MCP, 통신비밀보호법, 녹음동의, 예약작업, 스킬, 마크다운, 업무자동화, AI에이전트
 summary: ⑪편 커넥터 개념에서 시작한 시리즈를 ⑮편에서 마무리합니다. ⑭편의 Notion 노트테이커가 Business 이상 유료 플랜이라면, 유료 노션을 쓰지 않는 사무소는 회의록 전담 에이전트로 Fireflies.ai를 씁니다. Zoom·Google Meet·Microsoft Teams 회의에 봇이 들어가 자동 녹음·전사하고, Claude가 전사본에서 핵심 요약·화자 구분·결정 사항·체크리스트·액션 아이템을 뽑아 Notion 회의록 페이지와 DB에 기록합니다. 2026년 12월 기준 Fireflies 요금제(Free·Pro·Business·Enterprise)와 무제한 전사 조건, 커넥터 연결 4단계와 MCP 도구, 실전 활용 3가지, 통신비밀보호법 제3조·제14조를 정확히 정리한 녹음·사전 동의 절차, 그리고 Gmail·Canva·Notion·Fireflies 커넥터 4종 총정리와 연결 테스트·트러블슈팅·보안 체크리스트까지 담았습니다. 다음 ⑯편은 스킬(Skill)과 마크다운(Markdown) 예고입니다.
 cover: assets/posts/claude-fireflies-connector-wrapup/cover.jpg

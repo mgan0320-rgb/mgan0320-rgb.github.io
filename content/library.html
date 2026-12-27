@@ -30,9 +30,11 @@
   const SUB_TABS = $sub_tabs;
   const params = new URLSearchParams(location.search);
   let category = params.get('cat') || '';
-  // 2026-12-17 분류를 '석면 감리'·'해체·공사 감리'로 나누기 전 주소로 들어온 링크도 열리게 한다.
-  const CAT_ALIASES = { '공사·해체 감리': '해체·공사 감리' };
+  // 2026-12-27 6개 대분류 개편 전에 쓰던 짧은 분류 이름 링크도 열리게 한다.
+  const CAT_ALIASES = { '양성화': '위반건축물 양성화', '정기점검': '건축물 정기점검', '해체': '해체·석면', '석면': '해체·석면', 'VE': '설계·실무', 'AI': 'AI·자동화', '클로드': 'AI·자동화', '피클': 'AI·자동화' };
   category = CAT_ALIASES[category] || category;
+  // 옛 분류 이름으로 들어온 주소처럼 지금 칩에 없는 값이면 전체로 되돌린다.
+  if (!buttons.some(button => button.value === category)) category = '';
   let subtopic = params.get('sub') || '';
   if (!subButtons.some(button => button.value === subtopic)) subtopic = '';
   const normalize = text => text.toLocaleLowerCase('ko').replace(/\s+/g, '');

@@ -2,8 +2,8 @@
 title: 건축물 해체공사 감리 PT 제작 — 304장 감리자교육 교안을 다시 짜다
 date: 2026-12-23
 order: 33
-category: AI 건축·업무 활용
-sub_category: 해체·감리 AI
+category: 해체·석면
+sub_category: 해체 도구·AI
 tags: 해체공사 감리, 감리자 교육, 교안, PPT, Claude, Perplexity, NotebookLM, AI Studio, 해체안심ON, 해체계획서 검토, DX
 summary: 10월 14일, ○○도 건축사회 의뢰로 해체공사 감리자 교육 PT를 다시 짰습니다. 245.3MB 원본을 'AI로 일하는 해체공사 감리' 304장으로 — PART 1~4와 감리 서식 부록, 꺽쇠 제목 180개 중앙정렬, Perplexity 한 장 추가, 링크 갱신까지. 내용과 수치는 2026년 10월 기준입니다.
 cover: assets/posts/demolition-supervision-lecture-pt/cover.jpg

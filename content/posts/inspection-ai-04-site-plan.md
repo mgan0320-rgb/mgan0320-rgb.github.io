@@ -2,6 +2,7 @@
 title: "[정기점검 AI 착수 ④] 배치도(건축물현황도) 발급 — 한 번뿐인 발급, AI에게 맡기는 법"
 date: 2026-12-10
 category: 건축물 정기점검
+sub_category: 사례·보고서
 tags: 정기점검, 배치도, 건축물현황도, 세움터, AI 활용, 착수자료, Claude, ChatGPT
 summary: 정기점검 착수자료 시리즈 네 번째, 배치도(건축물현황도) 발급입니다. 같은 신청으로 한 번만 출력되는 배치도를 AI가 어떻게 조심해서 받는지, 처리 대기 1~3분 동안 무엇을 먼저 하는지, 점검책임자가 확인할 것과 주의사항, 그리고 같은 지침을 Claude와 ChatGPT에 모두 쓰는 방법을 정리했습니다.
 cover: assets/posts/inspection-ai-04-site-plan/cover.jpg

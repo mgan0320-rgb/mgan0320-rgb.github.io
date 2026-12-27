@@ -4,7 +4,7 @@
   <title>미지안 건축사사무소 · 사례와 작업 노트</title>
   <link>https://mgan0320-rgb.github.io/blog/</link>
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
-  <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.</description>
+  <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
   <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0900</lastBuildDate>
   <item>
@@ -12,7 +12,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ①편. 랜드북은 지도에서 필지를 누르면 도시계획 결정도와 용적률·건폐율·높이 한도를 근거 고시 원문까지 보여 주는 스페이스워크의 AI 서비스입니다. 비로그인으로 공개된 화면을 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(Free 0원부터)과 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-01-landbook/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -21,7 +21,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-02-valueupmap/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-02-valueupmap/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ②편. 밸류맵은 지도에서 토지·건물·상가·공장의 실거래를 누르면 토지정보·건축물대장은 물론 AI 시세(AVM)와 AI 건축설계까지 이어지는 국내 부동산 빅데이터 플랫폼입니다. 비로그인으로 공개된 지도·실거래 상세·AI건축설계 상업지역 샘플을 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(멤버십 월 19,000원)과 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-02-valueupmap/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -30,7 +30,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-03-testfit/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-03-testfit/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ③편. TestFit은 대지에 건물을 자동으로 앉혀 용적률·세대수·주차대수·수익을 분 단위로 비교하는 미국 댈러스의 부동산 사업성 플랫폼입니다. 비로그인으로 홈페이지의 Urban Planner 인터랙티브 데모를 직접 움직여 본 실사 캡처 4장과 함께, 유료·무료 구분(무료 체험 없음, Urban Planner $75/월부터)과 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-03-testfit/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -39,7 +39,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-04-archistar/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-04-archistar/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ④편. Archistar는 호주 전역 필지의 조닝·위험·사업성·수익률을 한 화면에 보여 주고 코드를 반영한 개념 설계를 생성하는 호주 시드니의 부동산 AI 플랫폼입니다. 비로그인으로 공개된 공식 홈페이지·제품·요금 페이지를 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(Free부터, Basic A$95/월)과 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-04-archistar/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -48,7 +48,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-05-archbox/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-05-archbox/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑤편. 아키박스는 지자체 도시계획 조례까지 대조해 법규 검토·사업성과 규모 산정·건축계획·렌더링·적산·작업일보를 한 프로젝트 안에서 처리하는 국내 건축 실무 포털입니다. 비로그인으로 직접 눌러 본 사업성·규모 검토 체험(롯데월드타워·시흥 한돌건축사사무소)과 법규 물어보기 예시 화면 등 실사 캡처 4장, 유료·무료 구분(월 9,900원~299,000원·가입 무료 체험), 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-05-archbox/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -57,7 +57,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-06-alris/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-06-alris/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑥편. ALRIS(알리스)는 건축공간연구원이 만든 인공지능 기반 건축법령 해석 시스템으로, 질문하면 건축법령과 국토교통부 질의회신·해석사례·판례를 찾아 읽고 근거를 각주로 남깁니다. 로그인 없이 무료로 실제 질문(공사 도중 시공자 포기 시 감리계약)을 던져 28.5초 만에 각주 6개의 답변을 받은 실사 캡처 4장과 함께, 확인 범위·연구 배경·주의사항·기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-06-alris/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -66,7 +66,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-07-lawchitect/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-07-lawchitect/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑦편. 로키텍트는 주소와 설계조건을 입력하면 내 프로젝트에 적용되는 건축법·주차장법·지자체 조례·질의회신을 선별해 근거와 함께 보여 주는 국내 건축 법규 검토 AI입니다. 비로그인으로 직접 열어 본 홈페이지·앱 게스트 화면·체크리스트 소개 등 실사 캡처 4장과 함께, 무료 체험·로그인 경계, 유료 요금제 미공개, 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-07-lawchitect/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -75,7 +75,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-08-codecomply/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-08-codecomply/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑧편. CodeComply.AI는 도면 PDF를 벡터화해 방·문·계단·재실 부하를 구조화된 데이터로 읽고, IBC·NFPA·ADA·FHA와 지역 조례로 검토하는 미국의 AI 컴플라이언스 서비스입니다. 비로그인으로 직접 열어 본 공개 인터랙티브 투어(Egress Capacity Fail 화면)를 포함한 실사 캡처 4장과 함께, 무료 플랜 없음·단일 사용자 라이선스 월 250달러부터, 한국 건축법에는 쓸 수 없는 이유, 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-08-codecomply/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -84,7 +84,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-09-flexity/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-09-flexity/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑨편. 플렉시티는 지도에서 토지를 고르면 법규를 반영한 3D 기획설계안과 사업성 검토 리포트를 만들어 주는 국내 AI 기획설계 서비스입니다. 비로그인으로 직접 해 본 토지 정보·실거래 정보 조회 화면과 요금(스탠다드 19,800원/건·프로 66,000원/건) 캡처 4장, 유료·무료 구분, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-09-flexity/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -93,7 +93,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-10-glazir/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-10-glazir/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pilot과 설계 기준으로 건축 법규까지 검토하는 웹 기반 2D·3D CAD입니다. 비로그인 Community로 새 도면을 만들어 본 실사 캡처 4장과 함께, Community 무료·Pro 연 US$100·Agent 연 US$170·TEAM 1인 연 US$200 요금, 한국 실무 적용 범위, 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-10-glazir/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -102,7 +102,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-11-forma/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-11-forma/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑪편. Autodesk Forma Site Design은 AI 자동화로 대지·매스를 만들고 일조·바람·소음·탄소 등 10가지 환경 분석을 제공하는 오토데스크의 클라우드 소프트웨어입니다. 공식 페이지·요금 페이지·앱 로그인 화면 실사 캡처 4장과 함께, 연 US$700·월 US$85·Flex US$99/33토큰 요금, 30일 무료 체험, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-11-forma/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -111,7 +111,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-12-bidraft/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-12-bidraft/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑫편. 비드래프트 Building(FloorPlan AI)은 한글 문장 하나로 KS F 1501 표기 평면도 초안 3개를 만들고 대지 지번으로 3D 매스와 개산 공사비를 계산하는 AI입니다. 비로그인으로 직접 실행해 본 도면 생성(84m² 국민평형 3룸)·건축법 약식 검토·대지 설계 화면 캡처 4장과 함께, 요금·한국 실무 적용 범위·기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-12-bidraft/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -120,7 +120,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-13-howbuild/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-13-howbuild/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑬편. 하우빌드 스케치는 주소만 넣으면 조례상 건폐율·용적률로 건축 가능 규모와 예상 공사비를 3초 만에 보여 주는 무료 3D 규모 검토 서비스입니다. 비로그인으로 직접 해 본 주소 검색·용도 선택 화면 캡처 4장과 함께, 무료 스케치와 유료 원스톱 PM(300만 원+공사비 1.5~3%)·CM(0.3~3%) 요금, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-13-howbuild/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -129,7 +129,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai5-group-chat-notion-miniapp/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai5-group-chat-notion-miniapp/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 27일 피클 기록 네 줄은 같은 일의 이어진 네 장면입니다. 노션 공용 DB 두 개(대화 로그·공용 규칙)로 5-AI 단톡방 프로토타입을 세우고 5인 왕복 테스트를 마친 뒤, AI 협업방 미니앱(E2E 259/259)과 4탭 AI5 단톡방 미니앱(E2E 298/298, 개인정보 0건)을 차례로 만들어 스토어 심사 통과·공개까지 갔고, 1분 사용법 가이드를 더해 E2E 381/381을 통과했습니다. 네 줄을 한 편으로 묶고, 스토어 공개 페이지에서 확인한 앱 설명을 함께 옮겼습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai5-group-chat-notion-miniapp/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -138,7 +138,7 @@
     <link>https://mgan0320-rgb.github.io/posts/today-5min-japhak-miniapp/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/today-5min-japhak-miniapp/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 26일, 피클 미니앱 「하루 3번, 30분」을 「오늘의 5분 잡학」으로 개편해 상단 배지(하루 3번 업데이트)를 정리하고 스토어 심사 통과로 공개했습니다. 자동 게시 주기는 다음 날 07:00부터 회당 10편(뉴스·지식 6 + 커뮤니티 4, 하루 30편)으로 올렸습니다. 다음 날 07:00 회차가 약속대로 10편 올라온 것을 홈페이지 자동 게시 데이터에서 확인했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/today-5min-japhak-miniapp/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -147,7 +147,7 @@
     <link>https://mgan0320-rgb.github.io/posts/hanmunje-realestate-1692-review/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/hanmunje-realestate-1692-review/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 26일, 피클 미니앱 「한문제 공인중개사」의 기출 1,692문항을 원문으로 검수하고 그림 40/40을 육안 대조했습니다. RE2026-B26 해설 교체안을 만들고 PUA 깨진 글자 11문항 389자를 전량 복원한 결과, 미확인 0건(이상 없음 1,680 · 수정 권장 12)으로 집계됐고 v2 수정지침과 복원 JSON을 정리했습니다. 앱은 2014~2026 기출 1,692문항을 하루 한 문제씩 풀도록 스토어에 공개되어 있습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/hanmunje-realestate-1692-review/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -156,7 +156,7 @@
     <link>https://mgan0320-rgb.github.io/posts/genspark-pdf-decks-four-requests-1223/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/genspark-pdf-decks-four-requests-1223/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 23일 젠스파크 기록 DB에는 강의·교육 구분의 '슬라이드 덱 제작 요청' 네 건이 같은 날짜로 남아 있습니다. 해체계획서 검토 슬라이드 덱, 해체계획서 검토 사례·실습 슬라이드 덱, 보고서 작성요령 PDF 슬라이드 덱, 해체공사 감리교육 PDF 슬라이드 덱입니다. 요청 본문과 결과물은 확인하지 못했으므로, 이 글은 노션 네 줄의 기록명·날짜·구분·링크만으로 무엇을 맡겼는지를 정리하고, 사무소가 그전에 공개한 같은 주제의 강의 기록과 슬라이드 지시 규칙에 맥락을 붙였습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/genspark-pdf-decks-four-requests-1223/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -165,7 +165,7 @@
     <link>https://mgan0320-rgb.github.io/posts/seoul-office-worker-ai-habits-5/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/seoul-office-worker-ai-habits-5/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 9월 21일 클로드 기록 DB에는 「서울 회사원을 위한 AI 활용 습관 5가지를 소개하는 웹페이지를 만들었다」는 한 줄이 남아 있습니다. 아티팩트 본문은 로그인하지 않으면 열 수 없어 다섯 가지가 무엇이었는지는 확인하지 못했다는 한계를 밝히고, 같은 날 클로드에 남은 아티팩트 다섯 건과 그 뒤 사무소가 실제로 반복해 온 AI 활용 기록(아침 브리프 40일, 기록 DB 60행, 폴더 맡기기, 교차검수, 규칙·스킬)을 견주어 '습관'이 남는 다섯 자리를 제안으로 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/seoul-office-worker-ai-habits-5/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -174,7 +174,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-14-26studio/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-14-26studio/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑭편. 이륙건축사사무소의 26 Studio는 내집설계실(평면·3D), 대지분석툴 Lite(지번 → 대지분석 리포트·DXF), 교육용 Edu, Gemini·ChatGPT용 26-pipeline 범용판까지 공개 배포한 건축 도구 모음입니다. 비로그인으로 직접 본 공식 홈페이지 캡처 4장과 함께, 공개 배포판 무료·Claude 스킬 3종 컨설팅 제공이라는 요금 구조, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-14-26studio/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -183,7 +183,7 @@
     <link>https://mgan0320-rgb.github.io/posts/homepage-renewal-dec9-12-admin-seo-grid/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/homepage-renewal-dec9-12-admin-seo-grid/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 9일과 12일, 피클 기록 DB에는 홈페이지를 손본 두 줄이 남아 있습니다. 소개 페이지의 가족 관련 문구를 지우고 인사말을 바꾸며 CSS 캐시 버스터와 함께 본문을 21~23px로 키우고 카드 2열 개편을 배포했고(12-09), 사흘 뒤에는 상단 관리자 메뉴, 구글 서치 콘솔 소유권·색인 요청, 네이버 서치어드바이저 등록과 설명문 80자 정리, 분야별 직행 카드와 바둑판/리스트 전환을 넣어 배포했습니다(12-12). 두 행을 한 편으로 묶고, 12월 14~15일 이어진 리뉴얼 기록과 견주어 읽었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/homepage-renewal-dec9-12-admin-seo-grid/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -192,7 +192,7 @@
     <link>https://mgan0320-rgb.github.io/posts/research-5plus1-two-bids-1216/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/research-5plus1-two-bids-1216/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 16일 피클 기록 한 줄에는 연구와 입찰이 나란히 적혀 있습니다. 연구를 트랙 A·B·C 구도로 정리해 3사 AI 교차 보완을 시작했고, 나라장터에서 ○○초등학교 외 1건 감리 신규 적격을 찾아 등록했으며, ○○대학교병원 증축 설계용역의 공동응모를 확인해 노션·캘린더에 올렸습니다. 한 줄 기록에서 확인되는 사실만 쓰고, 12월 21일 공개된 기준 연구 ①과 ㉓편 교차검토, 12월 15일 입찰 자동화 ⑭⑮ 글을 맥락으로 붙였습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/research-5plus1-two-bids-1216/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -201,7 +201,7 @@
     <link>https://mgan0320-rgb.github.io/posts/gifticon-expiry-alert-trip-1128-1201/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/gifticon-expiry-alert-trip-1128-1201/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 11월 28일과 12월 1일 피클 기록 두 줄은 사무실 밖의 일을 피클이 챙긴 기록입니다. M포인트를 네이버페이로 바꾸고 카카오 기프티콘을 확인하며 일본 이시카와현 2박 3일을 료칸으로 확정하고 항공·숙소 견적을 다시 조회해 전달했고(11-28), 사흘 뒤에는 12월 23일 만료 예정이던 기프티콘 1건을 22일 전에 알리고 연장·환불 방법을 안내했습니다(12-01). '만료 30일 전 알림'의 첫 실행 기록을 두 줄로 묶었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/gifticon-expiry-alert-trip-1128-1201/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -210,7 +210,7 @@
     <link>https://mgan0320-rgb.github.io/posts/visually-impaired-welfare-fire-evacuation-slides/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/visually-impaired-welfare-fire-evacuation-slides/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 3월 25일 젠스파크 기록 DB에는 「시각장애인 복지관 화재 피난행태 분석 발표자료를 제작한 작업」이라는 한 줄이 남아 있습니다. 기록에서 확인되는 것은 제목·날짜·구분(건축 실무)·작업 링크까지이고, 발표자료의 장수와 내용은 열지 못했습니다. 같은 사무소가 12월에 공개한 피난 연구 글에 인용된 시각장애인·복지관 피난 문헌 수치를 맥락으로 붙였습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/visually-impaired-welfare-fire-evacuation-slides/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -219,7 +219,7 @@
     <link>https://mgan0320-rgb.github.io/posts/yangseonghwa-blog-planning-gemini-0811/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/yangseonghwa-blog-planning-gemini-0811/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>제미나이 기록 DB에는 2026년 8월 11일(날짜 근사)로 잡힌 위반건축물 양성화 블로그 기록이 두 줄 있습니다. 「위반건축물 양성화 블로그 기획」과 「위반건축물 양성화 블로그 포스팅 초안」입니다. 대화 본문은 열지 못해 제목과 한 줄 요약만으로 쓰고, 이 홈페이지에 공개된 위반건축물 양성화 분류 글 27편과 특별조치법 가이드를 맥락으로 붙였습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/yangseonghwa-blog-planning-gemini-0811/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -228,7 +228,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-15-buildit/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-15-buildit/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑮편. 빌드잇(BUILDIT)은 필지 선택만으로 아파트·다세대주택·오피스텔 배치안 10개를 도출해 CAD 도면·3D 모델·환경 분석·건축 개요를 주는 AI 건축설계 플랫폼입니다. 비로그인으로 직접 연 샘플 프로젝트(용적률 249.97%, 591세대, 최고 29층) 캡처 4장과 함께, Education 월 1만 원~Premium 월 55만 원 요금제, 기본·종합 컨설팅, 공동주택 실무 적용 범위와 기본 사용법 5단계를 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-15-buildit/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -237,7 +237,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-16-planreviewer/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-16-planreviewer/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑯편. PlanReviewer(플랜리뷰어)는 PDF 도면에서 3D 모델을 만들고 공간의 연결과 설계개요를 분석해 체크리스트와 판정 근거를 도면 위에 보여 주는 AI입니다. 비로그인으로 직접 누른 판단 근거 4단계(계단 설치 통합 검토·조경 의무 설치) 캡처 4장과 함께, Free~Enterprise(월 89,000~389,000원) 요금, 망 분리 온프레미스·LH 실증, 한국 실무 적용 범위와 기본 사용법 5단계를 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-16-planreviewer/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -246,7 +246,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-17-sketchup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-17-sketchup/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑰편. Trimble SketchUp은 600여 개 확장 프로그램과 3D Warehouse를 갖춘 3D 모델링 소프트웨어로, SketchUp Free(무료·비상업용)부터 Go(월 $10.75)·Pro(월 $33.25)·Studio(월 $71.58) 구독까지 있습니다. 2026년 4월 발표된 Claude용 SketchUp Connector(MCP)는 대화로 .skp 파일을 만들어 주지만 v1은 새 파일 생성만 가능하고 무료 이용권은 30개 모델까지입니다. 비로그인으로 직접 본 공식 페이지 캡처 4장과 요금표, 기본 사용법 5단계를 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-17-sketchup/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -255,7 +255,7 @@
     <link>https://mgan0320-rgb.github.io/posts/notion-schedule-51-dashboard-reorg-1128-1212/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-schedule-51-dashboard-reorg-1128-1212/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 11월 28일과 12월 7일·12일, 피클 기록 DB에는 노션 일정 구조를 손본 세 줄이 남아 있습니다. 메일 일정 13건과 노션 일정 38건, 모두 51건을 기기 캘린더에 넣고 매일 8시 동기화 예약을 등록했고(11-28), 검토 페이지를 일정관리 DB·업무일지까지 세 곳에 함께 연결하는 기록 규칙을 세우고 프로젝트를 재편했으며(12-07), 프로젝트 26건을 추려 대시보드·프로젝트·달력·일정 5단 구조로 개편했습니다(12-12). 세 줄을 한 편으로 묶고, 12월 2일의 5분 캘린더 동기화 등 이 홈페이지에 이미 공개된 노션 글과 견주어 읽었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-schedule-51-dashboard-reorg-1128-1212/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -264,7 +264,7 @@
     <link>https://mgan0320-rgb.github.io/posts/gemini-notebook-slides-blog-drafts-1204-1208/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/gemini-notebook-slides-blog-drafts-1204-1208/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 4일과 8일, 피클 기록 DB에는 구분이 '홈페이지·블로그'인 두 줄이 남아 있습니다. 제미나이 노트북으로 위반건축물 5건의 슬라이드와 블로그 초안을 만들어 드라이브에 저장했지만 네이버 로그인이 자동입력방지문자·QR 두 차례 모두 차단돼 초안만 전달했고(12-04), 비식별 PPTX를 노트북LM 슬라이드 10장으로 만들고 비식별을 직접 검사한 뒤에는 노션 API로 이미지 업로드가 되지 않아 드라이브 링크 방식으로 방향을 바꿨습니다(12-08). 두 줄을 한 편으로 묶고, 이미 공개된 '아직 남은 단절'·KMA 노션 이관 글과 견주어 읽었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/gemini-notebook-slides-blog-drafts-1204-1208/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -273,7 +273,7 @@
     <link>https://mgan0320-rgb.github.io/posts/claude-inspection-points-penalty-checklist-1207/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-inspection-points-penalty-checklist-1207/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>건축물 정기점검</category>
     <description>2026년 12월 7일 클로드 기록 DB에는 「정기점검 항목별로 점검 포인트와 감점 사례를 체크리스트로 정리했다」는 한 줄이 남아 있습니다. 체크리스트 본문은 로그인하지 않으면 열 수 없어 항목 이름과 감점 사례 문장은 확인하지 못했다는 한계를 밝히고, 하루 뒤 12월 8일 정기점검 강의 녹취에서 항목별 점검 포인트가 전체의 4%(9분)에 그쳤다는 기록과, 47개 점검 항목·7가지 검토 태그 등 이미 공개된 정기점검 AI 글을 맥락으로 붙였습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-inspection-points-penalty-checklist-1207/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -282,7 +282,7 @@
     <link>https://mgan0320-rgb.github.io/posts/contest-award-documents-1201/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/contest-award-documents-1201/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 1일, 피클 기록 DB에는 경진대회 우수사례 한글 원고와 수상내역서를 작성해 드라이브에 업로드하고 예약 메일에 첨부하도록 준비했다는 한 줄이 남아 있습니다. 같은 날 경진대회 발표 자료가 있었다는 기존 공개 글(12-22, ○○ 경진대회의 기관명은 같은 기준으로 ○○ 처리)과 9월 신청서부터 12월 사례집까지의 기록표를 맥락으로 붙이고, 원고·수상내역서의 본문은 확인하지 못했다는 한계를 밝혔습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/contest-award-documents-1201/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -291,7 +291,7 @@
     <link>https://mgan0320-rgb.github.io/posts/pickle-remote-login-claude-chatgpt-1210/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/pickle-remote-login-claude-chatgpt-1210/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 12월 10일, 피클 기록 DB에는 Claude와 ChatGPT에 로그인하려다 멈춘 한 줄이 남아 있습니다. Claude는 보안문자 화면을 사용자가 풀어 로그인했고, ChatGPT는 OpenAI 인증이 멈춰 사용자가 직접 유료 계정으로 로그인했으며, 노션 신청 페이지에 드라이브 폴더 링크를 추가했습니다. 하루 뒤 공개한 '로그인을 저장한다는 것'(④)과 '아직 남은 단절'(⑩) 글에서 확인되는 로그인 벽의 맥락과 함께 읽었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-remote-login-claude-chatgpt-1210/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -300,7 +300,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-18-veras/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-18-veras/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑱편. Chaos의 Veras는 SketchUp·Revit·Rhino·Archicad·AutoCAD 등 BIM/CAD 안에서 스케치·이미지·3D 모델을 AI로 포토리얼 이미지·영상·3D로 바꾸는 렌더링 플러그인입니다. 가격은 Veras Starter ₩24,000/월(연간 결제, 연 ₩288,000)·Pro ₩41,000/월(연 ₩492,000)·Ultra ₩181,000/월(월간)이고 무료 상시 플랜 없이 14일 무료 체험(100 크레딧, 영상 렌더 20편)을 제공합니다. 30+ AI 모델과 8개 CAD/BIM 프로그램 지원, 데이터 처리·저작권 FAQ, 비로그인 공식 페이지 캡처 4장과 기본 사용법 5단계를 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-18-veras/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -309,7 +309,7 @@
     <link>https://mgan0320-rgb.github.io/posts/chatgpt-stair-handrail-height-250511/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/chatgpt-stair-handrail-height-250511/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축 설계</category>
+    <category>설계·실무</category>
     <description>2025년 5월 11일 ChatGPT 대화 목록에는 「계단 난간 높이 규정 분석」 한 줄이 남아 있습니다. "계단 난간 높이 규정(건축법·피난규칙)을 분석한 대화 — 이후 기준 수치 연구의 소재"라는 요약만 있고 대화 본문은 확인하지 못했습니다. 대신 2026년 12월 27일 국가법령정보센터 원문에서 현행 규정을 확인했습니다. 피난규칙 제15조의 손잡이 높이 85센티미터·지름 3.2~3.8센티미터, 난간 설치 의무(높이 1미터를 넘는 계단), 그리고 "1.2미터 이상 난간"이 붙는 자리(건축법 시행령 제40조·피난규칙 제17조)를 갈라 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/chatgpt-stair-handrail-height-250511/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -318,7 +318,7 @@
     <link>https://mgan0320-rgb.github.io/posts/genspark-performance-design-highrise-fire-strategy-260411/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/genspark-performance-design-highrise-fire-strategy-260411/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 4월 11일 젠스파크 기록 DB에는 「성능위주설계 패러다임 및 고층건축물 화재안전기준 전략」을 정리한 작업 한 줄이 남아 있습니다. 결과물 본문은 로그인 없이 열지 못해 확인하지 못했다는 한계를 밝히고, 2026년 12월 27일 국가법령정보센터 원문에서 확인한 성능위주설계 제도(소방시설법 제8조·시행령 제9조·시행규칙 제9조)와 고층·초고층·준초고층 피난안전구역 기준(건축법 제2조 제19호·건축법 시행령 제34조), 그리고 12월 공개 글의 고층건물 방재 맥락을 나란히 놓았습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/genspark-performance-design-highrise-fire-strategy-260411/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -327,7 +327,7 @@
     <link>https://mgan0320-rgb.github.io/posts/claude-ai-practice-lecture1-toc-261018/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/claude-ai-practice-lecture1-toc-261018/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 10월 18일 클로드 기록 DB에는 「AI 실무 활용 강의 1편 목차」를 작성했다는 한 줄이 남아 있습니다. 아티팩트 링크는 로그인하지 않으면 열 수 없어 목차의 항목과 순서는 확인하지 못했다는 한계를 밝히고, 이 홈페이지에 공개된 AI 실무 연재 23편·2027 강의 준비 4편·건축사 AI 워크숍 포털 글을 맥락으로 붙였습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/claude-ai-practice-lecture1-toc-261018/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -336,7 +336,7 @@
     <link>https://mgan0320-rgb.github.io/posts/chatgpt-critical-literacy-250418/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/chatgpt-critical-literacy-250418/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2025년 4월 18일 ChatGPT 대화 목록에는 「인공지능 시대 비판적 리터러시」 한 줄이 남아 있습니다. "인공지능 시대 비판적 리터러시 관련 강의 소재 정리"라는 요약만 있고 대화 본문은 확인하지 못했습니다. 12월에 공개한 강의 오프닝(AI리터러시), AI 실무 ① 질문 설계, AI 강사 2027 전략 글의 '안전판', 기준 연구 ①의 근거 표기 비율을 맥락으로 붙였습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/chatgpt-critical-literacy-250418/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -345,7 +345,7 @@
     <link>https://mgan0320-rgb.github.io/posts/chatgpt-ai-agent-slides-261021/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/chatgpt-ai-agent-slides-261021/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>2026년 10월 21일 ChatGPT 대화 목록에는 「AI 에이전트 슬라이드 생성」 한 줄이 남아 있습니다. "AI 에이전트로 슬라이드·발표자료를 생성하는 흐름을 검토한 대화"라는 요약만 있고 본문은 확인하지 못했습니다. 사무소가 공개한 슬라이드 제작 글 — 제미나이 노트북·젠스파크·클로드 왕복, 젠스파크에 17번 시킨 강의 슬라이드 노하우, 201장에서 61장·39장으로 — 의 수치를 맥락으로 붙였습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/chatgpt-ai-agent-slides-261021/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -354,7 +354,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-19-mnml/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-19-mnml/</guid>
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑲편. mnml.ai는 브라우저와 SketchUp·Revit·Rhino·Archicad·Blender 무료 플러그인, Claude·ChatGPT 등 MCP 커넥터로 스케치·사진·3D 뷰를 포토리얼 렌더로 바꾸는 건축AI 렌더링 스튜디오입니다. 요금은 월간 Lite $29·Plus $49·Studio $119, 연간 $24·$41·$99/월(2개월 무료)이고, 가입 시 100 무료 크레딧(카드 불필요)을 주며 Fast render는 10크레딧입니다. 비로그인으로 Exterior AI 화면까지 직접 열어 Try the example → Send가 가입 페이지로 넘어가는 것까지 확인한 실사 캡처 4장과 기본 사용법 5단계를 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-19-mnml/cover.jpg" type="image/jpeg" length="0" />
   </item>
@@ -363,7 +363,7 @@
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
     <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
+    <category>AI·자동화</category>
     <description>미지안건축사사무소가 미지안(피클)·뮤즈·챗GPT 닷츠·클로드 듀엣·제미나이를 AI델꼬 업무방 하나에 연결해 첫 협업을 했습니다. '피클 미니앱(건축 관련 학습 앱)' 사례를 한 방에서 목표를 공유하고 역할을 나눠 초안·검수·취합을 거쳐 사람이 승인하는 과정으로 정리했습니다. 쇼츠·릴스 대본은 부록에만 담았고, 외부 게시는 아직 하지 않았습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-delkko-first-collaboration/cover.jpg" type="image/jpeg" length="0" />
   </item>

@@ -1,7 +1,8 @@
 ---
 title: [클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기
 date: 2026-12-21
-category: 클로드랑 친해지기
+category: AI·자동화
+sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, ClaudeDesktop, ClaudeCowork, 코워크, AI에이전트, 커넥터, 플러그인
 summary: 2026년 12월, 클로드가 채팅과 코워크를 한 화면으로 합쳤습니다. 왜 웹이 아니라 데스크톱 앱이어야 하는지, 설치에서 구글 로그인까지 5분, 바뀐 왼쪽 사이드바 여섯 메뉴와 폴더 권한, 채팅과 코워크의 차이, 무료·프로·맥스·울트라 요금을 정리했습니다.
 cover: assets/posts/claude-desktop-5min-setup/cover.jpg

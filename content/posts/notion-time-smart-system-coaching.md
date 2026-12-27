@@ -2,7 +2,7 @@
 title: [피클 사례 ㉗] 노션 Time Smart System 코칭 — 월별 달력과 3표 재설계
 date: 2026-12-23
 order: 27
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: 피클, Pickle, 노션, Notion, Time Smart System, 월별 달력, Project, Task, Daily Log, 시간 관리, 업무 관리
 summary: 12월 18일, 노션 달력이 페이지 중간에 묻힌 문제를 진단하고 'Time Smart System' 템플릿을 Project·Task·Daily Log 마스터 3표와 월별 달력 첫 화면으로 다시 짰습니다. 새 비공개 페이지로 재구성한 화면 구조 코칭 기록입니다. 비공개 페이지 내용과 개인 일정은 싣지 않습니다.

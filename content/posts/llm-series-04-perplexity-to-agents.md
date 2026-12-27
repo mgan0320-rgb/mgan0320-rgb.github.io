@@ -1,7 +1,8 @@
 ---
 title: [LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI
 date: 2026-12-11
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: Perplexity, 퍼플렉시티, 에이전트AI, ClaudeDuet, OpenAIdots, MetaMuse, 피클, 건축사AI
 cover: assets/posts/llm-series-04-perplexity-to-agents/cover.jpg
 cover_alt: 퍼플렉시티에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI 표지

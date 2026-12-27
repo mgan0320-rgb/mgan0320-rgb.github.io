@@ -1,7 +1,8 @@
 ---
 title: 67개 동을 한 문서에 담는 법 — ○○ ○○구역 A구역 해체계획서 사례
 date: 2026-12-10
-category: 해체계획서
+category: 해체·석면
+sub_category: 해체계획서
 tags: 해체계획서, 구역해체, 재개발, 해체허가, 석면조사, 해체감리
 summary: 구역면적 152,767㎡, A구역 허가 67동. 3~6층 주택과 근린생활시설이 뒤섞인 재개발 구역을 한 번에 내리는 2022년 해체계획서를, 동별 명세표부터 안전점검표까지 순서대로 풀었습니다.
 cover: assets/posts/haeche-plan-seongnam-sanseong/slide-01.jpg

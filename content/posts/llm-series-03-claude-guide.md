@@ -1,7 +1,8 @@
 ---
 title: [LLM ③] 클로드(Claude) — 책으로 배운 문과형 AI, 크롬·노션 연결과 멀티 릴레이 실무기
 date: 2026-12-09
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: Claude, 클로드, Anthropic, MCP, 컴퓨터유즈, 건축사AI, 업무자동화, 생성형AI
 summary: 챗GPT도 제미나이도 아닌 클로드를 제가 업무의 중심에 둔 이유는 글에서 나오는 힘입니다. 앤트로픽의 다섯 해와 2026년 12월 요금제·가입 방법, 크롬과 노션·구글 연결, 그리고 해체공사·설계도서·양성화 검토를 한 시간에 돌려놓는 '멀티 릴레이' 방식까지 정리했습니다.
 cover: assets/posts/llm-series-03-claude-guide/cover.jpg

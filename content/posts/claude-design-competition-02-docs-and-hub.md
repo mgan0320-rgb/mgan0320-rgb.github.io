@@ -1,7 +1,8 @@
 ---
 title: [현상설계 ②] 지침서 다운부터 HWPX·도장/서명 날인·건축HUB 자동 입력까지 — 역할 분담과 컴퓨터 세팅
 date: 2026-12-12
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: 클로드, 설계공모, 건축HUB, HWPX, 도장날인, 서명, ClaudeInChrome, 컴퓨터유즈, 업무자동화
 summary: 건축HUB에서 공모를 고른 뒤 실제로 서류를 만드는 단계입니다. 지침서 다운로드와 8단 폴더 정리, HWPX·DOCX·PDF 3종 생성, 준비해 둔 도장·서명 이미지 자동 삽입, 그리고 건축HUB 로그인 후 자동 입력까지 클로드 인 크롬과 컴퓨터 유즈의 역할을 나눠 처리한 과정을 정리했습니다.
 cover: assets/posts/claude-design-competition-02-docs-and-hub/cover.jpg

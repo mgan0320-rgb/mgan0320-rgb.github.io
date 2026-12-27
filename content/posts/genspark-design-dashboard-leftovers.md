@@ -2,7 +2,7 @@
 title: "[젠스파크] 슬라이드가 아니었던 세 작업 — Website from Design·업무일지 대시보드·시안 3장"
 date: 2026-12-24
 order: 24
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 설계공모·LLM
 tags: 젠스파크, Genspark, Genspark Design, Website from Design, 업무일지, 대시보드, 시안, 웹사이트, 디자인, AI 실무
 summary: 2026년 10월 19일부터 12월 10일까지 젠스파크에 남긴 작업 21건 가운데 슬라이드가 아니었던 세 작업이 있습니다. 「Website from Design」(12.10), 「사무소 업무일지 대시보드」(11.5), 「시안 3장」(10.19)입니다. 기존 「AI 실무 ㉓」이 슬라이드 17건을 다뤘다면, 이 글은 남은 세 작업의 제목에서 출발해 젠스파크 Design 공개 도움말의 캔버스·참고자료·Build it(웹 코드 인계) 흐름과, 업무일지 대시보드·시안 3장에 붙일 질문 틀을 정리했습니다. 작업 내용과 결과물은 확인하지 못했습니다.

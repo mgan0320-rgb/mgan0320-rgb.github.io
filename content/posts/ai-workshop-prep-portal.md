@@ -1,7 +1,7 @@
 ---
 title: AI 실습 강의 사전 준비 — 가입·로그인 체크리스트
 date: 2026-12-24
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: AI강의, 사전준비, ChatGPT, Gemini, Claude, Leonardo, Canva, 미리캔버스, CapCut
 summary: AI 실습 강의가 시작되기 전에 가입과 로그인을 마쳐 두면 실습 시간을 온전히 쓸 수 있습니다. 핵심 AI 도구, 디자인·레퍼런스 사이트, 콘텐츠 제작 도구 링크와 최종 점검 체크리스트를 한 글에 모았습니다.

@@ -2,7 +2,7 @@
 title: "[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지"
 date: 2026-12-24
 order: 37
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: 피클, 뉴스레터, 구독, Google Apps Script, doPost, no-cors, getSheetByName, openById, 재배포, 홈페이지
 summary: 2026년 12월 24일, 홈페이지 구독 폼은 "확인 메일을 보냈습니다"라고 떴지만 시트에는 행이 없고 메일도 오지 않았습니다. no-cors fetch는 응답을 읽지 못해 실패해도 성공 문구를 띄웁니다. 응답 본문에서 getSheetByName 오류를 찾아내고, 편집기에서 고친 코드가 웹앱 배포에 반영되지 않았다는 원인을 확인한 뒤 새 버전으로 재배포해 시트 기록·확인 메일까지 검증한 기록입니다.

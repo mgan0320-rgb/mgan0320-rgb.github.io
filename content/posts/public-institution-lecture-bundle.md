@@ -2,7 +2,7 @@
 title: 외부 공공기관 교육 교안 묶음 — 해체감리·공무원 인재개발·복지시설·점검사례
 date: 2026-12-23
 order: 35
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 설계공모·LLM
 tags: 교육 교안, 해체공사 감리, 인재개발원, 공무원 교육, 주거 강의, 유니버설 디자인, UD, 점검사례, ChatGPT, NotebookLM
 summary: ChatGPT 프로젝트 네 갈래(해체공사 감리 강의 교안, 공무원 인재개발원 주거 강의, ○○센터 UD 모델화, 점검사례)와 NotebookLM 노트북 하나를 묶어 1년 전 외부 공공기관 교육 교안 작업을 정리했습니다. 기관명·센터명·지역명은 ○○입니다.

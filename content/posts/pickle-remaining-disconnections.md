@@ -2,7 +2,8 @@
 title: ⑩ 아직 남은 단절 — 네이버 막힘과 보안문자, 연결이 안 되는 벽
 date: 2026-12-11
 order: 10
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 피클 실무
 tags: 피클, Pickle, AI 비서, 네이버, 지메일, 정부24, 보안문자, 업무 자동화, 한계
 summary: 모든 것이 한 번에 이어지지는 않습니다. 원격 로그인 차단 때문에 네이버에서 지메일로 옮기려는 고민, 정부24 보안문자의 벽 등 실제로 부딪힌 '아직 남은 단절'을 솔직하게 정리했습니다.
 cover: assets/posts/pickle-remaining-disconnections/cover.jpg

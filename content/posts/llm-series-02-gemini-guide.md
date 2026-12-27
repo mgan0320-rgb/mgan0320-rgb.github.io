@@ -1,7 +1,8 @@
 ---
 title: [LLM ②] 제미나이(Gemini) — NotebookLM·구글 드라이브·바이브 코딩과 '연결'의 실무기
 date: 2026-12-09
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: Gemini, 제미나이, NotebookLM, 바이브코딩, 구글드라이브, 매크로, 건축사AI, 생성형AI
 summary: 나노 바나나로 유명해진 제미나이지만, 제가 실제로 쓰는 이유는 NotebookLM입니다. 바드에서 제미나이 4까지의 흐름, 2026년 12월 요금제와 가입 방법, 소스에 근거한 답변·슬라이드·구글 드라이브 5TB·유튜브 요약·시트 매크로까지 제가 붙여 온 '연결'의 기록입니다.
 cover: assets/posts/llm-series-02-gemini-guide/cover.jpg

@@ -2,8 +2,8 @@
 title: "[점검기관 운영] 점검 매뉴얼·통합 공모 제안·운영서식 — 점검기관의 '운영 체계'를 AI와 만든 8월의 기록"
 date: 2026-12-23
 order: 43
-category: AI 건축·업무 활용
-sub_category: 정기점검 AI
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 정기점검, 점검기관, 점검 매뉴얼, 통합 공모 제안, 운영서식, 체크리스트, 건축물관리법, Claude, AI 활용, 점검기관 운영
 summary: 2026년 8월 4일부터 9월 1일까지 Claude 개인 계정에 남은 점검기관 운영 기록 다섯 줄(통합 공모 제안, 체크리스트 양식 업데이트, 점검기관 점검 매뉴얼, 운영서식 다듬기, 매뉴얼 그림 교체)을 '매뉴얼 → 체크리스트 → 운영서식 → 공모 제안' 네 층의 운영 체계로 읽었습니다. 문서 본문은 확인하지 못한 범위를 그대로 밝혀 두었습니다.
 cover: assets/posts/inspection-agency-manual-proposal-ops/cover.jpg

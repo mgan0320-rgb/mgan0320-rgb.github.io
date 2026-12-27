@@ -2,7 +2,7 @@
 title: "[AutoCAD] 객체 뒤로 보내기·초기 화면 이동 — 드로우오더와 시작 탭, 짧은 실무 팁"
 date: 2026-12-24
 order: 23
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 설계공모·LLM
 tags: AutoCAD, 캐드, DRAWORDER, 드로우오더, TEXTTOFRONT, HATCHTOBACK, STARTMODE, GOTOSTART, ZOOM, ViewCube, 단축키, 실무 팁
 summary: 2026년 12월 14일 수집한 제미나이 최근 대화 목록에 「AutoCAD 객체 뒤로 보내기」와 「초기 화면 이동」 두 제목이 남아 있습니다. 본문은 열지 못해, Autodesk 공식 도움말을 기준으로 드로우오더(DRAWORDER)의 네 가지와 TEXTTOFRONT·HATCHTOBACK, 시작 탭(STARTMODE·GOTOSTART)과 이전 보기(ZOOM Previous)·ViewCube Home view를 정리했습니다. 같은 공간에서만 통하고, 시작 탭을 다시 켜려면 재시작이 필요하다는 점이 자주 걸리는 곳입니다.

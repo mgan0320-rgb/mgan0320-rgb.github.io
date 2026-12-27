@@ -1,7 +1,8 @@
 ---
 title: [LLM ①] 챗GPT(ChatGPT) 출시·발전사부터 가입 방법, 건축사 실무 활용기까지
 date: 2026-12-09
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: ChatGPT, 챗GPT, 생성형AI, LLM, OpenAI, 건축사AI, 나라장터, 업무자동화
 summary: 2022년 11월 30일 GPT-3.5로 시작한 챗GPT가 GPT-6까지 오기까지의 발전사와 2026년 12월 현재 요금제·가입 방법, 그리고 나라장터 입찰 공고와 정기점검 보고서, 강의 자료에 써 온 건축사 실무 활용기를 정리했습니다.
 cover: assets/posts/llm-series-01-chatgpt-guide/cover.jpg

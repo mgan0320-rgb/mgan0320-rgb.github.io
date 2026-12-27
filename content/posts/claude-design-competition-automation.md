@@ -1,7 +1,8 @@
 ---
 title: 건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지
 date: 2026-12-12
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: 클로드, 설계공모, 건축HUB, 현상설계, 업무자동화, 한글서식, ClaudeInChrome, 컴퓨터유즈
 summary: 건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4건을 추려내고, 8단 표준 폴더·지침서 분석·스페이스프로그램 시트·아래아한글 서식 8종까지 한 번에 세팅한 과정을 비식별 사례로 정리했습니다. 클로드 인 크롬(엣지)과 컴퓨터 유즈의 역할 차이, HWPX 구역 불일치 해결법까지 담았습니다.
 cover: assets/posts/claude-design-competition-automation/cover.jpg

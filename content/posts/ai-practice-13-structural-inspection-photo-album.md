@@ -1,7 +1,8 @@
 ---
 title: [AI 실무 ⑬] 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다 — 엑셀 매크로로 접는 구조 육안점검 사진첩
 date: 2026-12-13
-category: AI 건축·업무 활용
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 구조 육안점검, 사진첩, 엑셀 매크로, VBA, 결함정리, 사진 배치, 인쇄영역, 자동화
 summary: 결함정리 시트에 리스트만 채우면 사진첩 시트가 4행 블록으로 다시 만들어지고, 결함 내용이 좌우 칸에 옮겨지고, 사진 폴더에서 네 자리 번호가 맞는 사진이 8.3 × 6.2cm로 가운데 놓이고, 인쇄영역이 A2:H(마지막+1)로 12행마다 끊깁니다. 버튼 네 번입니다. 그 네 버튼이 실제로 세는 숫자와, 매크로가 하지 않는 일을 적었습니다.
 cover: assets/posts/ai-practice-13-structural-inspection-photo-album/cover.jpg

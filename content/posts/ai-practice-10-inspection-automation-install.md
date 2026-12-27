@@ -1,7 +1,8 @@
 ---
 title: [AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내
 date: 2026-12-13
-category: AI 건축·업무 활용
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 건축물 정기점검, 자동화, 설치 안내, SeleniumBasic, 크롬, 엑셀 매크로, PyInstaller, 트러블슈팅
 summary: 받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, SeleniumBasic(필수)과 크롬(선택)을 설치하는 것까지입니다. 압축을 풀면 파일 280개 132MB가 생기고, 그중 실행 파일은 옆의 폴더를 함께 읽습니다. 설치에서 막히는 곳은 대개 셋입니다.
 cover: assets/posts/ai-practice-10-inspection-automation-install/cover.jpg

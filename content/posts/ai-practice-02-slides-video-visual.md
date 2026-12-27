@@ -1,7 +1,8 @@
 ---
 title: [AI 실무 ②] 백 장의 보고서를 12장으로 — 제미나이 노트북·젠스파크·클로드 왕복, 그리고 건축 비주얼 프롬프트
 date: 2026-12-13
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: 제미나이노트북, NotebookLM, 젠스파크, 클로드, 마누스, GoogleVids, 이미지생성, 건축비주얼, 해체감리, 발표자료
 summary: 해체·감리 보고서는 있는데 발표가 되지 않을 때가 있습니다. 미지안이 실제로 쓰는 순서는 이렇습니다. 소스를 고정한 제미나이 노트북으로 12장 구성안을 뽑고, 젠스파크로 그림을 입히고, 클로드로 숫자를 검증합니다. 여기에 마누스·구글 Vids 활용법과 조감도·재질 레퍼런스를 위한 이미지 프롬프트 8원칙을 더했습니다.
 cover: assets/posts/ai-practice-02-slides-video-visual/cover.jpg

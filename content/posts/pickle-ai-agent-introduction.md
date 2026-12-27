@@ -1,7 +1,8 @@
 ---
 title: 전화부터 KTX 예매까지 대신하는 AI 비서 '피클(Pickle)' 소개와 가입 방법
 date: 2026-12-09
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 피클 실무
 tags: 피클, Pickle, AI 비서, AI 에이전트, 업무 자동화, KTX 예매, 전화 대행, 건축사 AI
 summary: 답만 알려주던 AI에서 직접 전화 걸고, KTX를 예매하고, 메일·일정을 챙겨 주는 행동형 AI 비서 '피클(Pickle)'의 특징과 예시, 가입 방법을 정리했습니다.
 cover: assets/posts/pickle-ai-agent-introduction/cover.jpg

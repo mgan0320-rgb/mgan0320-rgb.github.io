@@ -1,7 +1,8 @@
 ---
 title: "[입찰 공고 자동화 ③] 건축 설계공모 — 다섯 곳에서 찾고, 한 줄로 모은다"
 date: 2026-12-10
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: 업무 자동화, 설계공모, 건축HUB, 프로젝트 서울, 대한건축사협회, 노션, AI 활용
 summary: 입찰 공고 자동화 시리즈 세 번째, 건축 설계공모입니다. 건축HUB·나라장터·프로젝트 서울·대한건축사협회·부산 다섯 출처에서 공모를 찾아 같은 사업은 한 행으로 합치고, 원문으로 검증하고, 참여를 검토하기로 한 것만 참가등록·작품접수 마감 두 일정으로 달력에 올리는 규칙을 정리했습니다.
 cover: assets/posts/bid-auto-03-design-competition/cover.jpg

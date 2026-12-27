@@ -2,7 +2,7 @@
 title: [건축AI 도구 탐구 ③] TestFit — 대지에 건물을 자동으로 앉혀 규모·주차·수익을 분 단위로 비교
 date: 2026-12-27
 order: 74
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: 건축AI, 건축AI 도구 탐구, TestFit, 테스트핏, 사업성검토, 생성설계, 주차계획, UrbanPlanner, SiteSolver, 해외건축AI
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ③편. TestFit은 대지에 건물을 자동으로 앉혀 용적률·세대수·주차대수·수익을 분 단위로 비교하는 미국 댈러스의 부동산 사업성 플랫폼입니다. 비로그인으로 홈페이지의 Urban Planner 인터랙티브 데모를 직접 움직여 본 실사 캡처 4장과 함께, 유료·무료 구분(무료 체험 없음, Urban Planner $75/월부터)과 기본 사용법 5단계를 쉽게 정리했습니다.

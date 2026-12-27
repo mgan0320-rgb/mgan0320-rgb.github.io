@@ -2,8 +2,8 @@
 title: [AI 실무 ⑱] 표 8개와 HWP 12개 모듈 — 건축물 관리계획서 자동 작성의 뼈대
 date: 2026-12-14
 order: 18
-category: AI 건축·업무 활용
-sub_category: 정기점검 AI
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 건축물관리계획서, 관리계획서, 정기점검대상, HWP, 한글 자동화, 파이썬, 추가서식, SKILL, 검토, AI 실무
 summary: 관리계획서는 표 여덟 개짜리 문서입니다. 수립 표 네 개와 수선이력 표 네 개, 그 사이를 잇는 장별 규칙. 이 문서를 AI가 직접 채우게 하려고 한글 양식을 다루는 파이썬 모듈을 장마다 열두 개로 쪼갰습니다. 검토 스킬의 7단계, 자주 나온 판단 열다섯 건, 그리고 "틀렸으면 정정 절을 쓴다"는 규칙까지 정리했습니다.
 cover: assets/posts/ai-practice-18-management-plan/cover.jpg

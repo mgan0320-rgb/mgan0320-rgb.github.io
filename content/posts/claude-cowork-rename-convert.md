@@ -1,7 +1,8 @@
 ---
 title: [클로드랑 친해지기 ⑥] 현장 사진·서류 일괄 이름 변경과 포맷 변환·리사이즈 — 실행 전 계획 승인 필수
 date: 2026-12-22
-category: 클로드랑 친해지기
+category: AI·자동화
+sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, ClaudeCowork, 코워크, 파일이름변경, 일괄이름변경, 포맷변환, 이미지리사이즈, PNG, JPG, XLSX, PDF병합, AI에이전트, 업무자동화
 summary: 현장 사진·서류의 이름을 YYYYMMDD_설명 하나로 통일하고, PNG→JPG·가로 2000px 리사이즈·XLSX→CSV·PDF 병합까지 한 번에 맡기는 실전편입니다. 가장 중요한 2줄(실행 전 계획 승인·승인 전 1장도 변경 금지)과 오인식이 났을 때 말로 고치는 법("3번은 전기 말고 발전기야!"), 확장자만 바꾸기와 동명 충돌(_01, _02) 두 가지 주의, 작업 도중 영문 전환 지시까지 가상 샘플 12장으로 직접 돌려 57.88MB→5.18MB(91.0% 절감)·원본 해시 15/15 일치를 실측했습니다.
 cover: assets/posts/claude-cowork-rename-convert/cover.jpg

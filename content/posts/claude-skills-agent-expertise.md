@@ -1,7 +1,8 @@
 ---
 title: [클로드랑 친해지기 ⑯] 스킬(Skill): 에이전트에게 전문성 부여하기 — 3가지 유형·SKILL.md·클로드로 스킬 만들기
 date: 2026-12-23
-category: 클로드랑 친해지기
+category: AI·자동화
+sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, 스킬, Skill, SKILL.md, skill-creator, 빌트인, 커스텀, 파트너, 커넥터, 에이전트, Agent Skills, 마크다운, 업무자동화, AI에이전트, 경비정산, 영수증, 프롬프트
 summary: ⑪~⑮편의 커넥터로 에이전트에게 손과 발을 달아 줬다면, ⑯편은 스킬(Skill)로 전문성을 심는 편입니다. 커넥터가 있어도 며칠 지나면 같은 지시를 반복하게 되는 이유, 앤트로픽 기본 제공 빌트인 스킬과 내가 만드는 커스텀 스킬, 서비스사가 만든 파트너 스킬의 3가지 유형, 커넥터 vs 스킬 구분, SKILL.md의 YAML 프런트매터와 description이 가장 중요한 이유, scripts·references·assets 폴더 구조와 코드 실행·플랜별 기본 활성화, 그리고 IT 전문가가 아니어도 되는 실전 방법 — "클로드에게 스킬 만들어 달라고 하기(skill-creator)" 4단계를 정리했습니다. 건축사사무소 경비·영수증 정산표 스킬 샘플을 실제 다운로드(ZIP)할 수 있고, 과업지시서 분석·매일 브리핑 → Notion 아이디어와 여러 스킬 조합 시나리오까지 담았습니다. 다음 ⑰편은 스킬 실전 사례편입니다.
 cover: assets/posts/claude-skills-agent-expertise/cover.jpg

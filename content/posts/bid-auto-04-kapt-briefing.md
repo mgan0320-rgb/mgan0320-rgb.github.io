@@ -1,7 +1,8 @@
 ---
 title: "[입찰 공고 자동화 ④] K아파트, 그리고 통합 브리핑 — 세 갈래를 매일 아침 한 장으로"
 date: 2026-12-10
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: 업무 자동화, K-apt, 공동주택, 설계감리, 일일 브리핑, 노션, 예약 작업, Claude, ChatGPT, AI 활용
 summary: 입찰 공고 자동화 시리즈 마지막 편입니다. K-apt에서 서울·경기 × 설계·감리 네 조합을 검색해 건축 설계·감리만 남기고 상세 페이지를 열어 현장설명회 일정을 달력에 넣는 방법, 그리고 설계공모·나라장터·K아파트를 매일 오전 8시 한 번에 확인해 노션 통합 브리핑과 개인 달력으로 받는 구조를 정리했습니다.
 cover: assets/posts/bid-auto-04-kapt-briefing/cover.jpg

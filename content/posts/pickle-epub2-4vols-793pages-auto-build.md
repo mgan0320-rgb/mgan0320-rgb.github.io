@@ -2,7 +2,7 @@
 title: "[피클 실무] EPUB 2.0 4권(총 793쪽·도해 120장) 오류 0건 자동 변환기 — 서문 통일부터 book.epub 전수 검증까지"
 date: 2026-12-24
 order: 41
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: EPUB, EPUB 2.0, 부크크, 전자책, 자동 변환기, Python, 도해, 서문 통일, 미리보기 PDF, XHTML, OPF, NCX, 검증
 summary: 2026년 12월 24일 부크크 제출용으로 전자책 4권의 서문을 「네 권」 문안으로 통일하고, 장 머리 대표 도해 120장을 넣고, A5 미리보기 PDF(2차 합계 793쪽)와 EPUB 2.0 4종을 만들었습니다. 마크다운 원고에서 book.epub까지 6단계 파이프라인과 mimetype·OPF·NCX·XHTML 전수 검증(오류 0·경고 0)을 정리했습니다. 제4권은 제목·표지 변경 재빌드로 204쪽이 되어 현재 합계는 794쪽입니다.

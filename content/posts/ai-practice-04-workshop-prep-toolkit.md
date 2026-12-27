@@ -1,7 +1,8 @@
 ---
 title: [AI 실무 ④] AI 실습 강의를 여는 30분 — 도구 12개를 3묶음으로 줄이고, 당일 아침 로그인 사고를 없애는 준비
 date: 2026-12-13
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: AI강의, 실습수업, 강의준비, 건축사교육원, 줌강의, 계정관리, 체크리스트, ChatGPT, Gemini, Claude, 캡컷, 미리캔버스
 summary: 실습 수업은 강의 내용이 아니라 준비에서 무너집니다. 계정, 로그인, 네트워크, 무료 한도. 미지안이 건축사교육원 해체감리 교육과 대학 강의에서 실제로 겪은 로그인 사고 기록을 근거로, 도구 열두 개를 세 묶음으로 줄이는 법, 수강생에게 보내는 사전 준비 안내문, 강사의 계정 두 개 원칙, 당일 10분 리허설 체크리스트를 정리했습니다.
 cover: assets/posts/ai-practice-04-workshop-prep-toolkit/cover.jpg

@@ -1,7 +1,8 @@
 ---
 title: [AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기
 date: 2026-12-13
-category: AI 건축·업무 활용
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 바이브코딩, Google AI Studio, 제미나이, 건축물 정기점검, 매뉴얼 해설서, 47개 항목, 프롬프트 설계, html2canvas, oklch, Express, PDF, 엑셀
 summary: 매뉴얼 해설서 PDF 한 권을 올리고 "이걸로 보고서를 써 줘"라고 말한 데서 시작해, 47개 점검 항목을 데이터로 만들고, PDF가 깨지고 기능을 욕심내다 오류가 터진 끝에 범위를 좁혀 완성한 기록입니다. 마지막에는 API 키를 브라우저에서 서버로 옮겨 누구나 열어 쓸 수 있는 구조까지. 프롬프트와 코드에서 무엇이 실제로 보고서를 만들었는지 정리했습니다.
 cover: assets/posts/ai-practice-06-inspection-ai-report/cover.jpg

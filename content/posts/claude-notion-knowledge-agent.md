@@ -1,7 +1,8 @@
 ---
 title: [클로드랑 친해지기 ⑭] Notion 연동: 기록을 저장하는 에이전트 — 회의록·프로젝트 DB·리서치 자동 기록
 date: 2026-12-23
-category: 클로드랑 친해지기
+category: AI·자동화
+sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, Notion, 노션, Notion커넥터, NotionMCP, 노션MCP, MCP, 커넥터, 플러그인, 회의록, 프로젝트DB, 리서치, 체크리스트, 업무자동화, ClaudeCowork, 코워크, OAuth, Notetaker, AI에이전트
 summary: ⑪편에서 커넥터의 개념을, ⑫편에서 Gmail 이메일 비서를, ⑬편에서 Canva 디자인 초안을 다뤘다면 ⑭편은 Notion(노션) 연동 편입니다. 회의가 끝나면 머릿속엔 있는데 정리할 시간이 없는 기록을, Claude가 지정한 노션 페이지에 구조화해 저장하고 프로젝트 DB의 상태·담당자·마감일을 말로 바꿉니다. 2026년 12월 기준으로 정리한 커넥터 vs 플러그인(2026-11-30 Plugins 페이지 통합), 노션 연결 4단계와 연결 범위 선택, MCP(Model Context Protocol) 정의, 유료 Notion Notetaker와 무료 우회 루트(갤럭시 녹음→텍스트 변환→Claude 정리→Notion 저장), 실전 활용 3가지(회의록 자동 정리·프로젝트 DB 업데이트·리서치 모드와 체크리스트 결합), 운영 팁 4가지와 권한·주의사항까지 공식 문서로 확인해 정리했습니다.
 cover: assets/posts/claude-notion-knowledge-agent/cover.jpg

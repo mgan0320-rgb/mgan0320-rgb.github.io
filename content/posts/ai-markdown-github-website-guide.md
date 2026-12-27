@@ -1,7 +1,8 @@
 ---
 title: 건축사가 AI·마크다운·GitHub로 회사 홈페이지와 사례집 직접 만든 과정
 date: 2026-12-09
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: 홈페이지 만들기, 마크다운, GitHub Pages, AI 활용, 정적 사이트, 건축사무소
 summary: 6년치 점검·양성화·감리 기록을 한곳에 모으려고, 건축사가 AI와 함께 사이트를 직접 만들었습니다. 회사 소개·실적·사례·문의 네 메뉴와 5개 분류를 정하고, 순수 HTML/CSS와 파이썬 빌드 스크립트 하나로 뼈대를 세워 GitHub Pages에 무료로 올렸습니다. 서버비 0원, 새 글은 마크다운 파일 한 장으로 발행되는 구조까지 실제로 쓴 순서를 정리했습니다.
 cover: assets/posts/ai-markdown-github-website-guide/cover.jpg

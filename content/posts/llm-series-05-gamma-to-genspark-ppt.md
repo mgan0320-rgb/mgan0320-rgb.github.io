@@ -1,7 +1,8 @@
 ---
 title: [LLM ⑤] 감마(Gamma)에서 젠스파크(Genspark)까지 — '딸깍'을 넘어 클로드·젠스파크 왕복으로 PPT 완성하기
 date: 2026-12-11
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: Genspark, 젠스파크, Gamma, 감마, PPT, 발표자료, Claude, NotebookLM, 건축사AI
 cover: assets/posts/llm-series-05-gamma-to-genspark-ppt/cover.jpg
 cover_alt: 감마에서 젠스파크까지 — 클로드·젠스파크 왕복으로 PPT 완성 표지

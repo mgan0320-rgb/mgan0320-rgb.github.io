@@ -1,7 +1,8 @@
 ---
 title: "[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절"
 date: 2026-12-10
-category: AI 건축·업무 활용
+category: AI·자동화
+sub_category: 설계공모·LLM
 tags: 업무 자동화, 엑셀 매크로, VBA, SeleniumBasic, 나라장터, XPath, AI 활용, 입찰 공고
 summary: 입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다.
 cover: assets/posts/bid-auto-01-excel-macro/cover.jpg

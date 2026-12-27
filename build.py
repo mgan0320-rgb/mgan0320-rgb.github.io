@@ -76,79 +76,29 @@ JS_VER = asset_version(JS_FILE)
 
 # 분류는 (이름, 안내 한 줄) 순서대로 쓰인다. 이름이 곧 글의 category 값이고 칩·필터 문구가 된다.
 # 순서를 바꾸면 목록의 필터 칩과 분류 안내 순서가 함께 바뀐다.
+# 2026-12-27: 10개 대분류를 6개 대분류 + 2단 세부 탭 구조로 재편했다.
 CATEGORY_ROWS = [
     ("위반건축물 양성화", "「특별조치법」 요건 사전검토와 양성화 대행 사례"),
-    ("해체계획서", "공장·공작물 등 해체계획서 작성과 검토 사례"),
-    ("석면 감리", "학교·병설유치원 석면해체작업 감리, 석면텍스 교체 설계·감리 기록"),
-    ("해체·공사 감리", "건축물 해체공사·해체계획서 실무, 허가권자 지정 공사감리 기록"),
-    ("건축물 정기점검", "정기점검·관리계획서 수립 사례"),
-    ("설계 경제성 검토(VE)", "설계 단계 원가·대안 검토"),
-    ("건축 설계", "학교 석면 해체·시설개선 등 설계용역 수행 기록"),
-    ("AI 건축·업무 활용", "건축 실무에 쓰는 AI·비서 자동화 활용 기록"),
-    ("클로드랑 친해지기", "클로드 데스크톱·코워크로 AI 에이전트를 건축 실무에 들이는 기록"),
+    ("건축물 정기점검", "정기점검 사례·보고서와 점검 AI·자동화 기록"),
+    ("해체·석면", "해체계획서·해체공사 감리, 학교 석면텍스 교체 설계·감리 기록"),
+    ("설계·실무", "설계 VE, 대가·법규·설계 제안 등 설계 실무 기록"),
+    ("AI·자동화", "피클·클로드로 사무소 업무를 자동화한 기록, LLM·건축AI 도구 탐구"),
     ("학술·연구 아카이브", "학회 논문·석사학위논문·정책연구와 BF 실무·연구 기록"),
 ]
 
-# ---- 2단 세부 탭 (AI 건축·업무 활용 / 학술·연구 아카이브) ----
+# ---- 2단 세부 탭 ----
 # 대분류는 그대로 두고 그 분류 안에서만 세부 분야로 한 번 더 나눈다.
-# 글 front matter 에 `sub_category:` 를 적으면 그 값이 우선하고, 없으면 아래 슬러그 표를 쓴다.
-# 세부 탭이 있는 분류의 글에 세부분류가 없으면 build.py 가 멈춘다(분류 빠뜨림 방지).
+# 모든 글은 front matter 에 `category:` 와 `sub_category:` 를 직접 적는다.
+# 세부 탭이 있는 분류의 글에 세부분류가 없거나 목록에 없는 값이면 build.py 가 멈춘다(분류 빠뜨림 방지).
 SUB_TABS = {
-    "AI 건축·업무 활용": ["정기점검 AI", "해체·감리 AI", "설계공모·LLM", "피클 실무"],
+    "건축물 정기점검": ["사례·보고서", "점검 AI"],
+    "해체·석면": ["해체계획서", "해체·공사 감리", "석면 감리", "석면 설계", "해체 도구·AI"],
+    "설계·실무": ["설계 VE", "대가·법규·설계 제안"],
+    "AI·자동화": ["피클 실무", "설계공모·LLM", "클로드랑 친해지기"],
     "학술·연구 아카이브": ["BF 실무·연구", "학술논문", "정책·학위"],
 }
-AI_CATEGORY = "AI 건축·업무 활용"
+AI_CATEGORY = "AI·자동화"
 RESEARCH_CATEGORY = "학술·연구 아카이브"
-AI_SUBCATEGORIES = SUB_TABS[AI_CATEGORY]
-AI_SUBCATEGORY_BY_SLUG = {
-    # 정기점검 AI
-    "ai-practice-06-inspection-ai-report": "정기점검 AI",
-    "ai-practice-07-photo-classifier": "정기점검 AI",
-    "ai-practice-08-quantitative-eval": "정기점검 AI",
-    "ai-practice-09-inspection-automation-origin": "정기점검 AI",
-    "ai-practice-10-inspection-automation-install": "정기점검 AI",
-    "ai-practice-11-two-excels": "정기점검 AI",
-    "ai-practice-12-automation-run": "정기점검 AI",
-    "ai-practice-13-structural-inspection-photo-album": "정기점검 AI",
-    # 해체·감리 AI
-    "ai-20260731-224363530514": "해체·감리 AI",
-    "ai-haeche-cost-review-case": "해체·감리 AI",
-    # 설계공모·LLM
-    "ai-20261014-224441320131": "설계공모·LLM",
-    "ai-20261014-224441320759": "설계공모·LLM",
-    "ai-logo-business-card-case": "설계공모·LLM",
-    "ai-markdown-github-website-guide": "설계공모·LLM",
-    "ai-practice-01-metaprompt-research-recording": "설계공모·LLM",
-    "ai-practice-02-slides-video-visual": "설계공모·LLM",
-    "ai-practice-03-web-miniapp-calculator": "설계공모·LLM",
-    "ai-practice-04-workshop-prep-toolkit": "설계공모·LLM",
-    "ai-practice-05-reference-cardnews-shorts": "설계공모·LLM",
-    "bid-auto-01-excel-macro": "설계공모·LLM",
-    "bid-auto-02-g2b": "설계공모·LLM",
-    "bid-auto-03-design-competition": "설계공모·LLM",
-    "bid-auto-04-kapt-briefing": "설계공모·LLM",
-    "claude-design-competition-02-docs-and-hub": "설계공모·LLM",
-    "claude-design-competition-automation": "설계공모·LLM",
-    "llm-series-01-chatgpt-guide": "설계공모·LLM",
-    "llm-series-02-gemini-guide": "설계공모·LLM",
-    "llm-series-03-claude-guide": "설계공모·LLM",
-    "llm-series-04-perplexity-to-agents": "설계공모·LLM",
-    "llm-series-05-gamma-to-genspark-ppt": "설계공모·LLM",
-    # 피클 실무
-    "pickle-ai-agent-introduction": "피클 실무",
-    "pickle-bid-deadline-tracking": "피클 실무",
-    "pickle-call-to-folder": "피클 실무",
-    "pickle-daangn-resale": "피클 실무",
-    "pickle-daily-connection": "피클 실무",
-    "pickle-gov24-document-issuance": "피클 실무",
-    "pickle-lecture-material-email": "피클 실무",
-    "pickle-mini-app-board": "피클 실무",
-    "pickle-multi-ai-cross-check": "피클 실무",
-    "pickle-notion-to-calendar": "피클 실무",
-    "pickle-remaining-disconnections": "피클 실무",
-    "pickle-scheduled-mail-dedup": "피클 실무",
-    "pickle-vault-connections": "피클 실무",
-}
 
 
 def sub_filters_html():
@@ -173,8 +123,12 @@ def sub_tabs_json():
 def check_subcategories(posts):
     """세부 탭이 있는 분류의 글마다 세부분류가 하나씩 있는지 빌드 때 확인한다."""
     problems = []
+    known = {name for name, _ in CATEGORY_ROWS}
     for post in posts:
         cat = post["category"]
+        if cat not in known:
+            problems.append(f'{post["slug"]}: category "{cat}" 는 CATEGORY_ROWS 에 없는 이름입니다.')
+            continue
         if cat not in SUB_TABS:
             if post["sub_category"]:
                 problems.append(
@@ -192,9 +146,6 @@ def check_subcategories(posts):
             )
     if problems:
         raise SystemExit("세부분류 점검 실패:\n  - " + "\n  - ".join(problems))
-    stale = sorted(set(AI_SUBCATEGORY_BY_SLUG) - {p["slug"] for p in posts})
-    if stale:
-        print(f"안내: AI_SUBCATEGORY_BY_SLUG 에만 있고 글은 없는 슬러그 {len(stale)}건 — {', '.join(stale)}")
     for cat, names in SUB_TABS.items():
         counts = {name: sum(1 for p in posts if p["category"] == cat and p["sub_category"] == name) for name in names}
         total = sum(counts.values())
@@ -208,7 +159,7 @@ SITE = {
     "name_en": "MIGIAN Architects",
     "slogan": "원칙으로 짓고, 공정하게 지킵니다",
     "tagline": "건축물 정기점검 · 위반건축물 양성화 · VE · 감리",
-    "description": "미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·공사 감리, 설계 VE 실무 사례와 무료 진단 안내.",
+    "description": "미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.",
     "owner": "서재원",
     "representative": "대표 서재원 건축사",
     "address": "경기도 성남시 분당구 탄천상로 164, A동 4층 457호",
@@ -408,15 +359,11 @@ def page_admin():
 
 CAT_KEY = {
     "위반건축물 양성화": "perm",
-    "해체계획서": "demo",
-    "석면 감리": "design",
-    "해체·공사 감리": "supervision",
     "건축물 정기점검": "check",
-    "설계 경제성 검토(VE)": "ve",
-    "건축 설계": "design",
-    "AI 건축·업무 활용": "ai",
-    "클로드랑 친해지기": "claude",
-    "피클 활용 사례": "pickle",
+    "해체·석면": "demo",
+    "설계·실무": "design",
+    "AI·자동화": "ai",
+    "학술·연구 아카이브": "etc",
 }
 
 STATS = [
@@ -426,28 +373,24 @@ STATS = [
     ("15", "건", "위반건축물 양성화", "양성화·사전검토 포함"),
     ("15", "건", "해체·공사 감리", "해체공사·허가권자 지정 감리"),
     ("15", "건", "건축사 업무대행", "성남시 등"),
-    ("7", "건", "설계 경제성 검토(VE)", "설계 단계 원가·대안 검토"),
+    ("7", "건", "설계 VE", "설계 단계 원가·대안 검토"),
     ("4", "회", "경진대회 최우수상", "2020 이사장상 · 2023 · 2025 · 2026 장관상"),
 ]
 
 SERVICES = [
     ("01", "관리·점검", ["건축물 정기점검", "건축물 관리계획서 수립", "관리자 컨설팅"]),
-    ("02", "학교·공공시설", ["석면 해체·제거 설계", "설계 경제성 검토(VE)", "시설개선 설계"]),
+    ("02", "학교·공공시설", ["석면 해체·제거 설계", "설계 VE", "시설개선 설계"]),
     ("03", "감리", ["석면해체작업 감리", "건축물 해체공사 감리", "허가권자 지정 공사감리"]),
     ("04", "인허가·법규", ["건축사 업무대행", "용도변경", "위반건축물 양성화", "해체계획서"]),
 ]
 
-# 소개·문의 페이지가 쓰는 열 분야. 이름은 CATEGORY_ROWS(홈의 분류)와 같은 값을 그대로 쓴다.
+# 소개·문의 페이지가 쓰는 여섯 분야. 이름은 CATEGORY_ROWS(홈의 분류)와 같은 값을 그대로 쓴다.
 FIELDS = [
     ("위반건축물 양성화", "「특별조치법」 요건 사전검토, 이행강제금·면적 산수, LH 피해주택 양성화 대행"),
-    ("해체계획서", "공장·공작물 등 해체계획서 작성과 검토, 심의·신고 대응"),
-    ("석면 감리", "학교·병설유치원 석면해체작업 감리, 석면텍스 교체 설계·감리"),
-    ("해체·공사 감리", "건축물 해체공사 감리와 해체계획서 실무, 허가권자 지정 공사감리"),
-    ("건축물 정기점검", "정기점검·관리계획서 수립, 점검 보고서 검토와 AI 점검 체계"),
-    ("설계 경제성 검토(VE)", "설계 단계 원가·대안 검토, VE 아이디어와 제안서 정리"),
-    ("건축 설계", "학교 석면 해체·제거 설계, 시설개선 설계용역"),
-    ("AI 건축·업무 활용", "점검·검토 AI와 자동화 도구, AI 비서와 업무 흐름 정리"),
-    ("클로드랑 친해지기", "클로드 데스크톱·코워크로 AI 에이전트에게 건축 실무를 맡기는 기록"),
+    ("건축물 정기점검", "정기점검·관리계획서 수립, 점검 보고서 검토와 점검 AI·자동화"),
+    ("해체·석면", "해체계획서·해체공사 감리, 학교 석면텍스 교체 설계와 석면해체 감리"),
+    ("설계·실무", "설계 VE, 설계 대가·법규 Q&A, 설계 제안서 정리"),
+    ("AI·자동화", "피클·클로드로 사무소 업무 자동화, 설계공모·LLM·건축AI 도구 탐구"),
     ("학술·연구 아카이브", "학회 논문·석사학위논문·정책연구, BF 인증 실무와 연구"),
 ]
 
@@ -704,10 +647,8 @@ def parse_post(path):
 
     tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
     category = meta.get("category", "건축물 정기점검")
-    # 세부분류: front matter 값이 우선, 없으면 슬러그 표에서 찾는다(빌드 때 누락 검사).
+    # 세부분류: front matter 의 sub_category 값을 쓴다(빌드 때 누락·오타 검사).
     sub_category = meta.get("sub_category", "").strip()
-    if not sub_category and category == AI_CATEGORY:
-        sub_category = AI_SUBCATEGORY_BY_SLUG.get(slug, "")
     summary = meta.get("summary", "")
     # 요약문이 본문 첫머리와 같은 말이면(수집 원문 그대로인 경우) 상세 화면에서는 한 번만 보여 준다.
     show_summary = bool(summary) and plain(summary)[:50] not in plain(body)[:800]
@@ -1051,13 +992,10 @@ def page_home(posts):
     # 대표 현장 기록(분야별 1건씩 — 기본값은 최신 '위반건축물 양성화')
     preferred_hero = {
         "위반건축물 양성화": None,  # 항상 최신 양성화 글 사용
-        "해체계획서": "haeche-plan-factory-case",
-        "석면 감리": None,
-        "해체·공사 감리": "haeche-supervision-rooftop-60sqm",
         "건축물 정기점검": "inspection-ai-00-overview",
-        "설계 경제성 검토(VE)": "ve-agok1-school",
-        "건축 설계": None,
-        "AI 건축·업무 활용": None,
+        "해체·석면": "haeche-plan-factory-case",
+        "설계·실무": "ve-agok1-school",
+        "AI·자동화": None,
     }
     hero_by_cat = {}
     for cat in categories:
@@ -1068,7 +1006,7 @@ def page_home(posts):
         if p is None:
             continue
         ent = entries_by_slug.get(p["slug"])
-        if cat == "해체계획서" and p["slug"] == "haeche-plan-factory-case":
+        if cat == "해체·석면" and p["slug"] == "haeche-plan-factory-case":
             hero_by_cat[cat] = {
                 "category": cat,
                 "title": "철골 공장 두 동, 무엇이 달랐나?",
@@ -1095,7 +1033,7 @@ def page_home(posts):
 
     default_hero = hero_by_cat.get("위반건축물 양성화") or next(iter(hero_by_cat.values()))
 
-    # 분야별 대표 글 (사례와 작업 노트 7개 분류명 그대로, 분야당 최대 4편)
+    # 분야별 대표 글 (분야당 최대 4편)
     used = set()
     home_items = []
     for entry in entries:
@@ -1153,7 +1091,7 @@ def page_home(posts):
         for _, label, items in SERVICES
     )
     office = []
-    for post in [p for p in posts if p["category"] == "AI 건축·업무 활용"][:3]:
+    for post in [p for p in posts if p["category"] == AI_CATEGORY][:3]:
         office.append(
             f'<li><a href="{post["href"]}">'
             f'<span class="desk-thumb">{thumb_html(post)}</span>'
@@ -1199,7 +1137,7 @@ def page_blog(posts):
     groups = {"현장 사례·점검 자료": [], "사무소 작업 노트": [], "학술·연구 아카이브": []}
     for post in posts:
         category = post["category"]
-        if category in (AI_CATEGORY, "클로드랑 친해지기"):
+        if category == AI_CATEGORY:
             group = "사무소 작업 노트"
         elif category == RESEARCH_CATEGORY:
             group = "학술·연구 아카이브"
@@ -1293,7 +1231,7 @@ def page_about(posts):
         "About Migian",
         "원칙으로 짓고, 공정하게 지킵니다",
         "미지안(美知安)은 아름다움과 앎, 그리고 편안함을 담은 이름입니다. "
-        "2020년 3월 문을 연 뒤 건축물의 안전과 가치를 지키는 일에서 AI 에이전트 활용까지 열 가지 일을 해 왔습니다.",
+        "2020년 3월 문을 연 뒤 건축물의 안전과 가치를 지키는 일에서 AI 에이전트 활용까지 여섯 분야의 일을 해 왔습니다.",
     ) + "<main>" + f"""
 <section class="band"><div class="shell">
   <div class="letter">
@@ -1309,10 +1247,10 @@ def page_about(posts):
         <strong>安</strong>은 쓰는 사람이 편안한 공간입니다. 이름에 담은 이 뜻을 매년의 현장에서
         다시 확인하며 일해 왔습니다.</p>
       <p>반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤로 건축물 정기점검과
-        관리계획서, 위반건축물 양성화, 해체계획서, 석면 감리와 해체·공사 감리, 석면 설계, 설계 경제성 검토(VE)까지
+        관리계획서, 위반건축물 양성화, 해체계획서, 해체공사 감리와 석면 감리, 석면 설계, 설계 VE까지
         건축물의 생애를 따라 일해 왔습니다.</p>
       <p>2025년부터는 점검·검토 업무에 AI를 붙이는 일을 해 왔고, 그렇게 남긴 판단과 실수를 가리지 않고
-        이 사이트의 <strong>AI 건축·업무 활용</strong>, <strong>클로드랑 친해지기</strong>, <strong>학술·연구 아카이브</strong>에 기록으로
+        이 사이트의 <strong>AI·자동화</strong>, <strong>학술·연구 아카이브</strong>에 기록으로
         쌓고 있습니다. 도구는 바뀌어도 기준은 그대로입니다.</p>
       <p>맡겨 주신 건물 하나하나를 내 가족이 쓰는 건물처럼 정직하고 꼼꼼하게 살피겠습니다.
         작은 의문도 편하게 문의해 주십시오.</p>
@@ -1365,7 +1303,7 @@ def page_about(posts):
 <section class="shell section">
   <div class="section-head"><div>
     <h2>사업 영역</h2>
-    <p>홈의 열 분야를 그대로 합니다. 분야의 이름을 누르면 그 분야의 기록으로 갑니다.</p>
+    <p>홈의 여섯 분야를 그대로 합니다. 분야의 이름을 누르면 그 분야의 기록으로 갑니다.</p>
   </div></div>
   <dl class="field-list">{field_rows}</dl>
 </section>
@@ -1402,7 +1340,7 @@ def page_about(posts):
         head(
             f"미지안 소개 | {SITE['name']}",
             "원칙으로 짓고 공정하게 지킵니다. 미지안건축사사무소의 이름 뜻, 인사말, 연혁, "
-            "건축물관리 경진대회 최우수상 4회와 열 분야의 실적을 소개합니다.",
+            "건축물관리 경진대회 최우수상 4회와 여섯 분야의 실적을 소개합니다.",
             SITE["url"] + "/about/",
             SITE["url"] + "/assets/og-about.jpg",
             stylesheet="home.css",
@@ -1503,7 +1441,7 @@ def page_contact(posts):
 <section class="shell section">
   <div class="section-head"><div>
     <h2>이런 일을 합니다</h2>
-    <p>홈의 열 분야입니다. 해당되는 일이 있으면 편하게 문의해 주세요.</p>
+    <p>홈의 여섯 분야입니다. 해당되는 일이 있으면 편하게 문의해 주세요.</p>
   </div></div>
   <dl class="field-list">{field_rows}</dl>
 </section>

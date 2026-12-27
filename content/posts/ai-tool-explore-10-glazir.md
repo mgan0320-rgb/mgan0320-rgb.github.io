@@ -2,7 +2,7 @@
 title: [건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토
 date: 2026-12-27
 order: 81
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: 건축AI, 건축AI 도구 탐구, GlazirDraft, 글래지어드래프트, 윈드소프트, Windsoft, 웹CAD, 3DCAD, AIPilot, 건축법규검토, KS, LH설계지침, BIM
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pilot과 설계 기준으로 건축 법규까지 검토하는 웹 기반 2D·3D CAD입니다. 비로그인 Community로 새 도면을 만들어 본 실사 캡처 4장과 함께, Community 무료·Pro 연 US$100·Agent 연 US$170·TEAM 1인 연 US$200 요금, 한국 실무 적용 범위, 기본 사용법 5단계를 쉽게 정리했습니다.

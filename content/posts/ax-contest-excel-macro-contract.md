@@ -1,8 +1,8 @@
 ---
 title: "경진대회 AX 발표 · 엑셀 매크로 최적화 · 표준계약서 실무 — 정기점검 업무자동화의 세 갈래"
 date: 2026-12-22
-category: AI 건축·업무 활용
-sub_category: 정기점검 AI
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 경진대회, AX, 정기점검, 업무자동화, 엑셀매크로, VBA, 매크로최적화, 표준계약서, 계약서, 사례집
 summary: 2026년 7월부터 12월까지 남은 세 갈래의 기록을 묶었습니다. ○○ 경진대회의 정기점검 업무 AX 발표 준비(신청서·발표자료·사례집 구성), 엑셀 매크로의 통합·팝업 처리·속도 최적화·오류 수정, 관리소장 요구사항에 맞춘 표준계약서 작성입니다. 원천 기록에 없는 조항·수치는 미확인으로 구분했습니다.
 cover: assets/posts/ax-contest-excel-macro-contract/cover.jpg

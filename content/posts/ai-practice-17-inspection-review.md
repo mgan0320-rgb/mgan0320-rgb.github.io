@@ -2,8 +2,8 @@
 title: [AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기
 date: 2026-12-14
 order: 17
-category: AI 건축·업무 활용
-sub_category: 정기점검 AI
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 정기점검, 1차보고서, 검토, 반려, 판정, 총괄표, 비고, 도어체크, 방화문, 내화구조, 생애이력, AI 실무
 summary: 정기점검 보고서는 사람이 쓰고, 같은 내용을 시스템에 또 입력합니다. 그 둘이 어긋나는 것을 매 반복마다 대조하는 작업을 AI에게 맡겼습니다. 검토 태그 일곱 개, 사진 137장을 35개 폴더로 나눈 기록, 네 번의 PDF 비교로 판정 다섯 건을 바꾼 과정, 그리고 AI가 비고 문장을 잘못 읽고 "제가 잘못 읽었습니다"라고 물러선 장면까지 정리했습니다.
 cover: assets/posts/ai-practice-17-inspection-review/cover.jpg

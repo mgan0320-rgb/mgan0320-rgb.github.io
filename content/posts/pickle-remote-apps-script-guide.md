@@ -2,7 +2,7 @@
 title: [피클 사례 ㉑] 화면 캡처 한 장으로 같이 고치는 원격 세팅 — 홈페이지 새 글 알림 연동기
 date: 2026-12-21
 order: 21
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: 피클, Pickle, Apps Script, 구글 시트, 이메일 구독, 새 글 알림, 원격 세팅, 홈페이지, 자동화
 summary: 홈페이지 새 글 알림 구독란을 구글 시트와 Apps Script 웹앱으로 붙였습니다. 시험 메일이 오지 않자 사용자가 보낸 편집기 캡처 한 장으로 원인을 독립 스크립트로 짚고, 고칠 두 줄을 안내해 setup과 testSendToMe까지 확인했습니다. 캡처 한 장씩 주고받으며 원격으로 같이 고친 기록입니다.

@@ -2,7 +2,7 @@
 title: [건축AI 도구 탐구 ⑧] CodeComply.AI — 도면을 읽고 미국 건축 코드로 검토하는 AI
 date: 2026-12-27
 order: 79
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: 건축AI, 건축AI 도구 탐구, CodeComply, 코드컴플라이, AIPlanReview, PlanChat, EgressCapacity, IBC, NFPA, ADA, FHA, 미국건축코드, 도면검토, 컴플라이언스
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑧편. CodeComply.AI는 도면 PDF를 벡터화해 방·문·계단·재실 부하를 구조화된 데이터로 읽고, IBC·NFPA·ADA·FHA와 지역 조례로 검토하는 미국의 AI 컴플라이언스 서비스입니다. 비로그인으로 직접 열어 본 공개 인터랙티브 투어(Egress Capacity Fail 화면)를 포함한 실사 캡처 4장과 함께, 무료 플랜 없음·단일 사용자 라이선스 월 250달러부터, 한국 건축법에는 쓸 수 없는 이유, 기본 사용법 5단계를 쉽게 정리했습니다.

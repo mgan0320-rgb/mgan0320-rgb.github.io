@@ -2,7 +2,7 @@
 title: "[피클 실무] AI 현상설계의 벽과 도구 로드맵 — 8단계 격차 해부, 소규모 사무소 B안 연 약 176만 원"
 date: 2026-12-26
 order: 67
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: 피클, Pickle, 현상설계, 설계공모, AI 한계, 도구 로드맵, SketchUp MCP, D5 Render, GstarCAD, Affinity, 무카 CAD, 비용
 summary: ○○초 모의 제출본 v1~v5와 스캔→DXF 실측을 근거로, AI 현상설계가 8단계 중 어디까지 되는지와 무엇을 더해야 하는지 정리한 리포트입니다. 단계별 수준은 지침서·QA 90%에서 대지 45%·평면 50%·입단면 30%·3D 35%로 갈렸고, 병목은 3D 모델 원본이었습니다. 무료 A안, 소규모 최적 B안(SketchUp Pro+MCP/Plomada+D5 Render Pro+GstarCAD+Affinity, 연 약 176만 원), BIM C안을 비교하고 도입 순서를 제안했습니다.

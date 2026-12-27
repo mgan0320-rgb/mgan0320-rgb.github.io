@@ -1,7 +1,7 @@
 ---
 title: "[AI 실무] PDF·비트맵 도면 → CAD 벡터 변환 실전기 — 샘플을 정답지로 삼아 F1 0.987까지"
 date: 2026-12-22
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 설계공모·LLM
 tags: PDF도면, CAD변환, DXF, ezdxf, Claude, Claude프로젝트, 벡터변환, 도면디지타이징, AI실무
 summary: 스캔한 PDF 도면 3장을 DXF로 바꾼 실전 기록입니다. 좌표계(1/150=18mm/px, 1/60=7.3mm/px)와 레이어 4종, 50mm·10mm 스냅 규칙, 원본 대비 F1 0.842→0.987의 검증표, OCR 30% 같은 한계와 이를 스킬 파일로 남긴 방법까지 정리했습니다.

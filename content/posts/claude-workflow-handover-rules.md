@@ -1,7 +1,8 @@
 ---
 title: "[클로드랑 친해지기 ②] 클로드 업무 체계화·인수인계 규칙 — 폴더·절차 표준"
 date: 2026-12-22
-category: 클로드랑 친해지기
+category: AI·자동화
+sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, 업무체계화, 인수인계, 폴더규칙, 파일이름규칙, 정기점검, 절차표준, AI에이전트, 매뉴얼
 summary: 클로드에게 정기점검 업무를 맡기기 전에 먼저 정한 세 가지 — 폴더·파일 정리 규칙, AI 작업 인수인계 문서, 역할·전달물 절차 표. 2026년 11월의 대화 기록과 12월 착수자료 업무 매뉴얼을 바탕으로, 사람과 AI 사이의 선을 어디에 그었는지 정리했습니다.
 cover: assets/posts/claude-workflow-handover-rules/cover.jpg

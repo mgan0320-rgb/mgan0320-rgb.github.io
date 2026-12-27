@@ -1,7 +1,8 @@
 ---
 title: [AI 실무 ⑦] AI는 사진을 한 장도 보지 않았다 — 파일 이름 47개로 점검사진을 분류하는 앱
 date: 2026-12-13
-category: AI 건축·업무 활용
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 바이브코딩, Google AI Studio, 제미나이, 건축물 정기점검, 점검사진, 파일 이름 분류, JSZip, React, 프롬프트 설계, 47개 폴더
 summary: 폴더 47개 이름을 그대로 붙여넣고 "사진 이름이 1-1, 1-2로 되어 있으니 맞는 폴더에 넣어 줘"라고 한 것이 전부였습니다. 지시 세 번, 6분 만에 돌아온 앱의 코드를 열어 보니 AI를 부르는 줄이 한 줄도 없었습니다. 사진은 AI가 보는 것이 아니라 파일 이름을 읽는 것이었고, 그래서 빠르고 정확하고 사진이 밖으로 나가지 않았습니다.
 cover: assets/posts/ai-practice-07-photo-classifier/cover.jpg

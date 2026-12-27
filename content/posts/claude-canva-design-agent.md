@@ -1,7 +1,8 @@
 ---
 title: [클로드랑 친해지기 ⑬] Canva 연동: AI 디자이너 에이전트 — 포스터·발표자료·멀티 버전 제작과 한계
 date: 2026-12-23
-category: 클로드랑 친해지기
+category: AI·자동화
+sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, Canva, 캔바, Canva커넥터, CanvaMCP, AI디자이너, 포스터, 발표자료, 설계공모, 리사이즈, 프롬프트, 디자인초안, 업무자동화, ClaudeCowork, 코워크, OAuth, 플랜, 무료, Pro
 summary: ⑪편에서 커넥터의 개념을, ⑫편에서 Gmail 이메일 비서를 다뤘다면 ⑬편은 Canva(캔바) 커넥터로 디자인 초안을 만드는 AI 디자이너 에이전트 편입니다. 발표자료·인포그래픽·현상설계(설계공모) 설명 자료·주민센터·SNS 포스터처럼 건축 실무에서 반복되는 디자인을 몇 분 만에 초안으로 뽑습니다. Canva 커넥터 연결 4단계, 공식 문서로 확인한 기능과 무료(Free) vs Pro 플랜 차이, "'알잘깔딱센'은 안 된다"는 핵심 꿀팁과 Before/After 프롬프트, 실전 활용 3가지(정사각형 포스터·설계공모 8페이지 발표자료·플랫폼별 멀티 버전), 그리고 복잡한 인포그래픽·섬세한 타이포그래피·현장 사진·조감도 삽입에서의 한계까지 정리했습니다.
 cover: assets/posts/claude-canva-design-agent/cover.jpg

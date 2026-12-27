@@ -2,8 +2,8 @@
 title: "[정기점검 AI] 구조강화점검 3단 워크플로 — 검토 지침을 먼저 만들고, 1차 검토, 보완 지시서"
 date: 2026-12-23
 order: 46
-category: AI 건축·업무 활용
-sub_category: 정기점검 AI
+category: 건축물 정기점검
+sub_category: 점검 AI
 tags: 구조강화점검, 정기점검, 매뉴얼 해설서, 4.1장, 검토 지침, 1차 검토, 보완 지시서, Claude, 아티팩트, 무량판, 20년
 summary: 2026년 11월 4일과 6일, 회사 Claude 아티팩트에 남은 구조강화점검 문서 3건(검토 지침 → 1차 검토 → 보완 지시서)을 근거로, AI에게 검토 지침을 먼저 만들게 하고 그 지침으로 실제 보고서를 검토해 보완 지시서로 연결하는 3단 워크플로를 정리했습니다. 아티팩트 제목·날짜만 확인한 부분은 한계로 밝혔습니다.
 cover: assets/posts/structural-reinforcement-review-3step/cover.jpg

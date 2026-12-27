@@ -2,7 +2,7 @@
 title: "[홈페이지] 홈페이지 홍보 전략 — 검색에 걸리게 하고, 다시 오게 하는 다섯 갈래"
 date: 2026-12-24
 order: 17
-category: AI 건축·업무 활용
+category: AI·자동화
 sub_category: 피클 실무
 tags: 홈페이지, 홍보, SEO, 사이트맵, RSS, Google Search Console, 네이버 서치어드바이저, 검색 등록, 뉴스레터, 구독
 summary: ChatGPT 최근 대화 목록에 「홈페이지 홍보 전략」이라는 제목이 남아 있습니다(2026-12-14 수집). 본문은 열지 못해, 사무소 홈페이지가 실제로 갖춘 장치 — 사이트맵·robots.txt·RSS·새 글 알림 구독·무료 진단 — 를 확인하고, 검색 등록(Google Search Console·네이버 서치어드바이저)과 다섯 유입 경로, 측정 지표를 공개 도움말 기준으로 정리했습니다.
