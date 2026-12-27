@@ -314,6 +314,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/chatgpt-stair-handrail-height-250511/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"[젠스파크] 성능위주설계 패러다임과 고층건축물 화재안전기준 전략 — 2026년 4월 11일 젠스파크 기록과 소방시설법 제8조"</title>
+    <link>https://mgan0320-rgb.github.io/posts/genspark-performance-design-highrise-fire-strategy-260411/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/genspark-performance-design-highrise-fire-strategy-260411/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>2026년 4월 11일 젠스파크 기록 DB에는 「성능위주설계 패러다임 및 고층건축물 화재안전기준 전략」을 정리한 작업 한 줄이 남아 있습니다. 결과물 본문은 로그인 없이 열지 못해 확인하지 못했다는 한계를 밝히고, 2026년 12월 27일 국가법령정보센터 원문에서 확인한 성능위주설계 제도(소방시설법 제8조·시행령 제9조·시행규칙 제9조)와 고층·초고층·준초고층 피난안전구역 기준(건축법 제2조 제19호·건축법 시행령 제34조), 그리고 12월 공개 글의 고층건물 방재 맥락을 나란히 놓았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/genspark-performance-design-highrise-fire-strategy-260411/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>12월 26일, 스캔한 평면도 한 장과 27쪽 이미지 PDF의 1층·2·3층 평면도를 구조화 레이어 DXF 초안으로 바꿔 보았습니다. 치수선 위치를 최소자승으로 맞춰 mm/px을 구하고 벽·문·창·계단·치수를 ezdxf로 다시 그리는 반자동 방식입니다. 스캔 한 장은 평균 13mm, 이미지 PDF는 평균 4.72~5.64mm(audit 오류 0)로 원본 위에 얹혔습니다. Hough 자동 트레이스는 도면으로 쓸 수 없어 OFF 레이어로 두었습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/scan-floorplan-to-dxf-draft/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[피클 실무] 한문제 4종·3,126문항 — 공식 법령 원문으로 검수하다, 정답 오류 0건과 새로 찾은 복수정답 1건"</title>
-    <link>https://mgan0320-rgb.github.io/posts/hanmunje-series-source-review/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/hanmunje-series-source-review/</guid>
-    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI 건축·업무 활용</category>
-    <description>12월 26일, 피클 미니앱 「한문제」 시리즈가 소방공무원·소방설비기사·소방시설관리사·건축기사 네 종(3,126문항·그림 134장)으로 스토어에 올라갔습니다. 같은 날 570문항(건축기사 250·주택관리사보 320)과 소방 별표 14·이론 75문항을 국가법령정보센터 원문으로 전수 검수해 정답 오류 0건을 확인했고, 원 검토표가 놓친 복수정답 1건(JG2016-17)과 기준 변경으로 빠져야 할 1건(JG2016-29), 누락된 그림 8장을 찾아냈습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/hanmunje-series-source-review/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
