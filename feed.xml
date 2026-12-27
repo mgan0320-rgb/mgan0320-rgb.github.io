@@ -242,6 +242,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-16-planreviewer/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>[건축AI 도구 탐구 ⑰] SketchUp(Trimble) — 3D 모델링 소프트웨어와 Claude용 MCP 커넥터</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-17-sketchup/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-17-sketchup/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI 건축·업무 활용</category>
+    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑰편. Trimble SketchUp은 600여 개 확장 프로그램과 3D Warehouse를 갖춘 3D 모델링 소프트웨어로, SketchUp Free(무료·비상업용)부터 Go(월 $10.75)·Pro(월 $33.25)·Studio(월 $71.58) 구독까지 있습니다. 2026년 4월 발표된 Claude용 SketchUp Connector(MCP)는 대화로 .skp 파일을 만들어 주지만 v1은 새 파일 생성만 가능하고 무료 이용권은 30개 모델까지입니다. 비로그인으로 직접 본 공식 페이지 캡처 4장과 요금표, 기본 사용법 5단계를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-17-sketchup/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>"건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험"</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-first-collaboration/</guid>
@@ -357,15 +366,6 @@
     <category>AI 건축·업무 활용</category>
     <description>12월 12일, 건축물 생애이력 관리시스템의 회사 계정 세 개(미지안·에스에이·이립)를 브라우저 인계로 차례로 로그인하고, 세움터 계정까지 금고의 이름 붙인 비밀값으로 저장했습니다. 같은 날 매일 아침 8시에 세 회사의 신규 점검현황을 확인해 드라이브와 대장·배치도까지 세팅하는 예약을 걸었고, 업무·마감 보드에는 '진행 중' 상태를 더했습니다. 12월 14일 첫 실행에서 에스에이 신규 1건이 나왔습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/pickle-lifecycle-3accounts-8am/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[대가 실무] 설계용역 산출내역서에서 건축공사 원가계산·입찰가까지 — 제안서 뒤에 숫자가 붙는 순서"</title>
-    <link>https://mgan0320-rgb.github.io/posts/construction-cost-and-bid-price/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/construction-cost-and-bid-price/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축 설계</category>
-    <description>2026년 10월 9일과 13일, Claude 개인 계정에는 설계용역 산출내역서 두 건과 건축공사 원가계산·입찰가 한 건이 남아 있습니다. 이 글은 대화 목록의 제목·날짜만 근거로, 용역 대가와 공사 원가가 각각 어떤 비목으로 이루어지는지, 그리고 입찰가가 그 위에서 어떻게 만들어지는지를 정리했습니다. 단지명·금액은 싣지 않았고, 비목 구조는 공개 기준의 일반 산식을 '일반 구조'로 표시했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/construction-cost-and-bid-price/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
