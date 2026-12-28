@@ -6,7 +6,16 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>2026-12-28 블로그 이관 작업 중 겪은 크롬·엣지 확장 프로그램 연결 혼선을 정리했습니다. AI에게 브라우저를 맡기려면 내가 로그인한 그 브라우저에 확장이 있어야 하고, Muse·ChatGPT·Claude처럼 사이드 패널에서 말하며 그 브라우저를 씁니다. 크롬 세팅 5단계, 안 될 때 체크 2가지(Use this browser · 설치 브라우저와 로그인 브라우저 일치), 엣지에서 쓸 때의 지원 범위, 그리고 백그라운드 자동화 대신 확장을 쓰는 진짜 이유인 “AI가 무슨 일을 하는지 내 눈으로 보며 맡긴다”를 공식 문서와 함께 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-browser-extension-chrome-edge-guide/cover.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>[건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</link>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>2026년 12월 14일 ChatGPT 프로젝트 목록에 「○○구조 ○○ 대표」 프로젝트가 최근 5개월 전 업데이트로, 그 안에 「건축물 점검 및 보고서」 대화가 6개월 전 기록으로 남아 있습니다. 대화 본문은 확인하지 못한 기록이라, 이 글은 외부 구조사무소와 함께 하는 건축물 점검·보고서를 한 건의 협업으로 놓고 범위·자료·현장·검토서·합본·보완을 오가는 여섯 문서의 틀을 정리했습니다. 상호·대표 실명·현장명은 ○○로 가렸습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/external-structure-office-inspection-collab/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[정기점검 현장 기록] 대화 하나가 현장 하나 — 아직 글이 되지 않은 21건의 점검 현장"</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-field-records-nov-dec-2026/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-field-records-nov-dec-2026/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>2026년 12월 14일 기준 회사 Claude의 「정기점검 보고서 검토 및 입력」 프로젝트에는 대화 21건이 현장별로 남아 있었습니다. 그중 일곱 현장은 아직 글로 다루지 않았습니다. 이 글은 대화 제목·날짜·생성 파일 수만으로 21건의 지형(11월 3일~12월 14일, 최대 50개 파일)을 그리고, 프로젝트 지침의 세 원칙 — 대화 하나가 현장 하나, 시작 전 현장 정보 확인, 기억이 아니라 폴더로 답한다 — 을 정리했습니다. 건물명·지번·동명·점검자명은 모두 ○○ 처리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-field-records-nov-dec-2026/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
