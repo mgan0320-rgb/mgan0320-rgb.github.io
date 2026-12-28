@@ -1,5 +1,5 @@
 ---
-title: "AI델꼬(AI Delkko) 완전 해부 — 작동 구조·실전 협업 사례·장단점과 지금 주목받는 이유"
+title: AI델꼬(AI Delkko) 완전 해부 — 작동 구조·실전 협업 사례·장단점과 지금 주목받는 이유
 date: 2026-12-28
 order: 116
 category: AI·자동화
