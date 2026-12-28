@@ -263,12 +263,9 @@ img { max-width: 100%; height: auto; }
 .friend-body { display: flex; flex-direction: column; gap: 3px; padding: 15px 18px 19px; }
 .friend-head { display: flex; align-items: center; gap: 8px; }
 .friend-name { font-size: 22px; line-height: 1.35; letter-spacing: -.03em; }
-.friend-tag { flex: none; display: inline-block; padding: 2px 9px; border: 1px solid var(--rule); border-radius: 999px; background: #f4f3ed; color: var(--muted); font-size: 12.5px; font-weight: 700; line-height: 1.5; letter-spacing: .02em; }
-.friend-tag.is-ai { border-color: #d9bfae; background: #fdf2ea; color: var(--accent); }
 .friend-role { color: var(--accent); font-size: 15px; font-weight: 700; letter-spacing: -.01em; }
 .friend-line { margin-top: 7px; color: #2c3d49; font-size: 20px; line-height: 1.7; }
 .friends-note { margin-top: 22px; color: var(--muted); font-size: 15px; line-height: 1.8; }
-.friends-note .friend-tag { vertical-align: 2px; margin-inline: 2px; }
 
 /* ---- 소개: 숫자 ---- */
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
