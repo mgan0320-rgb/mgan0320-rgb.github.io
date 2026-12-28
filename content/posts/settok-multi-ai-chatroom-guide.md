@@ -264,4 +264,6 @@ AI를 방에 붙이는 순서는 세 단계입니다. `⋯ → 대화상대`에�
 
 이 글의 슬라이드 12장은 Gemini Notebook의 발표자 슬라이드로 만들었습니다.
 
+이어서 쓴 단독 심층편 두 편: [AI델꼬 완전 해부 — 작동 구조·실전 협업 사례·장단점](/posts/ai-delkko-deep-dive-pros-cons/) · [셋톡 완전 해부 — 구조·실전 후기·장단점과 보안 체크포인트](/posts/settok-deep-dive-pros-cons/)
+
 관련 글: [건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험](/posts/ai-delkko-first-collaboration/) · [AI5 단톡방 — 노션 안에 세우는 5-AI 단톡방 미니앱](/posts/ai5-group-chat-notion-miniapp/) · [로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리](/posts/ai-browser-extension-chrome-edge-guide/)
