@@ -273,21 +273,21 @@ def analytics_api():
     return ANALYTICS.get("api", "").strip()
 
 
-# ---- 한문제 6종 (피클 미니앱) 안내 배너 (홈, 전자책 배너 바로 위) ----
+# ---- 한문제 7종 (피클 미니앱) 안내 배너 (홈, 전자책 배너 바로 위) ----
 # 소개 페이지는 /hanmunje/ (hanmunje/index.html, 직접 관리하는 정적 페이지).
 HANMUNJE_URL = "/hanmunje/"
 
 
 def hanmunje_band():
-    """홈의 전자책·강의 배너 위에 붙는 '한문제 6종 → /hanmunje/' 띠."""
+    """홈의 전자책·강의 배너 위에 붙는 '한문제 7종 → /hanmunje/' 띠."""
     return f'''<section class="hanmunje-band" aria-labelledby="hanmunje-band-title"><div class="shell">
   <div class="hanmunje-card">
     <div class="hanmunje-copy">
       <p class="rubric"><span class="dot"></span>피클 미니앱 · 미지안 디지털랩</p>
-      <h2 id="hanmunje-band-title">한문제 6종</h2>
-      <p>소방공무원 597 · 소방설비기사 586 · 소방시설관리사 1,380 · 건축기사 563 · 공인중개사 1,692 · 산업안전기사 586문항, 모두 합쳐 5,404문항·그림 262장 — 설치·가입 없이 브라우저에서도 바로 풀어 봅니다.</p>
+      <h2 id="hanmunje-band-title">한문제 7종</h2>
+      <p>소방공무원 597 · 소방설비기사 586 · 소방시설관리사 1,380 · 건축기사 563 · 공인중개사 1,692 · 산업안전기사 586 · 운전면허 50문항, 모두 합쳐 5,454문항·그림 262장 + SVG 도안 28종 — 설치·가입 없이 브라우저에서도 바로 풀어 봅니다.</p>
     </div>
-    <a class="hanmunje-btn" href="{HANMUNJE_URL}">한문제 6종 <i aria-hidden="true">&rarr;</i></a>
+    <a class="hanmunje-btn" href="{HANMUNJE_URL}">한문제 7종 <i aria-hidden="true">&rarr;</i></a>
   </div>
 </div></section>'''
 
