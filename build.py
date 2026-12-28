@@ -1265,7 +1265,7 @@ def page_about(posts):
         slug, name, role, line, alt = item
         return (
             f'<li class="friend-card">'
-            f'<img class="friend-sheet" src="/assets/friends/{slug}.jpg?v=261228d" width="800" height="800" '
+            f'<img class="friend-sheet" src="/assets/friends/{slug}.jpg?v=261229a" width="800" height="800" '
             f'alt="{esc(alt)}" loading="lazy" decoding="async">'
             f'<div class="friend-body">'
             f'<div class="friend-head"><h3 class="friend-name">{esc(name)}</h3></div>'
@@ -1282,7 +1282,7 @@ def page_about(posts):
   </div></div>
   <p class="friends-intro">미지안 건축사사무소의 식구들을 닮은 아홉 친구가 있습니다. 도면을 그리고, 현장을 뛰고, 하나하나 검토하고, 그림으로 설명합니다. 오늘도 미지안에서 일하고 있습니다.</p>
   <figure class="friends-lineup">
-    <img src="/assets/friends/lineup.jpg?v=261228d" width="1344" height="756" alt="미지안 친구들 아홉 명이 나란히 선 모습 — 곰 미지, 호랑이 호야, 토끼 도리, 아기 돼지 다미, 도넛 모아, 소년 화가 그리, 올빼미 피티, 당나귀 로드, 캥거루 루미" loading="lazy" decoding="async">
+    <img src="/assets/friends/lineup.jpg?v=261229a" width="1344" height="756" alt="미지안 친구들 아홉 명이 나란히 선 모습 — 곰 미지, 호랑이 호야, 토끼 도리, 아기 돼지 다미, 도넛 모아, 소년 화가 그리, 올빼미 피티, 당나귀 로드, 캥거루 루미" loading="lazy" decoding="async">
     <figcaption>왼쪽부터 미지 · 호야 · 도리 · 다미 · 모아 · 그리 · 피티 · 로드 · 루미</figcaption>
   </figure>
   <ul class="friends-grid">{friend_cards}</ul>
