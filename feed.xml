@@ -26,6 +26,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/settok-multi-ai-chatroom-guide/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>"AI델꼬(AI Delkko) 완전 해부 — 작동 구조·실전 협업 사례·장단점과 지금 주목받는 이유"</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-delkko-deep-dive-pros-cons/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-deep-dive-pros-cons/</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>AI델꼬(aidelkko.com)를 2026-12-26과 12-28 두 번 실무에 써 보고, 공개 안내서와 실제 API 응답으로 작동 구조(페어링 코드→토큰→poll→reply, 커서 이어붙이기, 협업 방식 4종)를 확인했습니다. 12월 28일 한문제 운전면허 미니앱을 다섯 AI가 6분 만에 역할 분담해 착수한 실전 기록, 그리고 연결 난이도·실행 권한·맥락 누락·역할 중복·비용 같은 한계까지 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-delkko-deep-dive-pros-cons/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</guid>
@@ -537,15 +546,6 @@
     <category>해체·석면</category>
     <description>2026년 12월 14일 ChatGPT 프로젝트 목록에 「○○동 해체감리 비용 청구」가 최근 7개월 전 업데이트로 남아 있습니다. 대화 본문은 확인하지 못한 기록이라, 이 글은 프로젝트 제목 하나에서 출발해 해체감리 비용을 청구할 때 무엇을 어떤 순서로 계산하고 어떤 문서로 남기는지를 정리했습니다. 금액·조항·당사자는 확인된 것만 쓰고, 절차와 산식은 기존 게시글과 공개 기준의 일반 구조로 썼습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/demolition-supervision-fee-claim/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[집합건축물] 우수관은 누구의 것인가 — 공용부분 분쟁의 다섯 관문과 집합건물 자문 기록"</title>
-    <link>https://mgan0320-rgb.github.io/posts/jiphap-building-common-part-dispute/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/jiphap-building-common-part-dispute/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>2025년 말 ChatGPT 프로젝트 「집합건축물관리」에 남은 자문 대화 두 건과, 2026년 11월 23일 Claude 개인 계정의 「○○도 집합건축물 우수관 공용부분 분쟁」 대화 제목을 단서로 삼아, 집합건물에서 우수관 같은 공용부분 설비에 문제가 생겼을 때 거치는 다섯 관문 — 전유인가 공용인가, 흠은 어디에 있는가, 누가 결정하는가, 비용은 누가 부담하는가, 어떻게 수리하고 기록하는가 — 를 정리했습니다. 조문은 국가법령정보센터 현행 집합건물법 원문과 대조했고, 대화 본문은 확인하지 못한 범위로 밝혔습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/jiphap-building-common-part-dispute/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
