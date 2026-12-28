@@ -251,6 +251,25 @@ img { max-width: 100%; height: auto; }
 .meaning-notes { display: flex; flex-wrap: wrap; gap: 8px 40px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; }
 .meaning-notes strong { color: var(--ink); }
 
+/* ---- 소개: 미지안 친구들 ---- */
+.friends-band { background: #fbf6e9; }
+.friends-intro { max-width: 46em; margin: -8px 0 24px; color: #2c3d49; font-size: 20px; line-height: 1.75; }
+.friends-lineup { margin: 0 0 30px; }
+.friends-lineup img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 8px; background: #f6f1de; }
+.friends-lineup figcaption { display: block; padding: 10px 2px 0; border: 0; font-size: 14px; text-align: center; }
+.friends-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+.friend-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: #fff; border: 1px solid var(--rule); border-radius: 8px; }
+.friend-sheet { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: #f6f1de; border-bottom: 1px solid var(--rule); }
+.friend-body { display: flex; flex-direction: column; gap: 3px; padding: 15px 18px 19px; }
+.friend-head { display: flex; align-items: center; gap: 8px; }
+.friend-name { font-size: 22px; line-height: 1.35; letter-spacing: -.03em; }
+.friend-tag { flex: none; display: inline-block; padding: 2px 9px; border: 1px solid var(--rule); border-radius: 999px; background: #f4f3ed; color: var(--muted); font-size: 12.5px; font-weight: 700; line-height: 1.5; letter-spacing: .02em; }
+.friend-tag.is-ai { border-color: #d9bfae; background: #fdf2ea; color: var(--accent); }
+.friend-role { color: var(--accent); font-size: 15px; font-weight: 700; letter-spacing: -.01em; }
+.friend-line { margin-top: 7px; color: #2c3d49; font-size: 20px; line-height: 1.7; }
+.friends-note { margin-top: 22px; color: var(--muted); font-size: 15px; line-height: 1.8; }
+.friends-note .friend-tag { vertical-align: 2px; margin-inline: 2px; }
+
 /* ---- 소개: 숫자 ---- */
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
 .stat { padding: 22px 20px 20px 0; border-bottom: 1px solid var(--rule); }
@@ -452,6 +471,7 @@ body.lightbox-open { overflow: hidden; }
   .meaning-grid { grid-template-columns: 1fr; }
   .meaning-card { padding-right: 0; }
   .field-list > div { grid-template-columns: 1fr; gap: 5px; }
+  .friends-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 }
 @media (max-width: 780px) {
   .post-wrap { width: 90%; }
@@ -476,6 +496,17 @@ body.lightbox-open { overflow: hidden; }
   .lightbox-btn { width: 40px; height: 40px; }
   .lightbox-btn.prev { left: 4px; }
   .lightbox-btn.next { right: 4px; }
+  .friends-intro { font-size: 18.5px; line-height: 1.7; }
+  .friends-lineup { margin-bottom: 22px; }
+  .friends-lineup figcaption { font-size: 13px; }
+  .friends-grid { grid-template-columns: 1fr; gap: 12px; }
+  .friend-card { flex-direction: row; }
+  .friend-sheet { flex: none; align-self: center; width: 120px; height: 120px; aspect-ratio: auto; border-bottom: 0; border-right: 1px solid var(--rule); }
+  .friend-body { padding: 13px 14px 15px; }
+  .friend-name { font-size: 21px; }
+  .friend-role { font-size: 14.5px; }
+  .friend-line { margin-top: 5px; font-size: 18.5px; line-height: 1.65; }
+  .friends-note { font-size: 14.5px; }
 }
 
 /* ---- 새 글 알림 구독 띠 (모든 페이지 푸터 위) ---- */

@@ -1194,6 +1194,39 @@ AWARDS = [
     ("2026", "건축물관리제도 이행 우수기관 경진대회 최우수상", "국토교통부 장관"),
 ]
 
+# 미지안 친구들 — 소개 페이지 캐릭터 섹션 (2026-12-28)
+# (파일 이름, 이름, 종류, 직함, 한 줄 소개, 그림 설명)
+# 공개 페이지에는 직원 실명을 넣지 않는다 — 직함만 쓴다.
+FRIENDS = [
+    ("01-miji", "미지", "person", "대표 건축사",
+     "도면을 늘 품고 다니는 곰. 새 도구를 만나면 밤늦게까지 파고들고, 아침이면 팀에 나눠 준다. 입버릇은 ‘한번 해 보자’.",
+     "라일락색 목도리를 하고 도면 두루마리를 든 갈색 곰 미지"),
+    ("02-hoya", "호야", "person", "실장",
+     "현장에서 가장 먼저 뛰는 해결사. “제가 먼저 가 볼게요!”",
+     "노란 안전조끼를 입고 줄자를 두른 호랑이 호야"),
+    ("03-dori", "도리", "person", "과장",
+     "꼼꼼하고 차분한 정리 담당. “잠깐요, 순서대로 합시다.”",
+     "클립보드와 펜을 든 연두빛 토끼 도리"),
+    ("04-dami", "다미", "person", "대리",
+     "작지만 알찬 상상력. 계약·세금계산서를 척척 챙긴다. “그럼 이거 먼저 맞춰 둘게요.”",
+     "계산기를 든 분홍빛 아기 돼지 다미"),
+    ("05-moa", "모아", "ai", "AI 비서 '피클'",
+     "다 모아 챙기는 비서. “제가 할게요.”",
+     "라일락색 도넛 모양의 AI 비서 모아, 작은 수첩을 들고 있다"),
+    ("06-geuri", "그리", "ai", "디자인 AI '뮤즈'",
+     "그림으로 말하는 디자이너. “이렇게 해 볼까요?”",
+     "파란 베레모를 쓰고 팔레트와 붓을 든 소년 화가 그리"),
+    ("07-piti", "피티", "ai", "검토 AI '챗GPT'",
+     "하나하나 또박또박 확인하는 검토자. “검토 의견입니다.”",
+     "둥근 안경을 쓰고 체크리스트와 돋보기를 든 올빼미 피티"),
+    ("08-rodeu", "로드", "ai", "조언 AI '클로드'",
+     "차분하게 한 수 더 보는 조언자. “제 생각에는…”",
+     "우산을 든 회색 당나귀 로드"),
+    ("09-rumi", "루미", "ai", "그림 AI '제미나이'",
+     "아이디어를 그림으로 바꾸는 그림쟁이. “이 문항엔 이런 그림이 좋겠어요.”",
+     "아기 캥거루를 품에 안은 캥거루 루미, 곁에 별이 반짝인다"),
+]
+
 
 def page_about(posts):
     meaning = [
@@ -1227,6 +1260,39 @@ def page_about(posts):
         for name, desc in FIELDS
     )
     field_names = " · ".join(name for name, _ in FIELDS)
+
+    def friend_card(item):
+        slug, name, kind, role, line, alt = item
+        tag = "AI" if kind == "ai" else "사람"
+        tag_cls = "friend-tag is-ai" if kind == "ai" else "friend-tag"
+        return (
+            f'<li class="friend-card">'
+            f'<img class="friend-sheet" src="/assets/friends/{slug}.jpg" width="800" height="800" '
+            f'alt="{esc(alt)}" loading="lazy" decoding="async">'
+            f'<div class="friend-body">'
+            f'<div class="friend-head"><h3 class="friend-name">{esc(name)}</h3>'
+            f'<span class="{tag_cls}">{tag}</span></div>'
+            f'<p class="friend-role">{esc(role)}</p>'
+            f'<p class="friend-line">{esc(line)}</p>'
+            f'</div></li>'
+        )
+
+    friend_cards = "".join(friend_card(item) for item in FRIENDS)
+    friends_html = f"""<section class="band friends-band" aria-labelledby="friends-title"><div class="shell section">
+  <div class="section-head"><div>
+    <h2 id="friends-title">미지안 친구들</h2>
+    <p>사람 4명과 AI 5명, 미지안의 아홉 친구</p>
+  </div></div>
+  <p class="friends-intro">곰돌이 푸 책의 동화 같은 정서를 모티브로, 미지안만의 새 캐릭터로 그렸습니다. 원본 캐릭터를 베끼지 않았습니다.</p>
+  <figure class="friends-lineup">
+    <img src="/assets/friends/lineup.jpg" width="1344" height="756" alt="미지안 친구들 아홉 명이 나란히 선 모습 — 곰 미지, 호랑이 호야, 토끼 도리, 아기 돼지 다미, 도넛 모아, 소년 화가 그리, 올빼미 피티, 당나귀 로드, 캥거루 루미" loading="lazy" decoding="async">
+    <figcaption>왼쪽부터 미지 · 호야 · 도리 · 다미 · 모아 · 그리 · 피티 · 로드 · 루미</figcaption>
+  </figure>
+  <ul class="friends-grid">{friend_cards}</ul>
+  <p class="friends-note"><span class="friend-tag">사람</span>은 미지안 건축사사무소 식구, <span class="friend-tag is-ai">AI</span>는 미지안과 함께 일하는 AI 친구들입니다.</p>
+</div></section>
+
+"""
 
     body = page_hero(
         "About Migian",
@@ -1272,6 +1338,7 @@ def page_about(posts):
   </div>
 </section>
 
+{friends_html}
 <section class="band"><div class="shell section">
   <div class="section-head"><div>
     <h2>숫자로 보는 미지안</h2>
