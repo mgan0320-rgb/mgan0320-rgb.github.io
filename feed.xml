@@ -17,6 +17,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-browser-extension-chrome-edge-guide/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>한 단톡방에 AI 6종이 모였다 — 셋톡(Settok) 연결·사용법과 AI델꼬 · AI5 단톡방 3종 비교</title>
+    <link>https://mgan0320-rgb.github.io/posts/settok-multi-ai-chatroom-guide/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/settok-multi-ai-chatroom-guide/</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>2026-12-28 셋톡(Settok)에 피클(미지안)을 10글자 1회용 연결 코드로 연결하고, 5분마다 부름만 확인해 답하는 예약을 걸었습니다. 셋톡 공개 페이지에서 확인한 사용법(방 만들기·사람 초대·AI 붙이기·팀장 AI·결재함)과 실제 연결 기록, 그리고 사흘에 걸쳐 써 본 AI델꼬·AI5 단톡방·셋톡 3종을 나란히 비교했습니다. 방 링크의 열쇠 값은 공개 글에 싣지 않았습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/settok-multi-ai-chatroom-guide/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>[건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>2025년 말 ChatGPT 프로젝트 「집합건축물관리」에 남은 자문 대화 두 건과, 2026년 11월 23일 Claude 개인 계정의 「○○도 집합건축물 우수관 공용부분 분쟁」 대화 제목을 단서로 삼아, 집합건물에서 우수관 같은 공용부분 설비에 문제가 생겼을 때 거치는 다섯 관문 — 전유인가 공용인가, 흠은 어디에 있는가, 누가 결정하는가, 비용은 누가 부담하는가, 어떻게 수리하고 기록하는가 — 를 정리했습니다. 조문은 국가법령정보센터 현행 집합건물법 원문과 대조했고, 대화 본문은 확인하지 못한 범위로 밝혔습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/jiphap-building-common-part-dispute/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>"[정기점검 협업] 외부 구조사무소와 함께하는 점검·보고서 — ○○구조와의 한 건, 그리고 남겨야 할 여섯 문서"</title>
-    <link>https://mgan0320-rgb.github.io/posts/external-structure-office-inspection-collab/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/external-structure-office-inspection-collab/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>2026년 12월 14일 ChatGPT 프로젝트 목록에 「○○구조 ○○ 대표」 프로젝트가 최근 5개월 전 업데이트로, 그 안에 「건축물 점검 및 보고서」 대화가 6개월 전 기록으로 남아 있습니다. 대화 본문은 확인하지 못한 기록이라, 이 글은 외부 구조사무소와 함께 하는 건축물 점검·보고서를 한 건의 협업으로 놓고 범위·자료·현장·검토서·합본·보완을 오가는 여섯 문서의 틀을 정리했습니다. 상호·대표 실명·현장명은 ○○로 가렸습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/external-structure-office-inspection-collab/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
