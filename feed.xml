@@ -125,6 +125,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-08-snapshot-backup/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ⑨ — 노션 통째로 복사하기(zip 433MB)</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-09-export-zip-copy/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-09-export-zip-copy/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>강의 노션 Export zip 433MB(2,441파일)에서 페이지 132·DB 143·행 1,192를 API로 옮긴 실측 기록과 본문 142건 부착·ID 매핑·API 제약(2026-12-30).</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-09-export-zip-copy/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>4층 연결통로 캐노피 지붕 2개소가 사용승인도면과 달라 건폐율·용적률·외부형태 위반으로 판단된 ○○ 단지 사례입니다. 관리단은 입주사 전원 서명으로 합법화를 추진했지만 5개 사의 서명을 받지 못해 멈췄고, 점검기관은 관리자 청문으로 확인한 내용과 스프링클러 설치, 허가권자 협의 경과를 설명자료로 남겨 4월 17일 제출했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-27/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #28] 피난계단실 안의 창고 — 매뉴얼 해설서가 말하는 "피난통로 적치물"</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-28/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-28/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>피난계단실 내부에 창고를 설치하고 칸막이로 구획한 것을 두고 정기점검 지적 대상인지 확인한 사례입니다. 「건축물 정기점검 매뉴얼 해설서」의 지하층 점검 세부항목이 현황 사진 첨부 대상으로 "지하층 내의 피난구, 피난계단 등의 피난통로 적치물"을 명시하고 있다는 점을 근거로, 승인도면·피난 통로 유효폭·방화구획 훼손 여부를 나눠 확인하고 조치 요청 문구를 사실과 요청으로 구분해 쓰는 방법을 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-28/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
