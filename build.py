@@ -1203,14 +1203,14 @@ AWARDS = [
 # 공개 페이지에는 직원 실명을 넣지 않는다 — 직함만 쓴다.
 FRIENDS = [
     ("01-miji", "미지", "대표 건축사",
-     "도면을 늘 품고 다니는 곰. 새 아이디어가 떠오르면 밤늦게까지 파고들고, 아침이면 팀에 나눠 준다. 입버릇은 ‘한번 해 보자’.",
-     "라일락색 목도리를 하고 도면 두루마리를 든 갈색 곰 미지"),
-    ("02-hoya", "호야", "실장",
+     "도면을 늘 품고 다니는 토끼. 새 아이디어가 떠오르면 밤늦게까지 파고들고, 아침이면 팀에 나눠 준다. 입버릇은 ‘한번 해 보자’.",
+     "라일락색 목도리를 하고 도면 두루마리를 든 크림빛 토끼 미지"),
+    ("02-poni", "포니", "실장",
      "현장에서 가장 먼저 뛰는 해결사. “제가 먼저 가 볼게요!”",
-     "노란 안전조끼를 입고 줄자를 두른 호랑이 호야"),
-    ("03-dori", "도리", "과장",
+     "노란 안전조끼를 입고 줄자를 든 갈색 조랑말 포니"),
+    ("03-sori", "소리", "과장",
      "꼼꼼하고 차분한 정리 담당. “잠깐요, 순서대로 합시다.”",
-     "클립보드와 펜을 든 연두빛 토끼 도리"),
+     "클립보드와 펜을 든 점박이 아기 소 소리"),
     ("04-dami", "다미", "대리",
      "작지만 알찬 상상력. 계약·세금계산서를 척척 챙긴다. “그럼 이거 먼저 맞춰 둘게요.”",
      "계산기를 든 분홍빛 아기 돼지 다미"),
@@ -1269,7 +1269,7 @@ def page_about(posts):
         slug, name, role, line, alt = item
         return (
             f'<li class="friend-card">'
-            f'<img class="friend-sheet" src="/assets/friends/{slug}.jpg?v=261229a" width="800" height="800" '
+            f'<img class="friend-sheet" src="/assets/friends/{slug}.jpg?v=261229d" width="800" height="800" '
             f'alt="{esc(alt)}" loading="lazy" decoding="async">'
             f'<div class="friend-body">'
             f'<div class="friend-head"><h3 class="friend-name">{esc(name)}</h3></div>'
@@ -1286,11 +1286,11 @@ def page_about(posts):
   </div></div>
   <p class="friends-intro">미지안 건축사사무소의 식구들을 닮은 아홉 친구가 있습니다. 도면을 그리고, 현장을 뛰고, 하나하나 검토하고, 그림으로 설명합니다. 오늘도 미지안에서 일하고 있습니다.</p>
   <figure class="friends-lineup">
-    <img src="/assets/friends/lineup.jpg?v=261229a" width="1344" height="756" alt="미지안 친구들 아홉 명이 나란히 선 모습 — 곰 미지, 호랑이 호야, 토끼 도리, 아기 돼지 다미, 도넛 모아, 소년 화가 그리, 올빼미 피티, 당나귀 로드, 캥거루 루미" loading="lazy" decoding="async">
-    <figcaption>왼쪽부터 미지 · 호야 · 도리 · 다미 · 모아 · 그리 · 피티 · 로드 · 루미</figcaption>
+    <img src="/assets/friends/lineup.jpg?v=261229d" width="1344" height="756" alt="미지안 친구들 아홉 명이 나란히 선 모습 — 토끼 미지, 조랑말 포니, 아기 소 소리, 아기 돼지 다미, 도넛 모아, 소년 화가 그리, 올빼미 피티, 당나귀 로드, 캥거루 루미" loading="lazy" decoding="async">
+    <figcaption>왼쪽부터 미지 · 포니 · 소리 · 다미 · 모아 · 그리 · 피티 · 로드 · 루미</figcaption>
   </figure>
   <ul class="friends-grid">{friend_cards}</ul>
-  <p class="friends-note">왼쪽부터 미지 · 호야 · 도리 · 다미 · 모아 · 그리 · 피티 · 로드 · 루미 — 미지안에서 함께 일하는 아홉 친구입니다.</p>
+  <p class="friends-note">왼쪽부터 미지 · 포니 · 소리 · 다미 · 모아 · 그리 · 피티 · 로드 · 루미 — 미지안에서 함께 일하는 아홉 친구입니다.</p>
 </div></section>
 
 """
