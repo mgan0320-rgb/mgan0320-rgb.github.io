@@ -161,6 +161,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-12-hub-3-kinds/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ⑬ — 노션 AI 회의록, 녹음·전사·요약을 내 회의 DB로</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-13-ai-meeting-notes-db/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-13-ai-meeting-notes-db/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>내 회의 DB 21행 실측(Summary 16행·전사 710줄·Action Items 32개)과 노션 AI 회의록(Notetaker) 공식 사양, 1분 29초 연결 복구 이력.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-13-ai-meeting-notes-db/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>○○동 두 건물(A·B) 모두 화재안전·구조안전 지적이 겹쳤던 사례입니다. A건물은 계단 적치물·방화문 열림 고정·마감재 성적서 없음·지상 2층 복도 배연창 고장·E.V 기계실 벽체 균열이, B건물은 계단부속실 적치물·마감재 성적서 없음·지하 1층 계단실 벽체 누수·마감재 박리가 나왔습니다. A건물은 12월 11일, B건물은 12월 10일 보고서를 제출했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-23/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #24] "큰 불법사항 아니다"라는 말을 요구한 본사 — 점검기관은 사실대로 답했다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-24/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-24/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>○○동 ○○ 영화관 정기점검에서 나온 지적사항을 두고 관리업체 본사 결재 담당 팀장이 "큰 불법사항이 아니다"라는 말을 듣고 싶어 했던 사례입니다. 점검기관은 보고서를 사실대로 제출하고, 1월 23일 대면 미팅과 2월 21일 문자로 "점검기관 업무 범위를 넘는 요청은 수용할 수 없다"고 회신했습니다. 보고서에 어떤 항목이 적혔는지는 회의 기록에서 확인되지 않음입니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-24/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
