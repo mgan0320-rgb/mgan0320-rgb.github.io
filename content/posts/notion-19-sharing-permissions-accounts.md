@@ -105,7 +105,8 @@ slug: notion-19-sharing-permissions-accounts
 - **응용** — 5분 캘린더 동기화 예약(`노션 일정 구글캘린더 실시간 동기화`)은 이 연결로 `일정관리`를 읽고, 매일 기록을 발굴하는 자동화는 `○○ AI` 아래 기록 DB를 읽습니다 — 연결마다 위탁한 페이지 안에서만 돕니다.
 - **응용** — `5-AI 단톡방`은 `5-AI 대화 로그`·`5-AI 공용 규칙·맥락` DB 한 쌍을 여러 AI가 같이 쓰는 우편함입니다. 공유 범위를 페이지·DB 한 쌍으로 좁혀 두면 무엇을 같이 보는지가 분명합니다.
 - **응용** — `○○ AI` 아래 AI 기록 DB 7곳(피클·ChatGPT·클로드·뮤즈·젠스파크·버드·제미나이) 중 공식 기록은 6곳뿐입니다. 기록마다 DB를 나누니 누가 무엇을 썼는지 섞이지 않습니다(2026-12-30 확인).
-- **공식 사실(notion.com/help/add-members-admins-guests-and-groups, 2026-12-30 확인)** — 무료 플랜은 「비회원의 페이지 접근 요청」을 끌 수 없습니다. 끄는 설정(`Settings` → `Security`)은 Plus·Business부터입니다. 또 부모 페이지를 위탁하면 하위 페이지 접근이 따라오고, 빼려면 `Disconnect`를 누릅니다. 연결의 페이지 접근 관리(`Manage page access`)는 Enterprise 전용입니다.
+- **공식 사실(notion.com/help/add-members-admins-guests-and-groups, 2026-12-30 확인)** — 무료 플랜은 「비회원의 페이지 접근 요청」을 끌 수 없습니다. 끄는 설정(`Settings` → `Security`)은 Plus·Business부터입니다.
+- **공식 사실(notion.com/help/add-and-manage-connections-with-the-api · developers.notion.com, 2026-12-30 확인)** — 부모 페이지를 위탁하면 하위 페이지 접근이 따라오고, 빼려면 `Disconnect`를 누릅니다. 연결의 페이지 접근 관리(`Manage page access`)는 Enterprise 전용입니다.
 - **한 줄 원칙** — 연결도 사람처럼 페이지 단위로 — 붙일 페이지를 고르고, 안 붙일 페이지는 붙이지 않는다.
 
 *(슬라이드 6은 `not_found (사용 권한 없음)`으로 적었는데, 실제 화면 문구는 「이 페이지에 대한 사용 권한 없음」이고 `not_found`는 `notion` CLI 응답 코드입니다 — 같은 상황을 두 표현으로 합쳐 표기했습니다. 슬라이드 6의 적용 사례 3줄은 짧게 줄인 요약입니다.)*
