@@ -215,12 +215,12 @@ def subscribe_band():
   <div class="subscribe-copy">
     <p class="rubric"><span class="dot"></span>새 글 알림</p>
     <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
-    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
-      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록이다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드린다.</p>
   </div>
   <div class="subscribe-box">
     {form}
-    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있다.</p>
   </div>
 </div></section>'''
 
@@ -399,8 +399,8 @@ def contact_band():
     """내부 페이지 끝에 붙는 문의 띠. 홈의 contact 섹션과 같은 문구·같은 번호를 쓴다."""
     return f"""<section class="contact shell"><div>
   <h2>건축물 검토를 의뢰하려면</h2>
-  <p>정기점검과 감리는 사무소로 문의해 주세요.<br />
-  위반건축물 양성화는 무료 사전진단을 신청할 수 있습니다.</p>
+  <p>정기점검과 감리는 사무소로 문의해 주시기 바란다.<br />
+  위반건축물 양성화는 무료 사전진단을 신청할 수 있다.</p>
 </div>
 <div class="contact-actions">
   <a class="primary" href="{SITE['diagnosis_url']}">양성화 무료 진단 신청 <i aria-hidden="true">↗</i></a>
@@ -1284,13 +1284,13 @@ def page_about(posts):
     <h2 id="friends-title">미지안 친구들</h2>
     <p>도면을 그리고, 현장을 뛰고, 꼼꼼하게 검토하는 아홉 친구</p>
   </div></div>
-  <p class="friends-intro">미지안 건축사사무소의 식구들을 닮은 아홉 친구가 있습니다. 도면을 그리고, 현장을 뛰고, 하나하나 검토하고, 그림으로 설명합니다. 오늘도 미지안에서 일하고 있습니다.</p>
+  <p class="friends-intro">미지안 건축사사무소의 식구들을 닮은 아홉 친구가 있다. 도면을 그리고, 현장을 뛰고, 하나하나 검토하고, 그림으로 설명한다. 오늘도 미지안에서 일하고 있다.</p>
   <figure class="friends-lineup">
     <img src="/assets/friends/lineup.jpg?v=261229e" width="1344" height="756" alt="미지안 친구들 아홉 명이 나란히 선 모습 — 토끼 미지, 조랑말 포니, 아기 소 혜리, 아기 돼지 희야, 도넛 피그, 소년 화가 므즈, 올빼미 피티, 당나귀 로드, 캥거루 미나" loading="lazy" decoding="async">
     <figcaption>왼쪽부터 미지 · 포니 · 혜리 · 희야 · 피그 · 므즈 · 피티 · 로드 · 미나</figcaption>
   </figure>
   <ul class="friends-grid">{friend_cards}</ul>
-  <p class="friends-note">왼쪽부터 미지 · 포니 · 혜리 · 희야 · 피그 · 므즈 · 피티 · 로드 · 미나 — 미지안에서 함께 일하는 아홉 친구입니다.</p>
+  <p class="friends-note">왼쪽부터 미지 · 포니 · 혜리 · 희야 · 피그 · 므즈 · 피티 · 로드 · 미나 — 미지안에서 함께 일하는 아홉 친구다.</p>
 </div></section>
 
 """
@@ -1298,8 +1298,8 @@ def page_about(posts):
     body = page_hero(
         "About Migian",
         "원칙으로 짓고, 공정하게 지킵니다",
-        "미지안(美知安)은 아름다움과 앎, 그리고 편안함을 담은 이름입니다. "
-        "2020년 3월 문을 연 뒤 건축물의 안전과 가치를 지키는 일에서 AI 에이전트 활용까지 여섯 분야의 일을 해 왔습니다.",
+        "미지안(美知安)은 아름다움과 앎, 그리고 편안함을 담은 이름이다. "
+        "2020년 3월 문을 연 뒤 건축물의 안전과 가치를 지키는 일에서 AI 에이전트 활용까지 여섯 분야의 일을 해 왔다.",
     ) + "<main>" + f"""
 <section class="band"><div class="shell">
   <div class="letter">
@@ -1310,18 +1310,18 @@ def page_about(posts):
     </div>
     <div class="letter-body">
       <p class="letter-lead">안녕하세요. 미지안 건축사사무소 대표 건축사 서재원입니다.</p>
-      <p>미지안(美知安)의 세 글자에는 저의 일 기준이 담겨 있습니다.
+      <p>미지안(美知安)의 세 글자에는 저의 일 기준이 담겨 있다.
         <strong>美</strong>는 오래 보아도 좋은 건축, <strong>知</strong>는 법과 현장을 아는 전문성,
-        <strong>安</strong>은 쓰는 사람이 편안한 공간입니다. 이름에 담은 이 뜻을 매년의 현장에서
-        다시 확인하며 일해 왔습니다.</p>
+        <strong>安</strong>은 쓰는 사람이 편안한 공간이다. 이름에 담은 이 뜻을 매년의 현장에서
+        다시 확인하며 일해 왔다.</p>
       <p>반칙하지 않고, 원칙을 지키고, 공정하게 일하는 것. 2020년 3월 문을 연 뒤로 건축물 정기점검과
         관리계획서, 위반건축물 양성화, 해체계획서, 해체공사 감리와 석면 감리, 석면 설계, 설계 VE까지
-        건축물의 생애를 따라 일해 왔습니다.</p>
+        건축물의 생애를 따라 일해 왔다.</p>
       <p>2025년부터는 점검·검토 업무에 AI를 붙이는 일을 해 왔고, 그렇게 남긴 판단과 실수를 가리지 않고
         이 사이트의 <strong>AI·자동화</strong>, <strong>학술·연구 아카이브</strong>에 기록으로
-        쌓고 있습니다. 도구는 바뀌어도 기준은 그대로입니다.</p>
-      <p>맡겨 주신 건물 하나하나를 내 가족이 쓰는 건물처럼 정직하고 꼼꼼하게 살피겠습니다.
-        작은 의문도 편하게 문의해 주십시오.</p>
+        쌓고 있다. 도구는 바뀌어도 기준은 그대로다.</p>
+      <p>맡겨 주신 건물 하나하나를 내 가족이 쓰는 건물처럼 정직하고 꼼꼼하게 살피겠다.
+        작은 의문도 편하게 문의해 주시기 바란다.</p>
       <p class="letter-sign">미지안건축사사무소 대표 건축사 <strong>서재원</strong></p>
     </div>
   </div>
@@ -1330,12 +1330,12 @@ def page_about(posts):
 <section class="shell section">
   <div class="section-head"><div>
     <h2>이름의 의미</h2>
-    <p>美知安, 건축의 세 가지 요소를 담았습니다.</p>
+    <p>美知安, 건축의 세 가지 요소를 담았다.</p>
   </div></div>
   <div class="meaning-grid">{meaning_html}</div>
   <div class="meaning-notes">
-    <p><strong>미지(未知)</strong> · 아무도 가지 않은 길을 먼저 엽니다</p>
-    <p><strong>원칙(原則)</strong> · 반칙 없이, 공정하게 살핍니다</p>
+    <p><strong>미지(未知)</strong> · 아무도 가지 않은 길을 먼저 연다</p>
+    <p><strong>원칙(原則)</strong> · 반칙 없이, 공정하게 살핀다</p>
   </div>
 </section>
 
@@ -1343,7 +1343,7 @@ def page_about(posts):
 <section class="band"><div class="shell section">
   <div class="section-head"><div>
     <h2>숫자로 보는 미지안</h2>
-    <p>2020년 3월부터 2026년 10월까지 수행(착수) 기준입니다.</p>
+    <p>2020년 3월부터 2026년 10월까지 수행(착수) 기준이다.</p>
   </div></div>
   {stats_grid(STATS)}
 </div></section>
@@ -1359,7 +1359,7 @@ def page_about(posts):
 <section class="band"><div class="shell section">
   <div class="section-head"><div>
     <h2>수상 · 평가</h2>
-    <p>건축물관리 경진대회 최우수상 4회를 포함한 외부 기관의 평가입니다.</p>
+    <p>건축물관리 경진대회 최우수상 4회를 포함한 외부 기관의 평가다.</p>
   </div></div>
   <div class="table-wrap">
     <table class="info-table">
@@ -1372,7 +1372,7 @@ def page_about(posts):
 <section class="shell section">
   <div class="section-head"><div>
     <h2>사업 영역</h2>
-    <p>홈의 여섯 분야를 그대로 합니다. 분야의 이름을 누르면 그 분야의 기록으로 갑니다.</p>
+    <p>홈의 여섯 분야를 그대로 한다. 분야의 이름을 누르면 그 분야의 기록으로 간다.</p>
   </div></div>
   <dl class="field-list">{field_rows}</dl>
 </section>
@@ -1380,7 +1380,7 @@ def page_about(posts):
 <section class="band"><div class="shell section">
   <div class="section-head"><div>
     <h2>사무소 개요</h2>
-    <p>방문 상담은 사전에 전화나 이메일로 시간을 정해 주세요.</p>
+    <p>방문 상담은 사전에 전화나 이메일로 시간을 정해 주시기 바란다.</p>
   </div></div>
   <div class="table-wrap">
     <table class="info-table info-table-2col">
@@ -1422,10 +1422,10 @@ def page_about(posts):
 
 def page_contact(posts):
     steps = [
-        ("01", "문의", "무료 진단 신청 링크나 이메일, 전화로 건축물 정보를 알려 주세요."),
-        ("02", "자료 검토", "건축물대장·도면·이행강제금 내역 등 기초 자료를 확인합니다."),
-        ("03", "사전검토 의견", "가능성, 예상 절차, 비용의 큰 틀을 정리해 드립니다."),
-        ("04", "관할청 협의", "필요한 경우 관할 행정청 사전협의로 방향을 확정합니다."),
+        ("01", "문의", "무료 진단 신청 링크나 이메일, 전화로 건축물 정보를 알려 주시기 바란다."),
+        ("02", "자료 검토", "건축물대장·도면·이행강제금 내역 등 기초 자료를 확인한다."),
+        ("03", "사전검토 의견", "가능성, 예상 절차, 비용의 큰 틀을 정리해 드린다."),
+        ("04", "관할청 협의", "필요한 경우 관할 행정청 사전협의로 방향을 확정한다."),
     ]
     steps_html = "".join(
         f'<div class="step"><span class="step-num">{n}</span><h3>{esc(t)}</h3><p>{esc(d)}</p></div>'
@@ -1448,31 +1448,31 @@ def page_contact(posts):
         "Free diagnosis",
         "무료 진단·문의",
         "위반건축물 양성화부터 정기점검, 해체계획서와 감리, VE, AI 업무까지 — 지금 상태에서 무엇이 "
-        "가능한지 먼저 확인해 드립니다. 도면과 건축물대장만 있어도 방향을 가늠할 수 있습니다.",
+        "가능한가. 먼저 확인해 드린다. 도면과 건축물대장만 있어도 방향을 가늠할 수 있다.",
     ) + "<main>" + f"""
 <section class="band"><div class="shell section">
   <div class="contact-grid">
     <a class="contact-card contact-card-main" href="{SITE['diagnosis_url']}" target="_blank" rel="noopener">
       <p class="rubric"><span class="dot"></span>무료 진단 신청</p>
       <h2>위반건축물 양성화<br />무료 진단 신청하기</h2>
-      <p>건축물 정보와 궁금한 점을 남겨 주시면 검토 후 연락드립니다.</p>
+      <p>건축물 정보와 궁금한 점을 남겨 주시면 검토 후 연락드린다.</p>
       <span class="primary">신청 페이지로 이동 <i aria-hidden="true">↗</i></span>
     </a>
     <div class="contact-side">
       <div class="contact-card">
         <p class="rubric">전화</p>
         <h3><a href="tel:{SITE['tel']}">{SITE['tel']}</a></h3>
-        <p>평일 09:00~18:00. 통화가 어려우면 문자나 이메일로 남겨 주세요.</p>
+        <p>평일 09:00~18:00. 통화가 어려우면 문자나 이메일로 남겨 주시기 바란다.</p>
       </div>
       <div class="contact-card">
         <p class="rubric">이메일</p>
         <h3><a href="mailto:{SITE['email']}">{SITE['email']}</a></h3>
-        <p>자료를 첨부해 보내 주시면 더 정확하게 검토할 수 있습니다.</p>
+        <p>자료를 첨부해 보내 주시면 더 정확하게 검토할 수 있다.</p>
       </div>
       <div class="contact-card">
         <p class="rubric">사무소</p>
         <h3>{SITE['address_short']}</h3>
-        <p>방문 상담은 사전에 전화나 이메일로 시간을 정해 주세요.</p>
+        <p>방문 상담은 사전에 전화나 이메일로 시간을 정해 주시기 바란다.</p>
       </div>
     </div>
   </div>
@@ -1481,7 +1481,7 @@ def page_contact(posts):
 <section class="shell section">
   <div class="section-head"><div>
     <h2>이렇게 진행됩니다</h2>
-    <p>문의부터 사전검토 의견까지, 보통 자료가 갖춰지면 일주일 안에 정리해 드립니다.</p>
+    <p>문의부터 사전검토 의견까지, 보통 자료가 갖춰지면 일주일 안에 정리해 드린다.</p>
   </div></div>
   <div class="steps">{steps_html}</div>
 </section>
@@ -1489,7 +1489,7 @@ def page_contact(posts):
 <section class="band"><div class="shell section">
   <div class="section-head"><div>
     <h2>미리 준비해 주시면 좋은 자료</h2>
-    <p>모두 없어도 괜찮습니다. 있는 것부터 확인합니다.</p>
+    <p>모두 없어도 괜찮다. 있는 것부터 확인한다.</p>
   </div></div>
   <ul class="prep-list">{prep_html}</ul>
   <div class="table-wrap" style="margin-top:32px">
@@ -1510,7 +1510,7 @@ def page_contact(posts):
 <section class="shell section">
   <div class="section-head"><div>
     <h2>이런 일을 합니다</h2>
-    <p>홈의 여섯 분야입니다. 해당되는 일이 있으면 편하게 문의해 주세요.</p>
+    <p>홈의 여섯 분야다. 해당되는 일이 있으면 편하게 문의해 주시기 바란다.</p>
   </div></div>
   <dl class="field-list">{field_rows}</dl>
 </section>
@@ -1722,8 +1722,8 @@ def page_misc(posts):
   <div class="shell notfound">
     <p class="rubric"><span class="dot"></span>404</p>
     <h1>찾으시는 페이지가 없습니다.</h1>
-    <p>주소가 바뀌었거나 아직 올리지 않은 글일 수 있습니다. 사례·작업 노트에서 다시 찾아보시거나
-      사무소로 문의해 주세요.</p>
+    <p>주소가 바뀌었거나 아직 올리지 않은 글일 수 있다. 사례·작업 노트에서 다시 찾아보시거나
+      사무소로 문의해 주시기 바란다.</p>
     <div class="notfound-actions">
       <a class="primary" href="/">홈으로 <i aria-hidden="true">&rarr;</i></a>
       <a class="ghost" href="/blog/">사례·작업 노트</a>
