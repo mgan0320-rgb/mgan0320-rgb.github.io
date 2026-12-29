@@ -62,6 +62,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-01-ai-record-dbs/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ② — My Links 웹 클리핑 → 건축AI 도구 22편</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-02-my-links-clipping/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-02-my-links-clipping/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>크롬 웹 클리핑 `My Links` 29행(2026-12-30 실측)이 건축AI 도구 탐구 22편(그림 374장)과 전용 세부 탭으로 이어진 기록과 운영 규칙. `My Links (클리핑-크롬)` 29행, 4속성 구조(`이름`·`URL`·`태그`·`생성됨`), 링크 22행 분류, 직접 열어 본 22편 검증 노트와 4부 색인, 12-29 홈페이지 세부 탭 신설, 잘 걸리는 함정 3가지, 실전 운영 규칙 6개, 따라하기 5단계와 복사용 체크리스트를 담았습니다. 「노션 20편 플러스」 02 / 13 — 본편 20편을 마치고 여는 두 번째 플러스 편(데이터 편)입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-02-my-links-clipping/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>생애이력에 점검기한이 0000년 12월 24일로 찍혀 있었지만, 확인해 보니 0000년 미이행으로 0000년 재지정된 건이었고 관할 지자체의 촉구공문까지 온 ○○동 ○○아파트 사례입니다. 3월 16일 구청 통화로 확인하고 3월 23일 공문을 전달했으며, 6월 29일 정기점검 제출과 관리계획서 업무대행자 제출을 마쳤습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-34/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #35] 도면은 무량판이 아닌데 생애이력에 무량판 탭이 생겼다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-35/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-35/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>점검기한 5월 8일인 건의 1차 점검을 마친 뒤, 4월 9일 생애이력에 없던 '무량판 구조' 탭이 갑자기 들어왔지만 도면을 확인하니 무량판 구조가 아니었던 ○○동 ○○빌딩 사례입니다. 담당 주무관은 "무량판은 지정 때 주무관이 선택한다"며 탭을 삭제하고 다음 날 재지정하기로 했고, 4월 30일 생애이력 제출과 5월 21일 입금까지 마쳤습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-35/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
