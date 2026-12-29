@@ -50,65 +50,65 @@
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 소형 건축물의 소방 사각지대</a></li><li><a href="#sec2">2. 기존 단독경보형감지기의 한계 — 두 가지</a></li><li><a href="#sec3">3. 비화재보는 어디서 오는가</a></li><li><a href="#sec4">4. 논문의 제안 — 복합식 + 무선</a></li><li><a href="#sec5">5. 네 가지 감지 모드</a></li><li><a href="#sec6">6. 무선 일제 경보 — 전층경보방식</a></li><li><a href="#sec7">7. 국내와 일본의 형식승인 시험을 비교하면</a></li><li><a href="#sec8">8. 시험·실험 결과 — 정직하게 적을 것</a></li><li><a href="#sec9">9. 무선 규격과 현장 적용</a></li><li><a href="#sec10">10. 제언 ① — 무선성능시험기준과 검정기술기준 제정</a></li><li><a href="#sec11">11. 제언 ② — 설치 기준 명문화와 비용 절감</a></li><li><a href="#sec12">숫자로 보면</a></li><li><a href="#sec13">근거·한계</a></li></ol></nav>
       <div class="post-body">
-        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
-<p>단독경보형감지기는 값이 싸고 전기도 따로 필요 없어 널리 보급됐습니다. 그런데 이 감지기에 사는 사람들을 괴롭히는 말이 있습니다. <strong>비화재보</strong> — 불이 나지 않았는데 우는 경보입니다. 조리할 때, 샤워할 때, 담배를 필 때 울립니다. 몇 번 울고 나면 사람들은 경보기를 천장에서 떼어 내거나 건전지를 뺍니다. 그러면 화재는 경보가 없는 집에서 납니다.</p>
-<p>이 글은 NotebookLM 노트북 「무선 복합식 단독경보형감지기의 비화재보 방지 연구」(소스 1개)를 정리한 기록입니다. 노트북에는 2012년 6월 ○○대학교 도시과학대학원 방재공학과 석사학위논문 한 편이 들어 있습니다. 2026-12-23 그 논문을 소스 범위 안에서 다시 읽고 요약했습니다.</p>
+        <p>한밤중에 경보가 운다. 불이 아니다. 조리하는 연기다, 샤워하는 수증기다. 몇 번이나 울고 나면 사람은 천장에서 감지기를 떼어 낸다. 그러면 그 집에는 경보가 없는 것과 같다. 경보가 거짓말하지 않게 하려면 무엇이 필요한가.</p>
+<p>단독경보형감지기는 값이 싸고 전기도 따로 필요 없어 널리 보급됐다. 그런데 이 감지기에 사는 사람들을 괴롭히는 말이 있다. <strong>비화재보</strong> — 불이 나지 않았는데 우는 경보다. 조리할 때, 샤워할 때, 담배를 필 때 울린다. 몇 번 울고 나면 사람들은 경보기를 천장에서 떼어 내거나 건전지를 뺀다. 그러면 화재는 경보가 없는 집에서 난다.</p>
+<p>이 글은 NotebookLM 노트북 「무선 복합식 단독경보형감지기의 비화재보 방지 연구」(소스 1개)를 정리한 기록이다. 노트북에는 2012년 6월 ○○대학교 도시과학대학원 방재공학과 석사학위논문 한 편이 들어 있다. 2026-12-23 그 논문을 소스 범위 안에서 다시 읽고 요약했다.</p>
 <blockquote><p><strong>꺼 버리는 경보는 없는 경보와 같다.</strong></p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/cover.jpg" alt="표지 — 무선 복합식 단독경보형감지기와 비화재보" loading="lazy" decoding="async" /></button><figcaption>표지 — 무선 복합식 단독경보형감지기와 비화재보</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-01.jpg" alt="슬라이드 1 — 소형 건축물의 소방 사각지대" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 소형 건축물의 소방 사각지대</figcaption></figure>
 <h2 id="sec1">1. 소형 건축물의 소방 사각지대</h2>
-<p>논문이 짚는 출발점은 소형 건축물입니다. 연립주택, 다세대주택, 모델하우스, 소형 개인 주택처럼 <strong>소방 법규가 미치지 않거나 소방시설이 면제·제한되는 곳</strong>에서 화재가 자주 납니다. 큰 건물일수록 법이 촘촘하고, 작은 집일수록 법이 비어 있습니다.</p>
+<p>논문이 짚는 출발점은 소형 건축물이다. 연립주택, 다세대주택, 모델하우스, 소형 개인 주택처럼 <strong>소방 법규가 미치지 않거나 소방시설이 면제·제한되는 곳</strong>에서 화재가 자주 난다. 큰 건물일수록 법이 촘촘하고, 작은 집일수록 법이 비어 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-02.jpg" alt="슬라이드 2 — 기존 단독경보형감지기의 한계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 기존 단독경보형감지기의 한계</figcaption></figure>
 <h2 id="sec2">2. 기존 단독경보형감지기의 한계 — 두 가지</h2>
-<p>논문은 기존 감지기의 한계를 두 갈래로 봅니다.</p>
-<p>첫째, <strong>개별 경보</strong>입니다. 단독경보형감지기는 자체 전원으로 자기 자리에서만 울립니다. 옆 방이나 아래층에서 울려도 들리지 않아 피난이 지연됩니다.</p>
-<p>둘째, <strong>단일 센서</strong>입니다. 열만, 또는 연기만 감지하는 감지기는 주거·공장 환경에서 비화재보가 잦거나, 반대로 화재를 조기에 감지하지 못합니다.</p>
+<p>논문은 기존 감지기의 한계를 두 갈래로 본다.</p>
+<p>첫째, <strong>개별 경보</strong>이다. 단독경보형감지기는 자체 전원으로 자기 자리에서만 울린다. 옆 방이나 아래층에서 울려도 들리지 않아 피난이 지연된다.</p>
+<p>둘째, <strong>단일 센서</strong>이다. 열만, 또는 연기만 감지하는 감지기는 주거·공장 환경에서 비화재보가 잦거나, 반대로 화재를 조기에 감지하지 못한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-03.jpg" alt="슬라이드 3 — 비화재보란 무엇인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 비화재보란 무엇인가</figcaption></figure>
 <h2 id="sec3">3. 비화재보는 어디서 오는가</h2>
-<p>논문은 비화재보 원인을 실생활에서 모읍니다.</p>
+<p>논문은 비화재보 원인을 실생활에서 모은다.</p>
 <ul><li><strong>조리 열·연기</strong> — 취사 시 수증기, 거실에서 고기를 구워 먹는 주거문화</li><li><strong>담배연기</strong> — 환기가 잘 되지 않는 공간에서 머무름</li><li><strong>배기가스·열·연기</strong> — 자동차, 공업용 기계</li><li><strong>태양열</strong>, 공조기 바람</li><li><strong>공사 분진, 습기, 먼지</strong></li><li><strong>전선 합선·단선, 감지기 손상</strong></li></ul>
-<p>여기에 <strong>경년변화</strong>가 더해집니다. 논문이 인용한 외국 보고서에 따르면 설치 후 10년이 지난 감지기는 5년 정도 된 감지기보다 불량률이 약 <strong>25%</strong> 높습니다. 낡은 감지기는 더 자주, 그리고 더 예측할 수 없게 웁니다.</p>
+<p>여기에 <strong>경년변화</strong>가 더해진다. 논문이 인용한 외국 보고서에 따르면 설치 후 10년이 지난 감지기는 5년 정도 된 감지기보다 불량률이 약 <strong>25%</strong> 높다. 낡은 감지기는 더 자주, 그리고 더 예측할 수 없게 운다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-04.jpg" alt="슬라이드 4 — 제안하는 감지기" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 제안하는 감지기</figcaption></figure>
 <h2 id="sec4">4. 논문의 제안 — 복합식 + 무선</h2>
-<p>논문이 제안하는 감지기는 다음 부품을 한 몸에 넣은 것입니다.</p>
+<p>논문이 제안하는 감지기는 다음 부품을 한 몸에 넣은 것이다.</p>
 <ul><li><strong>열 감지센서 + 연기 감지센서</strong></li><li>자체 전원용 <strong>축전지</strong>, <strong>경보부</strong></li><li><strong>무선 송·수신 모듈</strong>(인터페이스)</li><li><strong>감지모드 선택스위치</strong></li></ul>
-<p>핵심은 선택스위치입니다. 같은 감지기로 공간의 성격에 맞는 모드를 고를 수 있게 했습니다.</p>
+<p>핵심은 선택스위치다. 같은 감지기로 공간의 성격에 맞는 모드를 고를 수 있게 했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-05.jpg" alt="슬라이드 5 — 네 가지 감지 모드" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 네 가지 감지 모드</figcaption></figure>
 <h2 id="sec5">5. 네 가지 감지 모드</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>모드</th><th>동작</th><th>쓰는 곳</th></tr></thead><tbody><tr><td>① 열</td><td>열을 감지하면 경보</td><td>연기가 적은 공간</td></tr><tr><td>② 연기</td><td>연기를 감지하면 경보</td><td>일반 공간</td></tr><tr><td>③ 열 또는 연기(OR)</td><td>둘 중 하나만 감지돼도 경보</td><td>사무실 등 조기 경보가 필요한 곳</td></tr><tr><td>④ 열 그리고 연기(AND)</td><td>둘 다 감지돼야 경보</td><td>비화재보 우려가 높은 공장 등</td></tr></tbody></table></div>
-<p>OR은 <strong>조기 경보</strong>를, AND는 <strong>비화재보 차단</strong>을 맡습니다. 두 감지 요소를 직렬로 묶어 둘 다 확인될 때만 울리는 방식이 AND이고, 병렬로 두어 하나만 감지돼도 울리는 방식이 OR입니다.</p>
+<p>OR은 <strong>조기 경보</strong>를, AND는 <strong>비화재보 차단</strong>을 맡는다. 두 감지 요소를 직렬로 묶어 둘 다 확인될 때만 울리는 방식이 AND이고, 병렬로 두어 하나만 감지돼도 울리는 방식이 OR이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-06.jpg" alt="슬라이드 6 — 무선 일제 경보: 전층경보방식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 무선 일제 경보: 전층경보방식</figcaption></figure>
 <h2 id="sec6">6. 무선 일제 경보 — 전층경보방식</h2>
-<p>두 번째 핵심은 무선 연동입니다. 각 감지기에 송신모듈과 수신모듈을 함께 넣어, 한 실(예: 102호)에서 화재 신호가 들어오면 인접한 실(예: 201·202호)의 감지기에도 무선으로 신호를 보내 <strong>동시에 부저를 울리게</strong> 합니다. 논문은 이를 전층경보방식·일제 경보방식이라고 부릅니다. 하나가 울리면 건물 전체가 함께 울리는 구조입니다.</p>
+<p>두 번째 핵심은 무선 연동이다. 각 감지기에 송신모듈과 수신모듈을 함께 넣어, 한 실(예: 102호)에서 화재 신호가 들어오면 인접한 실(예: 201·202호)의 감지기에도 무선으로 신호를 보내 <strong>동시에 부저를 울리게</strong> 한다. 논문은 이를 전층경보방식·일제 경보방식이라고 부른다. 하나가 울리면 건물 전체가 함께 울리는 구조다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-07.jpg" alt="슬라이드 7 — 국내와 일본의 형식승인 시험" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 국내와 일본의 형식승인 시험</figcaption></figure>
 <h2 id="sec7">7. 국내와 일본의 형식승인 시험을 비교하면</h2>
-<p>논문은 연기식 단독경보형감지기의 형식승인 시험을 국내와 일본 기준으로 나란히 놓았습니다.</p>
+<p>논문은 연기식 단독경보형감지기의 형식승인 시험을 국내와 일본 기준으로 나란히 놓았다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>시험·기능</th><th>국내</th><th>일본</th></tr></thead><tbody><tr><td>습도시험</td><td>40±2℃ / 93±3%RH, 통전 4일·정전 21일</td><td>40±2℃ / 95%RH, 통전 4일</td></tr><tr><td>부식시험</td><td>있음</td><td>—</td></tr><tr><td>분진시험</td><td>있음</td><td>없음</td></tr><tr><td>전자파 내성</td><td>있음(IEC 61000-4-3, 4-6, 4-2, 4-4 등)</td><td>없음</td></tr><tr><td>소비전류 측정</td><td>없음</td><td>이벤트별 있음</td></tr><tr><td>자동시험</td><td>없음</td><td>스모크체임버 이상, 수발광소자 단선·단락 시 고장경보</td></tr></tbody></table></div>
-<p>표에서 보이는 차이는 서로의 빈칸입니다. 국내는 환경 시험은 촘촘하지만 <strong>소비전류 측정과 자동시험 기능</strong>이 없고, 일본은 그 둘이 있는 대신 분진·전자파 내성 시험이 없습니다.</p>
-<p>또 하나, 단독경보형감지기의 <strong>비화재보 배제(비작동) 평가 조건</strong>은 세 가지입니다. 이온화식 감지기 기류 인가, 진동·충격·스위치 개폐·전압변동 같은 기계적·전기적 작용, 조명기구의 빛·자외선·전자계 인가 시 작동하지 않아야 합니다.</p>
+<p>표에서 보이는 차이는 서로의 빈칸이다. 국내는 환경 시험은 촘촘하지만 <strong>소비전류 측정과 자동시험 기능</strong>이 없고, 일본은 그 둘이 있는 대신 분진·전자파 내성 시험이 없다.</p>
+<p>또 하나, 단독경보형감지기의 <strong>비화재보 배제(비작동) 평가 조건</strong>은 세 가지다. 이온화식 감지기 기류 인가, 진동·충격·스위치 개폐·전압변동 같은 기계적·전기적 작용, 조명기구의 빛·자외선·전자계 인가 시 작동하지 않아야 한다.</p>
 <h2 id="sec8">8. 시험·실험 결과 — 정직하게 적을 것</h2>
-<p>이 논문을 읽을 때 꼭 알아야 할 점이 있습니다. <strong>논문에는 저자가 제안한 시제품을 제작해 실제 화재·비화재보 성능(감지 시간, 비화재보 감소율 등)을 측정한 자체 실험 방법이나 결과 수치가 없습니다.</strong> 제4장 '결과 분석'은 기존·무선·복합식 감지기의 구조와 동작원리를 1~6단계로 정리한 내용입니다.</p>
-<p>그래서 이 연구는 <strong>제안과 기준 비교</strong>까지입니다. &quot;이 감지기가 실제로 비화재보를 몇 % 줄인다&quot;는 수치는 논문에 없는 만큼 이 글에도 적지 않았습니다.</p>
+<p>이 논문을 읽을 때 꼭 알아야 할 점이 있다. <strong>논문에는 저자가 제안한 시제품을 제작해 실제 화재·비화재보 성능(감지 시간, 비화재보 감소율 등)을 측정한 자체 실험 방법이나 결과 수치가 없다.</strong> 제4장 '결과 분석'은 기존·무선·복합식 감지기의 구조와 동작원리를 1~6단계로 정리한 내용이다.</p>
+<p>그래서 이 연구는 <strong>제안과 기준 비교</strong>까지다. &quot;이 감지기가 실제로 비화재보를 몇 % 줄인다&quot;는 수치는 논문에 없는 만큼 이 글에도 적지 않았다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-08.jpg" alt="슬라이드 8 — 시험·실험 결과의 범위" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 시험·실험 결과의 범위</figcaption></figure>
 <h2 id="sec9">9. 무선 규격과 현장 적용</h2>
-<p>논문은 무선화재감지기의 성능시험 체계도 정리합니다.</p>
+<p>논문은 무선화재감지기의 성능시험 체계도 정리한다.</p>
 <ol><li><strong>무선기기 성능인증</strong> — 전파연구소 형식승인</li><li><strong>화재감지기 성능시험</strong> — 한국소방산업기술원 검정기술기준</li><li><strong>현장 성능시험</strong> — 실제 대상물에서 전파 도달거리·감도특성 확인</li></ol>
-<p>문제는 2012년 논문 시점에 국내에서 무선기기 성능시험에 합격하고도 <strong>화재안전기준과 검정기술기준이 제정되지 않은 상태</strong>였다는 점입니다.</p>
+<p>문제는 2012년 논문 시점에 국내에서 무선기기 성능시험에 합격하고도 <strong>화재안전기준과 검정기술기준이 제정되지 않은 상태</strong>였다는 점이다.</p>
 <ul><li>제안 모델 및 국내 특정소출력 통신방식: <strong>447.275MHz</strong> 또는 ZigBee</li><li>2400~2483.5MHz 대역 규격 예시: 주파수 허용편차 ±50×10⁻⁶ 이하, 안테나 이득 6dBi 이하, 최대 전력밀도 10mW 이하, 채널 점유대역폭 5MHz 이하 등</li><li>국외 사례: 게이트웨이당 최대 <strong>30개</strong> 연결, 건물 내 도달거리 <strong>40m</strong>, 배터리 2개로 <strong>5년 이상</strong> 사용</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-09.jpg" alt="슬라이드 9 — 무선 규격과 현장 적용" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 무선 규격과 현장 적용</figcaption></figure>
 <h2 id="sec10">10. 제언 ① — 무선성능시험기준과 검정기술기준 제정</h2>
-<p>논문이 제안하는 첫 번째 제언은 기준 만들기입니다. 단독경보형감지기의 무선연동에 관한 <strong>무선성능시험기준</strong>을 제정하고, 검정기술기준을 만들 때 다음을 고려해야 한다고 적었습니다.</p>
+<p>논문이 제안하는 첫 번째 제언은 기준 만들기다. 단독경보형감지기의 무선연동에 관한 <strong>무선성능시험기준</strong>을 제정하고, 검정기술기준을 만들 때 다음을 고려해야 한다고 적었다.</p>
 <ul><li>무선 감도, 주파수 운용방식, 데이터 전송률</li><li>위치 인식률, 전송방식, 기기 간 간섭도</li><li>작동 소비전력의 최소화</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-10.jpg" alt="슬라이드 10 — 제언 ① 무선성능시험기준·검정기술기준 제정" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 제언 ① 무선성능시험기준·검정기술기준 제정</figcaption></figure>
 <h2 id="sec11">11. 제언 ② — 설치 기준 명문화와 비용 절감</h2>
-<p>두 번째 제언은 설치 기준입니다.</p>
+<p>두 번째 제언은 설치 기준이다.</p>
 <ul><li>감지기의 <strong>설치장소와 설치위치</strong>를 명문화하도록 국가화재안전기준과 사용자 매뉴얼을 마련</li><li>현장 여건에 따라 감도를 조정하거나 설치 제외 장소를 배제하는 관리</li><li>대형 건축물의 스프링클러·이산화탄소·청정소화약제·분말소화설비에 적용하면 <strong>교차회로방식</strong>으로 구성하지 않아도 되어 감지기 설치 수량을 <strong>절반</strong>으로 줄이고 시공 편의성과 시공비를 절약</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-11.jpg" alt="슬라이드 11 — 제언 ② 설치 기준 명문화와 비용 절감" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 제언 ② 설치 기준 명문화와 비용 절감</figcaption></figure>
 <h2 id="sec12">숫자로 보면</h2>
 <ul><li><strong>2012년 6월</strong> — 논문 발행 시점</li><li><strong>4가지</strong> — 감지 모드(열·연기·OR·AND)</li><li><strong>25%</strong> — 10년 경과 감지기의 불량률 증가(외국 보고서 인용)</li><li><strong>447.275MHz</strong> — 제안 모델·국내 특정소출력 주파수</li><li><strong>40m · 30개 · 5년</strong> — 국외 무선 감지기 사례(도달거리·게이트웨이당 연결·배터리)</li><li><strong>1/2</strong> — 대형 건축물에 적용할 때 줄어드는 감지기 수량</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/research-wireless-detector-nuisance-alarm/slide-12.jpg" alt="슬라이드 12 — 마무리: 경보가 거짓말하지 않게" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 마무리: 경보가 거짓말하지 않게</figcaption></figure>
 <h2 id="sec13">근거·한계</h2>
-<ul><li>이 글은 2026-12-23 브라우저로 NotebookLM 노트북 「무선 복합식 단독경보형감지기의 비화재보 방지 연구」(소스 1개)를 열고, 그 안의 2012년 6월 ○○대학교 방재공학 석사학위논문을 노트북이 소스 범위 안에서 요약한 내용에 근거해 썼습니다.</li><li>노트북에는 이전 대화 기록이 없어 이번에 새로 질의해 받은 요약(① 목적·대상 ② 비화재보 원인·시험 방법·수치 ③ 개선방안)을 사용했습니다.</li><li><strong>논문에 시제품 실험·측정 수치는 없습니다.</strong> 감지 시간, 비화재보 감소율 같은 성능 수치는 원문에 없다고 노트북이 명시했으므로 이 글에도 쓰지 않았습니다.</li><li>학교명·저자명은 비식별로 적지 않았습니다. 형식승인 시험 항목(습도·분진·전자파 등)과 무선 규격 수치는 논문에 인용된 기준값입니다.</li><li>이 논문은 2012년 자료로, 그 사이 무선 감지기 관련 기준과 제품 환경이 달라졌을 수 있습니다. 최신 화재안전기준(KFSC)과 검정기술기준 원문 대조가 다음 과제입니다.</li></ul>
+<ul><li>이 글은 2026-12-23 브라우저로 NotebookLM 노트북 「무선 복합식 단독경보형감지기의 비화재보 방지 연구」(소스 1개)를 열고, 그 안의 2012년 6월 ○○대학교 방재공학 석사학위논문을 노트북이 소스 범위 안에서 요약한 내용에 근거해 썼다.</li><li>노트북에는 이전 대화 기록이 없어 이번에 새로 질의해 받은 요약(① 목적·대상 ② 비화재보 원인·시험 방법·수치 ③ 개선방안)을 사용했다.</li><li><strong>논문에 시제품 실험·측정 수치는 없다.</strong> 감지 시간, 비화재보 감소율 같은 성능 수치는 원문에 없다고 노트북이 명시했으므로 이 글에도 쓰지 않았다.</li><li>학교명·저자명은 비식별로 적지 않았다. 형식승인 시험 항목(습도·분진·전자파 등)과 무선 규격 수치는 논문에 인용된 기준값이다.</li><li>이 논문은 2012년 자료로, 그 사이 무선 감지기 관련 기준과 제품 환경이 달라졌을 수 있다. 최신 화재안전기준(KFSC)과 검정기술기준 원문 대조가 다음 과제다.</li></ul>
       </div>
       <div class="post-tags"><span class="tag">#단독경보형감지기</span><span class="tag">#비화재보</span><span class="tag">#무선연동</span><span class="tag">#복합식감지기</span><span class="tag">#주거용화재</span><span class="tag">#형식승인</span><span class="tag">#화재안전기준</span><span class="tag">#전층경보</span></div>
       <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="research-wireless-detector-nuisance-alarm" data-title="&quot;[연구 아카이브 ②] 무선 복합식 단독경보형감지기와 비화재보 — 경보가 거짓말하지 않게 만드는 네 가지 모드&quot;">
