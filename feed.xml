@@ -134,6 +134,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-09-export-zip-copy/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ⑩ — 「Not shared」가 뜰 때 1분 점검표</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-10-not-shared-checklist/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-10-not-shared-checklist/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>`내 회의` DB가 링크에서 1분 29초 만에 열린 실제 사례와 `○○ 업무일정 v.02` 미공유 보기 4개 실측(2026-12-30), 연결 상속 규칙·ID 구분·6단계 점검표.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-10-not-shared-checklist/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>사용승인 20년 경과 건축물의 최초 정기점검에서 콘크리트 비파괴강도 등 추가 구조점검이 필요했지만, 대상 동이 지상 2층 경량철골구조여서 콘크리트 비파괴검사 자체가 불가능했던 사례입니다. 학원 운영 중이라 내부 마감 해체도 못 한 채, 보고서 종합의견에 「노후 건축물(구조20년) 구조 점검 특이사항」으로 사유를 명시하고 구조적 상태는 양호로 판단해 4월 7일 보고를 마쳤습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-26/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #27] 연결통로 캐노피 2개소, 입주사 5곳의 서명이 없어 멈춘 합법화 — 보고서에 적는 법</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-27/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-27/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>4층 연결통로 캐노피 지붕 2개소가 사용승인도면과 달라 건폐율·용적률·외부형태 위반으로 판단된 ○○ 단지 사례입니다. 관리단은 입주사 전원 서명으로 합법화를 추진했지만 5개 사의 서명을 받지 못해 멈췄고, 점검기관은 관리자 청문으로 확인한 내용과 스프링클러 설치, 허가권자 협의 경과를 설명자료로 남겨 4월 17일 제출했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-27/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
