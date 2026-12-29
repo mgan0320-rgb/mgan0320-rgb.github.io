@@ -107,6 +107,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-11-dashboard/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 ⑫ — 노션 AI &amp; 에이전트</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-12-notion-ai-agent/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-12-notion-ai-agent/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>드라프터·현장 대리인·직인 비유로 노션 AI의 세 얼굴(노션 에이전트·AI 블록·자동 채우기)과 맞춤 에이전트, 플랜별 범위(Free·Plus 무료 체험, Business·Enterprise 좌석당 매달 Standard 1,500 + Select 500 크레딧), 미지안 실제 맥락(일정관리 709행·Project 53건·업무 기록 24행·정기점검 기록 52행·AI 기록 DB 6곳 1,112행·5분 동기화는 노션 밖의 예약), /database DB 설계 프롬프트, AI 자동 채우기(Autofill), 노션 에이전트, 자주 하는 실수 3가지, 따라하기 5단계, 프롬프트 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 12편입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-12-notion-ai-agent/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>1차 점검에서 옥상 방수, 옥상조경, 계단 방화문, 학원 앞 적치물, 도로경계선 등 여러 항목에서 도면과 현장이 다른 부분이 확인된 ○○동 ○○빌딩 사례입니다. 특히 옥상 방수를 보수했는데도 표면이 버석거리고 옥상조경이 모두 없어졌습니다(누수로 제거 추정). 4월 2일 1차 점검 뒤 5월 8일 생애이력 제출·보고서 택배로 마쳤고, 보고서 세부 문구와 후속 협의는 회의 기록에서 확인되지 않습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-44/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #45] 도면에 없는 옥상조경이 옥상에 있다 — 확인할 수 없을 때 어떻게 쓰나</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-45/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-45/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>사용승인도면과 현황도에는 옥상조경이 설치되어 있지 않은데 현장에는 옥상조경과 구조물이 있었던 ○○구 ○○동 ○○빌딩 사례입니다. 벽을 뚫어 문을 낸 흔적(승강기 기계실 사용 의심) 등 위반 의심이 여러 군데였고, 구조 하중상 위법으로 볼 수 있어 "구조 용도변경" 항목에 기재했습니다. 5월 8일 관할 구청 담당자는 "밀려 있는 게 많아 순차 처리 중"이라며 아직 제출완료 상태가 아니라고 했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-45/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
