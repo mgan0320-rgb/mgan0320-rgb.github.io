@@ -53,6 +53,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-20-public-pages-homepage/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ① — 노션 AI 기록 DB 7곳</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-01-ai-record-dbs/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-01-ai-record-dbs/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>여섯 AI의 일지를 같은 7칸 공통 스키마로 쌓는 구조 — 공식 6곳 1,133행 + 뮤즈 45행 = 7곳 1,178행(2026-12-30 02:25 실측)과 `[YYMMDD]` 규칙, 피클 1시간 자동 기록을 해부합니다. 7곳 실측 현황, 7속성 구조, 중복 방지·기존 선택지 원칙 6가지, AI별 기록법, 발행 후보 145행과 홈페이지 연결, 자주 하는 실수 3가지, 따라하기 5단계와 복사용 체크리스트를 담았습니다. 「노션 20편 플러스」 01 / 13 — 본편 20편을 마치고 여는 첫 번째 플러스 편(데이터 편)입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-01-ai-record-dbs/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>점검기한 5월 8일인 건의 1차 점검을 마친 뒤, 4월 9일 생애이력에 없던 '무량판 구조' 탭이 갑자기 들어왔지만 도면을 확인하니 무량판 구조가 아니었던 ○○동 ○○빌딩 사례입니다. 담당 주무관은 "무량판은 지정 때 주무관이 선택한다"며 탭을 삭제하고 다음 날 재지정하기로 했고, 4월 30일 생애이력 제출과 5월 21일 입금까지 마쳤습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-35/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #36] 대장에 없던 지하 무량판, 구조도면에서 발견</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-36/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-36/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>설계개요와 구조도면을 보니 지하층이 무량판 구조였는데 건축물대장에 기록이 없어 생애이력에도 빠져 있던 ○○동 ○○오피스텔 사례입니다. 2025년 1월 1일 개정으로 이번 점검부터 대상이 된 무량판 구조를 두고 11월 12일 국토안전관리원에 문의하고 11월 13일 주무관과 협의해, 이번엔 육안점검만 하고 차기 정기점검에 반영하기로 했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-36/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
