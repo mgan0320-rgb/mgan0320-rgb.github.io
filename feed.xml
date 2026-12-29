@@ -35,6 +35,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-03-templates-and-style/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 ④ — 단축키 20 · 검색 · 버전 기록</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-04-shortcuts-search-history/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-04-shortcuts-search-history/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>노션을 빠르게 쓰고 되찾는 기본기 — 마크다운 즉석 서식 7개, 문서 편집 7개, 이동·화면·생성 6개로 단축키 20개를 손에 붙이고, Ctrl/Cmd+P 빠른 검색 필터 3가지, 페이지 기록(버전 기록)과 30일 휴지통으로 잃은 것을 되찾는 법, 하루 5분 루틴과 1부 초급 완주 지도를 정리했습니다. 건축사의 노션 20편 중 4편입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-04-shortcuts-search-history/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</guid>
@@ -537,15 +546,6 @@
     <category>AI·자동화</category>
     <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ③편. TestFit은 대지에 건물을 자동으로 앉혀 용적률·세대수·주차대수·수익을 분 단위로 비교하는 미국 댈러스의 부동산 사업성 플랫폼입니다. 비로그인으로 홈페이지의 Urban Planner 인터랙티브 데모를 직접 움직여 본 실사 캡처 4장과 함께, 유료·무료 구분(무료 체험 없음, Urban Planner $75/월부터)과 기본 사용법 5단계를 쉽게 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-03-testfit/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[건축AI 도구 탐구 ④] Archistar — 호주 땅의 규제·위험·수익성과 생성 설계를 한 화면에</title>
-    <link>https://mgan0320-rgb.github.io/posts/ai-tool-explore-04-archistar/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-tool-explore-04-archistar/</guid>
-    <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-    <category>AI·자동화</category>
-    <description>건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ④편. Archistar는 호주 전역 필지의 조닝·위험·사업성·수익률을 한 화면에 보여 주고 코드를 반영한 개념 설계를 생성하는 호주 시드니의 부동산 AI 플랫폼입니다. 비로그인으로 공개된 공식 홈페이지·제품·요금 페이지를 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(Free부터, Basic A$95/월)과 기본 사용법 5단계를 쉽게 정리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-04-archistar/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
