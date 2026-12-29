@@ -98,6 +98,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-05-5ai-chatroom-db/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ⑥ — ○○ 업무일정 v.02 오피스 대시보드 해부(4구역)</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-06-v02-dashboard-4zones/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-06-v02-dashboard-4zones/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>`○○ 업무일정 v.02` 4구역 배치와 DB 보기 7개 실측(2026-12-30), `일정관리` 709행·`Project` 53행·연결 미공유 보기 4개의 구조와 본편 ⑪과의 차이.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-06-v02-dashboard-4zones/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 플러스 ⑦ — AI델꼬 '내 AI 업무방' 대화 30건을 노션에(매일 21시 자동 저장)</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-plus-07-ai-delkko-30-log/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-07-ai-delkko-30-log/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>실제 구조는 무량판이 아닌데 생애이력관리시스템에 무량판구조 점검 항목(탭)이 생겨, 지정권자·시스템 담당자에게 문의한 결과 삭제가 불가하다는 안내를 받은 ○○ 스포츠센터 사례입니다. 도면으로 확인한 사실(무량판 구조 아님·무량판 점검 미시행)을 비고란에 명시하고 항목은 "적합"으로 제출해 6월 25일 발송했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-29/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #30] "○○동 미점검"이라는 시청 전화 — 밀린 정기점검과 관리계획서를 한 번에</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-30/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-30/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>점검기한이 지나도록 점검이 되지 않아 관할 지자체에서 "○○동 미점검"이라며 전화가 온 ○○ 상가 사례입니다. 2월 24일 전화를 받고 3월 4일 1차 점검·3월 26일 2차 점검을 마쳐 생애이력을 4월 1일 제출하고, 관리계획서는 제출 예정일(4월 10일)을 보고서에 적어 피난안내도와 함께 4월 10일 마무리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-30/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
