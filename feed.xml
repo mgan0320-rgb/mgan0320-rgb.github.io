@@ -6,7 +6,16 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>건축사의 노션 ⑯ — 회의록·현장 기록·보고서</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-16-meeting-notes-reports/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-16-meeting-notes-reports/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>회의는 기억이 아니라 기록으로 — 회의록 템플릿(참석·결정·할 일 세 칸)과 업무 기록 24행·정기점검 기록 52행·○○ 업무일지 날짜 제목 93개·🥒 피클 기록 291행(1시간 자동 기록), 메모·음성 → 보고서 초안 6단계와 Notion Notetaker 공식 사실, 자주 하는 실수 3가지, 따라하기 6단계와 복사용 템플릿 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 16편(5부 심화 두 번째 편)입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-16-meeting-notes-reports/cover.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>점검기한 11월 16일인 60,000㎡ 이상 대형 상가로 정기점검과 관리계획서를 함께 진행했는데, 소유자 인증이 불가능해 제출을 소유자 명의로 할 수 없어 "업무대행자로 제출"하기로 협의한 ○○동 ○○상가 사례입니다. 11월 2일 위임장 양식을 준비하고 11월 20일 생애이력 제출·택배 발송까지 마쳤습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-40/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #41] 3년 전엔 이 가격이 아니었다 — 구조 20년이 바꾼 견적과 기한</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-41/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-41/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>점검기한이 4월 19일인데 3월 16일까지 관리자 연락이 없었고 4월 2일에서야 연락이 된 ○○동 ○○빌딩 사례입니다. 4월 3일 보낸 견적은 구조 20년 점검(추가) 때문에 3년 전과 차이가 커 관리자가 가격을 깎아 달라고 했고, 관리계획서는 미수립이라 진행하지 않았습니다. 4월 30일 기한을 넘긴 1차 점검 뒤 6월 4일 보고서를 택배로 보내 마무리했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-41/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
