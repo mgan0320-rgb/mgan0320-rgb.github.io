@@ -98,6 +98,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-10-worklog-records/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 ⑪ — 대시보드 완성</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-11-dashboard/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-11-dashboard/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>공정표 판·표제란·현장 안내판 비유로 미지안 업무일정 v.02 홈 대시보드 한 장의 구조, ● 오늘/월별 할 일 2단(오늘 4건·이번 주 14건·12-29~01-31 41건·날짜 빈 행 9건), ● 캘린더 탭 2개(미지안·프로젝트), Project DB 53건(상태 7개·프로젝트 타입 11개·진행기간 23행), 마감 추적(마감일 3건·계약완료 10건·일정관리 709행), 대시보드가 거는 문과 기록 DB(업무 기록 24행·정기점검 기록 52행), 자주 하는 실수 3가지, 따라하기, 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 11편입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-11-dashboard/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>사용승인도면과 현황도에는 옥상조경이 설치되어 있지 않은데 현장에는 옥상조경과 구조물이 있었던 ○○구 ○○동 ○○빌딩 사례입니다. 벽을 뚫어 문을 낸 흔적(승강기 기계실 사용 의심) 등 위반 의심이 여러 군데였고, 구조 하중상 위법으로 볼 수 있어 "구조 용도변경" 항목에 기재했습니다. 5월 8일 관할 구청 담당자는 "밀려 있는 게 많아 순차 처리 중"이라며 아직 제출완료 상태가 아니라고 했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-45/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #46] 1948년 허가, 시설물안전법이 생기기 전 건물 — 무엇을 생략하고 무엇을 권고하나</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-46/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-46/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>허가일이 1948년 8월 27일로 시설물안전법 시행일(1995년 4월 6일) 이전이었던 ○○동 ○○시장 사례입니다. 2종시설물(판매시설 5,000㎡ 이상)이지만 구조안전진단을 받은 적이 없어, 건축물관리법 경과조치상 구조안전 추가점검을 생략할 수 있는지가 쟁점이 됐고, 구조 육안점검은 진행하되 시특법상 구조안전점검을 권고하기로 정리했습니다. 6월 9일 보완요청(적합 체크·보완, 관리계획서 수립 확인)을 받았습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-46/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
