@@ -116,6 +116,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-12-notion-ai-agent/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 ⑬ — ChatGPT·Claude로 노션 만들기</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-13-chatgpt-claude-notion/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-13-chatgpt-claude-notion/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>외주 협력자 비유로 노션 밖의 AI(ChatGPT·Claude)를 '우리 노션 양식' 상자로 쓰는 법 — ChatGPT 프로젝트(지시문·프로젝트 전용 메모리, 2026-12-29 공식 확인), Claude 프로젝트(무료 포함 5개·프로젝트 지식·지시문·아티팩트), 미지안 실제 스키마(일정관리 709행·Project 53건·업무 기록 24행·정기점검 기록 52행)와 AI 기록 DB 6곳 1,117행, 프롬프트 3개(① DB 스키마 ② 페이지 문구 ③ 붙여넣기 전 검수) 전문, 붙여넣기 3길과 CSV 주의, 실수 3가지, 따라하기 5단계, 복사용 템플릿 체크리스트를 정리했습니다. 건축사의 노션 20편 중 13편입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-13-chatgpt-claude-notion/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>옥탑 기계실을 관리사무소로 사용 중인데 관리소장이 "빼 달라"고 요청한 ○○동 ○○아파트 사례입니다. 점검기관은 현황과 사용승인도면이 다르면 사실대로 기록·보고해야 하고 거짓·부실 점검은 영업정지·과징금(건축물관리법 제25조)까지 갈 수 있지만, 원상복구만 요구할 필요는 없어 용적률(724.39%, 상한 800% → 75.61%p 여유)을 검토해 적법화 가능성도 함께 안내했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-43/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #44] 방수 보수했는데 버석거리는 옥상, 사라진 옥상조경 — 현장 사진이 말해 주는 것</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-44/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-44/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>1차 점검에서 옥상 방수, 옥상조경, 계단 방화문, 학원 앞 적치물, 도로경계선 등 여러 항목에서 도면과 현장이 다른 부분이 확인된 ○○동 ○○빌딩 사례입니다. 특히 옥상 방수를 보수했는데도 표면이 버석거리고 옥상조경이 모두 없어졌습니다(누수로 제거 추정). 4월 2일 1차 점검 뒤 5월 8일 생애이력 제출·보고서 택배로 마쳤고, 보고서 세부 문구와 후속 협의는 회의 기록에서 확인되지 않습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-44/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
