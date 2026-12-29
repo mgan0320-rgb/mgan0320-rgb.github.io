@@ -152,6 +152,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-11-plan-limits-2026/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ⑫ — 시리즈 허브 3종 만들기</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-12-hub-3-kinds/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-12-hub-3-kinds/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>`/notion/`·`/inspection/`·`/ai/` 404 실측과 `/hanmunje/`(200) 기준 정적 사이트 시리즈 허브 3종 설계·구현 가이드.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-12-hub-3-kinds/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>○○동 ○○ 영화관 정기점검에서 나온 지적사항을 두고 관리업체 본사 결재 담당 팀장이 "큰 불법사항이 아니다"라는 말을 듣고 싶어 했던 사례입니다. 점검기관은 보고서를 사실대로 제출하고, 1월 23일 대면 미팅과 2월 21일 문자로 "점검기관 업무 범위를 넘는 요청은 수용할 수 없다"고 회신했습니다. 보고서에 어떤 항목이 적혔는지는 회의 기록에서 확인되지 않음입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-24/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #25] "오전 10:30까지" 수료증을 못 내면 점검기관 지정 취소 — 수료증 한 장이 지정 유지의 조건</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-25/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-25/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>○○시청 주택과가 점검책임자의 교육수료증·보수교육 수료증을 오전 10시 30분까지 이메일로 내라고 통보하고, 보수교육 미수료 시 점검기관 지정을 취소할 수도 있다고 안내한 사례입니다. 메시지는 09:26에 전달됐고 마감은 같은 날 10:30 — 09:27 대표 지시, 09:34 "메일발송, 통화완료"로 마감 전에 제출·확인을 마쳤습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-25/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
