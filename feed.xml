@@ -80,6 +80,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-03-content-cms-trivia/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ④ — 정기점검 기록 52행 → 이슈 49편</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-04-inspection-records-52/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-04-inspection-records-52/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>4년치 `정기점검 기록` DB 52행(2022~2026, 2026-12-30 실측)이 이슈 카드 49건·PDF 26쪽·홈페이지 글 49편(`○○` 266곳 비식별)으로 이어진 기록과 운영 규칙.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-04-inspection-records-52/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>관할 시청이 건축물관리계획서를 수정·재수립해 제출하라고 요구해 용역을 시작했는데, 제출 당일 담당 주무관이 바뀌며 "이미 계획서가 수립되어 있어 재수립 대상이 아니다"라는 입장으로 돌아서 취하를 요청한 ○○동 ○○빌딩 사례입니다. 1월 19일 관리실 전화로 시작해 3월 26일 오전 11시 6분 제출, 같은 날 오후 5시 50분 취하 요청, 3월 27일 제출 취소로 이어졌고, 용역비는 3회 분납으로 정산해 6월 16일 마지막 입금까지 마쳤습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-32/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #33] 20년간 적합이던 옥상 기계실이 이번엔 부적합 — 판정이 바뀔 때 남겨야 할 것</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-33/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-33/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>옥상 기계실(창고 겸용)이 있는데 사용승인도면과 건축물현황도에 옥상층 도면이 없어 사용승인 당시와 같은 상태인지 확인할 수 없다며 부적합으로 판단한 ○○동 ○○빌딩 사례입니다. 관리자는 0000·0000년 점검에서 같은 구조물이 지적되지 않았다며 반발하며 보고서 제출 승인과 점검비 지급을 거부했고, 4월 29일 내용증명 발송·5월 4일 배달완료 뒤 5월 7일 입금과 5월 8일 생애이력 제출로 마무리됐습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-33/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
