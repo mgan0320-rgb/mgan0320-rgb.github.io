@@ -50,43 +50,43 @@
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">단절 — 구독란은 폼 하나인데, 뒤에 세 조각이 붙는다</a></li><li><a href="#sec2">연결 — 시트와 스크립트, 웹앱, 그리고 180개 페이지</a></li><li><a href="#sec3">실제로 있었던 일 — 메일이 오지 않는다</a></li><li><a href="#sec4">숫자로 보면</a></li><li><a href="#sec5">무엇이 달라졌나 — 원격으로 같이 고치는 세팅</a></li></ol></nav>
       <div class="post-body">
-        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
-<p>홈페이지에 글을 꾸준히 올려도, 독자가 매일 들어와 새 글을 확인하지는 않습니다. 그래서 <strong>새 글이 올라오면 이메일로 알려 주는 구독란</strong>을 만들었습니다. 이번 ㉑편은 그 구독란이 시험 메일을 보내기까지의 원격 세팅 기록입니다. 이메일·시트 아이디·웹앱 주소는 가리고 씁니다.</p>
+        <p>메일이 오지 않는다. 시트를 열어도 새 탭이 없다. 오류가 났느냐고 묻는다. 돌아온 것은 화면 캡처 한 장이다. 그림 안에서 원인이 보인다. 두 줄을 고치면 된다. 잠시 뒤 수신함에 시험 메일이 도착한다.</p>
+<p>홈페이지에 글을 꾸준히 올려도, 독자가 매일 들어와 새 글을 확인하지는 않는다. 그래서 <strong>새 글이 올라오면 이메일로 알려 주는 구독란</strong>을 만들었다. 이번 ㉑편은 그 구독란이 시험 메일을 보내기까지의 원격 세팅 기록이다. 이메일·시트 아이디·웹앱 주소는 가리고 쓴다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/cover.jpg" alt="표지 — 화면 캡처 한 장으로 같이 고치는 원격 세팅" loading="lazy" decoding="async" /></button><figcaption>표지 — 화면 캡처 한 장으로 같이 고치는 원격 세팅</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-01.jpg" alt="슬라이드 1 — 새 글이 올라왔는데 아무도 모른다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 새 글이 올라왔는데 아무도 모른다</figcaption></figure>
 <h2 id="sec1">단절 — 구독란은 폼 하나인데, 뒤에 세 조각이 붙는다</h2>
-<p>구독란의 설계는 단순했습니다. 홈페이지의 이메일 입력칸에 주소를 넣으면 구글 시트에 쌓이고, 새 글이 올라오면 구독자에게 메일이 가는 구조입니다. 그런데 이 단순한 폼 하나 뒤에 <strong>세 조각</strong>이 붙습니다. 구독자를 담는 <strong>구글 시트</strong>, 폼이 주소를 보낼 <strong>Apps Script 웹앱</strong>, 웹앱 주소를 불러 쓰는 <strong>홈페이지 빌드 스크립트</strong>.</p>
+<p>구독란의 설계는 단순했다. 홈페이지의 이메일 입력칸에 주소를 넣으면 구글 시트에 쌓이고, 새 글이 올라오면 구독자에게 메일이 가는 구조다. 그런데 이 단순한 폼 하나 뒤에 <strong>세 조각</strong>이 붙는다. 구독자를 담는 <strong>구글 시트</strong>, 폼이 주소를 보낼 <strong>Apps Script 웹앱</strong>, 웹앱 주소를 불러 쓰는 <strong>홈페이지 빌드 스크립트</strong>.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-02.jpg" alt="슬라이드 2 — 홈페이지 새 글 알림 구독란" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 홈페이지 새 글 알림 구독란</figcaption></figure>
 <h2 id="sec2">연결 — 시트와 스크립트, 웹앱, 그리고 180개 페이지</h2>
-<p>12월 18일, 홈페이지 빌드 스크립트에 웹앱 주소를 넣고 <strong>180개 페이지</strong>를 다시 빌드해 배포했습니다. 실사이트에 구독 폼이 바로 나타났습니다. 남은 것은 스크립트의 <code>setup</code>을 실행해 구독자 탭을 만들고, <code>testSendToMe</code>로 시험 메일이 오는지 확인하는 일이었습니다.</p>
+<p>12월 18일, 홈페이지 빌드 스크립트에 웹앱 주소를 넣고 <strong>180개 페이지</strong>를 다시 빌드해 배포했다. 실사이트에 구독 폼이 바로 나타났다. 남은 것은 스크립트의 <code>setup</code>을 실행해 구독자 탭을 만들고, <code>testSendToMe</code>로 시험 메일이 오는지 확인하는 일이었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-03.jpg" alt="슬라이드 3 — 구글 시트 + Apps Script 웹앱" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 구글 시트 + Apps Script 웹앱</figcaption></figure>
 <h2 id="sec3">실제로 있었던 일 — 메일이 오지 않는다</h2>
 <h3>12월 18일 — 폼은 떴는데 시험 메일이 없다</h3>
-<p>그런데 시험 메일이 오지 않았습니다. 연결된 메일함 네 곳을 모두 뒤져 봤지만, <code>testSendToMe</code>가 보냈어야 할 메일이 어디에도 없었습니다. <code>setup</code>이 정상으로 돌면 구독자 탭과 머리줄이 생겨야 하는데, 시트를 열어 보니 <strong>구독자 탭은 없고 빈 시트1만</strong> 있었습니다. <code>setup</code>이 아예 돌지 않은 것입니다.</p>
+<p>그런데 시험 메일이 오지 않았다. 연결된 메일함 네 곳을 모두 뒤져 봤지만, <code>testSendToMe</code>가 보냈어야 할 메일이 어디에도 없었다. <code>setup</code>이 정상으로 돌면 구독자 탭과 머리줄이 생겨야 하는데, 시트를 열어 보니 <strong>구독자 탭은 없고 빈 시트1만</strong> 있었다. <code>setup</code>이 아예 돌지 않은 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-04.jpg" alt="슬라이드 4 — 12월 18일 배포: 폼은 떴는데 메일이 없다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 12월 18일 배포: 폼은 떴는데 메일이 없다</figcaption></figure>
 <h3>12월 19일 — 오류 메시지 대신 캡처 한 장을 기다리다</h3>
-<p>실행 로그에 빨간 오류가 떴는지, 아니면 화면 캡처라도 보내 달라고 부탁했습니다. 며칠 뒤 사용자가 보내온 것은 오류 메시지가 아니라 <strong>편집기 화면 캡처 한 장</strong>이었습니다. 원격 세팅은 이렇게 캡처 한 장씩 주고받으며 같이 고치는 일입니다.</p>
+<p>실행 로그에 빨간 오류가 떴는지, 아니면 화면 캡처라도 보내 달라고 부탁했다. 며칠 뒤 사용자가 보내온 것은 오류 메시지가 아니라 <strong>편집기 화면 캡처 한 장</strong>이었다. 원격 세팅은 이렇게 캡처 한 장씩 주고받으며 같이 고치는 일이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-05.jpg" alt="슬라이드 5 — 12월 19일: 시트에 탭조차 생기지 않았다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 12월 19일: 시트에 탭조차 생기지 않았다</figcaption></figure>
 <h3>12월 21일 — 캡처가 말한 것: 독립 스크립트</h3>
-<p>캡처를 보니 프로젝트 제목이 '제목 없는 프로젝트'였고, 웹앱 주소는 맞게 들어가 있었습니다. 다만 코드는 시트에 붙어 있는 스크립트용 형식이었습니다. 이 프로젝트가 시트에서 '확장 프로그램'으로 연 시트 바운드 스크립트인지, 링크로 연 독립 스크립트인지가 관건이었습니다. 브라우저로 같은 프로젝트를 열어 보려 했지만 편집기 화면이 끝내 로드되지 않아, 코드 화면에 보인 제목과 함수 목록으로 판단했습니다. <strong>이 프로젝트는 시트에 붙은 스크립트가 아니라 독립 스크립트</strong>입니다. 그러면 시트를 알려 줄 코드가 없고, 실행해도 '활성 스프레드시트'가 비어 <code>setup</code>이 아무것도 하지 못합니다.</p>
+<p>캡처를 보니 프로젝트 제목이 '제목 없는 프로젝트'였고, 웹앱 주소는 맞게 들어가 있었다. 다만 코드는 시트에 붙어 있는 스크립트용 형식이었다. 이 프로젝트가 시트에서 '확장 프로그램'으로 연 시트 바운드 스크립트인지, 링크로 연 독립 스크립트인지가 관건이었다. 브라우저로 같은 프로젝트를 열어 보려 했지만 편집기 화면이 끝내 로드되지 않아, 코드 화면에 보인 제목과 함수 목록으로 판단했다. <strong>이 프로젝트는 시트에 붙은 스크립트가 아니라 독립 스크립트</strong>이다. 그러면 시트를 알려 줄 코드가 없고, 실행해도 '활성 스프레드시트'가 비어 <code>setup</code>이 아무것도 하지 못한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-06.jpg" alt="슬라이드 6 — 12월 21일, 편집기 캡처 한 장" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 12월 21일, 편집기 캡처 한 장</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-07.jpg" alt="슬라이드 7 — 캡처가 말했다: 독립 스크립트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 캡처가 말했다: 독립 스크립트</figcaption></figure>
 <h3>고칠 건 딱 두 줄</h3>
-<p>고칠 곳을 두 줄로 좁혀 안내했습니다.</p>
+<p>고칠 곳을 두 줄로 좁혀 안내했다.</p>
 <ol><li>구독자 시트의 <strong>아이디를 상수로 적는 줄</strong>을 추가한다.</li><li><code>getActiveSpreadsheet()</code>를 <strong>시트 아이디로 여는 <code>openById</code></strong>로 바꾼다.</li></ol>
-<p>저장한 뒤 함수 목록에서 <code>setup</code>을 골라 실행하면 됩니다. 두 줄이면 끝나는 일이었습니다.</p>
+<p>저장한 뒤 함수 목록에서 <code>setup</code>을 골라 실행하면 된다. 두 줄이면 끝나는 일이었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-08.jpg" alt="슬라이드 8 — 고칠 건 딱 두 줄: 시트 ID와 openById" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 고칠 건 딱 두 줄: 시트 ID와 openById</figcaption></figure>
 <h3>setup 실행 — 구독자 탭이 생겼다</h3>
-<p>사용자가 수정한 화면을 다시 보내왔습니다. 고친 줄이 반영돼 있었고 실행 로그에는 시작과 완료 시각이 찍혀 있었습니다. 시트를 직접 열어 보니 <strong>구독자 탭</strong>이 새로 생기고 머리줄 여섯 칸 — <strong>이메일·상태·신청일·확인일·토큰·신청 페이지</strong> — 이 들어가 있었습니다. <code>setup</code>이 제대로 돈 것입니다.</p>
+<p>사용자가 수정한 화면을 다시 보내왔다. 고친 줄이 반영돼 있었고 실행 로그에는 시작과 완료 시각이 찍혀 있었다. 시트를 직접 열어 보니 <strong>구독자 탭</strong>이 새로 생기고 머리줄 여섯 칸 — <strong>이메일·상태·신청일·확인일·토큰·신청 페이지</strong> — 이 들어가 있었다. <code>setup</code>이 제대로 돈 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-09.jpg" alt="슬라이드 9 — setup 실행: 구독자 탭 머리줄 확인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — setup 실행: 구독자 탭 머리줄 확인</figcaption></figure>
 <h3>testSendToMe — 실제 수신함까지 확인</h3>
-<p>다음으로 <code>testSendToMe</code>를 실행해 달라고 했습니다. 잠시 뒤 수신함에 <strong>시험 메일 두 통</strong>이 도착했습니다. 발신자는 '미지안 건축사사무소', 제목에는 최근 글 세 편이 들어 있었고, 본문에는 최근 글 목록과 수신 거부 링크까지 정상이었습니다. 사용자가 &quot;오 메일도 왔네&quot;라고 답했습니다. 확인은 실행 화면이 아니라 <strong>실제 수신함</strong>에서 끝났습니다. 홈페이지 구독 폼의 <code>data-api</code>가 그 웹앱 주소로 이미 붙어 있다는 것도 함께 확인했습니다.</p>
+<p>다음으로 <code>testSendToMe</code>를 실행해 달라고 했다. 잠시 뒤 수신함에 <strong>시험 메일 두 통</strong>이 도착했다. 발신자는 '미지안 건축사사무소', 제목에는 최근 글 세 편이 들어 있었고, 본문에는 최근 글 목록과 수신 거부 링크까지 정상이었다. 사용자가 &quot;오 메일도 왔네&quot;라고 답했다. 확인은 실행 화면이 아니라 <strong>실제 수신함</strong>에서 끝났다. 홈페이지 구독 폼의 <code>data-api</code>가 그 웹앱 주소로 이미 붙어 있다는 것도 함께 확인했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-11.jpg" alt="슬라이드 11 — testSendToMe: 실제 수신함까지 확인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — testSendToMe: 실제 수신함까지 확인</figcaption></figure>
 <h2 id="sec4">숫자로 보면</h2>
 <ul><li><strong>2줄</strong> — 고친 코드: 시트 아이디 상수, <code>openById</code></li><li><strong>1개</strong> — 새로 생긴 구독자 탭</li><li><strong>6칸</strong> — 구독자 탭 머리줄: 이메일·상태·신청일·확인일·토큰·신청 페이지</li><li><strong>2통</strong> — <code>testSendToMe</code>로 도착한 시험 메일</li><li><strong>3편</strong> — 시험 메일 본문에 담긴 최근 글</li><li><strong>180개</strong> — 구독 폼이 붙은 홈페이지 페이지</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-10.jpg" alt="슬라이드 10 — 숫자로 보면: 두 줄 · 탭 하나 · 두 통" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 숫자로 보면: 두 줄 · 탭 하나 · 두 통</figcaption></figure>
 <h2 id="sec5">무엇이 달라졌나 — 원격으로 같이 고치는 세팅</h2>
-<p>브라우저 화면도, 편집기 화면도 그림 한 장으로 주고받았습니다. 피클은 캡처를 보고 원인을 짚고 두 줄을 알려 줬고, 사람은 그 두 줄을 고치고 버튼을 눌렀습니다. 그리고 결과는 수신함에 도착한 메일 두 통으로 확인했습니다. 이제 홈페이지에 새 글이 올라오면 구독자에게 메일이 갑니다.</p>
+<p>브라우저 화면도, 편집기 화면도 그림 한 장으로 주고받았다. 피클은 캡처를 보고 원인을 짚고 두 줄을 알려 줬고, 사람은 그 두 줄을 고치고 버튼을 눌렀다. 그리고 결과는 수신함에 도착한 메일 두 통으로 확인했다. 이제 홈페이지에 새 글이 올라오면 구독자에게 메일이 간다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-12.jpg" alt="슬라이드 12 — 무엇이 달라졌나: 원격으로 같이 고치는 세팅" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 무엇이 달라졌나: 원격으로 같이 고치는 세팅</figcaption></figure>
       </div>
       <div class="post-tags"><span class="tag">#피클</span><span class="tag">#Pickle</span><span class="tag">#Apps Script</span><span class="tag">#구글 시트</span><span class="tag">#이메일 구독</span><span class="tag">#새 글 알림</span><span class="tag">#원격 세팅</span><span class="tag">#홈페이지</span><span class="tag">#자동화</span></div>
