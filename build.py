@@ -531,8 +531,12 @@ def render_markdown(body, title=""):
                     "<tr>" + "".join(f"<td>{inline(c)}</td>" for c in row) + "</tr>"
                     for row in rows
                 )
+                # 첫 열 머리글이 '날짜'인 표는 날짜 칸이 줄바꿈되지 않게 date-col 클래스를 붙인다.
+                table_class = "info-table post-table"
+                if head and head[0].strip().startswith("날짜"):
+                    table_class += " date-col"
                 out.append(
-                    '<div class="table-wrap"><table class="info-table post-table">'
+                    f'<div class="table-wrap"><table class="{table_class}">'
                     f"<thead><tr>{thead}</tr></thead><tbody>{tbody}</tbody></table></div>"
                 )
                 continue

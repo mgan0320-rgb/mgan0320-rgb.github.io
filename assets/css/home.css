@@ -293,6 +293,9 @@ img { max-width: 100%; height: auto; }
 .info-table .mono { color: var(--muted); font-size: 14.5px; white-space: nowrap; }
 .info-table-2col th { width: 180px; background: #f4f3ed; color: var(--ink); font-weight: 700; white-space: nowrap; }
 .post-table { min-width: 620px; }
+/* 첫 열이 날짜인 표(빌드 시 table.date-col): 0000-03-16 같은 날짜가 두 줄로 꺾이지 않게 한 줄로 표시 */
+.post-table.date-col th:first-child,
+.post-table.date-col td:first-child { white-space: nowrap; }
 
 /* ---- 소개: 여덟 분야 ---- */
 .field-list { margin: 0; border-top: 2px solid var(--ink); }
