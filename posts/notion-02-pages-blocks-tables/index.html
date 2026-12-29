@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>건축사의 노션 ② — 페이지와 블록, 간단 표 vs 데이터베이스 표 | 미지안 건축사사무소</title>
+<meta name="description" content="노션의 페이지는 블록을 쌓아 만들고, 표는 한 번 보고 버리는 '간단 표'와 계속 늘고 거르는 '데이터베이스 표' 두 가지입니다. 슬래시..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/notion-02-pages-blocks-tables/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0f2a4a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="건축사의 노션 ② — 페이지와 블록, 간단 표 vs 데이터베이스 표 | 미지안 건축사사무소" />
+<meta property="og:description" content="노션의 페이지는 블록을 쌓아 만들고, 표는 한 번 보고 버리는 '간단 표'와 계속 늘고 거르는 '데이터베이스 표' 두 가지입니다. 슬래시..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/notion-02-pages-blocks-tables/cover.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/notion-02-pages-blocks-tables/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="건축사의 노션 ② — 페이지와 블록, 간단 표 vs 데이터베이스 표 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="노션의 페이지는 블록을 쌓아 만들고, 표는 한 번 보고 버리는 '간단 표'와 계속 늘고 거르는 '데이터베이스 표' 두 가지입니다. 슬래시..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/notion-02-pages-blocks-tables/cover.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=185b85cbaf" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+<header class="mast shell">
+  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
+  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-29">2026. 12. 29.</time></p>
+      <h1 class="post-title">건축사의 노션 ② — 페이지와 블록, 간단 표 vs 데이터베이스 표</h1>
+      <p class="post-summary">노션의 페이지는 블록을 쌓아 만들고, 표는 한 번 보고 버리는 '간단 표'와 계속 늘고 거르는 '데이터베이스 표' 두 가지입니다. 슬래시 명령어 6가지, 실무 사례 5가지, 간단 표 vs DB 표 결정표, 처음 표 만들기 3단계를 정리했습니다. 건축사의 노션 20편 중 2편입니다.</p>
+      <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1편에 이어 — 페이지 안을 채우는 첫걸음</a></li><li><a href="#sec2">① 건축사 상황 — 페이지는 블록을 쌓아 만든다</a></li><li><a href="#sec3">② 핵심 기능 — 간단 표 vs 데이터베이스 표</a></li><li><a href="#sec4">③ 미지안 노션 화면으로 따라하기 — 처음 표 만들기 3단계</a></li><li><a href="#sec5">④ 복사용 템플릿 — 오늘 바로 써 보는 5줄 체크리스트</a></li><li><a href="#sec6">⑤ 체크리스트 — 스스로 확인</a></li><li><a href="#sec7">정리 — 다음 편 ③ 예고</a></li></ol></nav>
+      <div class="post-body">
+        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/cover.jpg" alt="표지 — 건축사의 노션 ② 페이지와 블록, 간단 표 vs 데이터베이스 표" loading="lazy" decoding="async" /></button><figcaption>표지 — 건축사의 노션 ② 페이지와 블록, 간단 표 vs 데이터베이스 표</figcaption></figure>
+<h2 id="sec1">1편에 이어 — 페이지 안을 채우는 첫걸음</h2>
+<p><a href="/posts/notion-01-first-setup/">1편</a>에서 계정과 워크스페이스를 나눴다면, 이 편은 그 안을 채우는 첫걸음입니다. 노션의 페이지는 빈 종이가 아니라 작은 부품 '블록'이 위에서 아래로 쌓인 구조이고, 노션의 '표'는 두 가지 — <strong>간단 표</strong>와 <strong>데이터베이스 표</strong>입니다.</p>
+<p><strong>한 편의 공통 순서</strong> — ① 건축사 상황 → ② 핵심 기능 → ③ 미지안 노션 화면으로 따라하기 → ④ 복사용 템플릿 → ⑤ 체크리스트.</p>
+<p>이번 ②편의 목표는 <strong>페이지를 블록으로 쌓고, 상황에 맞는 표를 고르기</strong>입니다. 표지를 뺀 슬라이드 11장을 순서대로 따라가면 됩니다.</p>
+<hr />
+<h2 id="sec2">① 건축사 상황 — 페이지는 블록을 쌓아 만든다</h2>
+<h3>도면 한 장 = 블록 묶음</h3>
+<p>도면 한 장이 축선·치수·주석·표·상세도가 각자 제 몫으로 모인 묶음이듯, 노션의 페이지도 블록 묶음입니다. 글을 쓰면 문단 블록, 제목을 달면 제목 블록, 이미지·표·구분선도 각각 하나의 블록입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-02.jpg" alt="슬라이드 2 — 페이지는 블록을 쌓아 만든다 — 도면 한 장 = 블록 묶음" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 페이지는 블록을 쌓아 만든다 — 도면 한 장 = 블록 묶음</figcaption></figure>
+<ul><li>블록에 마우스를 올리면 왼쪽에 <code>+</code>(블록 추가)와 <code>⋮⋮</code>(핸들)가 나타납니다.</li><li><code>⋮⋮</code> 핸들을 잡고 끌면 순서를 바꾸고, 다른 블록 안으로 넣거나 밖으로 꺼낼 수 있습니다.</li><li>블록 단위로 복사·이동·삭제하니, 도면의 레이어를 켜고 끄듯 고치기 쉽습니다.</li><li>페이지 안에 페이지를 넣으면 하위 페이지가 됩니다.</li></ul>
+<h3>사례 1 — 「○○ 현장 점검 메모」 한 페이지 해부</h3>
+<p>○○ 현장 점검을 다녀온 날, 메모 한 페이지에 블록 다섯 가지를 이름표처럼 달아 봅니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-03.jpg" alt="슬라이드 3 — 사례 1: &quot;○○ 현장 점검 메모&quot; 한 페이지 해부" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 사례 1: &quot;○○ 현장 점검 메모&quot; 한 페이지 해부</figcaption></figure>
+<ul><li><strong>제목 블록</strong> — 「○○ 현장 점검 메모 · 26.12.29」</li><li><strong>콜아웃 블록</strong> — 오늘의 핵심 한 줄 &quot;지하 1층 배관 관통부 내화 충전 불량&quot;</li><li><strong>토글 블록</strong> — &quot;점검 사진·상세 메모 3건&quot;, 접어 두었다가 필요할 때만 펼칩니다</li><li><strong>할 일(체크박스) 블록</strong> — &quot;재시공 확인 요청&quot;, &quot;사진 보완 촬영&quot;</li><li><strong>표 블록</strong> — 「점검 항목 | 판정 | 비고」 3열 3행의 짧은 기록표</li></ul>
+<p>보고할 때는 토글을 펼쳐 페이지 전체를 복사하면 그대로 보고서 초안이 됩니다.</p>
+<h3>사례 2 — <code>/</code> 슬래시 명령어 6가지 Before → After</h3>
+<p>빈 줄에서 <code>/</code>를 누르면 블록 명령 팔레트가 뜹니다. 이름을 치면 목록이 좁혀지니, <code>/</code> 하나만 기억하면 표 만들기가 문단 쓰기만큼 쉬워집니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-04.jpg" alt="슬라이드 4 — 사례 2: / 슬래시 명령어 6가지 Before → After" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 사례 2: / 슬래시 명령어 6가지 Before → After</figcaption></figure>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>명령</th><th>Before</th><th>After</th></tr></thead><tbody><tr><td><code>/h2</code></td><td>평범한 한 줄</td><td>제목2 블록(개요·목차에 잡힌다)</td></tr><tr><td><code>/todo</code></td><td>글자로 적은 <code>- [ ]</code></td><td>클릭으로 체크되는 할 일 블록</td></tr><tr><td><code>/toggle</code></td><td>긴 메모 나열</td><td>접었다 펴는 토글 블록</td></tr><tr><td><code>/callout</code></td><td>굵은 글씨 메모</td><td>아이콘과 배경이 있는 콜아웃 상자</td></tr><tr><td><code>/table</code></td><td>표를 못 만들어 빈칸</td><td>3×3 간단 표 블록이 바로 생김</td></tr><tr><td><code>/page</code></td><td>다른 페이지로 가는 링크를 손으로</td><td>하위 페이지 블록이 바로 생김</td></tr></tbody></table></div>
+<hr />
+<h2 id="sec3">② 핵심 기능 — 간단 표 vs 데이터베이스 표</h2>
+<p>노션의 '표'는 두 가지입니다. 페이지 안에 붙는 <strong>간단 표</strong>와, 데이터를 쌓고 거르고 연결하는 <strong>데이터베이스(DB) 표</strong>. 비슷하게 생겼어도 쓰임이 다릅니다. 실무 사례로 나눠 봅니다.</p>
+<h3>사례 3 — 간단 표가 딱 맞는 순간 ①: 「○○ 현장 출장 준비물 체크 표」</h3>
+<p>출장 전날, 매번 빠뜨리는 준비물 7개를 챙기는 표입니다. 항목 | 수량 | 챙김 — 3열 8행, 한 번 쓰고 마는 표입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-05.jpg" alt="슬라이드 5 — 사례 3: 간단 표가 딱 맞는 순간 ① 「○○ 현장 출장 준비물 체크 표」" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 사례 3: 간단 표가 딱 맞는 순간 ① 「○○ 현장 출장 준비물 체크 표」</figcaption></figure>
+<ul><li><strong>왜 간단 표인가</strong> — 필터·정렬·속성이 필요 없습니다. 모든 셀이 자유 텍스트라 적을 때 빠릅니다.</li><li>행을 옆으로 끌어 순서를 바꾸고, 셀에서 <code>Tab</code>을 누르면 다음 칸으로 갑니다.</li><li><strong>DB로 옮길 신호</strong> — 행이 20~30개를 넘거나, 매번 특정 데이터만 골라 봐야 한다면 그때가 DB로 옮길 때입니다.</li><li>간단 표는 페이지 안의 현장 메모 표입니다. 페이지와 함께 저장되고 복사해도 같이 갑니다.</li></ul>
+<h3>사례 4 — 간단 표가 딱 맞는 순간 ②: 「소규모 견적서 검토 요약 표」</h3>
+<p>작은 리모델링 견적서를 받아 항목별로 검토한 한 장짜리 요약표입니다. 항목 | 견적 금액 | 우리 기준 단가 | 판정 — 4열 8행, 이 검토 한 건을 위한 1회성 표입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-06.jpg" alt="슬라이드 6 — 사례 4: 간단 표가 딱 맞는 순간 ② 「소규모 견적서 검토 요약 표」" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 사례 4: 간단 표가 딱 맞는 순간 ② 「소규모 견적서 검토 요약 표」</figcaption></figure>
+<ul><li>다른 견적서와 비교하거나, 날짜별로 쌓거나, 상태를 관리할 생각이 없다면 DB는 과합니다.</li><li>판단 기준 한 줄 — <strong>&quot;이 표를 한 번만 보고 버리는가?&quot;</strong> 예이면 간단 표, 아니면 DB 표입니다.</li><li><strong>DB로 옮길 신호</strong> — 같은 표를 다음 달에도 또 만들고 있다 / 금액 합계·필터가 필요하다 / 항목마다 담당과 마감이 붙는다.</li></ul>
+<h3>사례 5 — 데이터베이스(DB) 표가 딱 맞는 순간: 「정기점검·업무 일정관리 DB」</h3>
+<p>매주 반복되는 정기점검 일정과 업무 일정은 날짜·분류·상태·담당이 계속 바뀝니다. 이럴 때가 DB 표입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-07.jpg" alt="슬라이드 7 — 사례 5: 데이터베이스(DB) 표가 딱 맞는 순간 「정기점검·업무 일정관리 DB」" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 사례 5: 데이터베이스(DB) 표가 딱 맞는 순간 「정기점검·업무 일정관리 DB」</figcaption></figure>
+<ul><li><strong>속성 예</strong> — 일정명(제목) · 날짜(날짜) · Project(선택) · 일정 분류(선택: 정기점검·해체감리·강의·사무실 등) · 진행상태(선택: 예정·진행·완료) · 작업자(사람)</li><li>같은 데이터를 걸러 내고 묶습니다 — 이번 주 정기점검만 보기(필터), 마감일 순으로 보기(정렬), 보기별로 저장.</li><li>행 하나하나가 페이지라서 점검 메모·사진·체크리스트를 그 행 안에 붙입니다.</li><li>정기점검 기록 DB·업무 기록 DB도 같은 구조입니다 — 기록명·날짜·구분·요약·상태·관련 링크.</li><li>슬라이드 그림의 작업자 열에 보이는 이름은 실제 직원이 아닌 예시 데이터입니다.</li><li>한 번만 보는 표(사례 3·4)는 간단 표로 두고, 반복되는 것만 DB로 옮깁니다.</li></ul>
+<h3>같은 DB 데이터를 3가지 보기로 — 표 / 보드 / 캘린더</h3>
+<p>데이터는 하나, 보기(View)는 여러 개입니다. 보기를 추가·전환하면 같은 표의 다른 창을 봅니다. 복사본이 아닙니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-08.jpg" alt="슬라이드 8 — 같은 DB 데이터를 3가지 보기로 전환하기 — 표 / 보드 / 캘린더" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 같은 DB 데이터를 3가지 보기로 전환하기 — 표 / 보드 / 캘린더</figcaption></figure>
+<ul><li><strong>표 보기</strong> — 속성이 열로 나열. 전체 목록 확인과 대량 입력</li><li><strong>보드 보기</strong> — 진행상태별 칸반. 예정 / 진행 / 완료 칸에 카드로 쌓여 진행 상황이 한눈에</li><li><strong>캘린더 보기</strong> — 날짜 속성 하나를 기준으로 한 달에 배치. 이번 주 점검 일정 파악</li><li>건축사 실무 짝 — 표=전체 대장, 보드=진행 상황, 캘린더=이번 주 일정</li></ul>
+<h3>간단 표 vs DB 표 — 한눈에 고르는 결정표</h3>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-09.jpg" alt="슬라이드 9 — 간단 표 vs DB 표 — 한눈에 고르는 결정표" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 간단 표 vs DB 표 — 한눈에 고르는 결정표</figcaption></figure>
+<p><strong>결정 3문 — 하나라도 '예'라면 DB 표를 고릅니다.</strong></p>
+<ol><li>같은 표를 또 만들 것 같나?</li><li>거르고 정렬해 볼 일이 있나?</li><li>날짜·담당·상태를 속성으로 나눌 일이 있나?</li></ol>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>기능</th><th>간단 표</th><th>데이터베이스 표</th></tr></thead><tbody><tr><td>필터</td><td>없음</td><td>있음</td></tr><tr><td>정렬</td><td>없음</td><td>있음</td></tr><tr><td>보기 전환(표·보드·캘린더·타임라인)</td><td>없음</td><td>있음</td></tr><tr><td>속성 부여(선택·날짜·사람·수식·체크박스)</td><td>없음</td><td>있음</td></tr><tr><td>관계형 연동(다른 DB와 연결·롤업)</td><td>없음</td><td>있음</td></tr><tr><td>행=페이지(행마다 메모·사진 첨부)</td><td>없음</td><td>있음</td></tr></tbody></table></div>
+<ul><li><strong>간단 표</strong> — 출장 준비물 체크, 견적서 검토 요약</li><li><strong>데이터베이스 표</strong> — 정기점검 일정, 업무 일정관리, 기록 대장</li></ul>
+<hr />
+<h2 id="sec4">③ 미지안 노션 화면으로 따라하기 — 처음 표 만들기 3단계</h2>
+<p>미지안 노션의 <code>일정관리</code> DB는 일정명·날짜·Project·일정 분류·진행상태·작업자 속성을, <code>정기점검 기록</code> DB는 기록명·날짜·구분·요약·상태·관련 링크 속성을 씁니다. 처음 만든다면 이 순서로 따라 해 보세요.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-10.jpg" alt="슬라이드 10 — 미지안 노션 화면으로 따라하기 — 처음 표 만들 때 3단계 &amp; &quot;DB로 전환&quot; 주의점" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 미지안 노션 화면으로 따라하기 — 처음 표 만들 때 3단계 &amp; &quot;DB로 전환&quot; 주의점</figcaption></figure>
+<ol><li><strong>1단계</strong> — 빈 페이지에서 <code>/table</code> → 간단 표 블록을 만들고 행·열을 추가합니다.</li><li><strong>2단계</strong> — <code>/table</code> 목록에서 데이터베이스 표를 고르고, 제목·선택·날짜 속성을 추가합니다.</li><li><strong>3단계</strong> — <code>+ 보기 추가</code>로 보드·캘린더 보기를 만들고 필터·정렬을 겁니다.</li></ol>
+<blockquote><p><strong>주의점 — &quot;데이터베이스로 전환&quot;은 되돌릴 수 없습니다.</strong> 간단 표를 DB로 옮길 때 첫 행의 셀 내용이 열(속성) 제목으로 강제 변경되고, 기존 텍스트는 속성 데이터가 아니므로 전환 후 재정리해야 합니다. 먼저 복사본 페이지에서 시험해 보세요. 다음 달에도 쓸 표라면 처음부터 DB 표로 시작합니다.</p></blockquote>
+<hr />
+<h2 id="sec5">④ 복사용 템플릿 — 오늘 바로 써 보는 5줄 체크리스트</h2>
+<p>페이지 이름은 <code>[YYMMDD] ○○ 점검 메모</code>처럼 날짜를 앞에 두고, 아래 다섯 줄을 그대로 복사해 하나씩 해 봅니다.</p>
+<ul><li>[ ] 빈 페이지에 <code>/h2</code>로 오늘의 제목 달기</li><li>[ ] <code>/callout</code>으로 오늘의 핵심 한 줄 적기</li><li>[ ] <code>/toggle</code>을 하나 만들어 상세 메모 접어 두기</li><li>[ ] <code>/todo</code>로 할 일 3개 적고 하나 체크해 보기</li><li>[ ] <code>/table</code>로 3열 3행 표를 하나 만들고, 내일도 쓸 표는 DB 표로 만들기</li></ul>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-11.jpg" alt="슬라이드 11 — 복사용 템플릿 — 오늘 바로 써 보는 5줄 체크리스트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 복사용 템플릿 — 오늘 바로 써 보는 5줄 체크리스트</figcaption></figure>
+<hr />
+<h2 id="sec6">⑤ 체크리스트 — 스스로 확인</h2>
+<ul><li>[ ] 페이지가 블록이 위에서 아래로 쌓인 구조임을 설명할 수 있다</li><li>[ ] <code>⋮⋮</code> 핸들로 블록 순서를 바꾸고, <code>/</code> 슬래시 명령으로 블록을 만들 수 있다</li><li>[ ] 한 번만 보는 표와 반복되는 표를 갈라 놓을 수 있다</li><li>[ ] 같은 DB를 표·보드·캘린더 보기로 전환해 봤다</li><li>[ ] 간단 표를 DB로 전환하면 되돌릴 수 없고, 셀 내용이 열 제목으로 바뀌는 점을 안다</li></ul>
+<hr />
+<h2 id="sec7">정리 — 다음 편 ③ 예고</h2>
+<ul><li>페이지는 블록의 묶음, <code>⋮⋮</code> 핸들로 조립합니다.</li><li><code>/</code> 명령 하나로 제목·할 일·토글·콜아웃·표·페이지를 만듭니다.</li><li>1회성 메모 표는 간단 표, 반복·분류 대장은 DB 표입니다.</li><li>DB 표는 하나의 데이터로 표·보드·캘린더 보기를 전환해 씁니다.</li></ul>
+<p>다음 편(③)은 <strong>템플릿 가이드 &amp; 커스텀 스타일</strong> — 공식 템플릿 복제와 아이콘·커버·폰트로 홈 화면 꾸미기입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-02-pages-blocks-tables/slide-12.jpg" alt="슬라이드 12 — 정리 — 다음 편 ③ 예고" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리 — 다음 편 ③ 예고</figcaption></figure>
+<hr />
+<p><em>슬라이드: 미지안건축사사무소 노션 워크스페이스 기준, 제미나이 노트북 제작. Notion은 Notion Labs, Inc.의 상표입니다.</em></p>
+      </div>
+      <div class="post-tags"><span class="tag">#건축사의 노션</span><span class="tag">#노션</span><span class="tag">#Notion</span><span class="tag">#페이지와 블록</span><span class="tag">#데이터베이스 표</span><span class="tag">#슬래시 명령어</span><span class="tag">#정기점검</span><span class="tag">#일정관리</span><span class="tag">#건축사 사무소</span><span class="tag">#교육 시리즈</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="notion-02-pages-blocks-tables" data-title="건축사의 노션 ② — 페이지와 블록, 간단 표 vs 데이터베이스 표">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="notion-02-pages-blocks-tables" data-title="건축사의 노션 ② — 페이지와 블록, 간단 표 vs 데이터베이스 표">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-notion-02-pages-blocks-tables">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-notion-02-pages-blocks-tables" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-notion-02-pages-blocks-tables">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-notion-02-pages-blocks-tables" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2026. 12. 29. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item" href="/posts/notion-01-first-setup/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</span></a>
+        <span class="postnav-item is-empty"></span>
+      </nav>
+      <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
+  <div class="ebook-card">
+    <p class="rubric"><span class="dot"></span>부크크 출간 준비 중</p>
+    <h2 id="ebook-cta-title">📚 미지안 AI 실무 전자책 5권 시리즈</h2>
+    <p class="ebook-lead">건축 실무에 AI를 붙여 온 기록을 권별로 묶었습니다. 지금은 부크크 출간 준비(심사 대기) 중이며, <strong>출간 소식과 새 실무 사례는 아래 뉴스레터로 가장 먼저 보내드립니다.</strong></p>
+    <ol class="ebook-list"><li><span class="ebook-no">총론</span><span class="ebook-name">건축사 AI 에이전트 협업의 기술</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">1권</span><span class="ebook-name">건축물 정기점검 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">2권</span><span class="ebook-name">건축물 해체공사 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">3권</span><span class="ebook-name">건축사를 위한 클로드 업무 자동화</span><span class="ebook-price">12,900원 예정</span></li><li><span class="ebook-no">4권</span><span class="ebook-name">건축사를 위한 피클 업무 자동화 실무</span><span class="ebook-price">14,900원 예정</span></li></ol>
+    <div class="ebook-actions">
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe data-cta-slug="ebook-cta-newsletter">출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/" data-ebook-contact data-cta-slug="ebook-cta-contact">강의·컨설팅 문의</a>
+    </div>
+    <p class="ebook-note">정가와 출간 일정은 부크크 심사 결과에 따라 달라질 수 있습니다.</p>
+  </div>
+</div></section>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI·자동화");}catch(_){}</script>
+<script src="/assets/js/site.js?v=d43b06b81b" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
+      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box">
+    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+      <div class="subscribe-row">
+        <label class="sr" for="subscribe-email">이메일 주소</label>
+        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+        <button type="submit">구독하기</button>
+      </div>
+      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
+        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
+      <p class="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <script src="/assets/js/subscribe.js?v=1dc0097603" defer></script>
+    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 해지할 수 있습니다.</p>
+  </div>
+</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="/hanmunje/">한문제 7종</a><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
