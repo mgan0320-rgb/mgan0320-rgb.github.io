@@ -134,6 +134,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-14-automation-connections/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 ⑮ — 건축 프로젝트 보드</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-15-project-board/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-15-project-board/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>프로젝트는 제목이 아니라 보드입니다 — 미지안의 Project 대장 53건·15칸(상태·프로젝트 타입·진행기간(계약기간)·단계)과 일정관리 709행을 관계형 한 칸·롤업 두 칸으로 잇는 법, 양성화 9·10번째 신청·정기점검 52행·○○ 아파트 폴더 흐름·미지안 업무일정 v.02의 ● 프로젝트, 자주 하는 실수 3가지, 따라하기 5단계와 복사용 템플릿 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 15편(5부 심화 첫 편)입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-15-project-board/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어</title>
     <link>https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>점검기한이 4월 19일인데 3월 16일까지 관리자 연락이 없었고 4월 2일에서야 연락이 된 ○○동 ○○빌딩 사례입니다. 4월 3일 보낸 견적은 구조 20년 점검(추가) 때문에 3년 전과 차이가 커 관리자가 가격을 깎아 달라고 했고, 관리계획서는 미수립이라 진행하지 않았습니다. 4월 30일 기한을 넘긴 1차 점검 뒤 6월 4일 보고서를 택배로 보내 마무리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-41/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #42] 도면이 없어 못 본 것은 다시 본다 — 정보공개청구로 마무리한 재점검</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-42/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-42/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>정기점검 보고서를 제출한 뒤 담당 주무관이 "도면이 없는 부분은 모두 정보공개 신청해 도면과 함께 재점검하라"며 보완을 내린 ○○동 ○○빌딩 사례입니다. 옥상조경·특별피난계단 등이 쟁점이 됐고, 관리단의 "원상복구" 문구 요청은 8월 12일 "건축행정절차 이행 제안"으로 조정했습니다. 10월 23일 정보공개 도면을 받아 11월 9일 보고완료까지 마쳤습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-42/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
