@@ -71,6 +71,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-02-my-links-clipping/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ③ — 노션을 콘텐츠 CMS로(오늘의 5분 잡학)</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-03-content-cms-trivia/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-03-content-cms-trivia/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>`하루 3번, 30분 글감` DB 110행(2026-12-30 03:30 실측)으로 하루 3회(07·11·17시) 10편씩 웹(`daily3/`)과 미니앱에 동시 게시하는 자동 CMS 구조.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-03-content-cms-trivia/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>옥상 기계실(창고 겸용)이 있는데 사용승인도면과 건축물현황도에 옥상층 도면이 없어 사용승인 당시와 같은 상태인지 확인할 수 없다며 부적합으로 판단한 ○○동 ○○빌딩 사례입니다. 관리자는 0000·0000년 점검에서 같은 구조물이 지적되지 않았다며 반발하며 보고서 제출 승인과 점검비 지급을 거부했고, 4월 29일 내용증명 발송·5월 4일 배달완료 뒤 5월 7일 입금과 5월 8일 생애이력 제출로 마무리됐습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-33/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #34] 생애이력엔 0000년, 실제로는 올해 재지정 — 시스템 날짜를 믿기 전에 확인할 것</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-34/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-34/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>생애이력에 점검기한이 0000년 12월 24일로 찍혀 있었지만, 확인해 보니 0000년 미이행으로 0000년 재지정된 건이었고 관할 지자체의 촉구공문까지 온 ○○동 ○○아파트 사례입니다. 3월 16일 구청 통화로 확인하고 3월 23일 공문을 전달했으며, 6월 29일 정기점검 제출과 관리계획서 업무대행자 제출을 마쳤습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-34/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
