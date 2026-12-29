@@ -116,6 +116,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-07-ai-delkko-30-log/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ⑧ — 날짜별 통째 스냅샷 백업(v.02 사본 4장)</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-08-snapshot-backup/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-08-snapshot-backup/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>업무일정-BACK UP 아래 v.02 사본 4장(670→696행, 정본 709행) 실측과 Page History 한계·수동 복제 vs Export 비교·복구 규칙(2026-12-30).</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-08-snapshot-backup/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>피난계단실 내부에 창고를 설치하고 칸막이로 구획한 것을 두고 정기점검 지적 대상인지 확인한 사례입니다. 「건축물 정기점검 매뉴얼 해설서」의 지하층 점검 세부항목이 현황 사진 첨부 대상으로 "지하층 내의 피난구, 피난계단 등의 피난통로 적치물"을 명시하고 있다는 점을 근거로, 승인도면·피난 통로 유효폭·방화구획 훼손 여부를 나눠 확인하고 조치 요청 문구를 사실과 요청으로 구분해 쓰는 방법을 정리했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-28/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #29] 무량판이 아닌데 생긴 무량판 탭 — 지울 수 없어 "적합+비고"로 남겼다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-29/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-29/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>실제 구조는 무량판이 아닌데 생애이력관리시스템에 무량판구조 점검 항목(탭)이 생겨, 지정권자·시스템 담당자에게 문의한 결과 삭제가 불가하다는 안내를 받은 ○○ 스포츠센터 사례입니다. 도면으로 확인한 사실(무량판 구조 아님·무량판 점검 미시행)을 비고란에 명시하고 항목은 "적합"으로 제출해 6월 25일 발송했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-29/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
