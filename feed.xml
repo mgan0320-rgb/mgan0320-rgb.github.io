@@ -44,6 +44,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-19-sharing-permissions-accounts/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 ⑳ — 공개 페이지와 홈페이지</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-20-public-pages-homepage/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-20-public-pages-homepage/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>⑲편이 사무소 안팎의 열쇠를 나눠 썼다면, ⑳편은 그 문을 길 쪽으로 여는 마지막 편입니다 — 링크 공유(`Anyone on the web with link`)와 게시(`Publish`)라는 두 문, 하위 페이지까지 함께 공개되는 구조, 슬러그·검색 엔진 인덱싱(최대 4주)·임베드, 무료와 유료 플랜의 공개 기능, 미지안 홈페이지 실측(GitHub Pages · 2026-12-30 01시 스냅샷 419편), 노션을 홈페이지에 잇는 두 길, 자주 하는 실수 3가지, 따라하기 5단계와 복사용 템플릿 5줄 체크리스트, 그리고 20편 완주 정리와 「노션 20편」 1~19편 목록을 담았습니다. 건축사의 노션 20편 중 마지막 20편(6부 응용 세 번째 편)입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-20-public-pages-homepage/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>설계개요와 구조도면을 보니 지하층이 무량판 구조였는데 건축물대장에 기록이 없어 생애이력에도 빠져 있던 ○○동 ○○오피스텔 사례입니다. 2025년 1월 1일 개정으로 이번 점검부터 대상이 된 무량판 구조를 두고 11월 12일 국토안전관리원에 문의하고 11월 13일 주무관과 협의해, 이번엔 육안점검만 하고 차기 정기점검에 반영하기로 했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-36/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #37] 대장엔 '비적용', 자료도 없다 — 내진성능을 부적합에서 적합으로</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-37/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-37/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>2004년 2월 20일 허가된 지상 7층 건물로 허가 당시 내진설계 대상이었는데 건축물대장에는 '비적용'으로 적혀 있고 구조계산서는 남아 있지 않았던 ○○동 ○○빌딩 사례입니다. 정보공개청구로 받은 구조안전확인서·구조도면으로도 내진 적용 여부를 확인할 수 없어 부적합으로 판정했다가, 시의 조치 요청 공문(0000.10.26.)을 받고 재검토에 들어가 11월 20일 국토안전관리원·허가권자 의견을 근거로 적합으로 변경했습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-37/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
