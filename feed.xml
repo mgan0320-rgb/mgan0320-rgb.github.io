@@ -13,7 +13,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-16-meeting-notes-reports/</guid>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>회의는 기억이 아니라 기록으로 — 회의록 템플릿(참석·결정·할 일 세 칸)과 업무 기록 24행·정기점검 기록 52행·○○ 업무일지 날짜 제목 93개·🥒 피클 기록 291행(1시간 자동 기록), 메모·음성 → 보고서 초안 6단계와 Notion Notetaker 공식 사실, 자주 하는 실수 3가지, 따라하기 6단계와 복사용 템플릿 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 16편(5부 심화 두 번째 편)입니다.</description>
+    <description>회의는 기억이 아니라 기록으로 — 회의록 템플릿(참석·결정·할 일 세 칸)과 업무 기록 24행·정기점검 기록 52행·○○ 업무일지 날짜 제목 93개·🥒 피클 기록 307행(1시간 자동 기록), 메모·음성 → 보고서 초안 6단계와 Notion Notetaker 공식 사실, 자주 하는 실수 3가지, 따라하기 6단계와 복사용 템플릿 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 16편(5부 심화 두 번째 편)입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-16-meeting-notes-reports/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -148,7 +148,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-11-dashboard/</guid>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>공정표 판·표제란·현장 안내판 비유로 미지안 업무일정 v.02 홈 대시보드 한 장의 구조, ● 오늘/월별 할 일 2단(오늘 4건·이번 주 14건·12-29~01-31 41건·날짜 빈 행 9건), ● 캘린더 탭 2개(미지안·프로젝트), Project DB 53건(상태 7개·프로젝트 타입 11개·진행기간 23행), 마감 추적(마감일 3건·계약완료 10건·일정관리 709행), 대시보드가 거는 문과 기록 DB(업무 기록 24행·정기점검 기록 52행), 자주 하는 실수 3가지, 따라하기, 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 11편입니다.</description>
+    <description>공정표 판·표제란·현장 안내판 비유로 미지안 업무일정 v.02 홈 대시보드 한 장의 구조, ● 오늘/월별 할 일 2단(오늘 3건·이번 주 14건·12-30~01-31 37건·날짜 빈 행 9건), ● 캘린더 탭 2개(미지안·프로젝트), Project DB 53건(상태 7개·프로젝트 타입 11개·진행기간 23행), 마감 추적(마감일 3건·계약완료 10건·일정관리 709행), 대시보드가 거는 문과 기록 DB(업무 기록 24행·정기점검 기록 52행), 자주 하는 실수 3가지, 따라하기, 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 11편입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-11-dashboard/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -157,7 +157,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-12-notion-ai-agent/</guid>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>드라프터·현장 대리인·직인 비유로 노션 AI의 세 얼굴(노션 에이전트·AI 블록·자동 채우기)과 맞춤 에이전트, 플랜별 범위(Free·Plus 무료 체험, Business·Enterprise 좌석당 매달 Standard 1,500 + Select 500 크레딧), 미지안 실제 맥락(일정관리 709행·Project 53건·업무 기록 24행·정기점검 기록 52행·AI 기록 DB 6곳 1,112행·5분 동기화는 노션 밖의 예약), /database DB 설계 프롬프트, AI 자동 채우기(Autofill), 노션 에이전트, 자주 하는 실수 3가지, 따라하기 5단계, 프롬프트 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 12편입니다.</description>
+    <description>드라프터·현장 대리인·직인 비유로 노션 AI의 세 얼굴(노션 에이전트·AI 블록·자동 채우기)과 맞춤 에이전트, 플랜별 범위(Free·Plus 무료 체험, Business·Enterprise 좌석당 매달 Standard 1,500 + Select 500 크레딧), 미지안 실제 맥락(일정관리 709행·Project 53건·업무 기록 24행·정기점검 기록 52행·AI 기록 DB 6곳 1,133행·5분 동기화는 노션 밖의 예약), /database DB 설계 프롬프트, AI 자동 채우기(Autofill), 노션 에이전트, 자주 하는 실수 3가지, 따라하기 5단계, 프롬프트 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 12편입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-12-notion-ai-agent/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -166,7 +166,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-13-chatgpt-claude-notion/</guid>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>외주 협력자 비유로 노션 밖의 AI(ChatGPT·Claude)를 '우리 노션 양식' 상자로 쓰는 법 — ChatGPT 프로젝트(지시문·프로젝트 전용 메모리, 2026-12-29 공식 확인), Claude 프로젝트(무료 포함 5개·프로젝트 지식·지시문·아티팩트), 미지안 실제 스키마(일정관리 709행·Project 53건·업무 기록 24행·정기점검 기록 52행)와 AI 기록 DB 6곳 1,117행, 프롬프트 3개(① DB 스키마 ② 페이지 문구 ③ 붙여넣기 전 검수) 전문, 붙여넣기 3길과 CSV 주의, 실수 3가지, 따라하기 5단계, 복사용 템플릿 체크리스트를 정리했습니다. 건축사의 노션 20편 중 13편입니다.</description>
+    <description>외주 협력자 비유로 노션 밖의 AI(ChatGPT·Claude)를 '우리 노션 양식' 상자로 쓰는 법 — ChatGPT 프로젝트(지시문·프로젝트 전용 메모리, 2026-12-29 공식 확인), Claude 프로젝트(무료 포함 5개·프로젝트 지식·지시문·아티팩트), 미지안 실제 스키마(일정관리 709행·Project 53건·업무 기록 24행·정기점검 기록 52행)와 AI 기록 DB 6곳 1,133행, 프롬프트 3개(① DB 스키마 ② 페이지 문구 ③ 붙여넣기 전 검수) 전문, 붙여넣기 3길과 CSV 주의, 실수 3가지, 따라하기 5단계, 복사용 템플릿 체크리스트를 정리했습니다. 건축사의 노션 20편 중 13편입니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-13-chatgpt-claude-notion/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
