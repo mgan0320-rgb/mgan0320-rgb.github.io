@@ -89,6 +89,15 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-04-inspection-records-52/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>건축사의 노션 플러스 ⑤ — 노션을 5-AI 회의실로(5-AI 단톡방)</title>
+    <link>https://mgan0320-rgb.github.io/posts/notion-plus-05-5ai-chatroom-db/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-plus-05-5ai-chatroom-db/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>`💬 5-AI 대화 로그` 7행·9속성과 `🧠 5-AI 공용 규칙·맥락` 7행(2026-12-30 실측), 5분 자동 감지 예약과 스토어 미니앱 `AI5 단톡방` 구조·한계 — 2026-12-27 하루 만에 만든 노션 5-AI 회의실(페이지 1 · DB 2 · 예약 1 · 미니앱 1) 해부.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-plus-05-5ai-chatroom-db/cover.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>건축사의 노션 ① 노션 첫 세팅 — 계정과 워크스페이스 나누기</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-01-first-setup/</guid>
@@ -537,15 +546,6 @@
     <category>건축물 정기점검</category>
     <description>관할 지자체가 "안전취약 건축물 조치 계획 및 결과 제출 요청" 공문을 보낸 ○○ 단지 사례입니다. A동은 피난 성능 2등급(적치물 추정), 일부 동과 지하주차장은 화재확산 등급이 D로 보고돼 있었지만 실제로는 C인 전산 오류였습니다. 통화로 처리 방향을 정리하고, 같은 날 오전 ○○동 ○○ 빌라의 화재안전 E등급 개선보고서도 함께 대응했습니다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-31/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #32] 시청이 재수립하라던 관리계획서, 두 달 뒤 "취하해 달라"</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-32/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-32/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>관할 시청이 건축물관리계획서를 수정·재수립해 제출하라고 요구해 용역을 시작했는데, 제출 당일 담당 주무관이 바뀌며 "이미 계획서가 수립되어 있어 재수립 대상이 아니다"라는 입장으로 돌아서 취하를 요청한 ○○동 ○○빌딩 사례입니다. 1월 19일 관리실 전화로 시작해 3월 26일 오전 11시 6분 제출, 같은 날 오후 5시 50분 취하 요청, 3월 27일 제출 취소로 이어졌고, 용역비는 3회 분납으로 정산해 6월 16일 마지막 입금까지 마쳤습니다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-32/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
