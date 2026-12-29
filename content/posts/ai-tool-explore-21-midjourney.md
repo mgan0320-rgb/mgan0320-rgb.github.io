@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ㉑] Midjourney — 건축가들이 무드보드�
 date: 2026-12-27
 order: 112
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, Midjourney, 미드저니, AI이미지, 이미지생성, 컨셉이미지, 무드보드, V9, GPU시간, Fast, Relax, Stealth, 디스코드
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ㉑편. Midjourney는 커뮤니티 후원으로 운영되는 60명 규모 연구소가 만든 이미지·영상 생성 AI로, 2026-12-09부터 V9이 기본 버전입니다. 요금은 Basic $10/월(연 $96)·Standard $30/월($288)·Pro $60/월($576)·Mega $120/월($1,152)이고 연간 결제는 20% 할인, Discord와 midjourney.com에는 무료 체험이 없습니다. Pro·Mega만 Stealth(비공개) 모드를 씁니다. 비로그인으로 홈·요금 페이지·탐색(Explore)·로그인 모달을 직접 캡처한 4장과 기본 사용법 5단계를 정리했습니다.
 cover: assets/posts/ai-tool-explore-21-midjourney/cover.jpg

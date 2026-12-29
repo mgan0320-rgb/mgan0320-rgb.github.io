@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ㉒] 건축 AI 지도(아키핏 ArchiFit) — 건
 date: 2026-12-27
 order: 113
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, 건축AI지도, 아키핏, ArchiFit, archimap, AI도구, 디렉토리, 국내적합성, AI툴진단, 건축도구, 시리즈완결
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재의 마지막 ㉒편. 건축 AI 지도(archifit.kr/archimap)는 아키핏(ArchiFit)이 운영하는 무료 디렉토리로, 설계·렌더링·BIM·법규·시공 다섯 분야에 142개 도구를 소개합니다(국내 운영 47 · 해외 95 · 무료로 써볼 수 있음 75 · 유료 67). 분야·운영·요금 필터와 검색, 5문항 '맞는 도구 찾기' 진단을 제공하고, 목록·소개는 가입·비용 없이 보며 도구 사이트로 이동할 때만 로그인(무료 베타)합니다. 국내 적합성은 4축 중 47개 국내 서비스만 일부를 확인했고 95개는 평가 대기입니다. 비로그인으로 직접 조작·캡처한 4장과 1~22편 4부 색인을 정리했습니다.
 cover: assets/posts/ai-tool-explore-22-archifit/cover.jpg

@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑪] Autodesk Forma Site Design — AI로 대지�
 date: 2026-12-27
 order: 82
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, AutodeskForma, FormaSiteDesign, 오토데스크, 포르마, 대지계획, 매스, 환경분석, 일조분석, 풍환경, 탄소, FormaBoard, Revit, AECCollection
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑪편. Autodesk Forma Site Design은 AI 자동화로 대지·매스를 만들고 일조·바람·소음·탄소 등 10가지 환경 분석을 제공하는 오토데스크의 클라우드 소프트웨어입니다. 공식 페이지·요금 페이지·앱 로그인 화면 실사 캡처 4장과 함께, 연 US$700·월 US$85·Flex US$99/33토큰 요금, 30일 무료 체험, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.
 cover: assets/posts/ai-tool-explore-11-forma/cover.jpg

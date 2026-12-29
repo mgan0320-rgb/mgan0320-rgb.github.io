@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑱] Veras(Chaos) — 건축AI 렌더링 플러�
 date: 2026-12-27
 order: 104
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, Veras, 베라스, Chaos, 카오스, AI렌더링, 렌더링, SketchUp, Revit, Rhino, Archicad, AutoCAD, Enscape, V-Ray, AI시각화
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑱편. Chaos의 Veras는 SketchUp·Revit·Rhino·Archicad·AutoCAD 등 BIM/CAD 안에서 스케치·이미지·3D 모델을 AI로 포토리얼 이미지·영상·3D로 바꾸는 렌더링 플러그인입니다. 가격은 Veras Starter ₩24,000/월(연간 결제, 연 ₩288,000)·Pro ₩41,000/월(연 ₩492,000)·Ultra ₩181,000/월(월간)이고 무료 상시 플랜 없이 14일 무료 체험(100 크레딧, 영상 렌더 20편)을 제공합니다. 30+ AI 모델과 8개 CAD/BIM 프로그램 지원, 데이터 처리·저작권 FAQ, 비로그인 공식 페이지 캡처 4장과 기본 사용법 5단계를 정리했습니다.
 cover: assets/posts/ai-tool-explore-18-veras/cover.jpg

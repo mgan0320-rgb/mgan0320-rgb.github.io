@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑭] 26 Studio — 스스로 그려보는 내집 
 date: 2026-12-27
 order: 90
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, 26Studio, 이륙건축사사무소, e6Studio, 내집설계실, 대지분석툴, 26StudioEdu, 26pipeline, 대지분석, 평면, 도면, 건축도구
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑭편. 이륙건축사사무소의 26 Studio는 내집설계실(평면·3D), 대지분석툴 Lite(지번 → 대지분석 리포트·DXF), 교육용 Edu, Gemini·ChatGPT용 26-pipeline 범용판까지 공개 배포한 건축 도구 모음입니다. 비로그인으로 직접 본 공식 홈페이지 캡처 4장과 함께, 공개 배포판 무료·Claude 스킬 3종 컨설팅 제공이라는 요금 구조, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.
 cover: assets/posts/ai-tool-explore-14-26studio/cover.jpg

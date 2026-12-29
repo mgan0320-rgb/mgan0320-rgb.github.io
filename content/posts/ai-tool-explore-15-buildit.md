@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑮] 빌드잇(BUILDIT) — 필지 선택만으�
 date: 2026-12-27
 order: 96
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, 빌드잇, BUILDIT, 텐일레븐, 공동주택배치, 아파트배치, 용적률, 세대수, 일조분석, 3D뷰어, 건축설계자동화
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑮편. 빌드잇(BUILDIT)은 필지 선택만으로 아파트·다세대주택·오피스텔 배치안 10개를 도출해 CAD 도면·3D 모델·환경 분석·건축 개요를 주는 AI 건축설계 플랫폼입니다. 비로그인으로 직접 연 샘플 프로젝트(용적률 249.97%, 591세대, 최고 29층) 캡처 4장과 함께, Education 월 1만 원~Premium 월 55만 원 요금제, 기본·종합 컨설팅, 공동주택 실무 적용 범위와 기본 사용법 5단계를 정리했습니다.
 cover: assets/posts/ai-tool-explore-15-buildit/cover.jpg

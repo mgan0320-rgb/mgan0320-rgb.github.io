@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑲] mnml.ai — 브라우저와 BIM 플러그인
 date: 2026-12-27
 order: 110
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, mnml, mnml.ai, AI렌더링, 렌더링, SketchUp, Revit, Rhino, Archicad, Blender, Grasshopper, AI시각화, MCP
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑲편. mnml.ai는 브라우저와 SketchUp·Revit·Rhino·Archicad·Blender 무료 플러그인, Claude·ChatGPT 등 MCP 커넥터로 스케치·사진·3D 뷰를 포토리얼 렌더로 바꾸는 건축AI 렌더링 스튜디오입니다. 요금은 월간 Lite $29·Plus $49·Studio $119, 연간 $24·$41·$99/월(2개월 무료)이고, 가입 시 100 무료 크레딧(카드 불필요)을 주며 Fast render는 10크레딧입니다. 비로그인으로 Exterior AI 화면까지 직접 열어 Try the example → Send가 가입 페이지로 넘어가는 것까지 확인한 실사 캡처 4장과 기본 사용법 5단계를 정리했습니다.
 cover: assets/posts/ai-tool-explore-19-mnml/cover.jpg

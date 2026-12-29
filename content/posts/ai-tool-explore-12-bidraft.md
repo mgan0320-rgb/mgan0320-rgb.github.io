@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑫] 비드래프트 Building(FloorPlan AI) — �
 date: 2026-12-27
 order: 83
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, 비드래프트, Vidraft, FloorPlanAI, Building, KS F 1501, 도면자동생성, 평면도AI, 대지설계, 건축법약식검토, BF, DXF, IFC
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑫편. 비드래프트 Building(FloorPlan AI)은 한글 문장 하나로 KS F 1501 표기 평면도 초안 3개를 만들고 대지 지번으로 3D 매스와 개산 공사비를 계산하는 AI입니다. 비로그인으로 직접 실행해 본 도면 생성(84m² 국민평형 3룸)·건축법 약식 검토·대지 설계 화면 캡처 4장과 함께, 요금·한국 실무 적용 범위·기본 사용법 5단계를 쉽게 정리했습니다.
 cover: assets/posts/ai-tool-explore-12-bidraft/cover.jpg

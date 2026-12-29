@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ②] 밸류맵(ValueUpMap) — 토지·건물 실
 date: 2026-12-27
 order: 73
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, 밸류맵, ValueUpMap, 실거래가, 상업용부동산, AI건축설계, AVM, 토지
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ②편. 밸류맵은 지도에서 토지·건물·상가·공장의 실거래를 누르면 토지정보·건축물대장은 물론 AI 시세(AVM)와 AI 건축설계까지 이어지는 국내 부동산 빅데이터 플랫폼입니다. 비로그인으로 공개된 지도·실거래 상세·AI건축설계 상업지역 샘플을 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(멤버십 월 19,000원)과 기본 사용법 5단계를 쉽게 정리했습니다.
 cover: assets/posts/ai-tool-explore-02-valueupmap/cover.jpg

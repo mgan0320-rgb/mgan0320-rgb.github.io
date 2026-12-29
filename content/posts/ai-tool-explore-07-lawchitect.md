@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑦] 로키텍트(LAWCHITECT) — 내 프로젝�
 date: 2026-12-27
 order: 78
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, 로키텍트, LAWCHITECT, 건축법규검토, 건축조례, 주차장법, 질의회신, 법령해석, 한국건축규정, 체크리스트, 법규검토
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑦편. 로키텍트는 주소와 설계조건을 입력하면 내 프로젝트에 적용되는 건축법·주차장법·지자체 조례·질의회신을 선별해 근거와 함께 보여 주는 국내 건축 법규 검토 AI입니다. 비로그인으로 직접 열어 본 홈페이지·앱 게스트 화면·체크리스트 소개 등 실사 캡처 4장과 함께, 무료 체험·로그인 경계, 유료 요금제 미공개, 기본 사용법 5단계를 쉽게 정리했습니다.
 cover: assets/posts/ai-tool-explore-07-lawchitect/cover.jpg

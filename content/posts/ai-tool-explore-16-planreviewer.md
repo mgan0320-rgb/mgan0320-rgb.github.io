@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑯] PlanReviewer(플랜리뷰어) — 2D 도면�
 date: 2026-12-27
 order: 97
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, PlanReviewer, 플랜리뷰어, 스페이스워크, SPACEWALK, 도면검토, PDF도면, 체크리스트, 피난경로, 일조사선, 조경, 계단, 법규검토
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑯편. PlanReviewer(플랜리뷰어)는 PDF 도면에서 3D 모델을 만들고 공간의 연결과 설계개요를 분석해 체크리스트와 판정 근거를 도면 위에 보여 주는 AI입니다. 비로그인으로 직접 누른 판단 근거 4단계(계단 설치 통합 검토·조경 의무 설치) 캡처 4장과 함께, Free~Enterprise(월 89,000~389,000원) 요금, 망 분리 온프레미스·LH 실증, 한국 실무 적용 범위와 기본 사용법 5단계를 정리했습니다.
 cover: assets/posts/ai-tool-explore-16-planreviewer/cover.jpg

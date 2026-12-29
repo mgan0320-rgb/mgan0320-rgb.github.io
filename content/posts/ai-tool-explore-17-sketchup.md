@@ -3,7 +3,7 @@ title: [건축AI 도구 탐구 ⑰] SketchUp(Trimble) — 3D 모델링 소프트
 date: 2026-12-27
 order: 98
 category: AI·자동화
-sub_category: 피클 실무
+sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, SketchUp, 스케치업, Trimble, 트림블, 3D모델링, LayOut, MCP, Claude커넥터, SketchUpFree, SketchUpAI, 3D Warehouse, Extension Warehouse
 summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑰편. Trimble SketchUp은 600여 개 확장 프로그램과 3D Warehouse를 갖춘 3D 모델링 소프트웨어로, SketchUp Free(무료·비상업용)부터 Go(월 $10.75)·Pro(월 $33.25)·Studio(월 $71.58) 구독까지 있습니다. 2026년 4월 발표된 Claude용 SketchUp Connector(MCP)는 대화로 .skp 파일을 만들어 주지만 v1은 새 파일 생성만 가능하고 무료 이용권은 30개 모델까지입니다. 비로그인으로 직접 본 공식 페이지 캡처 4장과 요금표, 기본 사용법 5단계를 정리했습니다.
 cover: assets/posts/ai-tool-explore-17-sketchup/cover.jpg
