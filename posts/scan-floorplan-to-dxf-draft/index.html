@@ -43,72 +43,86 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-26">2026. 12. 26.</time></p>
       <h1 class="post-title">&quot;[피클 실무] 스캔 평면도 → DXF 초안 — 치수체인으로 평균 4.72~5.64mm, 그러나 \&quot;버튼 한 번\&quot;은 아니었다&quot;</h1>
-      
-      <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">스캔한 평면도에서 치수를 읽어 CAD 도면으로 바꿔 봤다. DXF의 선을 얻었지만 원본 치수와 어느 정도 차이가 나는지 확인하는 일이 남았다.</p>
+      <p class="post-meta"><span>약 10분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 질문 — 스캔 도면을 자동으로 그릴 수 있나</a></li><li><a href="#sec2">2. 방법 — 치수체인 캘리브레이션</a></li><li><a href="#sec3">3. 테스트 A — 스캔 평면도 1장</a></li><li><a href="#sec4">4. 정합도 A — 원본 잉크까지의 거리</a></li><li><a href="#sec5">5. 자동 트레이스(TRACE-RAW)의 실제</a></li><li><a href="#sec6">6. 사람이 마무리할 일 — 65~95분</a></li><li><a href="#sec7">7. 테스트 B — 이미지 PDF 27쪽</a></li><li><a href="#sec8">8. 정합도 B — 평균 4.72 / 5.64mm</a></li><li><a href="#sec9">9. 드라이브 업로드와 판독 한계</a></li><li><a href="#sec10">10. &quot;버튼 한 번&quot;이 아니라 반자동</a></li><li><a href="#sec11">11. 정리 — 초안은 AI, 확정은 사람</a></li></ol></nav>
       <div class="post-body">
-        <p>스캔한 평면도에서 치수를 읽어 CAD 도면으로 바꿔 봤다. DXF의 선을 얻었지만 원본 치수와 어느 정도 차이가 나는지 확인하는 일이 남았다.</p>
+        <p>스캔한 평면도를 컴퓨터에 띄운다. 벽도 보이고 문도 보인다. 그런데 벽을 눌러도 선이 잡히지 않는다. 컴퓨터에게는 점이 모인 사진일 뿐이다. 이 사진을 고칠 수 있는 도면으로 바꿀 수 있을까?</p>
 <p>&quot;오토캐드에서는 PDF 가져오기 하면 데이터가 있어서 바로 그려 주는데, 내가 하고 싶은 거는 <strong>스캔 받은 도면</strong>을 캐드에서 자동으로 그리게 하려고 하는 거거든. 될 수 있을까?&quot;</p>
-<p>12월 26일 오후, 내가 짧은 영상 하나와 함께 물었다. 브라우저에서 도는 무료 2D 캐드(무카 CAD)가 &quot;그림을 그려 주는&quot; 것처럼 보였지만, 소스를 확인해 보니 벡터 PDF 가져오기가 아니라 Claude가 그림을 보고 비율로 추정해 <strong>새로 그리는</strong> 방식이었다. 그렇다면 진짜 스캔 도면은 어디까지 자동으로 갈 수 있을까. 그날 두 건을 실제로 시험했다.</p>
+<p>12월 26일 오후, 나는 짧은 영상 하나를 보여 주며 이렇게 물었다. CAD는 컴퓨터로 도면을 그리는 프로그램이다. 영상에는 인터넷 창에서 쓰는 무료 CAD(무카 CAD)가 나왔다. 그림을 보고 도면을 척척 그려 주는 것 같았다. 만든 코드를 살펴보니 그렇지 않았다. Claude가 그림을 눈으로 보듯 읽고, 크기를 어림해 <strong>새로 그리고</strong> 있었다. 그러면 진짜 스캔 도면은 어디까지 저절로 될까? 그날 두 가지로 시험했다.</p>
 <blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-26에 수행한 스캔 도면→DXF 변환 시험 2건의 검수 기록(정합도 표·레이어 구성·한계 분석·재현 스크립트)을 근거로 썼다. 현장 명칭·지번·업체명·호수는 ○○으로 가렸고, 그림·파일 링크는 싣지 않았다. 수치는 모두 그날의 실측값이다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/cover.jpg" alt="표지 — 스캔 평면도 → DXF 초안" loading="lazy" decoding="async" /></button><figcaption>표지 — 스캔 평면도 → DXF 초안</figcaption></figure>
+<p>제목에 숫자와 말이 함께 있다. 차이는 평균 4.72~5.64mm로 작았다. 그런데 버튼 한 번은 아니었다고 한다. 잘된 것과 안 된 것을 모두 적은 글이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-01.jpg" alt="슬라이드 1 — 스캔 평면도 → DXF 초안" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 스캔 평면도 → DXF 초안</figcaption></figure>
+<p>제목 아래 둘째 줄이 한 일의 순서다. 치수로 크기를 맞추고, 파일을 만들고, 원래 그림과 포개어 본다. 셋째 줄에는 파일 오류가 0이라고 적혀 있다.</p>
 <h2 id="sec1">1. 질문 — 스캔 도면을 자동으로 그릴 수 있나</h2>
-<p>내가 보여 준 영상은 오토캐드 단축키를 그대로 쓰는 브라우저 2D 캐드였다. &quot;그림 파일을 캐드로 변경할 수 있을까&quot;라는 질문에 대한 답은 이랬다.</p>
-<ul><li>벡터 <strong>PDFIMPORT</strong>는 원본 선·문자 데이터가 있어 바로 열린다</li><li>그런데 <strong>스캔 도면</strong>은 픽셀 덩어리라서 그런 데이터가 없다</li><li>무카 CAD는 그림을 참고 그림으로 넣고, 없는 치수는 비율로 추정해 <strong>새로 그리는</strong> 방식이다</li><li>그래서 스캔 도면은 &quot;초안 60~80% + 캐드에서 사람 마무리&quot;가 현실적이다</li></ul>
-<p>&quot;정말 그런가&quot;를 말로 끝내지 않고, 그날 실제 도면 두 건으로 시험했다.</p>
+<p>영상 속 프로그램은 오토캐드의 단축키를 그대로 썼다. &quot;그림 파일을 캐드로 변경할 수 있을까&quot;라는 물음의 답은 이랬다.</p>
+<ul><li>CAD에서 만든 PDF는 <strong>PDFIMPORT</strong>로 바로 열린다. 파일 안에 선과 글자가 어디에 있는지 적혀 있기 때문이다. 이런 PDF를 벡터라고 한다</li><li><strong>스캔한 도면</strong>은 작은 점이 모인 사진이다. 선이 어디에 있는지 적혀 있지 않다</li><li>무카 CAD는 그림을 뒤에 깔아 둔다. 치수가 없으면 비율로 어림해 <strong>새로 그린다</strong></li><li>그래서 스캔 도면은 &quot;초안 60~80% + 캐드에서 사람 마무리&quot;를 바라는 것이 맞다</li></ul>
+<p>정말 그런지 말로만 끝내지 않았다. 그날 진짜 도면 두 건으로 시험했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-02.jpg" alt="슬라이드 2 — 질문, 스캔 도면을 자동으로 그릴 수 있나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 질문, 스캔 도면을 자동으로 그릴 수 있나</figcaption></figure>
+<p>첫 줄이 내가 한 말이다. 둘째 줄의 래스터 스캔은 점이 모인 사진이라는 뜻이다. 마지막 줄에 답이 있다. 컴퓨터가 먼저 그리고 사람이 마무리한다.</p>
 <h2 id="sec2">2. 방법 — 치수체인 캘리브레이션</h2>
-<p>평균 오차 4.72~5.64mm가 어떤 치수에서 나온 것인지 대조한다. 실제 도면으로 쓰기 전에 스케일과 치수체인을 직접 확인한다.</p>
-<p>스캔본의 스케일이 맞지 않으면 그린 도면은 아무 의미가 없다. 그래서 <strong>치수선의 경계 위치를 픽셀에서 찾고, 그 사이에 적힌 치수값과 짝지어 최소자승 직선회귀</strong>로 mm/px을 구했다.</p>
-<ol><li>이미지에서 치수선 경계(연장선) 위치를 추출한다</li><li>그 사이에 적힌 치수값과 짝지어 최소자승 직선회귀(<code>mm = a·px + b</code>)로 mm/px을 결정한다</li><li>벽·문·창·계단·치수·실명을 눈으로 판독해 mm 좌표로 환산한다</li><li>Python <code>ezdxf</code>로 레이어별 DXF를 생성 → <code>doc.audit()</code> → 원본과 오버레이 → 거리 오차 측정</li></ol>
+<p>평균 오차가 작다고 바로 믿지는 않는다. 어떤 선을 잰 것인지 본다. 도면으로 쓰기 전에는 크기와 치수를 사람이 다시 잰다.</p>
+<p>먼저 크기를 맞춰야 한다. 사진 속 점 하나가 실제로 몇 mm일까? 이것이 틀리면 도면을 아무리 잘 그려도 쓸 수 없다. 그래서 <strong>도면에 적힌 치수를 자로 삼았다.</strong> 치수선의 두 끝이 사진의 어느 점에 있는지 찾는다. 그 사이에 적힌 숫자와 짝을 짓는다. 여러 짝에 가장 잘 맞는 값을 셈해(최소자승 직선회귀) 점 하나의 크기(mm/px)를 구했다.</p>
+<ol><li>사진에서 치수선의 끝(연장선)이 있는 곳을 찾는다</li><li>그 사이에 적힌 숫자와 짝을 지어 점 하나가 몇 mm인지 정한다(<code>mm = a·px + b</code>)</li><li>벽·문·창·계단·치수·방 이름을 눈으로 읽어 실제 크기의 자리로 바꾼다</li><li>파이썬(컴퓨터에게 일을 시키는 말)의 <code>ezdxf</code>로 DXF 파일을 만든다. DXF는 CAD끼리 주고받는 도면 파일이다. 벽과 문, 치수를 층(레이어)으로 나누어 담는다. 그다음 <code>doc.audit()</code>로 오류를 찾고, 원래 그림과 포개어 얼마나 벗어났는지 잰다</li></ol>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-03.jpg" alt="슬라이드 3 — 방법, 치수체인 캘리브레이션" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 방법, 치수체인 캘리브레이션</figcaption></figure>
+<p>네 줄이 일하는 순서다. 치수선이 있는 곳을 찾고, 점 하나의 크기를 셈하고, 눈으로 읽어 자리를 정한다. 마지막에 그림과 포개어 확인한다.</p>
 <h2 id="sec3">3. 테스트 A — 스캔 평면도 1장</h2>
-<p>첫 번째 대상은 내가 보내신 주거용 평면도 스캔 한 장이다(1/100, 한 호, 1,465×1,051px, 기울기 0.00°).</p>
+<p>첫 번째는 내가 보낸 집 평면도 한 장이다. 종이를 스캔한 것이다(1/100, 한 호, 1,465×1,051px, 기울기 0.00°).</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>결과</th></tr></thead><tbody><tr><td>스케일</td><td>수평 <strong>26.470 mm/px</strong> · 수직 26.415 mm/px (등방성으로 판단)</td></tr><tr><td>치수 판독</td><td>치수 문자 <strong>38개</strong>(상·하·좌·우 4면) 전부 판독</td></tr><tr><td>DXF</td><td>R2010 · mm · <strong>1,503 엔티티</strong> · 레이어 8종</td></tr><tr><td>레이어</td><td>WALL-EXT 16 · WALL-INT 29 · DOOR-WIN 67 · STAIR 19 · PARKING 14 · GRID-DIM 138 · ROOM-TEXT 37</td></tr><tr><td>자동 트레이스</td><td>TRACE-RAW <strong>1,183 선분</strong>(OFF 레이어)</td></tr><tr><td>면적 검산</td><td>주차장 라벨 ① 4.65×4.10=<strong>19.065㎡</strong>, ③ 2.85×3.80=<strong>10.83㎡</strong> 정확 일치</td></tr></tbody></table></div>
-<ul><li>26.470 / 26.415 mm/px · 4면 치수 38개</li><li>1,503 엔티티 · 레이어 8종</li><li>주차장 면적 라벨 정확히 일치</li><li>TRACE-RAW 1,183 선분은 OFF</li></ul>
+<ul><li>점 하나의 크기는 26.470 / 26.415 mm였다. 네 면에 적힌 치수 38개를 모두 읽었다</li><li>선과 글자(엔티티) 1,503개가 층 8개에 나뉘어 들어갔다</li><li>주차장에 적힌 넓이는 셈한 것과 똑같았다</li><li>컴퓨터가 저절로 딴 선(TRACE-RAW) 1,183개는 보이지 않게 꺼 두었다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-04.jpg" alt="슬라이드 4 — 테스트 A 스캔 평면도 1장" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 테스트 A 스캔 평면도 1장</figcaption></figure>
+<p>첫 번째로 해 본 스캔 한 장의 숫자다. 둘째 줄이 점 하나의 크기다. 26mm쯤이니 점 하나만 틀려도 손가락 한 마디쯤 벗어난다.</p>
 <h2 id="sec4">4. 정합도 A — 원본 잉크까지의 거리</h2>
-<p>모델 선에서 원본 잉크 픽셀까지의 거리(거리변환)를 측정했다.</p>
+<p>새로 그린 선이 원래 그림의 검은 선에서 얼마나 떨어져 있는지 쟀다. 표의 p95는 잰 곳 100군데 가운데 95군데가 이 값보다 가깝다는 뜻이다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>레이어</th><th>표본</th><th>평균</th><th>p95</th><th>최대</th></tr></thead><tbody><tr><td>WALL-EXT</td><td>1,461</td><td>0.42 px (<strong>11 mm</strong>)</td><td>2.87 px (76 mm)</td><td>5.73 px (152 mm)</td></tr><tr><td>WALL-INT</td><td>2,606</td><td>0.35 px (<strong>9 mm</strong>)</td><td>1.91 px (51 mm)</td><td>4.78 px (126 mm)</td></tr><tr><td>DOOR-WIN</td><td>1,924</td><td>0.72 px (19 mm)</td><td>2.87 px (76 mm)</td><td>6.43 px (170 mm)</td></tr><tr><td><strong>전체</strong></td><td>5,991</td><td><strong>0.48 px (13 mm)</strong></td><td>2.32 px (62 mm)</td><td>6.43 px (170 mm)</td></tr></tbody></table></div>
-<ul><li>외벽 평균 11mm · 내벽 9mm · 문·창 19mm</li><li>전체 평균 13mm · p95 62mm · 최대 170mm</li><li>원본 잉크 → 모델 선 커버리지 40.9%(1.5px), 57.0%(3px)</li><li>나머지는 가구·설비·차량·해칭·문자</li></ul>
+<ul><li>바깥벽 평균 11mm · 안벽 9mm · 문·창 19mm</li><li>전체 평균 13mm · p95 62mm · 가장 큰 차이 170mm</li><li>거꾸로 원래 그림의 검은 점 가까이에 새 선이 있는 곳은 40.9%(1.5px 안), 57.0%(3px 안)였다</li><li>나머지는 옮기지 않은 가구·설비·자동차·빗금·글자다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-05.jpg" alt="슬라이드 5 — 정합도 A, 원본 잉크까지의 거리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 정합도 A, 원본 잉크까지의 거리</figcaption></figure>
+<p>윗줄을 보면 벽은 9~11mm밖에 벗어나지 않았다. 셋째 줄의 최대 170mm는 가장 많이 벗어난 곳이다. 평균만 보면 이런 곳을 놓친다.</p>
 <h2 id="sec5">5. 자동 트레이스(TRACE-RAW)의 실제</h2>
-<p>&quot;자동으로 다 따 주는&quot; 부분을 Hough 선분 검출로 시험했다. 결과는 냉정했다.</p>
-<ul><li>Hough 선분 1,592개 → 병합 후 <strong>1,183개</strong></li><li>문자·숫자가 획 조각(빗금)으로 깨져 들어감 — 치수 숫자·방 이름 전부</li><li>차량 윈드실드·차체 곡선에서 긴 사선을 오검출</li><li>두꺼운 벽은 좌우 이중선으로 갈라지고, 벽체 밴드를 면으로 묶지 못함</li></ul>
-<p>그래서 자동 트레이스는 <strong>도면으로 바로 쓸 수 없어</strong> 참고 레이어(OFF)로만 두었다. 구조 레이어는 치수체인 판독 + 좌표 모델링으로 별도 작성했다.</p>
+<p>영상처럼 컴퓨터가 저절로 다 그리게 하면 어떻게 될까? 사진에서 곧은 선을 찾아 주는 방법(Hough 선분 검출)으로 해 보았다. 바로 쓸 수 있는 결과가 아니었다.</p>
+<ul><li>선 1,592개를 찾았고, 이어지는 것을 합치니 <strong>1,183개</strong>였다</li><li>글자와 숫자가 빗금 조각으로 깨졌다. 치수와 방 이름이 모두 그랬다</li><li>자동차의 앞 유리와 둥근 몸통을 긴 비스듬한 선으로 잘못 읽었다</li><li>두꺼운 벽이 왼쪽 선과 오른쪽 선으로 갈라졌다. 벽 하나로 묶지 못했다</li></ul>
+<p>그래서 저절로 딴 선은 <strong>도면으로 쓸 수 없었다.</strong> 참고만 하도록 꺼 두었다. 벽과 문은 치수를 읽고 자리를 셈해 따로 그렸다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-06.jpg" alt="슬라이드 6 — 자동 트레이스(TRACE-RAW)의 실제" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 자동 트레이스(TRACE-RAW)의 실제</figcaption></figure>
+<p>네 줄이 모두 저절로 그렸을 때 생긴 일이다. 글자가 깨지고, 자동차를 선으로 잘못 읽고, 벽이 둘로 갈라졌다. 그래서 이 선은 쓰지 않았다.</p>
 <h2 id="sec6">6. 사람이 마무리할 일 — 65~95분</h2>
-<p>초안이 나왔다고 도면이 되는 것이 아니다. 오토캐드에서 사람이 채워야 할 부분을 시간으로 적었다.</p>
+<p>첫 도면이 나왔다고 끝난 것이 아니다. 오토캐드에서 사람이 채울 일과 걸릴 시간을 적었다. 해칭은 바닥 재료를 나타내는 무늬다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>작업</th><th>내용</th><th>예상</th></tr></thead><tbody><tr><td>문·창호 확정</td><td>문 위치 확정, 주출입구 문짝 추가, 창호 유형 정밀화</td><td>10~15분</td></tr><tr><td>가구·설비</td><td>침대·소파·식탁·주방카운터·위생기구</td><td>20~30분</td></tr><tr><td>바닥 마감</td><td>거실·주방 장판, 욕실 타일 해칭</td><td>10분</td></tr><tr><td>치수 DIM 전환</td><td>LINE+TEXT 체인 → 연관 DIMENSION</td><td>10~20분</td></tr><tr><td>계단·레이어</td><td>계단 상세, 사무소 표준 레이어·글꼴 매핑</td><td>15~20분</td></tr><tr><td><strong>평면 소계</strong></td><td></td><td><strong>65~95분</strong></td></tr><tr><td>시트 주변</td><td>마감표·타이틀블록·북쪽 화살표</td><td>30~60분</td></tr></tbody></table></div>
-<ul><li>수작업 재도면 추정 2시간 30분(2~3시간)</li><li>초안 생성 + 오버레이 검수 20~30분 + 마무리 → <strong>1.5~2시간</strong></li><li>판독·측정·좌표 입력·치수 체인 작성(수작업의 60~65%) 생략</li><li>새 도면마다 벽체 정의 스크립트를 다시 쓴다</li></ul>
+<ul><li>사람이 처음부터 다시 그리면 2시간 30분쯤(2~3시간) 걸린다고 보았다</li><li>첫 도면 만들기와 포개어 보기에 20~30분, 거기에 마무리를 더하면 <strong>1.5~2시간</strong>이다</li><li>읽고, 재고, 자리를 넣고, 치수를 적는 일(손으로 할 일의 60~65%)을 줄인다</li><li>새 도면마다 벽이 어디 있는지 적는 코드를 다시 써야 한다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-07.jpg" alt="슬라이드 7 — 사람이 마무리할 일, 65~95분" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 사람이 마무리할 일, 65~95분</figcaption></figure>
+<p>위의 두 줄이 사람이 할 일과 시간이다. 셋째 줄에서 2.5시간이 1.5~2시간으로 줄었다. 줄기는 했지만 없어지지는 않았다.</p>
 <h2 id="sec7">7. 테스트 B — 이미지 PDF 27쪽</h2>
-<p>두 번째는 실제 사업의 <strong>사용승인(허가)기본설계도서</strong> PDF였다. 27쪽 전부가 벡터가 아니라 300dpi 이미지(3,507×2,480px)였다. 범위를 물어 내가 &quot;핵심 평면 1~2장 정밀 초안&quot;을 골라서, p9 1층과 p10 2·3층을 대상으로 했다.</p>
+<p>두 번째는 진짜 사업의 <strong>사용승인(허가)기본설계도서</strong> PDF였다. 27쪽이 모두 사진(300dpi, 3,507×2,480px)이었다. 피클이 어디까지 할지 물었고 나는 &quot;핵심 평면 1~2장 정밀 초안&quot;을 골랐다. 9쪽의 1층과 10쪽의 2·3층을 했다. 표의 잔차는 셈한 값과 적힌 치수의 차이다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>쪽</th><th>축</th><th>mm/px</th><th>RMS 잔차</th><th>최대 잔차</th></tr></thead><tbody><tr><td>p9 1층</td><td>X</td><td>12.70265</td><td>3.01 mm</td><td>7.0 mm</td></tr><tr><td>p9 1층</td><td>Y</td><td>12.70758</td><td>3.31 mm</td><td>5.2 mm</td></tr><tr><td>p10 2·3층</td><td>X</td><td>12.70560</td><td>2.99 mm</td><td>7.8 mm</td></tr><tr><td>p10 2·3층</td><td>Y</td><td>12.70894</td><td>3.93 mm</td><td>6.3 mm</td></tr></tbody></table></div>
-<ul><li>300dpi · 3,507×2,480px · 12.70 mm/px</li><li>RMS 약 3mm · 회전 0.0px(보정 없음)</li><li>1층 732 엔티티 · 2·3층 934 엔티티 · audit 오류 0</li><li>TRACE-RAW 468 / 592 선분은 OFF</li></ul>
+<ul><li>사진은 300dpi · 3,507×2,480px이고, 점 하나는 12.70 mm다</li><li>치수를 맞춘 차이는 3mm쯤이다. 기울어지지 않아 돌려서 맞출 일이 없었다(0.0px)</li><li>1층은 선과 글자 732개, 2·3층은 934개다. 파일 오류는 0이다</li><li>저절로 딴 선 468 / 592개는 꺼 두었다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-08.jpg" alt="슬라이드 8 — 테스트 B 이미지 PDF 27쪽" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 테스트 B 이미지 PDF 27쪽</figcaption></figure>
+<p>두 번째 도면의 숫자다. 셋째 줄에서 점 하나가 12.70mm다. 첫 번째 도면의 반쯤이다. 사진이 더 또렷해서 더 작게 잴 수 있었다.</p>
 <h2 id="sec8">8. 정합도 B — 평균 4.72 / 5.64mm</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>레이어</th><th>1층 평균(mm)</th><th>2·3층 평균(mm)</th></tr></thead><tbody><tr><td>외벽</td><td>3.4</td><td>3.8</td></tr><tr><td>내벽</td><td>9.9</td><td>5.8</td></tr><tr><td>창호·문</td><td>14.4</td><td>16.5</td></tr><tr><td>계단</td><td>1.9</td><td>0.8</td></tr><tr><td>주차</td><td>2.4</td><td>—</td></tr><tr><td>치수선</td><td>0.2</td><td>0.3</td></tr><tr><td><strong>전체(텍스트 제외)</strong></td><td><strong>4.72</strong></td><td><strong>5.64</strong></td></tr></tbody></table></div>
-<ul><li>1층 4.72mm · 2·3층 5.64mm</li><li>중앙값 0.0mm · p95 25.4mm(약 2px)</li><li>최대 127mm — 표준 90° 아크로 다시 그린 문 스윙</li><li>같은 평면의 다른 호는 한쪽 기준으로 미러 생성</li></ul>
+<ul><li>1층 4.72mm · 2·3층 5.64mm</li><li>한가운데 값은 0.0mm · p95 25.4mm(점 2개쯤)</li><li>가장 큰 차이는 127mm다. 문이 열리는 둥근 선을 90°로 새로 그린 곳이다</li><li>똑같은 모양의 옆집은 한 집을 그린 다음 거울처럼 뒤집어 만들었다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-09.jpg" alt="슬라이드 9 — 정합도 B, 평균 4.72 / 5.64mm" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 정합도 B, 평균 4.72 / 5.64mm</figcaption></figure>
+<p>첫 줄이 1층과 2·3층의 평균 차이다. 셋째 줄의 127mm는 문이 열리는 둥근 선에서 나왔다. 벽이 아니라 문을 새로 그려서 생긴 차이다.</p>
 <h2 id="sec9">9. 드라이브 업로드와 판독 한계</h2>
-<p>만든 파일은 기존 사업 폴더 아래 새 폴더에 올렸다. DXF 2종·오버레이 2종·미리보기 2종·README, 7개 파일이고 DXF 2종은 다시 내려받아 <strong>md5 일치</strong>까지 확인했다.</p>
-<p>읽지 못하거나 확정하지 못한 부분도 그대로 적었다.</p>
-<ul><li>스캔 A: 파우더룸 문(점선 기호만), 주출입구(쉐브론만), 하단 외벽 150mm 돌출, 보일러실 이중 표기, 창 폭 ±1px</li><li>이미지 PDF B: 파우더룸·욕실 문 개구, 문짝 반지름 약 160mm 차이, 발코니 창 ±50mm, 계단 좌측 런</li><li>외벽 두께 343mm는 단열·벽돌을 합친 단일 사각형으로 표현</li><li>가구·설비·해칭·차량 스케치·시트 주변부는 변환 대상에서 제외</li></ul>
+<p>만든 파일은 드라이브의 사업 폴더 아래 새 폴더에 올렸다. 드라이브는 인터넷의 파일 창고다. DXF 2종, 포개어 본 그림 2종, 미리보기 2종, 설명 글 README까지 7개다. DXF 2종은 다시 내려받아 <strong>md5가 같은지</strong> 확인했다. md5는 파일의 지문이다.</p>
+<p>읽지 못했거나 정하지 못한 곳도 그대로 적었다.</p>
+<ul><li>스캔 A: 파우더룸 문은 점선만 있고, 주출입구는 화살 모양 표시만 있었다. 아래 바깥벽이 150mm 튀어나온 곳, 두 번 적힌 보일러실, 창 폭의 점 하나 차이(±1px)도 확실하지 않다</li><li>이미지 PDF B: 파우더룸과 욕실의 문이 뚫린 곳, 문짝 반지름 약 160mm 차이, 발코니 창 ±50mm, 계단 왼쪽 부분</li><li>바깥벽 두께 343mm는 단열재와 벽돌을 합쳐 네모 하나로 그렸다</li><li>가구·설비·바닥 무늬·자동차 그림·도면 둘레의 표는 옮기지 않았다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-10.jpg" alt="슬라이드 10 — 드라이브 업로드와 판독 한계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 드라이브 업로드와 판독 한계</figcaption></figure>
+<p>첫 줄의 파일을 모두 더하면 7개다. 둘째 줄에는 7개를 모두 견준 것처럼 적혀 있지만, 다시 내려받아 지문을 견준 것은 DXF 2종이다. 셋째 줄은 아직 정하지 못한 곳이다.</p>
 <h2 id="sec10">10. &quot;버튼 한 번&quot;이 아니라 반자동</h2>
-<p>가장 중요한 결론은 이것이다. 이 방식은 <strong>&quot;버튼 한 번 자동 인식&quot;이 아니다</strong>.</p>
-<ul><li>치수체인 캘리브레이션 + 벽체 좌표 모델링(스크립트) + 자동 트레이스(참고)의 조합이다</li><li>새 도면마다 벽체 정의를 다시 잡아 주어야 하는 <strong>반자동</strong> 워크플로다</li><li>치수 문자 OCR → 자동 스케일·벽 인식까지 붙이려면 별도 개발이 필요하다</li><li>그래도 외벽 평균 11mm, 이미지 PDF 4.72~5.64mm 정합은 반복 작업 시간을 크게 줄인다</li></ul>
+<p>가장 중요한 것은 이것이다. 이 방법은 <strong>&quot;버튼 한 번 자동 인식&quot;이 아니다.</strong></p>
+<ul><li>치수로 크기를 맞추고, 벽의 자리를 코드로 적고, 저절로 딴 선은 참고만 했다</li><li>새 도면마다 벽을 다시 적어 주어야 한다. <strong>반은 컴퓨터가, 반은 사람이</strong> 한다</li><li>사진 속 숫자를 저절로 읽어 크기를 맞추고 벽까지 알아보게 하려면 따로 만들어야 한다</li><li>그래도 바깥벽은 평균 11mm, 이미지 PDF는 4.72~5.64mm 차이였다. 되풀이하는 일을 많이 줄인다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-11.jpg" alt="슬라이드 11 — &quot;버튼 한 번&quot;이 아니라 반자동" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — &quot;버튼 한 번&quot;이 아니라 반자동</figcaption></figure>
+<p>제목의 반자동이라는 말이 이 글의 답이다. 셋째 줄은 숫자를 저절로 읽게 하려면 따로 만들어야 한다는 뜻이다. 지금은 사람이 벽을 적어 준다.</p>
 <h2 id="sec11">11. 정리 — 초안은 AI, 확정은 사람</h2>
-<ul><li>스캔 한 장 13mm · 이미지 PDF <strong>4.72~5.64mm</strong></li><li><strong>된 것</strong> — 외벽·내벽·문·창·계단·치수 체인·방 이름·주차장 면적</li><li><strong>안 된 것</strong> — 가구·설비·바닥 해칭·차량, 시트 주변부</li><li>도면으로 쓰려면 오토캐드에서 사람 마무리(65~95분)가 필요</li></ul>
-<p>이 시험은 벡터 PDF 도면을 DXF로 바꾼 이전 기록(<a href="/posts/ai-pdf-to-cad-vector/">PDF·비트맵 도면 → CAD 벡터 변환 실전기</a>)과 이어진다. 그때는 벡터 PDF 도면을 샘플 정답지 삼아 F1 0.987까지 올렸고, 이번에는 <strong>래스터 스캔</strong>을 치수체인으로 다시 세웠다. 두 기록을 합치면 &quot;어떤 도면을 어떤 순서로 CAD로 옮기면 되는지&quot;의 지도가 된다.</p>
+<ul><li>스캔 한 장은 13mm · 이미지 PDF는 <strong>4.72~5.64mm</strong> 차이</li><li><strong>된 것</strong>: 바깥벽·안벽·문·창·계단·치수·방 이름·주차장 넓이</li><li><strong>안 된 것</strong>: 가구·설비·바닥 무늬·자동차, 도면 둘레</li><li>도면으로 쓰려면 오토캐드에서 사람이 마무리(65~95분)해야 한다</li></ul>
+<p>이 시험은 전에 쓴 <a href="/posts/ai-pdf-to-cad-vector/">PDF·비트맵 도면 → CAD 벡터 변환 실전기</a>와 이어진다. 그때는 선이 살아 있는 PDF를 정답으로 놓고 얼마나 똑같이 옮겼는지 쟀다. 1이 만점인 점수(F1)로 0.987이었다. 이번에는 <strong>점이 모인 사진</strong>을 치수로 다시 세웠다. 이제 도면이 오면 먼저 눌러 본다. 선이 잡히면 바로 열고, 사진이면 치수부터 읽는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/scan-floorplan-to-dxf-draft/slide-12.jpg" alt="슬라이드 12 — 정리, 초안은 AI 확정은 사람" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리, 초안은 AI 확정은 사람</figcaption></figure>
-<p>관련 글: <a href="/posts/ai-design-competition-research-mcp/">AI 현상설계 8단계 툴체인</a> · <a href="/posts/ai-design-competition-limit-roadmap/">AI 현상설계의 벽과 도구 로드맵</a> · <a href="/posts/ai-pdf-to-cad-vector/">PDF·비트맵 도면 → CAD 벡터 변환 실전기</a></p>
+<p>둘째 줄은 된 것, 셋째 줄은 안 된 것이다. 벽과 문은 되고 가구와 자동차는 안 되었다. 마지막 줄에는 사람이 마무리해야 한다고 적혀 있다.</p>
+<p>함께 읽을 글:</p>
+<ul><li><a href="/posts/ai-design-competition-research-mcp/">AI 현상설계 8단계 툴체인</a></li><li><a href="/posts/ai-design-competition-limit-roadmap/">AI 현상설계의 벽과 도구 로드맵</a></li><li><a href="/posts/ai-pdf-to-cad-vector/">PDF·비트맵 도면 → CAD 벡터 변환 실전기</a></li></ul>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/ai-design-competition-limit-roadmap/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">&quot;[피클 실무] AI 현상설계의 벽과 도구 로드맵 — 8단계 격차 해부, 소규모 사무소 B안 연 약 176만 원&quot;</span></span></a>
