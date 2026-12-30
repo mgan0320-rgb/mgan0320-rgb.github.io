@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을..." />
+<meta name="description" content="아침마다 같은 사이트에서 같은 말을 찾았다. 2026년 6월, 엑셀에 그 순서를 적었다. ALT+F8을 누르면 크롬이 열리고 검색까지 저절..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/bid-auto-01-excel-macro/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을..." />
+<meta property="og:description" content="아침마다 같은 사이트에서 같은 말을 찾았다. 2026년 6월, 엑셀에 그 순서를 적었다. ALT+F8을 누르면 크롬이 열리고 검색까지 저절..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/bid-auto-01-excel-macro/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/bid-auto-01-excel-macro/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을..." />
+<meta name="twitter:description" content="아침마다 같은 사이트에서 같은 말을 찾았다. 2026년 6월, 엑셀에 그 순서를 적었다. ALT+F8을 누르면 크롬이 열리고 검색까지 저절..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/bid-auto-01-excel-macro/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,55 +43,71 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-10">2026. 12. 10.</time></p>
       <h1 class="post-title">&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot;</h1>
-      <p class="post-summary">입찰 공고 확인 자동화 시리즈 첫 편입니다. 2026년 6월, 엑셀 시트에 사이트 주소·검색어·화면 위치(XPath)를 적고 ALT+F8을 누르면 VBA가 크롬을 열어 나라장터 검색까지 해 주던 매크로를 어떻게 AI와 함께 만들었는지, 그리고 그 한계가 다음 단계로 이어진 이야기입니다.</p>
-      <p class="post-meta"><span>약 4분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">아침마다 같은 사이트에서 같은 말을 찾았다. 2026년 6월, 엑셀에 그 순서를 적었다. ALT+F8을 누르면 크롬이 열리고 검색까지 저절로 되었다. 코딩을 배우지 않은 내가 AI와 함께 만든 첫 도구 이야기다.</p>
+      <p class="post-meta"><span>약 5분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">시트 한 장이 '설정 화면'이었다</a></li><li><a href="#sec2">VBA 코드는 다섯 단계였다</a></li><li><a href="#sec3">AI를 어떻게 썼나 — 말로 설명하고, 막히면 다시</a></li><li><a href="#sec4">매크로는 '검색까지'였다</a></li><li><a href="#sec5">마치며</a></li></ol></nav>
       <div class="post-body">
-        <p>아침마다 같은 창을 연다. 검색어를 넣고, 결과를 훑고, 탭을 닫는다. 어제 넣은 검색어를 오늘도 넣는다. 손은 기억하고 있지만, 기억은 일을 줄여 주지 않는다.</p>
-<p>건축사사무소에도 매일 아침 하는 일이 있다. <strong>입찰 공고 확인</strong>이다. 나라장터에 우리 사무소가 참가할 수 있는 설계 용역이 올라왔는지, 공동주택(K-apt)에 외벽보수 설계·감리 입찰이 나왔는지, 설계공모는 어디에 새로 떴는지. 사이트를 돌며 같은 검색어를 넣는 일이 매일 반복된다.</p>
-<p>저희는 이 일을 네 단계로 바꿔 왔고, 그 과정을 네 편으로 정리한다.</p>
+        <p>아침이다. 어제 연 창을 또 연다. 어제 넣은 말을 또 넣는다. 나오는 것을 훑고 창을 닫는다. 내일도 똑같이 할 것이다. 이 일을 엑셀이 대신 눌러 줄 수는 없을까.</p>
+<p>건축사사무소에는 아침마다 하는 일이 있다. <strong>입찰 공고 확인</strong>이다. 입찰은 일을 맡고 싶은 회사들이 값을 적어 내는 것이다. 나라장터에 우리가 할 수 있는 설계 일이 올라왔는지 본다. 공동주택 사이트(K-apt)에 외벽보수 설계·감리가 나왔는지 본다. 설계공모가 새로 떴는지도 본다. 여러 사이트를 돌며 날마다 같은 말을 넣는다.</p>
+<p>우리는 이 일을 네 번에 걸쳐 바꿨다. 그래서 네 편으로 적는다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>편</th><th>내용</th></tr></thead><tbody><tr><td><strong>① 엑셀 매크로</strong> (이 글)</td><td>VBA가 크롬을 열어 나라장터 검색까지</td></tr><tr><td><a href="/posts/bid-auto-02-g2b/">② 나라장터</a></td><td>AI가 검색하고 참가자격까지 판단해 노션 달력에</td></tr><tr><td><a href="/posts/bid-auto-03-design-competition/">③ 설계공모</a></td><td>다섯 곳의 공모를 한 장의 표로</td></tr><tr><td><a href="/posts/bid-auto-04-kapt-briefing/">④ K아파트 + 통합 브리핑</a></td><td>세 갈래를 매일 오전 8시 한 장의 브리핑으로</td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/cover.jpg" alt="표지 — 엑셀 매크로로 시작했다" loading="lazy" decoding="async" /></button><figcaption>표지 — 엑셀 매크로로 시작했다</figcaption></figure>
+<p>왼쪽의 손이 단추 하나를 누른다. 오른쪽 톱니들이 돌아간다. 한 번 누르면 나머지가 저절로 되는 것을 그렸다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/fig-01.jpg" alt="그림 1 — 시리즈 지도" loading="lazy" decoding="async" /></button><figcaption>그림 1 — 시리즈 지도</figcaption></figure>
+<p>네 칸 가운데 맨 왼쪽 진한 칸이 이 글이다. 오른쪽으로 갈수록 나중에 만든 것이다. 첫 칸은 2026년 6월이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-02.jpg" alt="슬라이드 2 — 매일 아침 반복되는 검색 작업" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 매일 아침 반복되는 검색 작업</figcaption></figure>
+<p>왼쪽부터 네 가지 일이다. 아침이 되고, 찾고, 누르고, 표에 적는다. 셋째 그림의 손가락이 날마다 되풀이하던 일이다.</p>
 <h2 id="sec1">시트 한 장이 '설정 화면'이었다</h2>
-<p>첫 도구는 2026년 6월에 만든 엑셀 파일 <code>260629-나라장터_매크로.xlsm</code>이다. 시트를 열면 이렇게 생겼다.</p>
+<p>첫 도구는 2026년 6월에 만든 엑셀 파일 <code>260629-나라장터_매크로.xlsm</code>이다. 매크로는 컴퓨터가 할 일을 순서대로 적어 둔 것이다. 시트를 열면 이렇게 생겼다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-03.jpg" alt="슬라이드 3 — 설정 화면이 된 엑셀 시트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 설정 화면이 된 엑셀 시트</figcaption></figure>
+<p>표의 주황 칸이 사람이 채우는 곳이다. 위의 세모는 칸을 옮기지 말라는 표시다. 그림의 칸 위치는 꾸민 것이라 진짜 시트와 다르다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/capture-01.jpg" alt="캡처 1 — 나라장터 매크로 엑셀 시트" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 나라장터 매크로 엑셀 시트</figcaption></figure>
-<ul><li><strong>B5</strong>: 사이트 주소 (나라장터)</li><li><strong>B12, B13 (노란 칸)</strong>: 검색어 — 공고명 '설계', 기관명 '성남'</li><li><strong>D8~D15</strong>: 나라장터 화면에서 눌러야 할 버튼과 입력칸의 위치(XPath)</li></ul>
-<p>사용법은 시트 위에 적혀 있는 두 줄이 전부였다. &quot;노란색 칸을 변경하고, ALT + F8을 누르면 크롬으로 자동 실행됩니다.&quot; 맨 위의 빨간 칸은 &quot;이동 금지&quot; 표시다. 코드가 셀 주소로 값을 읽기 때문에, 행을 끼워 넣거나 칸을 옮기면 매크로가 엉뚱한 값을 읽는다.</p>
+<p>진짜 시트를 옮긴 것이다. 노란 두 칸에 '설계'와 '성남'이 있다. 오른쪽 D열의 긴 글자가 버튼의 위치다. 사람은 노란 칸만 바꾸면 된다.</p>
+<ul><li><strong>B5</strong>: 열어 볼 사이트 주소 (나라장터)</li><li><strong>B12, B13 (노란 칸)</strong>: 찾을 말이다. 공고명은 '설계', 기관명은 '성남'이다</li><li><strong>D8~D15</strong>: 나라장터 화면에서 누를 버튼과 글 쓰는 칸이 어디 있는지 적었다. 이 위치를 XPath라고 한다. 화면 속 집 주소 같은 것이다</li></ul>
+<p>쓰는 방법은 시트 위에 두 줄로 적어 두었다. &quot;노란색 칸을 변경하고, ALT + F8을 누르면 크롬으로 자동 실행됩니다.&quot; 맨 위 빨간 칸은 옮기지 말라는 표시다. 코드는 &quot;B12 칸을 읽어라&quot;처럼 칸의 이름으로 값을 찾는다. 줄을 하나 끼워 넣으면 엉뚱한 칸을 읽는다.</p>
 <h2 id="sec2">VBA 코드는 다섯 단계였다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/fig-02.jpg" alt="그림 2 — VBA 코드의 다섯 단계" loading="lazy" decoding="async" /></button><figcaption>그림 2 — VBA 코드의 다섯 단계</figcaption></figure>
-<p>코드는 SeleniumBasic(엑셀에서 크롬 드라이버를 부리는 라이브러리)을 쓴다. 사람이 누르던 순서를 그대로 옮겼다.</p>
+<p>검은 칸이 코드다. 초록 글씨만 읽어도 순서가 보인다. 1번에서 읽고, 2번에서 크롬을 켜고, 5번에서 찾는다.</p>
+<p>코드는 VBA로 썼다. 엑셀 안에서 쓰는 말이다. 여기에 SeleniumBasic을 붙였다. 엑셀이 크롬을 움직이게 해 주는 도구다. 사람이 누르던 순서를 그대로 옮겼다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-04.jpg" alt="슬라이드 4 — 다섯 단계로 나눈 자동화 코드" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 다섯 단계로 나눈 자동화 코드</figcaption></figure>
-<ol><li>시트에서 주소·검색어·XPath를 읽는다</li><li>크롬을 열고 나라장터에 접속한다</li><li>입찰 → 입찰공고목록 → 상세조건을 차례로 누른다</li><li>공고명과 기관명을 입력하고 '공고기관'을 체크한다</li><li>검색을 누르고 &quot;완료&quot; 메시지를 띄운다</li></ol>
+<p>계단을 위에서 아래로 다섯 칸 내려온다. 사람이 하던 순서와 같다. 새로운 방법을 만든 것이 아니라 손의 순서를 옮겼다.</p>
+<ol><li>시트에서 주소·찾을 말·XPath를 읽는다</li><li>크롬을 열고 나라장터로 간다</li><li>입찰 → 입찰공고목록 → 상세조건을 차례로 누른다</li><li>공고명과 기관명을 넣고 '공고기관'을 고른다</li><li>검색을 누르고 &quot;완료&quot;라고 알린다</li></ol>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/capture-02.jpg" alt="캡처 2 — 매크로가 채우던 나라장터 상세조건 화면" loading="lazy" decoding="async" /></button><figcaption>캡처 2 — 매크로가 채우던 나라장터 상세조건 화면</figcaption></figure>
-<p>지금 같은 화면을 열어 공고명 '설계', 공고기관 '성남'을 넣어 보면 위와 같다. 매크로는 이 화면을 사람 대신 채웠다.</p>
+<p>왼쪽이 진짜 나라장터 화면이다. 채울 칸이 꽤 많다. 오른쪽 노란 칸에는 기관명이 들어가지 않아 고친 이야기가 있다.</p>
+<p>지금 같은 화면을 열어 공고명 '설계', 공고기관 '성남'을 넣으면 위와 같다. 매크로가 이 칸들을 나 대신 채웠다.</p>
 <h2 id="sec3">AI를 어떻게 썼나 — 말로 설명하고, 막히면 다시</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-05.jpg" alt="슬라이드 5 — 코딩을 배우지 않고 만든 방법" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 코딩을 배우지 않고 만든 방법</figcaption></figure>
-<p>저는 VBA를 따로 배우지 않았다. &quot;나라장터에서 공고명 '설계', 기관 '성남'으로 검색하는 매크로를 만들어 줘&quot;라고 말하고, AI가 쓴 코드를 붙여 넣어 실행했다. 막히면 그 상황을 그대로 다시 물었다.</p>
+<p>화살표가 둥글게 돈다. 말하고, 돌려 보고, 고친다. 한 번에 되지 않아서 몇 바퀴를 돌았다.</p>
+<p>나는 VBA를 따로 배우지 않았다. &quot;나라장터에서 공고명 '설계', 기관 '성남'으로 검색하는 매크로를 만들어 줘&quot;라고 말했다. AI가 써 준 코드를 붙여 넣고 돌렸다. 막히면 무엇이 안 되는지 그대로 다시 물었다.</p>
 <p>두 번 크게 막혔다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-06.jpg" alt="슬라이드 6 — 첫 번째 장벽, 입력 신호" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 첫 번째 장벽, 입력 신호</figcaption></figure>
-<ul><li><strong>기관명이 입력되지 않았다.</strong> 나라장터의 기관명 칸은 키보드로 친 글자만 인식하도록 만들어져 있어서, 값을 그냥 넣으면 검색에 반영되지 않았다. AI가 값을 넣은 뒤 '입력했다'는 신호(input·change 이벤트)를 직접 일으키는 방법으로 고쳤다.</li><li><strong>검색 결과가 0건이었다.</strong> 엑셀 칸에 실수로 들어간 앞뒤 띄어쓰기 때문이었다. 코드에 <code>Trim</code>이 추가됐고, 그 흔적이 주석으로 남아 있다.</li></ul>
+<p>왼쪽은 글자를 그냥 넣은 것이라 가위표다. 오른쪽은 손으로 친 것처럼 신호를 보낸 것이라 맞다는 표시다.</p>
+<ul><li><strong>기관명이 들어가지 않았다.</strong> 나라장터의 기관명 칸은 손으로 친 글자만 알아본다. 값을 그냥 넣으면 빈칸으로 여긴다. AI가 고쳤다. 값을 넣은 뒤 '방금 글자를 쳤다'는 신호(input·change 이벤트)를 함께 보냈다.</li><li><strong>찾은 것이 0건이었다.</strong> 엑셀 칸의 글자 앞뒤에 빈칸이 끼어 있었다. 눈에는 보이지 않았다. 앞뒤 빈칸을 지우는 <code>Trim</code>을 코드에 넣었다. 그 흔적이 코드에 남아 있다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-07.jpg" alt="슬라이드 7 — 두 번째 장벽, 공백 제거" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 두 번째 장벽, 공백 제거</figcaption></figure>
+<p>가운데가 찾을 말이다. 양쪽 주황 점선이 눈에 보이지 않던 빈칸이다. 이 빈칸 때문에 오른쪽 결과가 0건이 되었다.</p>
 <div class="code-block"><span class="code-lang">vb</span><pre><code class="language-vb">' ★수정됨: Trim 함수를 추가하여 엑셀 셀에 잘못 들어간 앞뒤 띄어쓰기를 자동 삭제합니다.
 val_NoticeName = Trim(.Range("B12").Value)   ' 공고명 (B12 셀)
 val_Institution = Trim(.Range("B13").Value)  ' 기관명 (B13 셀 - 이곳의 단어를 바꿉니다)</code></pre></div>
-<p>XPath를 얻는 방법은 파이썬을 공부하면서 배웠다. 파이썬으로 웹 화면을 다루는 법을 익히다가, 화면의 버튼·입력칸마다 고유한 '주소'가 있고 크롬 개발자 도구에서 '전체 XPath 복사'로 그 주소를 얻을 수 있다는 것을 알게 됐다. 그렇게 얻은 주소를 D열에 붙였다. 코드 안에 주소를 박아 두지 않고 시트에 꺼내 둔 덕분에, 화면이 조금 바뀌면 코드를 열지 않고 D열만 고치면 됐다.</p>
+<p>XPath를 얻는 방법은 파이썬을 공부하다가 알았다. 화면의 버튼과 칸마다 저마다 '주소'가 있다. 크롬의 개발자 도구에서 '전체 XPath 복사'를 누르면 그 주소가 나온다. 나는 그것을 D열에 붙여 두었다. 코드 속에 넣지 않고 시트에 꺼내 두니 좋은 점이 있었다. 화면이 조금 바뀌면 코드를 열지 않고 D열만 고치면 되었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-08.jpg" alt="슬라이드 8 — 화면 위치를 시트로 꺼내 둔 이유" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 화면 위치를 시트로 꺼내 둔 이유</figcaption></figure>
+<p>왼쪽 상자가 코드다. 주황 화살표가 주소를 꺼내 오른쪽 표로 옮긴다. 밖에 있으니 상자를 열지 않고 고친다.</p>
 <h2 id="sec4">매크로는 '검색까지'였다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-09.jpg" alt="슬라이드 9 — 매크로가 해 준 일과 남은 일" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 매크로가 해 준 일과 남은 일</figcaption></figure>
-<p>매크로는 손을 덜어 줬지만, 하루 일을 끝내 주지는 못했다.</p>
-<ul><li><strong>화면이 바뀌면 멈춘다.</strong> XPath는 화면 구조의 주소라, 나라장터가 바뀌면 다시 따야 한다.</li><li><strong>사람이 실행해야 한다.</strong> 매일 엑셀을 열고 ALT+F8을 눌러야 했다.</li><li><strong>판단은 못 한다.</strong> 검색 결과 중 건축사사무소가 참가할 수 있는 공고가 무엇인지는 결국 사람이 하나씩 열어 봤다.</li><li><strong>기록이 남지 않는다.</strong> 결과는 화면에만 있고, 일정 등록과 공유는 따로 손으로 했다.</li></ul>
+<p>저울 왼쪽은 손으로 하던 일, 오른쪽은 고르는 일이다. 매크로는 왼쪽만 덜어 주었다. 오른쪽은 그대로 남았다.</p>
+<p>매크로는 손을 덜어 주었다. 하지만 하루 일을 끝내 주지는 못했다.</p>
+<ul><li><strong>화면이 바뀌면 멈춘다.</strong> 나라장터가 바뀌면 주소를 다시 따야 한다.</li><li><strong>사람이 눌러야 한다.</strong> 날마다 엑셀을 열고 ALT+F8을 눌렀다.</li><li><strong>고르지 못한다.</strong> 우리가 들어갈 수 있는 공고인지는 사람이 하나씩 열어 보았다.</li><li><strong>남지 않는다.</strong> 찾은 것은 화면에만 있다. 달력에 적고 알리는 일은 손으로 했다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-10.jpg" alt="슬라이드 10 — 매크로가 가진 네 가지 한계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 매크로가 가진 네 가지 한계</figcaption></figure>
-<p>지금은 이 네 가지를 AI가 맡는다. 매일 아침 정해진 시각에 스스로 검색하고, 공고를 열어 참가자격을 판단하고, 노션 달력에 일정을 넣는다. 다음 편에서 나라장터부터 보겠다.</p>
+<p>네 칸이 못 하는 네 가지다. 셋째 칸이 다음 편의 이야기가 된다. 우리가 들어갈 수 있는 공고인지 고르는 일이다.</p>
+<p>지금은 이 네 가지를 AI가 한다. 아침 정해진 시각에 스스로 찾는다. 공고를 열어 우리가 들어갈 수 있는지 본다. 노션 달력에 날짜를 넣는다. 다음 편에서 나라장터부터 본다.</p>
 <h2 id="sec5">마치며</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-11.jpg" alt="슬라이드 11 — 쓰지 않는 파일이 남긴 유산" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 쓰지 않는 파일이 남긴 유산</figcaption></figure>
-<p>이 엑셀 파일은 지금 쓰지 않는다. 그래도 시작점으로서 의미가 있었다. <strong>&quot;무엇을, 어떤 순서로 누르는가&quot;</strong>를 처음으로 글로 적어 본 것이 이 시트였고, 그 순서가 그대로 지금 AI에게 주는 지침의 뼈대가 되었다.</p>
+<p>왼쪽은 이제 쓰지 않는 엑셀이다. 오른쪽 기둥이 AI에게 주는 지침이다. 파일은 버려도 적어 둔 순서는 남았다.</p>
+<p>이 엑셀 파일은 이제 쓰지 않는다. 그래도 남은 것이 있다. <strong>&quot;무엇을, 어떤 순서로 누르는가&quot;</strong> 를 처음으로 글로 적은 것이 이 시트였다. 그 순서가 지금 AI에게 주는 지침의 뼈대가 되었다. 아침마다 같은 창을 열던 손이 적어 둔 순서다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-01-excel-macro/slide-12.jpg" alt="슬라이드 12 — 핵심 정리와 다음 단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 핵심 정리와 다음 단계</figcaption></figure>
+<p>위의 두 줄은 한 일, 아래 두 줄은 할 일이다. 표시가 위는 맞다는 것이고 아래는 화살표다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/ai-logo-business-card-case/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">&quot;로고 하나, 명함 넉 장 — Claude·젠스파크·ChatGPT와 오간 기록&quot;</span></span></a>
