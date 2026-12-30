@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;[AI 실무] PDF·비트맵 도면 → CAD 벡터 변환 실전기 — 샘플을 정답지로 삼아 F1 0.987까지&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="스캔한 PDF 도면 3장을 DXF로 바꾼 실전 기록입니다. 좌표계(1/150=18mm/px, 1/60=7.3mm/px)와 레이어 4종, 5..." />
+<meta name="description" content="종이 도면을 스캔하면 컴퓨터에는 그림으로만 보인다. 선 하나도 고칠 수 없다. AI에게 도면 3장을 바꾸어 달라고 했다. 얼마나 똑같은지..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-pdf-to-cad-vector/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;[AI 실무] PDF·비트맵 도면 → CAD 벡터 변환 실전기 — 샘플을 정답지로 삼아 F1 0.987까지&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="스캔한 PDF 도면 3장을 DXF로 바꾼 실전 기록입니다. 좌표계(1/150=18mm/px, 1/60=7.3mm/px)와 레이어 4종, 5..." />
+<meta property="og:description" content="종이 도면을 스캔하면 컴퓨터에는 그림으로만 보인다. 선 하나도 고칠 수 없다. AI에게 도면 3장을 바꾸어 달라고 했다. 얼마나 똑같은지..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-pdf-to-cad-vector/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-pdf-to-cad-vector/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;[AI 실무] PDF·비트맵 도면 → CAD 벡터 변환 실전기 — 샘플을 정답지로 삼아 F1 0.987까지&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="스캔한 PDF 도면 3장을 DXF로 바꾼 실전 기록입니다. 좌표계(1/150=18mm/px, 1/60=7.3mm/px)와 레이어 4종, 5..." />
+<meta name="twitter:description" content="종이 도면을 스캔하면 컴퓨터에는 그림으로만 보인다. 선 하나도 고칠 수 없다. AI에게 도면 3장을 바꾸어 달라고 했다. 얼마나 똑같은지..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-pdf-to-cad-vector/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,59 +43,71 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-22">2026. 12. 22.</time></p>
       <h1 class="post-title">&quot;[AI 실무] PDF·비트맵 도면 → CAD 벡터 변환 실전기 — 샘플을 정답지로 삼아 F1 0.987까지&quot;</h1>
-      <p class="post-summary">스캔한 PDF 도면 3장을 DXF로 바꾼 실전 기록입니다. 좌표계(1/150=18mm/px, 1/60=7.3mm/px)와 레이어 4종, 50mm·10mm 스냅 규칙, 원본 대비 F1 0.842→0.987의 검증표, OCR 30% 같은 한계와 이를 스킬 파일로 남긴 방법까지 정리했습니다.</p>
-      <p class="post-meta"><span>약 4분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">종이 도면을 스캔하면 컴퓨터에는 그림으로만 보인다. 선 하나도 고칠 수 없다. AI에게 도면 3장을 바꾸어 달라고 했다. 얼마나 똑같은지 숫자로 재며 고쳤다.</p>
+      <p class="post-meta"><span>약 5분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 문제 — PDF 도면은 그림이다</a></li><li><a href="#sec2">2. 7월의 시도, 11월의 실전</a></li><li><a href="#sec3">3. 첫 지시 — ezdxf부터</a></li><li><a href="#sec4">4. 샘플이 곧 정답지다</a></li><li><a href="#sec5">5. 좌표계 — 실척 mm</a></li><li><a href="#sec6">6. 레이어 4종</a></li><li><a href="#sec7">7. 선 처리 규칙 — 스냅 간격을 나눴다</a></li><li><a href="#sec8">8. 정확도 검증 — 원본 대비 F1</a></li><li><a href="#sec9">9. 고친 것 — 샘플의 결함을 지웠다</a></li><li><a href="#sec10">10. 정직하게 남긴 한계</a></li><li><a href="#sec11">11. 스킬로 남기다 — 다른 컴퓨터에서도 같은 방식</a></li></ol></nav>
       <div class="post-body">
-        <p>종이에 인쇄된 도면을 스캔하면, 화면에는 도면이 보이지만 CAD는 그것을 그림으로 본다. 선은 선이 아니고, 치수는 그냥 점이다. 다시 그리려면 시간이 간다. 그래서 기계에게 그 그림을 도면으로 되돌리는 일을 맡겼다.</p>
-<p>스캔한 PDF 도면은 사람 눈에는 도면이지만, CAD 입장에서는 <strong>그림</strong>이다. 선을 하나하나 다시 그리지 않으면 쓸 수 없다. 이 글은 2026년 11월 5일 클로드 프로젝트에서 스캔 도면 3장을 <strong>DXF 벡터 도면</strong>으로 바꾼 실전 기록이다.</p>
-<p>포인트는 &quot;AI가 그려 줬다&quot;가 아니다. <strong>샘플 도면을 정답지로 삼아 정확도를 숫자로 맞춰 나갔고, 그 절차를 스킬 파일로 남겼다</strong>는 것이다.</p>
+        <p>스캔한 도면이 화면에 떠 있다. 벽도 보이고 치수도 보인다. 그런데 벽을 눌러도 아무것도 잡히지 않는다. 컴퓨터에는 그림 한 장일 뿐이다. 선을 처음부터 다시 그려야 할까.</p>
+<p>도면을 고치려면 CAD라는 프로그램에서 선을 하나씩 잡을 수 있어야 한다. 스캔한 PDF에는 잡을 선이 없다. 2026년 11월 5일, 클로드에서 스캔 도면 3장을 <strong>DXF</strong>로 바꾸었다. DXF는 여러 프로그램에서 열리는 도면 파일이다.</p>
+<p>&quot;AI가 그려 줬다&quot;로 끝낸 이야기가 아니다. <strong>먼저 만들어 둔 도면을 정답지로 놓고 얼마나 맞는지 숫자로 쟀다. 그리고 그 순서를 파일로 남겼다.</strong></p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-01.jpg" alt="슬라이드 1 — PDF·비트맵 도면 → CAD 벡터 변환 실전기" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — PDF·비트맵 도면 → CAD 벡터 변환 실전기</figcaption></figure>
+<p>왼쪽 종이 도면이 화살표를 지나 주황 도면이 된다. 가운데 0.987이 점수다. 1에 가까울수록 원본과 같다.</p>
 <h2 id="sec1">1. 문제 — PDF 도면은 그림이다</h2>
-<p>스캔한 PDF는 선이 이미지로만 있다. CAD에서 쓸 수 없다. 다시 그리는 시간이 아깝다. 그래서 7월 23일에는 개인 계정에서 <strong>&quot;비트맵 이미지를 벡터 CAD 파일로 변환하기&quot;</strong>를 시도했고, 11월 5일에는 회사 클로드에 <strong>전용 프로젝트</strong>를 만들어 실전으로 옮겼다.</p>
+<p>스캔한 PDF의 선은 사진 속의 선과 같다. 다시 그리자니 시간이 아깝다. 그래서 7월 23일에 개인 계정에서 <strong>&quot;비트맵 이미지를 벡터 CAD 파일로 변환하기&quot;</strong> 를 해 보았다. 비트맵은 점으로 된 그림, 벡터는 선으로 된 그림이다. 11월 5일에는 회사 클로드에 <strong>따로 프로젝트</strong>를 만들어 실제 도면으로 해 보았다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-02.jpg" alt="슬라이드 2 — 문제: PDF 도면은 그림이다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 문제: PDF 도면은 그림이다</figcaption></figure>
+<p>두 도면은 똑같아 보인다. 그런데 왼쪽은 그림이라 CAD에서 쓸 수 없다. 오른쪽은 선을 잡아 고칠 수 있다.</p>
 <h2 id="sec2">2. 7월의 시도, 11월의 실전</h2>
-<ul><li>2026년 7월 23일 — &quot;비트맵 이미지를 벡터 CAD 파일로 변환하기&quot; (개인 계정)</li><li>2026년 11월 5일 — 회사 클로드에 <strong>PDF 도면을 CAD로 변환</strong> 프로젝트를 만들고 대화 8개 메시지로 진행</li><li>시작한 자료는 <strong>○○동 도면 3장</strong></li></ul>
+<ul><li>2026년 7월 23일: &quot;비트맵 이미지를 벡터 CAD 파일로 변환하기&quot; (개인 계정)</li><li>2026년 11월 5일: 회사 클로드에 <strong>PDF 도면을 CAD로 변환</strong> 프로젝트를 만들고 대화 8개로 진행</li><li>처음 쓴 자료는 <strong>○○동 도면 3장</strong></li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-03.jpg" alt="슬라이드 3 — 7월의 시도, 11월의 실전" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 7월의 시도, 11월의 실전</figcaption></figure>
+<p>왼쪽 점이 처음 해 본 날, 오른쪽 점이 실제 도면으로 한 날이다. 위의 '대화 8개'는 두 날 사이가 아니라 11월 5일에 나눈 대화다.</p>
 <h2 id="sec3">3. 첫 지시 — ezdxf부터</h2>
-<p>첫 메시지는 도구 확인이었다. &quot;ezdxf 설치되는지 확인해줘.&quot; <strong>ezdxf 1.4.5</strong>가 정상이었고, 선 하나를 그려 DXF로 저장하는 테스트까지 통과했다. 그다음에는 도면 3장이 있는 폴더를 지정하고 이렇게 요청했다.</p>
+<p>처음에는 도구부터 확인했다. &quot;ezdxf 설치되는지 확인해줘.&quot; ezdxf는 도면 파일을 만드는 코드 도구다. <strong>ezdxf 1.4.5</strong>가 잘 돌아갔다. 선 하나를 그려 저장하는 것도 되었다. 그다음 도면 3장이 든 폴더를 알려 주고 이렇게 부탁했다.</p>
 <blockquote><p>&quot;이 폴더에서 찾아서 샘플 도면을 보고 정확도를 맞춰줘.&quot;</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-04.jpg" alt="슬라이드 4 — 첫 지시: ezdxf부터" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 첫 지시: ezdxf부터</figcaption></figure>
+<p>판에 세 칸이 있다. 도구를 확인하고, 선 하나를 그리고, 그다음 도면 3장을 했다. 작은 것부터 해 보고 큰 일을 맡겼다.</p>
 <h2 id="sec4">4. 샘플이 곧 정답지다</h2>
-<p>일반적인 변환은 &quot;보기 좋으면 성공&quot;이다. 이 프로젝트는 달랐다. <strong>기존 결과물(샘플)을 정답지로 삼아 정확도를 숫자로 측정</strong>했다. 지표는 세 가지였다.</p>
-<ul><li><strong>F1</strong> — 원본과 변환 결과의 선 일치도 (2px 오차 허용)</li><li><strong>문자 일치율</strong></li><li><strong>레이어 일치율</strong></li></ul>
+<p>보통은 &quot;보기 좋으면 성공&quot;이라고 한다. 이번에는 달랐다. <strong>전에 만들어 둔 도면(샘플)을 정답지로 놓고 얼마나 맞는지 쟀다.</strong> 세 가지를 보았다.</p>
+<ul><li><strong>F1</strong>: 원본과 새 도면의 선이 얼마나 겹치는지 보는 점수다. 1이면 똑같다. 점 두 개(2px)만큼 어긋난 것은 맞은 것으로 쳤다.</li><li><strong>글자가 맞은 비율</strong></li><li><strong>레이어가 맞은 비율</strong>. 레이어는 선과 글자를 나누어 담는 투명한 종이다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-05.jpg" alt="슬라이드 5 — 샘플이 곧 정답지다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 샘플이 곧 정답지다</figcaption></figure>
+<p>동그란 계기판 셋이 모두 오른쪽 도면을 가리킨다. 그 도면이 정답지다. 선, 글자, 레이어를 따로 쟀다.</p>
 <h2 id="sec5">5. 좌표계 — 실척 mm</h2>
-<p>변환의 뼈대는 <strong>실척 mm 좌표계</strong>이다. 이미지 픽셀을 도면의 실제 치수로 바꿔야 한다.</p>
+<p>도면은 <strong>실제 크기 mm</strong>로 만들어야 한다. 그림 속의 점 하나가 실제로 몇 mm인지 먼저 정한다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>도면 축척</th><th>환산값</th></tr></thead><tbody><tr><td>1/150 도면</td><td><strong>18mm/px</strong></td></tr><tr><td>1/60 도면</td><td><strong>7.3mm/px</strong></td></tr></tbody></table></div>
-<p>새 PDF는 계산한 축척을 그대로 쓰지 않고, 도면의 긴 치수(예: 9600)로 한 번 더 보정했다. 입면도에서 계산값 18.32mm/px, 실측 18.0mm/px — <strong>약 2% 차이</strong>가 있었다.</p>
+<p>새 PDF는 셈한 값을 그대로 쓰지 않았다. 도면에 적힌 긴 치수(예: 9600)로 한 번 더 맞추었다. 건물 옆모습 도면에서 셈한 값은 18.32mm/px, 재어 본 값은 18.0mm/px였다. <strong>약 2% 차이</strong>가 났다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-06.jpg" alt="슬라이드 6 — 좌표계: 실척 mm" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 좌표계: 실척 mm</figcaption></figure>
+<p>큰 상자와 작은 상자를 견준다. 1/150 도면은 점 하나가 18mm다. 1/60 도면은 7.3mm다. 아래에는 약 2%를 맞추었다고 적혀 있다.</p>
 <h2 id="sec6">6. 레이어 4종</h2>
-<p>DXF 레이어는 네 개로 정리했다.</p>
+<p>레이어는 네 개로 나누었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>레이어</th><th>담는 것</th></tr></thead><tbody><tr><td><code>2</code></td><td>도면선</td></tr><tr><td><code>0-폼</code></td><td>도곽선·표제란만</td></tr><tr><td><code>TEX</code></td><td>글꼴 <strong>울릉도M</strong></td></tr><tr><td><code>Z-원본이미지</code></td><td>원본 스캔 언더레이</td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-07.jpg" alt="슬라이드 7 — 레이어 4종" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 레이어 4종</figcaption></figure>
+<p>투명한 종이 네 장이 겹쳐 있다. 맨 위가 도면 선이고 맨 아래가 원본 스캔이다. 겹쳐 놓으면 어긋난 곳이 보인다.</p>
 <h2 id="sec7">7. 선 처리 규칙 — 스냅 간격을 나눴다</h2>
-<ul><li><strong>3px 이상 굵은 선</strong>은 폭이 있는 <strong>폴리선</strong>으로 저장한다.</li><li>1/150 도면은 끝점을 <strong>50mm 격자</strong>에 스냅한다.</li><li>1/60 계단단면도는 50mm 격자가 6.8px가 되어 오차가 커지므로 <strong>10mm 스냅</strong>을 적용했다.</li></ul>
+<ul><li><strong>점 3개(3px) 이상 굵은 선</strong>은 굵기가 있는 <strong>폴리선</strong>(이어진 선)으로 넣는다.</li><li>1/150 도면은 선 끝을 <strong>50mm 칸</strong>에 맞춘다. 이것을 스냅이라고 한다.</li><li>1/60 계단단면도에서는 50mm 칸이 점 6.8개(6.8px)나 된다. 너무 커서 선이 어긋난다. 그래서 <strong>10mm 칸</strong>에 맞추었다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-08.jpg" alt="슬라이드 8 — 선 처리 규칙" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 선 처리 규칙</figcaption></figure>
+<p>아래 두 칸을 본다. 왼쪽은 칸이 크고 오른쪽은 칸이 작다. 작은 칸에서 선이 더 곱게 이어진다. 그래서 작은 도면에는 10mm를 썼다.</p>
 <h2 id="sec8">8. 정확도 검증 — 원본 대비 F1</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>도면</th><th>샘플 F1</th><th>보정판 F1</th><th>문자 일치</th><th>레이어 일치</th></tr></thead><tbody><tr><td>배치도</td><td>0.842</td><td><strong>0.987</strong></td><td>99%</td><td>97.9%</td></tr><tr><td>입면도</td><td>0.984</td><td><strong>0.985</strong></td><td>99%</td><td>95.4%</td></tr><tr><td>계단단면도</td><td>0.895</td><td><strong>0.988</strong></td><td>100%</td><td>94.1%</td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-09.jpg" alt="슬라이드 9 — 정확도 검증: 원본 대비 F1" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 정확도 검증: 원본 대비 F1</figcaption></figure>
+<p>파란 기둥이 고치기 전, 주황 기둥이 고친 뒤다. 왼쪽 배치도가 가장 많이 올랐다. 가운데 입면도는 처음부터 높아서 거의 그대로다. 기둥 높이보다 숫자를 보는 것이 맞다.</p>
 <h2 id="sec9">9. 고친 것 — 샘플의 결함을 지웠다</h2>
-<p>보정하면서 고친 것은 네 가지다.</p>
-<ul><li>샘플 DXF에 있던 <strong>굵은 선 수백 개의 깨짐</strong>(짧은 토막 + 비정상 폭 최대 <strong>31,824mm</strong>) → 보정판 <strong>0개</strong></li><li>배치도의 <strong>해치(빗금) 영역</strong>을 선으로 복원</li><li>문자 오류 &quot;칼라아스팔트쉬글마감&quot; → <strong>&quot;싱글마감&quot;</strong>으로 정정</li><li>선 폭·스냅·축척 보정을 적용해 레이어 일치율 94~98%</li></ul>
+<p>고친 것은 네 가지다.</p>
+<ul><li>샘플에는 <strong>깨진 굵은 선이 수백 개</strong> 있었다. 짧게 토막 나 있었고, 굵기가 <strong>31,824mm</strong>로 적힌 것도 있었다. 고친 도면에서는 <strong>0개</strong>다.</li><li>배치도에서 <strong>빗금 친 곳(해치)</strong> 을 선으로 되살렸다.</li><li>글자 &quot;칼라아스팔트쉬글마감&quot;을 <strong>&quot;싱글마감&quot;</strong> 으로 고쳤다.</li><li>선 굵기와 칸, 축척을 맞추니 레이어가 맞은 비율이 94~98%가 되었다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-10.jpg" alt="슬라이드 10 — 고친 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 고친 것</figcaption></figure>
+<p>네 칸마다 왼쪽이 고치기 전, 오른쪽이 고친 뒤다. 끊긴 선이 이어지고 빗금이 살아났다. 오른쪽 아래에서는 틀린 글자를 고쳤다.</p>
 <h2 id="sec10">10. 정직하게 남긴 한계</h2>
-<p>잘된 부분만 적으면 다음 사람이 같은 벽에 부딪힌다. 한계도 그대로 남겼다.</p>
-<ul><li><strong>자동 OCR 정확도가 30%</strong> — 이 스캔 품질에서는 글자 영역만 자동 검출하고, 내용은 AI가 영역별로 읽어 확인 입력해야 한다.</li><li>세로 치수·회전된 표제란 글자는 TEXT가 아니라 <strong>선으로 남는다</strong>.</li><li>계단단면도 샘플의 <strong>DIMENSION 엔티티 15개는 미생성</strong>이다.</li><li>입면도에서 <strong>약 2% 축척 오차</strong>가 남았다.</li></ul>
+<p>잘된 것만 적으면 다음 사람이 같은 곳에서 막힌다. 안 된 것도 적었다.</p>
+<ul><li><strong>글자를 저절로 읽은 것은 30%만 맞았다.</strong> 이 스캔에서는 글자가 있는 곳만 저절로 찾는다. 내용은 AI가 한 곳씩 읽고 확인해서 넣어야 한다.</li><li>세로로 쓴 치수와 돌아간 제목 칸 글자는 글자(TEXT)가 아니라 <strong>선으로 남는다.</strong></li><li>계단단면도에 있던 <strong>치수(DIMENSION) 15개는 만들지 못했다.</strong></li><li>옆모습 도면에는 <strong>약 2%의 크기 차이</strong>가 남았다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-11.jpg" alt="슬라이드 11 — 정직하게 남긴 한계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 정직하게 남긴 한계</figcaption></figure>
+<p>주황 테두리 안에 안 된 것만 모았다. 첫 줄이 가장 크다. 글자 열 개 가운데 세 개쯤만 저절로 맞게 읽었다.</p>
 <h2 id="sec11">11. 스킬로 남기다 — 다른 컴퓨터에서도 같은 방식</h2>
-<p>마지막 요청은 &quot;다음에도 이 프로젝트에서 물어볼 거고, 다른 컴퓨터에서도 물어볼 거다&quot;였다. 그래서 절차를 문서와 스크립트로 남겼다.</p>
-<ul><li><strong>절차서 6단계</strong> (<code>SKILL_PDF도면_CAD변환.md</code>) — PDF 넣기 → 축척 계산 → 문자 확인 → 변환 → 정확도 검증 → ZIP 전달</li><li><strong>샘플 기준 변환 규칙</strong> (<code>○○동_샘플기준_변환규칙.md</code>) — 축척·레이어·스냅 규칙과 정확도 기록</li><li><strong>스크립트 6개</strong> — PDF→PNG·실척 계산, 핵심 변환, 문자 영역 검출, 정확도 평가, 원본 대비 비교 이미지</li><li><strong>배포물</strong> — DXF 3장 + 원본 대비 비교 이미지 + README를 ZIP 하나로</li></ul>
+<p>마지막 부탁은 &quot;다음에도 이 프로젝트에서 물어볼 거고, 다른 컴퓨터에서도 물어볼 거다&quot;였다. 그래서 순서를 글과 코드로 남겼다.</p>
+<ul><li><strong>순서 6단계</strong> (<code>SKILL_PDF도면_CAD변환.md</code>): PDF 넣기 → 축척 셈하기 → 글자 확인 → 바꾸기 → 맞는지 재기 → ZIP으로 주기</li><li><strong>바꾸는 약속</strong> (<code>○○동_샘플기준_변환규칙.md</code>): 축척과 레이어, 칸 맞추는 약속, 잰 점수</li><li><strong>코드 6개</strong>: PDF를 그림으로 바꾸고 실제 크기 셈하기, 바꾸기, 글자 있는 곳 찾기, 점수 재기, 원본과 견준 그림 만들기</li><li><strong>건네준 것</strong>: DXF 3장, 견준 그림, 설명 글(README)을 ZIP 하나로</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-pdf-to-cad-vector/slide-12.jpg" alt="슬라이드 12 — 스킬로 남기다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 스킬로 남기다</figcaption></figure>
-<blockquote><p><strong>변환의 품질은 &quot;예쁘게 그렸나&quot;가 아니라 &quot;원본과 얼마나 맞나&quot;로 잰다.</strong> 샘플을 정답지로 삼고, F1과 문자·레이어 일치율로 검증하고, 한계는 한계대로 적어 두면, 다음 도면이 와도 같은 절차를 다시 쓸 수 있다.</p></blockquote>
+<p>동그라미 여섯 개를 01부터 따라 돈다. 다섯 번째가 맞는지 재는 자리다. 재지 않고 넘기지 않는다.</p>
+<blockquote><p><strong>얼마나 예쁜지가 아니라 &quot;원본과 얼마나 맞나&quot;로 잰다.</strong> 샘플을 정답지로 놓고 점수를 잰다. 안 되는 것은 안 된다고 적는다. 그러면 다음 도면도 같은 순서로 할 수 있다. 이제 화면의 벽을 누르면 선이 잡힌다.</p></blockquote>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/inspection-drawing-prompts-and-screen/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">&quot;[정기점검 실무] 손그림 7점을 현황도 위에 — 조사도 프롬프트 3부작과 차면시설 1,800·940의 뿌리&quot;</span></span></a>
