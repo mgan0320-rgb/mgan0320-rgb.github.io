@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="전기 정기검사 이력을 찾으려면 어떤 고객번호로 조회해야 하는지 확인해야 했다. 번호가 맞지 않으면 다른 건물의 정보가 나올 수 있다." />
+<meta name="description" content="전기 검사 확인증을 받으려면 고객번호가 있어야 한다. 그런데 점검하는 우리는 그 번호를 모른다. 번호는 검사를 신청하는 화면 안에 있었다...." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/inspection-ai-09-electrical/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="전기 정기검사 이력을 찾으려면 어떤 고객번호로 조회해야 하는지 확인해야 했다. 번호가 맞지 않으면 다른 건물의 정보가 나올 수 있다." />
+<meta property="og:description" content="전기 검사 확인증을 받으려면 고객번호가 있어야 한다. 그런데 점검하는 우리는 그 번호를 모른다. 번호는 검사를 신청하는 화면 안에 있었다...." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-09-electrical/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/inspection-ai-09-electrical/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="전기 정기검사 이력을 찾으려면 어떤 고객번호로 조회해야 하는지 확인해야 했다. 번호가 맞지 않으면 다른 건물의 정보가 나올 수 있다." />
+<meta name="twitter:description" content="전기 검사 확인증을 받으려면 고객번호가 있어야 한다. 그런데 점검하는 우리는 그 번호를 모른다. 번호는 검사를 신청하는 화면 안에 있었다...." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-09-electrical/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,44 +43,55 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-10">2026. 12. 10.</time></p>
       <h1 class="post-title">&quot;[정기점검 AI 착수 ⑨] 전기 정기검사 확인 — 고객번호를 찾는 것이 절반이다&quot;</h1>
-      
-      <p class="post-meta"><span>약 4분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">전기 검사 확인증을 받으려면 고객번호가 있어야 한다. 그런데 점검하는 우리는 그 번호를 모른다. 번호는 검사를 신청하는 화면 안에 있었다. 신청 화면에 들어가 번호만 보고 나온다. 신청은 하지 않는다. 그 방법을 적었다.</p>
+      <p class="post-meta"><span>약 6분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">착수자료 9가지 중 마지막</a></li><li><a href="#sec2">'중복 로그인 제한'을 먼저 알아야 한다</a></li><li><a href="#sec3">5단계 — 누가 무엇을 하나</a></li><li><a href="#sec4">AI에게 준 지침</a></li><li><a href="#sec5">점검책임자가 확인할 것, 주의사항</a></li><li><a href="#sec6">마치며 — 아홉 가지가 모였다</a></li></ol></nav>
       <div class="post-body">
-        <p>전기 정기검사 이력을 찾으려면 어떤 고객번호로 조회해야 하는지 확인해야 했다. 번호가 맞지 않으면 다른 건물의 정보가 나올 수 있다.</p>
-<p>이 글은 정기점검 AI 착수 시리즈의 한 편이고, 시리즈 전체 흐름은 <a href="/posts/inspection-ai-00-overview/">개요 편</a>에 정리했다.</p>
-<p>정기점검 착수자료 시리즈의 마지막 자료, <strong>⑨ 전기 정기검사</strong>이다. 한국전기안전공사의 전기안전여기로에서 수전설비와 비상용 예비전원의 <strong>정기검사 확인증</strong>을 받는다.</p>
-<p>이 단계는 아홉 가지 중 가장 까다로웠다. 확인증을 조회하려면 <strong>고객번호</strong>가 있어야 하는데, 정기점검을 맡은 우리는 그 번호를 모른다. 고객번호를 찾는 길은 <strong>정기검사 신청 화면 안</strong>에 있다. 그래서 &quot;신청 화면을 빌려 쓰되, 신청은 하지 않는다&quot;는 선을 지침에 분명히 그어 두었다.</p>
-<blockquote><p>로그인 후 화면은 계정 정보와 고객번호가 보여 싣지 않았다. 첫 화면만 실제 캡처다.</p></blockquote>
+        <p>확인증을 받으려고 한다. 고객번호를 넣으라고 한다. 모른다. 어디에 있을까. 찾아보니 검사를 신청하는 화면 안에 있다. 들어가서 번호만 보고 나와야 한다. 잘못 누르면 정말 신청이 된다.</p>
+<p>이 글은 정기점검 준비를 AI와 나눠 하는 시리즈의 한 편이다. 전체 이야기는 <a href="/posts/inspection-ai-00-overview/">개요 편</a>에 있다.</p>
+<p>마지막 자료, <strong>⑨ 전기 정기검사</strong>다. 한국전기안전공사의 전기안전여기로에서 받는다. 수전설비와 비상용 예비전원의 <strong>정기검사 확인증</strong>이다. 수전설비는 밖에서 전기를 받아 오는 설비다. 비상용 예비전원은 전기가 끊겼을 때 쓰는 설비다.</p>
+<p>아홉 가지 가운데 가장 까다로웠다. 확인증을 찾으려면 <strong>고객번호</strong>가 있어야 한다. 점검을 맡은 우리는 그 번호를 모른다. 번호는 <strong>정기검사 신청 화면 안</strong>에 있다. 그래서 지침에 이렇게 적었다. &quot;신청 화면을 빌려 쓰되, 신청은 하지 않는다.&quot;</p>
+<blockquote><p>로그인하면 계정 정보와 고객번호가 보인다. 그래서 첫 화면만 실제 모습을 실었다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/cover.jpg" alt="표지 — 전기 정기검사 확인" loading="lazy" decoding="async" /></button><figcaption>표지 — 전기 정기검사 확인</figcaption></figure>
+<p>가운데 주황 동그라미로 선이 모인다. 왼쪽 맨 위가 1번 '고객번호 확보 및 조회'다. 일이 여기서 시작한다. 나머지는 번호를 찾은 뒤의 일이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-02.jpg" alt="슬라이드 2 — 고객번호를 찾는 것이 업무의 절반입니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 고객번호를 찾는 것이 업무의 절반입니다</figcaption></figure>
+<p>왼쪽은 우리가 아는 주소다. 오른쪽은 받고 싶은 확인증이다. 가운데 고객번호가 있어야 자물쇠가 열린다. 주소만으로는 확인증까지 갈 수 없다.</p>
 <h2 id="sec1">착수자료 9가지 중 마지막</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-03.jpg" alt="슬라이드 3 — 전기 관련 자료가 알려주는 세 가지 가치" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 전기 관련 자료가 알려주는 세 가지 가치</figcaption></figure>
-<ul><li><strong>정기검사 확인증</strong>: 전기설비를 점검할 때 참고한다.</li><li><strong>고객번호</strong>: 관리단과 전기 관련 자료를 주고받을 때 기준이 된다.</li><li><strong>설비 조회 없음</strong>: 관리단에 확인할 사항이 생겼다는 신호다.</li></ul>
+<p>문이 세 개다. 첫째는 점검할 때 보는 자료, 둘째는 관리단과 이야기할 때 쓰는 번호다. 셋째 주황 문은 문제가 있다는 신호다. 설비가 나오지 않을 때다.</p>
+<ul><li><strong>정기검사 확인증</strong>: 전기설비를 점검할 때 참고한다.</li><li><strong>고객번호</strong>: 관리단과 전기 자료를 주고받을 때 쓴다.</li><li><strong>설비가 나오지 않음</strong>: 관리단에 물어볼 것이 생겼다는 뜻이다.</li></ul>
 <h2 id="sec2">'중복 로그인 제한'을 먼저 알아야 한다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/capture-01.jpg" alt="캡처 1 — 전기안전여기로 첫 화면의 중복 로그인 제한 안내" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 전기안전여기로 첫 화면의 중복 로그인 제한 안내</figcaption></figure>
+<p>왼쪽이 실제 첫 화면이다. '중복 로그인 제한 안내'가 크게 떠 있다. 읽지 않고 닫기 쉬운 창이다. 오른쪽에는 그래서 어떻게 하기로 했는지 적었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-04.jpg" alt="슬라이드 4 — 중복 접속을 막기 위한 단일 로그인 원칙" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 중복 접속을 막기 위한 단일 로그인 원칙</figcaption></figure>
-<p>전기안전여기로 첫 화면에는 <strong>중복 로그인 제한</strong> 안내가 뜬다. 하나의 계정으로 여러 기기나 여러 브라우저에서 동시에 로그인할 수 없고, 새로 로그인하면 기존 세션이 끊길 수 있다는 내용이다.</p>
-<p>AI와 함께 일할 때 이게 문제가 된다. AI가 쓰는 브라우저에서 작업하는 중에 사람이 자기 크롬으로 같은 계정에 로그인하면 <strong>AI 쪽 세션이 끊긴다.</strong> 그래서 로그인은 <strong>AI가 쓰는 브라우저 한 곳에서만</strong>, ⑧ FMS와 함께 한 번에 받는다.</p>
+<p>로그인에서 길이 둘로 나뉜다. 위로 가면 여러 곳에서 로그인한다. 끝이 모두 ×표다. 아래 주황 길은 한 곳에서만 로그인한다. 끝까지 간다.</p>
+<p>전기안전여기로를 열면 <strong>중복 로그인 제한</strong> 안내가 뜬다. 한 계정으로 여러 곳에서 동시에 로그인할 수 없다. 새로 로그인하면 먼저 한 로그인이 끊길 수 있다.</p>
+<p>AI와 함께 일하면 이것이 문제가 된다. AI가 일하고 있는데 사람이 자기 크롬에서 같은 계정으로 로그인한다. 그러면 <strong>AI 쪽이 끊긴다.</strong> 그래서 <strong>AI가 쓰는 창 한 곳에서만</strong> 로그인한다. ⑧ FMS와 함께 한 번에 받는다.</p>
 <h2 id="sec3">5단계 — 누가 무엇을 하나</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/fig-02.jpg" alt="그림 2 — 전기 정기검사 5단계" loading="lazy" decoding="async" /></button><figcaption>그림 2 — 전기 정기검사 5단계</figcaption></figure>
-<p>전기 자료의 고객번호와 건물 주소를 맞춰 조회하고 유효한 기록을 남긴다. 확인하지 못한 경우에는 현장에서 추가 자료를 요청한다.</p>
+<p>다섯 줄을 위에서 아래로 읽는다. 1번만 '사람'이라고 적혀 있다. 2번부터 4번까지 AI가 한다. 5번은 설비가 없을 때다. AI가 알리고 책임자가 이어받는다.</p>
+<p>고객번호와 건물 주소를 맞춰 보고 찾는다. 유효한 기록을 남긴다. 확인하지 못하면 현장에서 자료를 더 달라고 한다.</p>
 <h3>고객번호는 신청 화면 안에 있다</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-05.jpg" alt="슬라이드 5 — 팝업 창을 피하는 안전한 화면 이동 방식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 팝업 창을 피하는 안전한 화면 이동 방식</figcaption></figure>
-<p>민원신청 → 정기검사 → 신청유형 '주소로 신청' → <strong>고객설비찾기</strong>로 들어가 주소를 검색하면, 설치주소·고객번호·상호·설비구분이 표로 나온다. AI는 여기서 <strong>고객번호만 기록하고 멈춘다.</strong></p>
+<p>왼쪽은 창이 여러 개 겹쳐 있고 금지 표시가 있다. 오른쪽은 창 하나에 검색칸 하나다. AI가 막히지 않게 오른쪽 방법으로 바꿨다.</p>
+<p>민원신청 → 정기검사 → 신청유형 '주소로 신청' → <strong>고객설비찾기</strong>로 들어간다. 주소를 찾으면 설치주소, 고객번호, 상호, 설비구분이 표로 나온다. AI는 여기서 <strong>고객번호만 적고 멈춘다.</strong></p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-06.jpg" alt="슬라이드 6 — 신청 화면을 빌려 고객번호만 기록합니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 신청 화면을 빌려 고객번호만 기록합니다</figcaption></figure>
+<p>신청 화면에서 가운데 한 줄만 주황색이다. 고객번호다. 이것만 밖으로 가지고 나온다. 아래 '제출' 버튼은 그대로 둔다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-07.jpg" alt="슬라이드 7 — 다음 단계 진행과 결제를 엄격히 차단합니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 다음 단계 진행과 결제를 엄격히 차단합니다</figcaption></figure>
-<p>'저장 및 다음단계'는 사람이 지시한 경우에만 누르고, <strong>결제·제출은 절대 진행하지 않는다.</strong> 신청서가 제출되면 실제 민원이 접수되기 때문이다. AI가 &quot;끝까지 해 보려다&quot; 누르는 일이 없도록 멈출 자리를 지침에 박아 두었다.</p>
-<p>주소 검색은 지도 팝업으로 열리는데, 브라우저를 조작하는 AI에게 팝업은 늘 걸림돌이었다. 팝업을 띄우지 않고 같은 화면 안에서 주소를 골라 넣는 방법을 찾아 지침에 적어 두었다.</p>
+<p>왼쪽에서 오던 화살표가 멈춤 표지 앞에서 선다. 벽 너머에 '결제 및 제출'이 있다. AI는 이 벽을 넘지 않는다.</p>
+<p>'저장 및 다음단계'는 사람이 시킨 때에만 누른다. <strong>결제와 제출은 절대 하지 않는다.</strong> 신청서를 내면 정말로 민원이 들어간다. AI가 &quot;끝까지 해 보려다&quot; 누르지 않게 멈출 자리를 지침에 적었다.</p>
+<p>주소를 찾을 때 지도가 새 창으로 열린다. AI는 새 창에서 자주 막혔다. 새 창을 띄우지 않고 같은 화면에서 주소를 고르는 방법을 찾아 지침에 적었다.</p>
 <h3>확인증 출력</h3>
-<p>고객번호를 알면 확인증 출력 화면에서 민원종류 '정기검사'와 고객번호로 조회해 <strong>수전설비</strong>와 <strong>비상용 예비전원</strong> 확인증을 각각 PDF로 받는다.</p>
+<p>고객번호를 알면 확인증 출력 화면으로 간다. 민원종류 '정기검사'와 고객번호를 넣고 찾는다. <strong>수전설비</strong>와 <strong>비상용 예비전원</strong> 확인증을 따로따로 PDF로 받는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-08.jpg" alt="슬라이드 8 — 두 장의 확인증은 각각 나누어 저장합니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 두 장의 확인증은 각각 나누어 저장합니다</figcaption></figure>
+<p>종이 하나가 둘로 나뉜다. 왼쪽은 수전설비, 오른쪽은 예비전원이다. 따로 저장하면 이름만 보고도 어느 것인지 안다.</p>
 <h3>설비가 조회되지 않으면</h3>
-<p>시험 건 중 하나(주차장·근린생활시설, 약 3,300㎡)는 &quot;해당 주소의 설비를 찾을 수 없습니다&quot;가 나왔다. 정기검사 대상 설비(수전·발전)가 그 주소로 등록돼 있지 않다는 뜻이다. 이때 AI는 화면을 캡처해 <code>(전기정기검사-설비조회없음)동명 지번.png</code>로 저장하고, 화면에 나온 <strong>관할 사업소 전화번호</strong>와 함께 보고한다. 그다음은 사람 차례다. 관리단에 고객번호와 수전설비 여부를 물어본다.</p>
+<p>해 본 건 가운데 하나(주차장·근린생활시설, 약 3,300㎡)는 &quot;해당 주소의 설비를 찾을 수 없습니다&quot;가 나왔다. 검사받을 설비(수전·발전)가 그 주소로 올라 있지 않다는 말이다. AI는 화면을 찍어 <code>(전기정기검사-설비조회없음)동명 지번.png</code>로 저장한다. 화면에 나온 <strong>관할 사업소 전화번호</strong>도 함께 알려 준다. 그다음은 사람이 한다. 관리단에 고객번호와 수전설비가 있는지 물어본다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-09.jpg" alt="슬라이드 9 — 설비가 조회되지 않을 때의 대응 방식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 설비가 조회되지 않을 때의 대응 방식</figcaption></figure>
+<p>위에서 '데이터 없음'이 나온다. 가운데에서 화면을 저장하고 알린다. 맨 아래 동그라미부터는 사람이 한다. AI 혼자 답을 만들어 내지 않는다.</p>
 <h2 id="sec4">AI에게 준 지침</h2>
 <div class="code-block"><pre><code>### 전기 정기검사확인증 (전기안전여기로, 로그인)
 - 확인증 출력은 고객번호가 있어야 조회된다.
@@ -94,13 +105,16 @@
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>경우</th><th>파일 이름</th></tr></thead><tbody><tr><td>수전설비 확인증</td><td><code>(정기검사확인증-수전설비)동명 지번.pdf</code></td></tr><tr><td>비상용 예비전원 확인증</td><td><code>(정기검사확인증-비상용)동명 지번.pdf</code></td></tr><tr><td>설비 조회 없음</td><td><code>(전기정기검사-설비조회없음)동명 지번.png</code></td></tr></tbody></table></div>
 <h2 id="sec5">점검책임자가 확인할 것, 주의사항</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-10.jpg" alt="슬라이드 10 — 점검 책임자가 확인해야 할 다섯 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 점검 책임자가 확인해야 할 다섯 가지</figcaption></figure>
-<ol><li>설치주소가 <strong>대상 건물과 같은가</strong></li><li><strong>고객번호</strong>를 착수 보고에 적었는가</li><li>수전설비·비상용 예비전원 확인증이 <strong>각각</strong> 있는가</li><li>확인증의 <strong>검사일·판정</strong>을 확인했는가</li><li>설비 조회가 없으면 <strong>관리단에 고객번호·수전설비 여부</strong>를 물었는가</li></ol>
+<p>사람이 확인할 다섯 줄이다. 맨 아래 줄은 설비가 나오지 않았을 때만 본다. 관리단에 물어보았는지 확인하는 줄이다.</p>
+<ol><li>설치주소가 <strong>점검할 건물과 같은가</strong></li><li><strong>고객번호</strong>를 보고에 적었는가</li><li>수전설비와 비상용 예비전원 확인증이 <strong>따로따로</strong> 있는가</li><li>확인증의 <strong>검사일과 판정</strong>을 보았는가</li><li>설비가 나오지 않으면 <strong>관리단에 고객번호와 수전설비가 있는지</strong> 물었는가</li></ol>
 <h2 id="sec6">마치며 — 아홉 가지가 모였다</h2>
-<p>이로써 착수자료 아홉 가지를 모두 정리했다. 돌아보면 각 사이트에서 AI에게 가르친 것은 기술보다 <strong>선</strong>이었다.</p>
+<p>아홉 가지를 모두 정리했다. 돌아보면 AI에게 가르친 것은 기술보다 <strong>넘지 말아야 할 선</strong>이었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-11.jpg" alt="슬라이드 11 — 기술을 넘어 명확함이 핵심을 가리킵니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 기술을 넘어 명확함이 핵심을 가리킵니다</figcaption></figure>
-<ul><li>로그인과 비밀번호는 사람이 (③, ⑧, ⑨)</li><li>민원 제출은 사람의 승인 후에 (③, ④)</li><li>한 번뿐인 발급은 확인하고 한 번만, 실패하면 멈춤 (④)</li><li>판단은 근거를 들고 묻고, 사람이 정함 (⑤)</li><li>없다는 결과도 캡처로 남김 (⑦, ⑧, ⑨)</li><li>신청 화면을 빌려 써도 신청은 하지 않음 (⑨)</li></ul>
-<p>시작점인 <a href="/posts/inspection-ai-01-notice/">① 통보현황</a>과 <a href="/posts/inspection-ai-02-management-plan/">② 관리계획서 수립 여부</a>도 함께 읽어 보면 된다. 다음에는 아홉 편을 한데 묶어 <strong>&quot;통보가 오면 AI가 혼자 끝까지 하는&quot;</strong> 전체 흐름을 정리하겠다.</p>
+<p>왼쪽은 AI가 정해진 만큼 하는 일이다. 오른쪽은 사람이 정하고 허락하는 일이다. 겹친 자리에서 둘이 만난다. 어디까지가 왼쪽인지 정해 주는 것이 이 시리즈에서 한 일이다.</p>
+<ul><li>로그인과 비밀번호는 사람이 한다 (③, ⑧, ⑨)</li><li>민원은 사람이 허락한 뒤에 낸다 (③, ④)</li><li>한 번만 나오는 것은 확인하고 한 번만 누른다. 안 되면 멈춘다 (④)</li><li>판단할 것은 근거를 들고 묻는다. 사람이 정한다 (⑤)</li><li>없다는 결과도 화면으로 남긴다 (⑦, ⑧, ⑨)</li><li>신청 화면을 빌려 써도 신청은 하지 않는다 (⑨)</li></ul>
+<p>맨 앞의 <a href="/posts/inspection-ai-01-notice/">① 통보현황</a>과 <a href="/posts/inspection-ai-02-management-plan/">② 관리계획서 수립 여부</a>도 함께 읽어 보면 좋다. 다음에는 아홉 편을 묶어 <strong>&quot;통보가 오면 AI가 혼자 끝까지 하는&quot;</strong> 이야기를 정리하겠다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-09-electrical/slide-12.jpg" alt="슬라이드 12 — 개별 작업을 하나의 매끄러운 흐름으로 묶습니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 개별 작업을 하나의 매끄러운 흐름으로 묶습니다</figcaption></figure>
+<p>점 다섯 개 가운데 첫 점만 주황색이다. 사람이 로그인해 주는 자리다. 그 뒤로 네 가지 일이 이어진다. 앞으로 만들고 싶은 모습이다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/inspection-ai-08-fms/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">&quot;[정기점검 AI 착수 ⑧] 시설물 안전관리현황(FMS) — '없다'는 결과도 기록으로 남긴다&quot;</span></span></a>
