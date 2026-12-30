@@ -13,7 +13,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-16-meeting-notes-reports/</guid>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>건축주가 비용을 물었다. 나는 예비견적서를 만들었다. 현장을 보고 구청과 협의한 뒤에야 알 수 있는 비용도 있었다. 회의록에 ‘비용 안내’라고만 쓰면 어디까지 답했는지 알 수 있을까.</description>
+    <description>건축주가 비용을 물었다. 나는 예비견적서를 만들었다. 현장을 보고 구청과 협의해야 알 수 있는 비용도 있었다. 회의록에 ‘비용 안내’라고만 쓰면 어디까지 답했는지 알 수 있을까.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-16-meeting-notes-reports/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -22,7 +22,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-17-estimate-contract-bids/</guid>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>‘견적’이라는 두 글자로 일정표를 찾는다. 열여덟 줄이 나온다. 그중 열다섯 줄에 ‘완료’가 붙어 있다. 그럼 계약을 열다섯 건 했다는 뜻일까.</description>
+    <description>일정표에서 ‘견적’이라는 두 글자를 찾는다. 열여덟 줄이 나온다. 그중 열다섯 줄에 ‘완료’가 붙어 있다. 그럼 계약을 열다섯 건 했다는 뜻일까.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-17-estimate-contract-bids/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -31,7 +31,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-18-template-setup/</guid>
     <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>새 회의록을 연다. 아직 회의를 하지도 않았는데 어제 다녀온 현장 이름이 벌써 들어 있다. 양식을 만들 때 이런 일이 생기는지 시험해 볼 필요가 있다.</description>
+    <description>새 회의록을 연다. 아직 회의를 하지 않았다. 그런데 어제 다녀온 현장 이름이 벌써 들어 있다. 양식을 만들 때 이런 일이 생기는지 시험해 봐야 한다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-18-template-setup/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -292,7 +292,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/notion-14-automation-connections/</guid>
     <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>12월 16일에 하루 종일 잡아 둔 ‘1차점검일’을 17일 오전 10시부터 11시까지로 옮긴다. 구글 캘린더에서 돌아온 답은 400 Invalid start time이다.</description>
+    <description>12월 16일에 하루 종일 잡아 둔 ‘1차점검일’이 있다. 이것을 17일 오전 10시부터 11시까지로 옮긴다. 구글 캘린더에서 돌아온 답은 400 Invalid start time이다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/notion-14-automation-connections/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
