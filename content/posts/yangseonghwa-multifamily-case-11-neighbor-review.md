@@ -18,7 +18,11 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 
 ![표지 — 다세대주택 양성화 사전검토 ⑪](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/cover.jpg)
 
+표지의 주황 띠에는 이 집 이야기가 아니라 옆집 이야기가 적혀 있다. 이웃 세대의 11㎡다. 이 건에서 끝까지 남은 물음이 그것이다.
+
 ![슬라이드 1 — 다세대주택 양성화 사전검토 ⑪](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-01.jpg)
+
+보고서의 첫 장이다. 아래 작은 글의 동네 이름은 ○○로 가렸다. 날짜는 전화를 받고 대장을 뗀 2026년 12월 24일이다.
 
 ## 1. 물음 — 베란다 확장인가, 패널 증축인가
 
@@ -41,6 +45,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 
 ![슬라이드 2 — 상담에서 대장까지](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-02.jpg)
 
+왼쪽 칸은 전화로 들은 말이다. 베란다 확장이다. 가운데 칸에서 대장을 뗐다. 오른쪽 주황 칸은 대장에 적힌 말이다. 판넬로 늘린 5㎡다. 첫 칸과 마지막 칸의 말이 다르다.
+
 ## 3. 건축물 개요
 
 표제부와 공개된 자료에서 본 건물의 모습이다. 공개된 자료의 숫자는 그렇다고 표시해 두었다. 대장 원본을 대신하지는 못한다.
@@ -55,6 +61,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 
 ![슬라이드 3 — 건축물 개요](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-03.jpg)
 
+위의 두 칸은 어떤 건물인지, 언제 지었는지다. 아래 칸은 땅과 건물의 넓이다. 끝에 "공개자료"라고 적어 두었다. 대장에서 옮긴 숫자가 아니라는 표시다.
+
 ## 4. 대장에 남은 세 줄
 
 전유부에는 중요한 줄이 세 개 있었다.
@@ -66,6 +74,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 2013년에 사용승인을 받았고, 이듬해에 허가 없이 늘린 것이 적혔다. 그 뒤 이행강제금도 나왔다. 이행강제금은 위반을 고칠 때까지 관할청이 물리는 돈이다. 이 세 줄을 보고 이번 답을 냈다.
 
 ![슬라이드 4 — 대장에 남은 세 줄](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-04.jpg)
+
+위에서 아래로 시간이 흐른다. 가운데 주황 점이 위반으로 적힌 날이다. 사용승인을 받고 석 달도 지나지 않은 때다. 맨 아래는 이행강제금이 나온 날이다.
 
 ## 5. 면적 기준 — 57.16㎡
 
@@ -82,6 +92,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 
 ![슬라이드 5 — 면적 기준: 57.16㎡](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-05.jpg)
 
+덧셈 하나다. 원래 넓이에 주황색 5.00㎡를 더하면 57.16㎡다. 오른쪽 아래 작은 칸의 27.84㎡는 85㎡까지 남은 넓이다. 넓이에서는 걱정이 없다.
+
 ## 6. 최초 초안은 달랐다
 
 대장을 떼기 전에 쓴 첫 보고서의 답은 **"양성화 대상 여부 추가 확인 필요"** 였다. 그 집의 넓이도, 늘린 넓이도, 언제 늘렸는지도 아직 몰랐다. 모르는 채로 된다고 말할 수는 없었다.
@@ -95,6 +107,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 
 ![슬라이드 6 — 최초 초안은 달랐다](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-06.jpg)
 
+왼쪽의 흐린 칸이 대장을 보기 전의 답이다. 답을 미뤄 두었다. 가운데 화살표가 전유부 한 장이다. 오른쪽은 대장을 본 뒤다. 넓이 기준은 맞는다고 적었다. 왼쪽에 "버린 판단"이라는 뜻의 영어가 있지만, 첫 보고서는 버리지 않고 남겨 두었다.
+
 ## 7. 시점과 구역 확인
 
 넓이만 맞으면 될까. 아니다. 특별법이 묻는 다른 것도 하나씩 맞춰 보았다.
@@ -105,6 +119,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 - **튼튼한지, 불에 안전한지, 대피할 수 있는지, 땅과 함께 쓰는 부분의 권리는 어떤지** — 따로 확인할 일로 남아 있다.
 
 ![슬라이드 7 — 시점과 구역 확인](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-07.jpg)
+
+세 줄 가운데 두 줄에 체크가 있다. 가운데 주황 줄은 느낌표다. 빠지는 땅인지 아직 확인하지 못했다. 토지이용계획확인서를 떼야 이 줄을 채울 수 있다.
 
 ## 8. 이웃 세대 11㎡ — 변수
 
@@ -118,6 +134,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 
 ![슬라이드 8 — 이웃 세대 11㎡: 변수](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-08.jpg)
 
+위에서 아래로 이어진다. 옆집에 11㎡ 위반이 있다. 그래서 이 집만 정리할 수 있는지 물어봐야 한다. 그 답에 따라 대장을 고치는 범위가 달라진다. 가운데 주황 칸이 지금 막힌 곳이다.
+
 ## 9. 현장 실측이 남았다
 
 - 거리 사진은 2024년 9월에 찍은 것이다
@@ -127,6 +145,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 대장에 적힌 넓이와 실제가 다르면 답도 바뀐다. 그래서 다음에 갈 곳은 책상이 아니라 **현장**이다.
 
 ![슬라이드 9 — 현장 실측이 남았다](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-09.jpg)
+
+왼쪽은 이미 가진 것이다. 2024년 9월의 거리 사진이다. 가운데 점선 칸은 아직 모르는 것이다. 늘린 자리와 넓이다. 오른쪽은 그것을 알려면 필요한 것이다. 도면과 현장 사진이다.
 
 ## 10. 과태료와 비용
 
@@ -139,6 +159,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 이 집은 **2016.01.06에 이행강제금이 나온 기록**이 있다. 얼마가 나왔고 얼마를 냈는지 관할청에서 확인해야 과태료를 알 수 있다. 밀린 돈이 있으면 못 할까. **1년 안에 다 내겠다는 조건**으로 사용승인을 받을 수 있다.
 
 ![슬라이드 10 — 과태료와 비용](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-10.jpg)
+
+왼쪽 칸이 과태료의 기준인 5회분이다. 가운데 칸에서 이미 낸 돈을 뺀다. 오른쪽 칸은 밀린 돈이 있을 때의 길이다. 1년 안에 다 내겠다는 조건으로 승인받는다.
 
 ## 11. 신고기간과 절차
 
@@ -153,6 +175,8 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 순서는 이렇다. 신고요령 통지 → 건축사 의뢰 → 신고 접수 → 대상 여부 판단 → 현장조사 → 건축위원회 심의 → 사용승인. 다만 이 법은 **건축법을 어긴 것만** 정리해 준다. 옆 땅과 띄워야 하는 민법의 거리처럼 다른 법을 어긴 것까지 괜찮아지지는 않는다.
 
 ![슬라이드 11 — 신고기간과 절차](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-11.jpg)
+
+가운데 긴 띠가 신고를 받는 기간이다. 위의 주황 동그라미는 30일 안에 승인한다는 뜻이다. 아래 동그라미의 0은 수수료가 없다는 뜻이다. 세움터로 낼 수 있다는 말도 함께 있다.
 
 ## 12. 종합 의견 — 조건부 가능성 높음
 
@@ -172,3 +196,5 @@ slug: yangseonghwa-multifamily-case-11-neighbor-review
 **다음에 할 일** — 사용승인받은 도면과 현장 사진을 구하고 현장을 잰다. 토지이용계획확인서를 뗀다. 땅과 함께 쓰는 부분의 권리를 본다. 이행강제금이 얼마 나왔고 냈는지 관할청에 묻는다. 보고서를 마저 고쳐 상담한 분께 보낸다.
 
 ![슬라이드 12 — 종합 의견: 조건부 가능성 높음](assets/posts/yangseonghwa-multifamily-case-11-neighbor-review/slide-12.jpg)
+
+위의 세 칸 가운데 주황 칸만 풀리지 않았다. 옆집의 11㎡다. 아래 표도 같은 말을 한다. 넓이와 날짜는 맞고, 관할청에 묻는 일과 현장에서 재는 일이 남았다. 표에는 협의가 "진행 중"이라고 적혀 있지만, 이 글을 쓴 때에는 앞으로 할 일이다.
