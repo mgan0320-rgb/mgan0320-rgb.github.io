@@ -33,8 +33,6 @@ slug: notion-plus-11-plan-limits-2026
 
 표에 적힌 금액과 숫자는 그날 적은 것이다. 돈을 내기 전에 내 계정에 뜨는 조건을 다시 본다. 무엇을 못 해서 요금제를 바꾸는지 한 문장으로 적어 본다. 그러면 비용을 비교할 수 있다.
 
-**무료 요금제 안내**　아래 숫자는 강의 자료를 만들 때 적어 둔 값이다. 지금 내 계정에서 쓸 수 있는 블록 수는 노션 설정에서 확인한다. [노션의 블록 사용량 안내](https://www.notion.com/help/understanding-block-usage)도 함께 본다.
-
 <!-- supplement -->
 
 **무료 요금제 안내**　아래 숫자는 강의 자료를 만들 때 적어 둔 값이다. 지금 내 계정에서 쓸 수 있는 블록 수는 노션 설정에서 확인한다. [노션의 블록 사용량 안내](https://www.notion.com/help/understanding-block-usage)도 함께 본다.
