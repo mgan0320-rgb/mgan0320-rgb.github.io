@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="관리계획서를 확인하는 화면을 열었다. 다음 단계로 넘어가는 버튼을 누르기 전에 지금 보고 있는 계획서가 무엇인지 확인하는 것이 목적이었다." />
+<meta name="description" content="관리계획서가 이미 있는 건물인지 확인한다. 있으면 점검만 하고, 없으면 계획서까지 써야 한다. 화면 아래에는 '다음' 버튼이 있다. 누르면..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/inspection-ai-02-management-plan/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="관리계획서를 확인하는 화면을 열었다. 다음 단계로 넘어가는 버튼을 누르기 전에 지금 보고 있는 계획서가 무엇인지 확인하는 것이 목적이었다." />
+<meta property="og:description" content="관리계획서가 이미 있는 건물인지 확인한다. 있으면 점검만 하고, 없으면 계획서까지 써야 한다. 화면 아래에는 '다음' 버튼이 있다. 누르면..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-02-management-plan/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/inspection-ai-02-management-plan/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="관리계획서를 확인하는 화면을 열었다. 다음 단계로 넘어가는 버튼을 누르기 전에 지금 보고 있는 계획서가 무엇인지 확인하는 것이 목적이었다." />
+<meta name="twitter:description" content="관리계획서가 이미 있는 건물인지 확인한다. 있으면 점검만 하고, 없으면 계획서까지 써야 한다. 화면 아래에는 '다음' 버튼이 있다. 누르면..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-02-management-plan/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,40 +43,50 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-10">2026. 12. 10.</time></p>
       <h1 class="post-title">&quot;[정기점검 AI 착수 ②] 관리계획서 수립 여부 — '다음'은 누르지 않는다&quot;</h1>
-      
-      <p class="post-meta"><span>약 3분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">관리계획서가 이미 있는 건물인지 확인한다. 있으면 점검만 하고, 없으면 계획서까지 써야 한다. 화면 아래에는 '다음' 버튼이 있다. 누르면 원하지 않는 일이 시작된다. AI에게 읽기만 하고 누르지 말라고 가르친 이야기다.</p>
+      <p class="post-meta"><span>약 4분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">착수자료 9가지 중 두 번째</a></li><li><a href="#sec2">'건축물 관리계획' 메뉴에서 시작한다</a></li><li><a href="#sec3">'다음'은 누르지 않는다</a></li><li><a href="#sec4">5단계 — 누가 무엇을 하나</a></li><li><a href="#sec5">결과에 따라 달라지는 것</a></li><li><a href="#sec6">AI에게 준 지침</a></li><li><a href="#sec7">점검책임자가 확인할 것, 주의사항</a></li><li><a href="#sec8">마치며</a></li></ol></nav>
       <div class="post-body">
-        <p>관리계획서를 확인하는 화면을 열었다. 다음 단계로 넘어가는 버튼을 누르기 전에 지금 보고 있는 계획서가 무엇인지 확인하는 것이 목적이었다.</p>
-<p>이 글은 정기점검 AI 착수 시리즈의 한 편이고, 시리즈 전체 흐름은 <a href="/posts/inspection-ai-00-overview/">개요 편</a>에 정리했다.</p>
-<p>정기점검 착수자료 시리즈 두 번째는 <strong>② 관리계획서 수립 여부</strong>이다. <a href="/posts/inspection-ai-01-notice/">① 통보현황</a> 바로 다음, 프로젝트 폴더 이름을 정하기 전에 확인한다.</p>
-<p>이 확인 하나로 <strong>계약 범위</strong>가 달라진다. 관리계획서가 이미 수립된 건물이면 정기점검만, 아직이면 관리계획서 작성까지 함께 이야기해야 한다. 저희 노션 프로젝트도 '정기점검'과 '정기점검 및 관리계획서'로 타입을 나눠 둔다.</p>
-<blockquote><p>로그인 후 화면은 계정 정보가 보여 싣지 않았다. 첫 화면만 실제 캡처다.</p></blockquote>
+        <p>주소를 넣고 조회한다. 관리계획서가 있는지 한 줄로 나온다. 그 아래에 '다음' 버튼이 있다. 누르고 싶어진다. 누르면 안 된다.</p>
+<p>이 글은 정기점검 준비를 AI와 나눠 하는 시리즈의 한 편이다. 전체 이야기는 <a href="/posts/inspection-ai-00-overview/">개요 편</a>에 있다.</p>
+<p>이번은 <strong>② 관리계획서 수립 여부</strong>다. 관리계획서는 건물을 앞으로 어떻게 돌볼지 적은 서류다. <a href="/posts/inspection-ai-01-notice/">① 통보현황</a> 바로 다음에 본다. 그래야 폴더 이름을 정할 수 있다.</p>
+<p>이것 하나로 <strong>계약할 일</strong>이 달라진다. 계획서가 이미 있으면 정기점검만 하면 된다. 없으면 계획서를 쓰는 일까지 함께 이야기해야 한다. 우리 노션에서도 '정기점검'과 '정기점검 및 관리계획서'로 나눠 둔다.</p>
+<blockquote><p>로그인하면 계정 정보가 보인다. 그래서 첫 화면만 실제 모습을 실었다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/cover.jpg" alt="표지 — 관리계획서 수립 여부" loading="lazy" decoding="async" /></button><figcaption>표지 — 관리계획서 수립 여부</figcaption></figure>
+<p>돋보기 안에 체크 표시가 있다. 이번에 할 일은 이것뿐이다. 들여다보고 확인한다. 고치거나 새로 만들지 않는다.</p>
 <h2 id="sec1">착수자료 9가지 중 두 번째</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-02.jpg" alt="슬라이드 2 — 착수자료 9가지 중 두 번째" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 착수자료 9가지 중 두 번째</figcaption></figure>
+<p>상자 세 개 가운데 두 번째가 주황색이다. 주소를 확인한 다음, 대장을 받기 전이다. 순서를 바꾸면 폴더 이름을 나중에 다시 고쳐야 한다.</p>
 <h2 id="sec2">'건축물 관리계획' 메뉴에서 시작한다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/capture-01.jpg" alt="캡처 1 — 생애이력 시스템 첫 화면의 건축물 관리계획 메뉴" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 생애이력 시스템 첫 화면의 건축물 관리계획 메뉴</figcaption></figure>
+<p>왼쪽이 실제 첫 화면이다. 여기서 '건축물 관리계획'을 누르고 들어간다. 오른쪽 아래 노란 칸에는 '다음' 버튼을 누르지 말라고 적었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-03.jpg" alt="슬라이드 3 — 꼼꼼한 접속과 정확한 조건 검색" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 꼼꼼한 접속과 정확한 조건 검색</figcaption></figure>
-<p>① 통보현황 때 한 로그인이 그대로 이어진다. AI는 관리계획 메뉴에서 <strong>업무대행자 수립 대상</strong> 화면으로 가서 시도·시군구·법정동·대지구분·번지로 조회하고, 결과 행의 <strong>계획수립 여부</strong>와 <strong>정기점검대상 여부</strong>를 읽는다.</p>
+<p>왼쪽부터 읽는다. 로그인은 그대로 둔다. 주소를 자세히 넣는다. 그러면 건물 하나가 나온다. 주소를 대충 넣으면 다른 건물이 나올 수 있다.</p>
+<p>① 통보현황 때 한 로그인이 그대로 이어진다. AI는 관리계획 메뉴에서 <strong>업무대행자 수립 대상</strong> 화면으로 간다. 시도, 시군구, 법정동, 대지구분, 번지를 넣고 조회한다. 나온 줄에서 <strong>계획수립 여부</strong>와 <strong>정기점검대상 여부</strong>를 읽는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-04.jpg" alt="슬라이드 4 — 결과에서 반드시 읽어야 할 두 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 결과에서 반드시 읽어야 할 두 가지</figcaption></figure>
+<p>조회 결과에서 선이 둘로 갈라진다. 위는 계획서가 있는지, 아래는 점검할 건물인지다. 계획서가 있어도 점검할 건물이 아닐 수 있다. 그래서 둘 다 읽는다.</p>
 <h2 id="sec3">'다음'은 누르지 않는다</h2>
-<p>확인한 계획서의 수립 여부와 문서 정보를 기록한다. 조회 과정에서 불필요한 신청이나 제출 버튼은 누르지 않는다.</p>
-<p>조회 결과 아래에는 '다음' 버튼이 있다. 누르면 <strong>관리계획 작성 절차</strong>가 시작된다. 착수 단계에서 우리가 알고 싶은 건 &quot;수립됐는가&quot;뿐이므로, 지침에 <strong>&quot;'다음' 버튼은 절대 누르지 않는다&quot;</strong>고 적어 두었다.</p>
+<p>계획서가 있는지와 서류 정보를 적어 둔다. 조회하다가 신청이나 제출 버튼은 누르지 않는다.</p>
+<p>조회 결과 아래에 '다음' 버튼이 있다. 누르면 <strong>관리계획서를 쓰는 절차</strong>가 시작된다. 지금 알고 싶은 것은 &quot;수립됐는가&quot;뿐이다. 그래서 지침에 <strong>&quot;'다음' 버튼은 절대 누르지 않는다&quot;</strong> 고 적었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-05.jpg" alt="슬라이드 5 — 다음 버튼은 절대 누르지 않습니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 다음 버튼은 절대 누르지 않습니다</figcaption></figure>
-<p>또 하나, 같은 메뉴 안에 '관리계획수립 현황'이나 '작성' 목록도 있다. 이 목록은 저희 계정이 작성 중인 것들이라 <strong>판단 근거로 쓰지 않는다.</strong> 근거는 수립 대상 화면의 조회 결과 하나다.</p>
+<p>'다음'이라고 적힌 버튼에 큰 ×표가 있다. 이번 편에서 꼭 기억할 그림이다.</p>
+<p>조심할 것이 하나 더 있다. 같은 메뉴에 '관리계획수립 현황'과 '작성' 목록도 있다. 우리 계정이 쓰고 있는 것들만 나온다. 그래서 <strong>그것을 보고 판단하지 않는다.</strong> 수립 대상 화면에서 조회한 결과 하나만 본다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-06.jpg" alt="슬라이드 6 — 판단 근거는 오직 단일 조회 결과뿐입니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 판단 근거는 오직 단일 조회 결과뿐입니다</figcaption></figure>
+<p>가운데 주황 동그라미가 조회 결과다. 오른쪽 작은 동그라미 두 개는 선이 끊어져 있다. 작성 목록과 다른 현황이다. 이것은 보지 않는다. 여러 곳을 보면 답이 둘이 될 수 있다.</p>
 <h2 id="sec4">5단계 — 누가 무엇을 하나</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-07.jpg" alt="슬라이드 7 — 인공지능과 작업자의 명확한 역할 분담" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 인공지능과 작업자의 명확한 역할 분담</figcaption></figure>
-<p>4단계의 캡처는 조금 다르다. 화면을 그대로 찍으면 계정 정보와 다른 건물 목록이 함께 찍힌다. 그래서 AI는 조회 결과 <strong>값만 받아서</strong> 같은 구성(제목, 경로, 안내문, 조회 조건, 결과 표)의 화면을 다시 그리고, 맨 아래에 <strong>&quot;조회 화면 재구성 · 조회 일시&quot;</strong>를 적어 PNG로 남긴다. 원래 화면이 아니라는 점을 파일 안에 밝혀 두는 것이다.</p>
+<p>왼쪽 세 줄은 AI가 하고 오른쪽 세 줄은 점검책임자가 한다. AI는 주소를 넣고, 결과를 읽고, 화면을 다시 그린다. 사람은 폴더 이름을 정하고, 계약에 넣고, 마지막으로 확인한다.</p>
+<p>4단계에서 화면을 남기는 방법은 조금 다르다. 그대로 찍으면 계정 정보와 다른 건물 목록이 함께 찍힌다. 그래서 AI가 조회한 <strong>값만 받아서</strong> 화면을 다시 그린다. 제목, 경로, 안내문, 조회 조건, 결과 표를 같은 모양으로 둔다. 맨 아래에는 <strong>&quot;조회 화면 재구성 · 조회 일시&quot;</strong> 라고 적는다. 원래 화면이 아니라는 것을 파일에 밝혀 두는 것이다.</p>
 <h2 id="sec5">결과에 따라 달라지는 것</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-08.jpg" alt="슬라이드 8 — 원본 화면 대신 정보를 재구성하는 이유" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 원본 화면 대신 정보를 재구성하는 이유</figcaption></figure>
+<p>왼쪽은 여러 화면이 겹쳐 있어 복잡하다. 다른 건물 정보도 섞여 있다. 오른쪽은 필요한 값만 옮긴 표다. 맨 아래에 조회한 날짜와 시각이 있다. 그림 속 날짜는 보기로 넣은 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-09.jpg" alt="슬라이드 9 — 수립 결과에 따른 프로젝트 구성 변화" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 수립 결과에 따른 프로젝트 구성 변화</figcaption></figure>
+<p>오른쪽 '미수립' 칸이 주황색이다. 계획서가 없으면 할 일에 '계획서 작성'이 더 붙는다. 아래 표에 폴더와 파일 이름을 어떻게 짓는지 자세히 적었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>결과</th><th>프로젝트 타입</th><th>폴더 이름 끝</th><th>파일</th></tr></thead><tbody><tr><td>수립</td><td>정기점검</td><td><code>(관리계획서 수립)</code></td><td><code>(관리계획서-수립완료)동명 지번.png</code></td></tr><tr><td>미수립</td><td>정기점검 및 관리계획서</td><td><code>(관리계획서 미수립)</code></td><td><code>(관리계획서-미수립)동명 지번.png</code></td></tr></tbody></table></div>
-<p>폴더 이름 끝에 결과를 넣어 두면 폴더 목록만 봐도 어느 건이 관리계획서 작업까지 필요한지 바로 보인다. 관리계획서 작성·검토는 우리가 따로 정리해 둔 기준으로 진행한다.</p>
+<p>폴더 이름 끝에 결과를 적어 두면 좋은 점이 있다. 폴더 목록만 봐도 어느 건에 관리계획서 일이 더 있는지 보인다. 계획서를 쓰고 살펴보는 일은 따로 정리해 둔 기준으로 한다.</p>
 <h2 id="sec6">AI에게 준 지침</h2>
 <div class="code-block"><pre><code>### 관리계획 수립 여부 확인·캡처
 1. 관리계획 메뉴 → 업무대행자 수립 대상 화면
@@ -85,13 +95,16 @@
 4. '다음' 버튼은 절대 누르지 않는다.
    '관리계획수립 현황'·'작성' 목록은 판단 근거로 쓰지 않는다.</code></pre></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-10.jpg" alt="슬라이드 10 — 시스템에 부여된 세 줄의 핵심 지침" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 시스템에 부여된 세 줄의 핵심 지침</figcaption></figure>
+<p>지침을 세 줄로 줄인 그림이다. 첫째, 주소로 조회해 두 값을 읽는다. 둘째, '다음'을 누르지 않는다. 셋째, 다른 목록을 보고 판단하지 않는다.</p>
 <h2 id="sec7">점검책임자가 확인할 것, 주의사항</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-11.jpg" alt="슬라이드 11 — 점검책임자가 최종 확인해야 할 다섯 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 점검책임자가 최종 확인해야 할 다섯 가지</figcaption></figure>
-<ol><li>조회 지번이 <strong>대상 건물과 같은가</strong></li><li><strong>계획수립 여부</strong>와 정기점검대상 여부를 둘 다 읽었는가</li><li>폴더 이름 끝이 결과와 <strong>같은가</strong></li><li>미수립이면 <strong>견적·계약 범위</strong>에 반영했는가</li><li>캡처에 <strong>재구성·조회 일시</strong> 표기가 있는가</li></ol>
+<p>체크 칸이 다섯 개다. 사람이 마지막에 하나씩 짚어 본다. 아래 목록과 순서가 같다.</p>
+<ol><li>조회한 지번이 <strong>점검할 건물과 같은가</strong></li><li><strong>계획수립 여부</strong>와 정기점검대상 여부를 둘 다 읽었는가</li><li>폴더 이름 끝이 결과와 <strong>같은가</strong></li><li>계획서가 없으면 <strong>견적과 계약</strong>에 넣었는가</li><li>저장한 그림에 <strong>재구성, 조회 일시</strong>가 적혀 있는가</li></ol>
 <h2 id="sec8">마치며</h2>
-<p>관리계획서 수립 여부는 &quot;예/아니오&quot; 한 칸이다. 하지만 그 한 칸이 계약 범위와 폴더 이름을 바꾸고, 잘못 누른 버튼 하나가 원치 않는 작성 절차를 연다. 그래서 이 단계에서 AI에게 가르친 것은 <strong>읽기만 하고 누르지 않는 법</strong>이었다.</p>
+<p>관리계획서가 있는지는 &quot;예/아니오&quot; 한 칸이다. 그 한 칸 때문에 계약할 일과 폴더 이름이 바뀐다. 버튼을 잘못 누르면 원하지 않는 일이 시작된다. 그래서 AI에게 <strong>읽기만 하고 누르지 않는 법</strong>을 가르쳤다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-02-management-plan/slide-12.jpg" alt="슬라이드 12 — 핵심 정리: 누르지 않고 읽어내는 법" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 핵심 정리: 누르지 않고 읽어내는 법</figcaption></figure>
-<p>이로써 착수자료 아홉 가지를 모두 정리했다. 다음 글에서는 아홉 편을 한데 묶어, <strong>통보부터 노션 등록까지 한 번에 이어지는 전체 흐름</strong>과 노션 체크리스트를 정리하겠다.</p>
+<p>저울에 '읽기'와 '누르기'가 올라 있다. 읽기 쪽이 무겁게 내려갔다. 누르기에는 ×표가 있다.</p>
+<p>이제 아홉 가지를 모두 정리했다. 다음 글에서는 아홉 편을 한데 묶는다. <strong>통보를 받아 노션에 올릴 때까지</strong> 어떻게 이어지는지와 노션 체크리스트를 적겠다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/inspection-ai-01-notice/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">&quot;[정기점검 AI 착수 ①] 통보현황 확인 — 모든 착수자료의 출발점&quot;</span></span></a>
