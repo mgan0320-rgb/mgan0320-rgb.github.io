@@ -17,6 +17,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 
 ![표지 — 은평구 녹번동 다세대주택 301호 양성화 사전검토](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_01.jpg)
 
+표지다. 초록 테두리 안에 "가능성 높음"과 "조건부"가 함께 있다. 될 것 같지만 풀 숙제가 남았다는 말이다.
+
 ## 한눈에 보는 결론
 
 - **넓이는 넉넉하다.** 원래 집 28.96㎡에 막은 발코니 약 20.76㎡를 더하면 49.72㎡다. 기준인 85㎡까지 **35.28㎡ 남는다**.
@@ -24,6 +26,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 - **남은 걱정은 날짜와 동의다.** 2023년 12월 31일 전에 막았다고 보여 줘야 한다. 함께 쓰는 부분을 바꿨다면 이웃의 동의도 있어야 한다. 그다음 심의를 통과해야 한다.
 
 ![핵심 결론 — 양성화 가능성 높음(조건부)](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_02.jpg)
+
+맨 위 칸이 초록색이다. 1번 넓이와 2번 비율이 모두 넉넉해서다. 그런데 3번에는 "실제 리스크"라고 적혀 있다. 언제 막았는지와 이웃의 동의다. 숫자가 아니라 종이가 모자란다.
 
 ## 건축물 및 301호 현황
 
@@ -36,6 +40,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 
 ![건축물 및 301호 개요](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_03.jpg)
 
+아래 두 줄을 함께 본다. 2010년 2월에 위반으로 적혔고, 같은 해 12월에 지워졌다. 그런데 바로 윗줄에는 지금도 위반 표시가 있다고 적혀 있다. 그래서 구청에 다시 물어야 한다.
+
 ## 무엇이 위반이었나
 
 - **발코니를 다 막았다.** 바깥이던 발코니를 막아 집 안으로 넣은 것으로 보인다. 약 20.76㎡다. 건축주의 말과 현황도에 적힌 메모로 잡은 값이다.
@@ -43,6 +49,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 - **위반 표시가 지금도 있다.** 2010년에 한 번 적혔다가 지워진 적이 있다. 그러면 지금 표시는 무엇 때문에 붙었나. 넓이는 얼마로 적혔나. 구청에 다시 물어봐야 한다.
 
 ![무엇이 위반이었나 — 발코니 폐쇄와 등재 이력](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_04.jpg)
+
+칸을 위에서부터 읽으면 이야기가 된다. 발코니를 막았다. 신고하지 않았다. 그래서 표시가 남았다. 첫 칸의 20.76㎡는 아직 재지 않은 어림값이다.
 
 ## 301호 검토면적
 
@@ -55,6 +63,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 
 ![301호 검토면적 — 85㎡ 기준과의 차이](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_05.jpg)
 
+위의 청록 막대가 원래 집이고, 아래 초록 막대가 발코니까지 더한 집이다. 막대가 길어졌어도 빨간 85㎡ 선까지는 한참 남았다. 재 본 넓이가 조금 달라져도 넘칠 걱정은 적다.
+
 ## 주거용 비율 79.78%
 
 - **대장대로 계산** — 지상 1~4층의 집 넓이 630.01㎡ ÷ 건물 전체 789.73㎡ = 약 **79.78%**
@@ -63,6 +73,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 지하주차장만 빼면 땅 위 모든 층이 다세대주택이다. 이 조건은 걱정하지 않아도 된다.
 
 ![주거용 비율 79.78% — 50% 요건 충족](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_06.jpg)
+
+초록색이 집이고, 왼쪽 위의 옅은 하늘색이 집이 아닌 곳이다. 땅 아래 주차장이 여기에 들어간다. 초록색이 절반을 훌쩍 넘었다.
 
 ## 검토항목별 판정
 
@@ -77,6 +89,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 
 ![검토항목별 판정](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_07.jpg)
 
+오른쪽 색을 본다. 초록 둘은 비율과 넓이다. 나머지 넷은 주황색이다. 맨 위 주황색에만 "핵심 확인"이라고 적혀 있다. 언제 막았는지가 가장 급하다. 왼쪽 작은 글씨는 겹쳐서 잘 안 보인다. 바로 위 목록에 같은 내용이 있다.
+
 ## 핵심 쟁점 세 가지
 
 - **언제 막았나.** 2023년 12월 31일 전에 있었다고 보여 줘야 한다. 임대차계약서, 집을 내놓을 때 찍은 사진, 공사계약서, 전기·가스 사용 기록이 도움이 된다.
@@ -86,6 +100,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 같은 건물 401·402호가 예전에 양성화를 받은 적이 있다. 그러면 301호도 될까. 참고는 되지만 약속은 아니다. 301호는 301호대로 심의를 받는다.
 
 ![핵심 쟁점 3가지](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_08.jpg)
+
+왼쪽은 날짜, 가운데는 이웃, 오른쪽은 옛 기록이다. 맨 아래 한 줄도 중요하다. 401·402호가 됐다고 301호까지 된다는 뜻은 아니라고 적혀 있다.
 
 ## 추진 전 확인사항
 
@@ -98,11 +114,15 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 
 ![추진 전 확인사항](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_09.jpg)
 
+여섯 칸 가운데 왼쪽 위의 "설치시점 증빙"부터 시작한다. 영수증이나 옛날 사진 한 장이 이 칸을 지운다. 오른쪽 아래의 실측은 현장에 가서 지운다.
+
 ## 18개월 한시 절차
 
 사전검토 → 실측·도면 → 신고 접수(2026년 12월 17일 이후 은평구청) → 건축위 심의 → 사용승인. 이 법은 18개월만 문을 연다. 2028년 6월 16일까지다. 그 안에 신고해 두면 뒤의 절차는 기한이 지나도 이어진다.
 
 ![18개월 한시 적용 절차](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_10.jpg)
+
+셋째 칸에 신고 날짜와 은평구청이 적혀 있다. 거기까지 가려면 첫 칸과 둘째 칸이 먼저다. 이 집은 둘째 칸에서 발코니를 정확히 재야 한다.
 
 ## 건축주 행동 가이드
 
@@ -112,6 +132,8 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 
 ![건축주 행동 가이드](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_11.jpg)
 
+왼쪽 초록 칸의 순서가 곧 일하는 순서다. 자료를 모으고, 이웃에게 묻고, 재고 나서 신청한다. 오른쪽 빨간 칸의 첫 줄은 그 순서를 거꾸로 했을 때다.
+
 ## 정리
 
 넓이와 비율은 이미 채웠다. 남은 것은 **① 언제 막았는지 보여 주기, ② 이웃의 동의 받기, ③ 심의 통과하기** 세 가지다. 이 셋을 풀면 양성화될 가능성이 높다.
@@ -119,3 +141,5 @@ slug: eunpyeong-nokbeon-dong-yangseonghwa
 첫 일은 공사가 아니다. 서랍을 여는 일이다. 임대차계약서, 옛날 사진, 공과금 고지서를 찾는다. "그때 이미 있었고, 그때부터 사람이 살았다"는 것을 이 종이들이 말해 준다.
 
 ![마무리 — 미지안건축사사무소 양성화 사전진단 상담](assets/posts/eunpyeong-nokbeon-dong-yangseonghwa/slide_12.jpg)
+
+마지막 장은 상담 안내다. 마지막 사용승인은 심의에서 정해진다고 적었다. 넓이가 넉넉한 301호도 마찬가지다.
