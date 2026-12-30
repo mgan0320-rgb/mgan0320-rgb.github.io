@@ -2,6 +2,7 @@
 title: 건축사의 노션 ⑳ — 사무소 소개 글 아래에 견적 메모가 있다면
 thumb_alt: 건축사의 노션 ⑳ — 공개 페이지와 홈페이지
 supplement_title: 슬라이드 12장과 실습 자료 · 공개 페이지와 홈페이지
+supplement_open: 1
 date: 2026-12-30
 category: AI·자동화
 sub_category: 노션 20편
@@ -13,6 +14,8 @@ slug: notion-20-public-pages-homepage
 ---
 
 사무소 소개 글을 공개하는 연습을 해 본다. 글을 다 쓰고 맨 아래까지 내려간다. ‘견적 메모’라는 제목이 보인다.
+
+![표지 — 건축사의 노션 ⑳ 공개 페이지와 홈페이지](assets/posts/notion-20-public-pages-homepage/cover.jpg)
 
 ## 소개 글을 올리면 그 메모도 밖에서 읽을 수 있을까.
 
@@ -32,8 +35,6 @@ slug: notion-20-public-pages-homepage
 
 <!-- supplement -->
 
-![표지 — 건축사의 노션 ⑳ 공개 페이지와 홈페이지](assets/posts/notion-20-public-pages-homepage/cover.jpg)
-
 *(표지 간판의 `ARCHITECTS STUDIO`는 그림을 꾸미는 글자다. 치수선·축척 막대·평면도 표시도 꾸미는 그림이다.)*
 
 ## ⑲편에 이어 — 공개 페이지와 홈페이지
@@ -51,6 +52,8 @@ slug: notion-20-public-pages-homepage
 ### 사무소 현관 — 건축사사무소를 길에서 보면 다섯 가지가 보인다
 
 ![슬라이드 2 — 사무소 현관: 현관문, 진열창, 주소판, 간판, 도록대](assets/posts/notion-20-public-pages-homepage/slide-02.jpg)
+
+가게 앞모습을 그렸다. 현관문은 주소를 아는 사람이 여는 문이다. 큰 유리창은 지나가는 누구나 보는 곳이다. 왼쪽 작은 판은 주소다. 위의 간판은 검색에 나오게 하는 것이다. 문 옆 도록대에는 홈페이지 글 묶음이 꽂혀 있다.
 
 *(슬라이드 2 간판의 `ARCHITECTS OFFICE / ARCHITECTURE STUDIO`는 꾸미는 글자다. 슬라이드 2에는 「문을 닫는 일」과 도록대의 `/notion/` 계획이 없다.)*
 
@@ -71,6 +74,8 @@ slug: notion-20-public-pages-homepage
 
 ![슬라이드 3 — 공개의 두 문: 링크 공유(Anyone on the web with link)와 게시(Publish)](assets/posts/notion-20-public-pages-homepage/slide-03.jpg)
 
+왼쪽은 문이다. 열쇠, 곧 링크를 가진 사람이 들어온다. 오른쪽은 큰 창이다. 길을 가던 사람도 들여다본다. 가운데 아래에 스위치가 두 개 있다. 문과 창은 따로 켜고 끈다. 하나를 껐다고 다른 하나까지 꺼지지 않는다.
+
 - **노션 공식 도움말은 공개를 두 가지로 나눈다.** ① 링크 공유(`Share` → `General access` → `Anyone on the web with link`) ② 게시(Notion Sites, `Share` → `Publish` → `Publish`).
 - **링크 공유** — 링크를 아는 누구나 본다(노션 계정이 없어도 된다). 댓글을 달거나 고치려면 로그인해야 한다. `Link expires`로 링크가 끝나는 날을 정한다.
 - **게시(Notion Sites)** — 웹에서 누구나 본다. `notion.site` 주소가 생긴다. 검색에 나오게 할지는 따로 정한다. 코드로 내 홈페이지 안에 넣을 수도 있다.
@@ -84,6 +89,8 @@ slug: notion-20-public-pages-homepage
 ### 사례 2 — 게시(Publish): `Share` → `Publish` → `Publish`, 열면 바로 보인다
 
 ![슬라이드 4 — 게시(Publish): Share → Publish → Publish, 열면 바로 보인다](assets/posts/notion-20-public-pages-homepage/slide-04.jpg)
+
+왼쪽 전기 회로에서 스위치를 누른다. 불이 오른쪽 집으로 들어간다. 큰 방만 켜지지 않는다. 안쪽 방 다섯 개도 함께 켜진다. 페이지를 올리면 그 안의 페이지까지 모두 보인다는 뜻이다. 올리기 전에 안쪽 방부터 살핀다.
 
 - **게시하기** — 페이지 위 `Share` → `Publish` 탭 → `Publish`. `View site`로 열어 보고 주소를 복사한다.
 - **고치면 바로 바뀐다.** 게시한 페이지의 내용을 고치면 사이트도 저절로 바뀐다. 따로 내보내거나 다시 올리지 않는다.
@@ -99,6 +106,8 @@ slug: notion-20-public-pages-homepage
 ### 사례 3 — 주소와 간판: 슬러그, 검색 엔진 인덱싱, 임베드
 
 ![슬라이드 5 — 주소와 간판: 슬러그, 검색 엔진 인덱싱, 임베드](assets/posts/notion-20-public-pages-homepage/slide-05.jpg)
+
+동그라미 셋이 자세히 본 그림이다. 왼쪽 금색 판은 주소 끝에 붙는 이름이다. 가운데 간판은 검색에 나오게 하는 단추다. 모래시계는 검색에 나오기까지 오래 걸릴 수 있다는 뜻이다. 오른쪽은 다른 홈페이지 안에 끼워 넣는 방법이다.
 
 - **슬러그(slug)** — 주소 끝에 붙는 이름이다(`notion.site/my-slug`의 `my-slug`). **유료 플랜에서만 바꾼다.** `Share` → `Publish`에서 지금 슬러그를 눌러 고치고 `Save`를 누른다.
 - **슬러그 규칙** — 글자·숫자·하이픈만 쓴다. 최대 60자다. 홈 페이지에는 슬러그가 없다. 하위 페이지에 저절로 이어지지 않는다. 한 워크스페이스 안에서 같은 것을 두 번 쓸 수 없다. 페이지를 영구 삭제하면 그 슬러그는 다시 쓸 수 없다.
@@ -116,6 +125,8 @@ slug: notion-20-public-pages-homepage
 
 ![슬라이드 6 — 무료로 어디까지: Free와 유료 플랜의 공개 기능](assets/posts/notion-20-public-pages-homepage/slide-06.jpg)
 
+표 왼쪽은 무료, 오른쪽은 유료다. 보라색 동그라미는 할 수 있다는 뜻이다. 빈 동그라미는 할 수 없다는 뜻이다. 올리기와 검색에 나오게 하기는 무료로도 된다. 주소 끝 이름, 꾸미기, 방문자 통계는 유료다.
+
 - **무료(Free)** — Notion Sites 게시 · `notion.site` 도메인 1개 · 검색 엔진 인덱싱. 사이트는 몇 개든 게시한다.
 - **유료(Plus·Business·Enterprise)** — `notion.site` 도메인 5개까지 · 도메인 홈페이지 정하기 · 사이트 꾸미기(테마·파비콘·헤더) · Google Analytics · 검색 결과 제목·설명 · 슬러그.
 - **내 도메인 붙이기(커스텀 도메인)** — 유료 플랜 소유자가 돈을 더 내고 연결한다. 월 $10, 1년 치를 내면 월 $8이다. 최대 25개다. 도메인은 직접 사야 한다. `www` 같은 하위 도메인으로 연결하고 CNAME 대상을 `external.notion.site.`로 둔다. CNAME은 이 주소를 저 주소로 이어 주는 설정이다.
@@ -130,6 +141,8 @@ slug: notion-20-public-pages-homepage
 ### 사례 5 — 미지안 홈페이지 실측: 노션 사이트가 아니라 GitHub Pages다
 
 ![슬라이드 7 — 미지안 홈페이지 실측: 노션 사이트가 아니라 GitHub Pages다](assets/posts/notion-20-public-pages-homepage/slide-07.jpg)
+
+땅 아래에 노션 원고가 있다. 관을 타고 위로 올라간다. 땅 위의 건물이 우리 홈페이지다. 노션 화면을 그대로 보여 주는 것이 아니다. 원고를 읽어 새 페이지로 만든다. 오른쪽 도록대는 글 묶음으로 가는 길이다. 그림에 적힌 글 수는 그림을 만든 날의 숫자다.
 
 - **미지안 홈페이지는 노션으로 만들지 않았다.** 2026-12-09에 GitHub Pages로 열었다. 미리 만들어 둔 페이지를 그대로 보여 주는 정적 사이트다. 사이트 HTML·`build.py`에 notion.site 임베드나 노션 링크는 없다(2026-12-30 확인).
 - **만드는 방법** — `content/posts/*.md`에 글을 쓴다 → `build.py`(Python)를 돌린다 → `posts/<slug>/index.html`이 나온다. 글마다 주소 `/posts/<slug>/`가 생긴다.
@@ -149,6 +162,8 @@ slug: notion-20-public-pages-homepage
 
 ![슬라이드 8 — 노션을 홈페이지에 잇는 두 길: 게시·임베드, 그리고 예약이 읽는 기록 DB](assets/posts/notion-20-public-pages-homepage/slide-08.jpg)
 
+관이 두 갈래로 나뉜다. 위쪽은 노션 페이지를 바로 보여 주는 길이다. 고치면 곧 바뀐다. 아래쪽은 밤 9시에 예약이 기록을 읽어 글로 만드는 길이다. 우리는 아래 길을 쓴다. 맨 끝 자물쇠가 달린 폴더는 밖에 내보내지 않는다.
+
 - **방법 ① 노션 사이트** — `Publish` → `Embed this page` 코드를 홈페이지에 붙인다. 링크만 걸어도 된다. 노션에서 고치면 사이트가 바로 바뀐다.
 - **방법 ② 노션은 원본, 홈페이지는 따로** — 예약이 노션 기록 DB를 읽어 홈페이지 글로 올린다. 미지안은 이 방법을 골랐다.
 - **미지안은 이렇게 한다.** 2026-12-24에 규칙을 정했다. AI 기록 DB 6곳(피클 · ChatGPT · 클로드 · 젠스파크 · 버드 · 제미나이)에서 `홈페이지 후보`가 `발행 후보`인 줄을 찾는다. 매일 21:00에 도는 예약(`📝 매일 노션 기록 발굴·홈페이지 자동 발행`)이 읽는다.
@@ -164,6 +179,8 @@ slug: notion-20-public-pages-homepage
 
 ![슬라이드 9 — 공개 페이지에서 자주 하는 실수 3가지](assets/posts/notion-20-public-pages-homepage/slide-09.jpg)
 
+경고판이 세 개다. 왼쪽 도면은 구멍이 나 안쪽 메모가 보인다. 가운데 이름표에서는 글쓴이의 이름과 이메일이 보인다. 오른쪽 가게는 문을 내렸지만 링크가 밖으로 새어 나온다. 내릴 때는 링크 공유도 함께 끈다.
+
 - **실수 ① 게시 버튼만 누르고 하위 페이지를 안 봤다.** 게시하면 아래 페이지까지 다 공개된다. 내부 메모·초안·거래처 문서가 있으면 그대로 보인다 → 게시하기 전에 하위 페이지부터 연다.
 - **실수 ② 메타데이터를 몰랐다.** 게시하거나 `Anyone on the web with link`로 두면 그 페이지를 함께 쓴 사람의 이름·프로필 사진·이메일 주소가 메타데이터에 들어간다 → 사무소 계정으로만 쓴 페이지인지 본다.
 - **실수 ③ 게시만 끄면 된다고 믿었다.** `Unpublish`해도 `Anyone on the web with link`가 남아 있으면 링크를 아는 사람은 계속 본다 → `Share`에서 `Remove`까지 누른다.
@@ -177,6 +194,8 @@ slug: notion-20-public-pages-homepage
 ## ③ 미지안 노션 화면으로 따라하기 — 내 사무소 공개 페이지·시리즈 허브 5단계
 
 ![슬라이드 10 — 따라하기: 내 사무소 공개 페이지·시리즈 허브 5단계](assets/posts/notion-20-public-pages-homepage/slide-10.jpg)
+
+계단을 다섯 칸 오른다. 안쪽 페이지를 살핀다. 올린다. 주소와 검색을 정한다. 홈페이지에 잇는다. 맨 위에서 닫는 법을 익히고 글 묶음을 만든다. 아래 상자에는 단계마다 로그인하지 않은 창으로 열어 보라고 적혀 있다.
 
 *(**먼저 밝힐 것이 있다.** 아래 다섯 단계는 노션 화면의 실제 메뉴 이름대로 적었다. 10절의 `○○ 사무소 안내` 페이지와 그 아래 `견적 메모` 페이지는 **지어낸 예시**다. 실제로 게시한 페이지가 아니다. 슬라이드 10 아래의 「각 단계 완료 후 외부 브라우저(시크릿 모드)에서 실제 노출 여부 교차 검증」은 원래 자료에 없는 도움말 한 줄이다. STEP 03의 「슬러그 설정」에는 유료 플랜에서만 된다는 말이 빠져 있다.)*
 
@@ -202,6 +221,12 @@ slug: notion-20-public-pages-homepage
 
 ## ④ 복사용 템플릿 — 공개 페이지 세팅 5줄 체크리스트
 
+![슬라이드 11 — 복사용 템플릿: 공개 페이지 세팅 5줄 체크리스트](assets/posts/notion-20-public-pages-homepage/slide-11.jpg)
+
+점검판에 다섯 줄이 모두 표시되어 있다. 앞의 두 줄은 올리기 전에 한다. 비밀번호와 연락처가 없는지 본다. 내 이름과 이메일이 보여도 되는지도 본다. 마지막 줄은 닫는 방법이다. 두 곳을 모두 꺼야 닫힌다.
+
+*(슬라이드 11은 줄여 적은 것이다. 1번은 본문 점검만, 2번은 함께 쓴 사람 확인만 있다. 3번은 `Share → Publish → Publish → View site, 주소 복사 완료`, 4번은 「Search engine indexing 선택 여부 결정, Duplicate as template 끄기」, 5번은 「닫을 땐 Unpublish + Anyone on the web with link → Remove 숙지」라고 적혀 있다. 「슬러그·제목·설명은 유료 플랜」은 없다. 체크리스트 제목 `SITE INSPECTION CHECKLIST`·`DATE / INSPECTOR / PHASE / FINAL CHECK`·`ARCHITECT'S NOTE`는 꾸미는 글자다. 위 체크리스트는 원래 자료 11절대로 적었다.)*
+
 아래 다섯 줄을 복사한다. 내 사무소의 공개 페이지를 점검한다. *(10절의 `○○ 사무소 안내`·`견적 메모` 페이지는 지어낸 예시다.)*
 
 - [ ] 1. 게시할 페이지와 하위 페이지 본문에 비밀번호·계좌·연락처·내부 메모 없음 — 하위 페이지도 함께 공개됩니다
@@ -209,10 +234,6 @@ slug: notion-20-public-pages-homepage
 - [ ] 3. `Share` → `Publish` → `Publish` → `View site`, 주소 복사
 - [ ] 4. `Search engine indexing` → `Discoverable on the web` 켤지 정하고, `Duplicate as template`은 끈다 — 슬러그·제목·설명은 유료 플랜
 - [ ] 5. `Settings` → `Public pages`에서 게시 목록 확인, 닫을 때 `Unpublish` + `Anyone on the web with link` → `Remove`
-
-![슬라이드 11 — 복사용 템플릿: 공개 페이지 세팅 5줄 체크리스트](assets/posts/notion-20-public-pages-homepage/slide-11.jpg)
-
-*(슬라이드 11은 줄여 적은 것이다. 1번은 본문 점검만, 2번은 함께 쓴 사람 확인만 있다. 3번은 `Share → Publish → Publish → View site, 주소 복사 완료`, 4번은 「Search engine indexing 선택 여부 결정, Duplicate as template 끄기」, 5번은 「닫을 땐 Unpublish + Anyone on the web with link → Remove 숙지」라고 적혀 있다. 「슬러그·제목·설명은 유료 플랜」은 없다. 체크리스트 제목 `SITE INSPECTION CHECKLIST`·`DATE / INSPECTOR / PHASE / FINAL CHECK`·`ARCHITECT'S NOTE`는 꾸미는 글자다. 위 체크리스트는 원래 자료 11절대로 적었다.)*
 
 다 하면 시리즈 허브가 생긴다(공개 페이지 1장 + 홈페이지 시리즈 목록). 내 사무소의 현관문이 열렸다. 20편은 여기서 끝난다.
 
@@ -237,16 +258,18 @@ slug: notion-20-public-pages-homepage
 
 ## 정리 — 20편 완주, 세팅에서 공개까지
 
+![슬라이드 12 — 정리: 20편 완주, 세팅에서 공개까지](assets/posts/notion-20-public-pages-homepage/slide-12.jpg)
+
+길로 이어진 마을이다. 건물 무리 하나가 여러 편을 묶은 것이다. 왼쪽 위 초급의 빈 페이지에서 시작한다. 오른쪽 아래 응용에서 밖에 보여 주는 데까지 왔다. 도장에는 20편을 다 마쳤다고 적혀 있다. 이 다음은 플러스 편으로 이어진다.
+
+*(슬라이드 12에는 6부 지도를 하늘에서 본 단지 그림으로 줄여 그렸다. 「노션 20편 완주」 도장과 다음 할 일 상자(「1~20편 보완 후 노션 20편 플러스로 이어짐」)를 얹었다. 20편 제목은 슬라이드에 없어 아래에 옮겼다. 왼쪽 아래 「Notion은 Notion Labs, Inc.의 상표입니다.」 각주는 그대로 있다. 영문 치수 표시는 꾸미는 것이다.)*
+
 - 20편은 6부다. 초급 4(①~④) · 중급 4(⑤~⑧) · 고급 3(⑨~⑪) · 활용 3(⑫~⑭) · 심화 3(⑮~⑰) · 응용 3(⑱~⑳).
 - 빈 페이지 하나에서 시작했다. 세팅(①~④) → DB(⑤~⑧) → 매일 여는 화면(⑨~⑪) → 자동화(⑫~⑭) → 현장(⑮~⑰) → 복제·공유·공개(⑱~⑳)까지 왔다.
 - 공개: 현관문(링크 공유)과 진열창(게시)은 다른 문이다 · 하위 페이지도 함께 공개된다 · 메타데이터에 이름·사진·이메일이 들어간다 · 닫을 때는 `Unpublish` + `Remove` · 검색에는 최대 4주 걸린다.
 - 미지안에서 확인한 것: 홈페이지 419편(2026-12-30 01시) · `노션 20편` 탭 · `/hanmunje/` 허브 · 노션 기록 DB 6곳 → 발행 예약 · 시리즈 계획 페이지 `건축사의 노션 20편 — 시리즈 기획·진행표`.
 - 이 편을 마치면 시리즈 허브가 남는다. 공개 페이지 1장과 홈페이지의 시리즈 목록이다.
 - 다음: 20편을 다 썼다. 기록을 다시 읽어 1~20편을 고치고 「노션 20편 플러스」로 이어 간다(2026-12-30).
-
-![슬라이드 12 — 정리: 20편 완주, 세팅에서 공개까지](assets/posts/notion-20-public-pages-homepage/slide-12.jpg)
-
-*(슬라이드 12에는 6부 지도를 하늘에서 본 단지 그림으로 줄여 그렸다. 「노션 20편 완주」 도장과 다음 할 일 상자(「1~20편 보완 후 노션 20편 플러스로 이어짐」)를 얹었다. 20편 제목은 슬라이드에 없어 아래에 옮겼다. 왼쪽 아래 「Notion은 Notion Labs, Inc.의 상표입니다.」 각주는 그대로 있다. 영문 치수 표시는 꾸미는 것이다.)*
 
 ## 「노션 20편」 시리즈 전체 목록 — 1편부터 20편까지
 
