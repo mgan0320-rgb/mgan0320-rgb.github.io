@@ -44,51 +44,64 @@
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-21">2026. 12. 21.</time></p>
       <h1 class="post-title">[피클 사례 ⑯] 모집공고 매일 아침 감시부터 서류 초안까지 — 양식 다운로드·노션 등록 자동화</h1>
       <p class="post-summary">○○협회 건축계 소식 게시판을 매일 아침 8시 30분에 확인해 위원회·자문단·평가위원 모집 공고를 찾고, 자격을 검토해 공고문과 양식을 내려받고, 제출 서류 초안까지 한글로 만들어 드라이브에 넣고 노션 세 곳에 보고합니다. 서명·날인·최종 제출은 사람 몫으로 남겨 두었습니다.</p>
-      <p class="post-meta"><span>약 4분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-meta"><span>약 6분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">단절 — 아침마다 게시판 1페이지를 여는 일</a></li><li><a href="#sec2">연결 — 매일 08:30 예약 작업 하나</a></li><li><a href="#sec3">실제로 있었던 일</a></li><li><a href="#sec4">숫자로 보면</a></li><li><a href="#sec5">무엇이 달라졌나 — 자동이 해도 되는 일과 사람 몫</a></li></ol></nav>
       <div class="post-body">
-        <p>아침마다 게시판이 열린다. 첫 페이지에 새 글이 몇 줄 붙어 있다. 어제는 없던 줄이다. 열어 보아야 아는 줄이고, 열지 않으면 모르는 줄이다. 접수 기간은 짧고, 마감은 소리 없이 다가온다. 늦게 발견된 공고는 애초에 없던 일이 된다. 그래서 아침의 첫 일을 게시판을 여는 것으로 정해 둔다. 사람이 아니라 예약 작업이.</p>
-<p>건축사사무소에는 채용 공고 말고도 자주 오는 공고가 있다. 위원회·자문위원단·평가위원 모집 공고다. 협회 건축계 소식 게시판에 수시로 올라오고, 접수 기간이 짧다. 이번 ⑯편은 그 게시판을 매일 아침 피클이 먼저 열어 보게 만든 이야기다.</p>
+        <p>아침에 협회 게시판을 연다. 어제는 없던 글이 몇 줄 올라와 있다. 열어 보아야 무슨 공고인지 안다. 바빠서 며칠 안 보면 마감이 지나 버린다. 매일 아침 이 게시판을 나 대신 열어 줄 수는 없을까?</p>
+<p>건축사사무소에는 사람을 뽑는 공고 말고도 자주 보는 공고가 있다. 위원회·자문위원단·평가위원을 모집하는 공고다. 건축을 잘 아는 사람에게 의견이나 평가를 맡기려는 것이다. 이런 공고는 협회의 건축계 소식 게시판에 아무 때나 올라오고 접수 기간이 짧다. 이번 ⑯편은 늘 켜져 있는 AI 비서인 피클이 그 게시판을 매일 아침 먼저 열어 보게 만든 이야기다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/cover.jpg" alt="표지 — 모집공고 매일 아침 감시부터 서류 초안까지" loading="lazy" decoding="async" /></button><figcaption>표지 — 모집공고 매일 아침 감시부터 서류 초안까지</figcaption></figure>
+<p>동그라미 다섯 개가 둥글게 이어져 있다. 게시판을 열고, 새 공고를 찾고, 내려받고, 자격을 읽고, 서류를 채운다. 이 다섯 가지를 아침마다 되풀이했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-01.jpg" alt="슬라이드 1 — 아침마다 열던 공고 게시판" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 아침마다 열던 공고 게시판</figcaption></figure>
+<p>오른쪽 위의 주황 느낌표를 보자. 새 공고를 확인하는 자리 옆에 있다. 여기서 놓치면 뒤의 네 가지는 할 수도 없다.</p>
 <h2 id="sec1">단절 — 아침마다 게시판 1페이지를 여는 일</h2>
-<p>모집 공고는 일정한 요일이나 시각에 올라오지 않는다. 게시판에 새 글이 뜨고, 접수 기간은 보통 일주일 전후다. 공고문을 읽고, 자격을 따져 보고, 제출 양식을 채우려면 며칠이 걸리니 아침에 바로 보는 것이 가장 안전하다.</p>
-<p>그래서 매일 아침 게시판 1페이지를 열었다. 새 모집 공고가 있으면 공고문과 첨부파일을 내려받아 압축을 풀고, 모집 분야와 자격 요건을 끝까지 읽고, 대표의 경력·자격 자료와 대조하고, 제출 양식을 채워 저장하고, 어디에 두었는지 노션에 적었다. 한 건에 20~30분이 들고, 며칠은 통째로 잊어버린다.</p>
+<p>모집 공고는 요일도 시각도 정해져 있지 않다. 새 글이 올라오면 보통 일주일쯤 접수를 받는다. 그 안에 공고문을 읽고, 내가 지원할 수 있는지 따져 보고, 서류를 채워야 한다. 며칠은 걸린다. 그래서 올라온 날 아침에 보는 것이 가장 좋다.</p>
+<p>전에는 내가 매일 아침 게시판 첫 페이지를 열었다. 새 공고가 있으면 공고문과 첨부파일을 내려받아 압축을 푼다. 어떤 분야인지, 어떤 자격이 있어야 하는지 끝까지 읽는다. 내 경력과 자격 자료와 견준다. 서류를 채워 저장하고, 어디에 두었는지 노션에 적는다. 노션은 글과 표를 모아 두는 프로그램이다. 한 건에 20~30분이 걸렸다. 며칠은 아예 잊어버렸다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-02.jpg" alt="슬라이드 2 — 사람이 하던 네 단계: 내려받기·풀기·판정·정리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 사람이 하던 네 단계: 내려받기·풀기·판정·정리</figcaption></figure>
-<p>문제는 그 다음이다. 바쁜 날은 게시판을 열지 못하고, 그러면 공고는 마감이 가까워진 뒤에야 발견된다. 발견해도 준비할 시간이 없으면 그 건은 처음부터 없는 셈이 된다. 아침 20분을 아끼려고 한 건을 통째로 놓치는 계산은 맞지 않았다.</p>
+<p>네모 네 개가 내려받기, 압축 풀기, 판정, 정리다. 아래의 주황 괄호가 네 칸을 묶고 있다. 공고 하나에 20분에서 30분이 걸렸다.</p>
+<p>바쁜 날이 문제였다. 게시판을 열지 못하면 마감이 가까워져서야 공고를 본다. 준비할 시간이 없으면 그 공고는 처음부터 없던 것과 같다. 아침 20분을 아끼려다 한 건을 통째로 놓쳤다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-03.jpg" alt="슬라이드 3 — 놓치는 공고, 마감 지나서 발견" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 놓치는 공고, 마감 지나서 발견</figcaption></figure>
+<p>달력에 주황 가위표가 세 개 있다. 게시판을 보지 못해 놓친 날을 나타낸 예시다. 아래에는 마감이 코앞이면 준비할 수 없다고 적혀 있다.</p>
 <h2 id="sec2">연결 — 매일 08:30 예약 작업 하나</h2>
-<p>12월 18일, 매일 아침 <strong>8시 30분</strong>에 도는 예약 작업을 하나 걸었다. 게시판 1페이지를 확인해 새 모집 공고를 찾고, 자격을 검토해, 공고문과 양식을 내려받아 압축을 풀고, 제출 서류 초안까지 만들어 구글 드라이브의 정해진 폴더에 넣고 노션에 보고한다.</p>
+<p>12월 18일, 피클에게 이 일을 맡겼다. 매일 아침 <strong>8시 30분</strong>에 게시판 첫 페이지를 본다. 새 모집 공고가 있으면 내가 지원할 수 있는지 살핀다. 공고문과 양식을 내려받아 압축을 푼다. 낼 서류의 초안까지 만들어 인터넷의 파일 창고인 구글 드라이브의 정해진 폴더에 넣는다. 그리고 노션에 적어 알려 준다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-04.jpg" alt="슬라이드 4 — 연결: 매일 08:30 예약 작업 하나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 연결: 매일 08:30 예약 작업 하나</figcaption></figure>
-<p>사람이 아침에 하는 일은 게시판을 여는 일이 아니라, <strong>도착한 초안을 읽는 일</strong>로 바뀌었다.</p>
+<p>왼쪽의 큰 08:30에서 시작한다. 오른쪽으로 게시판 확인, 자격 검토, 초안 생성, 보고가 이어진다. 사람이 하던 일의 순서와 거의 같다.</p>
+<p>아침에 내가 하는 일이 바뀌었다. 게시판을 여는 대신 <strong>와 있는 초안을 읽는다.</strong></p>
 <h3>1페이지 15건 — 새 글만 골라낸다</h3>
-<p>예약 작업에는 기억이 없다. 그래서 처리한 게시글 번호를 작업 노트 파일에 남기고, 실행할 때마다 게시판 1페이지의 15건과 대조한다. 이미 본 글은 건너뛰고, 새 모집 공고만 상세 페이지를 연다. 새 글이 없으면 사용자에게 알림을 보내지 않고 조용히 끝난다.</p>
+<p>매일 도는 일은 어제 무엇을 보았는지 기억하지 못한다. 그럼 새 글을 어떻게 알아볼까? 이미 처리한 글의 번호를 파일에 적어 둔다. 다음 날 게시판 첫 페이지의 15건과 견준다. 본 글은 건너뛰고 새 모집 공고만 연다. 새 글이 없으면 나에게 알리지 않고 조용히 끝난다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-05.jpg" alt="슬라이드 5 — 1페이지 15건, 새 글만 골라낸다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 1페이지 15건, 새 글만 골라낸다</figcaption></figure>
+<p>위의 동그라미가 게시판의 글이다. 깔때기에서 이미 처리한 번호를 걸러 낸다. 아래로 나온 주황 동그라미가 새 글이다.</p>
 <h3>자격은 먼저 읽고 판정한다</h3>
-<p>새 공고가 있으면 공고문부터 끝까지 읽는다. 모집 분야, 자격 요건(건축사 자격, 경력 연수, 지역 제한, 강의 경력), 접수 마감일, 접수 방법, 제출 서류 목록을 뽑는다. 그리고 대표의 자격·경력 자료와 대조해 적격·부적격·기한 경과를 판정하고, 판정 근거를 기록으로 남긴다. 부적격이나 마감 지난 공고는 제외 사유만 적고 넘어간다.</p>
+<p>새 공고가 있으면 공고문부터 끝까지 읽는다. 모집 분야, 자격 요건(건축사 자격, 경력 연수, 지역 제한, 강의 경력), 접수 마감일, 접수 방법, 낼 서류를 뽑는다. 그다음 내 자격·경력 자료와 견주어 지원할 수 있는지, 없는지, 기한이 지났는지 가린다. 왜 그렇게 보았는지도 적어 둔다. 지원할 수 없거나 마감이 지난 공고는 까닭만 적고 넘어간다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-06.jpg" alt="슬라이드 6 — 자격은 먼저 읽고 판정한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 자격은 먼저 읽고 판정한다</figcaption></figure>
+<p>왼쪽 공고문에서 네 가지를 뽑는다. 건축사 자격, 경력, 지역, 강의 경력이다. 가운데에서 내 자료와 견준다. 오른쪽의 굵은 주황 선으로 나온 것만 다음으로 넘어간다.</p>
 <h3>공고문과 양식은 그 자리에서 내려받아 푼다</h3>
-<p>적격 공고는 첨부파일을 모두 내려받아 압축을 풀고 공고문을 읽는다. 공고문이 한글 문서면 문서 도구로 본문을 꺼내 확인한다. 예를 들어 공고문 3쪽짜리 문서에서 제출서류 7종 — 신청서, 개인정보 수집·이용 동의서, 보안 서약서, 최종학력증명서, 경력증명서, 자격증 사본, 재직증명서 — 을 뽑아낸다.</p>
+<p>지원할 수 있는 공고는 첨부파일을 모두 내려받아 압축을 풀고 공고문을 읽는다. 한글 문서면 글자를 꺼내 확인한다. 예를 들어 3쪽짜리 공고문에서 낼 서류 7종을 찾아낸다. 신청서, 개인정보 수집·이용 동의서, 보안 서약서, 최종학력증명서, 경력증명서, 자격증 사본, 재직증명서다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-07.jpg" alt="슬라이드 7 — 공고문과 양식은 그 자리에서 내려받아 푼다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 공고문과 양식은 그 자리에서 내려받아 푼다</figcaption></figure>
+<p>가운데 묶음에서 서류 일곱 가지가 나온다. 신청서와 동의서부터 재직증명서까지다. 공고 하나에 이만큼 챙겨야 한다.</p>
 <h3>서류 초안은 한글로 채우고, 서명·날인은 비워 둔다</h3>
-<p>제출 양식은 한글 문서 도구로 채운다. 이름·경력·소속처럼 확인된 정보만 넣고, 서명·날인·사진처럼 본인만 할 수 있는 칸은 비워 둔다. 채운 서류는 PDF 미리보기를 만들어 글자와 표가 깨지지 않았는지 눈으로 검증한 뒤 같은 폴더에 넣는다. 서명만 하면 바로 제출할 수 있는 상태까지가 피클의 몫이다.</p>
+<p>서류도 피클이 다 채울까? 채울 수 있는 데까지만 채운다. 이름·경력·소속처럼 확인된 것만 적는다. 서명과 도장, 사진처럼 본인만 할 수 있는 칸은 비워 둔다. 다 채우면 PDF로 만들어 글자와 표가 깨지지 않았는지 눈으로 살핀 뒤 같은 폴더에 넣는다. 서명만 하면 낼 수 있는 데까지가 피클의 일이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-08.jpg" alt="슬라이드 8 — 서류 초안은 한글로 채우고, 서명·날인은 비워 둔다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 서류 초안은 한글로 채우고, 서명·날인은 비워 둔다</figcaption></figure>
+<p>종이 위쪽의 주황 줄은 피클이 채운 칸이다. 아래쪽 점선 네모 세 개에는 가위표가 있다. 서명, 날인, 사진이다. 이 세 칸은 비워 둔다.</p>
 <h2 id="sec3">실제로 있었던 일</h2>
-<p>12월 18일 첫 실행에서 게시판 1페이지 15건을 훑었다. 새로 확인한 모집 공고는 세 건 — 지자체 기술자문위원회, 공공기관 건설기술자문위원단, 군(郡)의 주차타워 평가위원 모집이었다. 각 공고의 공고문과 첨부 양식을 내려받아 압축을 풀고, 모집 분야와 자격 요건을 대조했다. 적격 공고는 날짜와 기관·공고명으로 폴더를 만들어 원본 공고문·제출 양식·작성본·PDF 미리보기를 모두 넣었다.</p>
+<p>12월 18일 처음 돌렸을 때 게시판 첫 페이지의 15건을 보았다. 새 모집 공고는 세 건이었다. 지자체 기술자문위원회, 공공기관 건설기술자문위원단, 군(郡)의 주차타워 평가위원 모집이다. 공고마다 공고문과 양식을 내려받고 자격을 견주었다. 지원할 수 있는 공고는 날짜와 기관, 공고 이름을 붙인 폴더를 만들었다. 거기에 원래 공고문과 빈 양식, 채운 서류, PDF를 모두 넣었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-09.jpg" alt="슬라이드 9 — 저장은 드라이브 규칙 폴더, 보고는 노션 3곳" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 저장은 드라이브 규칙 폴더, 보고는 노션 3곳</figcaption></figure>
-<p>저장은 구글 드라이브 <code>999999-모집공고</code> 아래 <code>261214-(○○시 기술자문위원회 모집 공고)</code>처럼 <strong>날짜-기관 공고명</strong> 폴더 하나에 모은다. 보고는 노션 세 곳에 넣는다. 업무일지 하위 페이지에는 공고 요약·자격 검토 결과·접수 마감일·제출 방법·드라이브 링크·남은 확인 사항을, 업무일지 당일 항목에는 작업 내용을, 일정관리 데이터베이스에는 마감일 카드를 만든다.</p>
-<p>그리고 다음 사흘, 12월 19일·20일·21일 아침에는 새 공고가 없어서 조용히 지나갔다. 알림이 오지 않은 날이 규칙이 제대로 돌고 있다는 증거다.</p>
+<p>위의 초안이 두 갈래로 간다. 왼쪽은 드라이브의 폴더다. 오른쪽의 주황 점 세 개는 노션에 알리는 곳이다.</p>
+<p>폴더는 구글 드라이브 <code>999999-모집공고</code> 아래에 둔다. 이름은 <code>261214-(○○시 기술자문위원회 모집 공고)</code>처럼 <strong>날짜-기관 공고명</strong>으로 짓는다. 알리는 곳은 노션 세 곳이다. 업무일지 아래의 새 페이지에는 공고 요약과 자격을 살핀 결과, 마감일, 내는 방법, 폴더 링크, 더 확인할 것을 적는다. 업무일지의 그날 칸에는 한 일을 적는다. 일정관리 표에는 마감일 카드를 만든다.</p>
+<p>다음 사흘은 어땠을까? 12월 19일·20일·21일 아침에는 새 공고가 없었다. 알림도 오지 않았다. 볼 것이 없으면 조용한 것이 맞다.</p>
 <h2 id="sec4">숫자로 보면</h2>
-<ul><li><strong>08:30</strong> — 매일 한 번 실행하는 시각</li><li><strong>15건</strong> — 게시판 1페이지에서 게시글 번호로 중복을 거르는 범위</li><li><strong>3건</strong> — 첫 실행에서 확인한 모집 공고 후보</li><li><strong>7종</strong> — 공고 하나의 제출 서류 수</li><li><strong>3곳</strong> — 노션 보고 위치: 업무일지 하위 페이지 · 당일 항목 · 일정관리</li><li><strong>4단계</strong> — 내려받기 → 자격 판정 → 서류 초안 → 저장·보고</li><li><strong>0건</strong> — 새 공고 없이 조용히 지나간 다음 사흘</li></ul>
+<ul><li><strong>08:30</strong>: 매일 한 번 도는 시각</li><li><strong>15건</strong>: 게시판 첫 페이지에서 번호로 견주는 글의 수</li><li><strong>3건</strong>: 처음 돌린 날 찾은 모집 공고</li><li><strong>7종</strong>: 공고 하나에 낼 서류의 수</li><li><strong>3곳</strong>: 노션에 알리는 곳. 업무일지 아래 페이지 · 그날 칸 · 일정관리</li><li><strong>4단계</strong>: 내려받기 → 자격 살피기 → 서류 초안 → 저장하고 알리기</li><li><strong>0건</strong>: 다음 사흘 동안 나온 새 공고</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-10.jpg" alt="슬라이드 10 — 숫자로 보면: 08:30 · 15건 · 3곳" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 숫자로 보면: 08:30 · 15건 · 3곳</figcaption></figure>
+<p>여섯 칸에 숫자를 모았다. 윗줄은 도는 시각과 살펴보는 15건, 첫날 찾은 3건이다. 아랫줄 끝의 0은 새 공고가 없던 다음 사흘이다.</p>
 <h2 id="sec5">무엇이 달라졌나 — 자동이 해도 되는 일과 사람 몫</h2>
-<p>자동이 하는 일은 확인, 다운로드, 판정, 초안, 저장, 보고다. 하지 않는 일도 분명하다. <strong>서명·날인·사진은 하지 않고, 최종 제출과 발송도 하지 않는다.</strong> 자격이 된다고 판단한 건도 서류 초안까지이고, 접수는 사람이 확인한 뒤에 한다.</p>
+<p>피클은 보고, 내려받고, 자격을 살피고, 초안을 쓰고, 저장하고, 알린다. 하지 않는 일도 분명하다. <strong>서명과 도장, 사진은 건드리지 않는다. 서류를 내거나 보내지도 않는다.</strong> 지원할 수 있다고 본 공고도 초안까지만 만든다. 접수는 내가 확인한 뒤에 한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-11.jpg" alt="슬라이드 11 — 자동이 해도 되는 것과 사람 몫" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 자동이 해도 되는 것과 사람 몫</figcaption></figure>
-<p>이제 아침 8시 30분이 지나면 결과가 드라이브와 노션에 도착해 있다. 새 공고가 있는 날만 알림이 오고, 도착한 초안을 읽고 서명해 보내면 된다. 게시판을 매일 여는 일도, 마감이 지나서야 알아차리는 일도 없어졌다. 반복을 없앤 것이 아니라 <strong>반복을 옮긴 것</strong>이다. 사람은 판단하고 서명하는 자리에 남고, 게시판 확인과 양식 채우기는 매일 아침 8시 30분으로 넘어갔다.</p>
+<p>가운데 굵은 선 위에 넘지 않는 선이라고 적혀 있다. 왼쪽 여섯 가지가 피클의 일이다. 오른쪽 주황 네 가지는 서명과 날인, 사진, 제출이다. 이것은 내가 한다.</p>
+<p>이제 아침 8시 30분이 지나면 결과가 드라이브와 노션에 와 있다. 새 공고가 있는 날에만 알림이 온다. 나는 초안을 읽고 서명해서 보내면 된다. 게시판을 보는 일이 사라진 것은 아니다. <strong>아침 8시 30분의 피클에게 옮겨 갔다.</strong> 판단하고 서명하는 일은 나에게 남았다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kira-recruitment-auto/slide-12.jpg" alt="슬라이드 12 — 무엇이 달라졌나: 아침이 확인에서 초안 검토로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 무엇이 달라졌나: 아침이 확인에서 초안 검토로</figcaption></figure>
+<p>왼쪽 게시판에는 가위표가 그어져 있다. 내가 매일 열던 게시판이다. 오른쪽 주황 폴더에는 초안이 들어 있다. 이제 나는 이 폴더를 연다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/claude-desktop-5min-setup/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</span></span></a>

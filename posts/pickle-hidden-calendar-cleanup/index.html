@@ -43,49 +43,62 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-21">2026. 12. 21.</time></p>
       <h1 class="post-title">[피클 사례 ㉒] 숨은 다른 계정 캘린더 찾기 — 노션에 뜨던 반복 일정을 뿌리째 지운 날</h1>
-      
-      <p class="post-meta"><span>약 3분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">노션에 지운 줄 알았던 반복 일정이 또 보였다. 어느 계정의 캘린더에서 만든 일정인지 찾아가는 과정이었다.</p>
+      <p class="post-meta"><span>약 5분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">단절 — 노션에 보이는데, 우리 캘린더엔 없다</a></li><li><a href="#sec2">연결 — 캡처 한 장이 단서가 되다</a></li><li><a href="#sec3">실제로 있었던 일 — 계정을 바꿔 찾은 숨은 캘린더</a></li><li><a href="#sec4">숫자로 보면</a></li><li><a href="#sec5">무엇이 달라졌나 — 다시 생기지 않게 앱 연동 확인</a></li></ol></nav>
       <div class="post-body">
-        <p>노션에 지운 줄 알았던 반복 일정이 또 보였다. 어느 계정의 캘린더에서 만든 일정인지 찾아가는 과정이었다.</p>
-<p>노션 달력에 매일 아침 8시마다 같은 일정이 떠 있다. 보낸 적 없는 외국어 학습 앱의 레슨 알림이다. 지워 달라는 말은 쉬운데, 정작 우리가 아는 캘린더에는 그 일정이 없다. 이번 ㉒편은 <strong>숨은 다른 계정의 캘린더를 찾아 반복 일정을 뿌리째 지운</strong> 이야기다.</p>
+        <p>달력을 연다. 매일 아침 8시에 같은 일정이 있다. 내가 넣은 적이 없는 일정이다. 지우려고 내 캘린더를 찾아보니 거기에는 없다. 보이는데 없다. 이 일정은 도대체 어디에 있을까?</p>
+<p>글과 표를 모아 두는 프로그램인 노션에는 달력도 있다. 그 달력에 외국어를 배우는 앱의 수업 알림이 매일 떠 있었다. 지워 달라고 말하기는 쉽다. 그런데 내가 아는 캘린더에는 그 일정이 없었다. 이번 ㉒편은 <strong>숨어 있던 다른 계정의 캘린더를 찾아 일정을 뿌리째 지운</strong> 이야기다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/cover.jpg" alt="표지 — 숨은 다른 계정 캘린더 찾기" loading="lazy" decoding="async" /></button><figcaption>표지 — 숨은 다른 계정 캘린더 찾기</figcaption></figure>
+<p>빈 달력에 주황 칸이 하나 있다. 08:00이라고 적혀 있다. 이런 칸이 매일 아침 나타났다. 오른쪽에는 내가 없애 달라고 한 말이 적혀 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-01.jpg" alt="슬라이드 1 — 노션 달력에 매일 아침 8시 그 일정" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 노션 달력에 매일 아침 8시 그 일정</figcaption></figure>
+<p>주황 칸은 화요일 자리에 하나만 그려져 있다. 실제로는 12월 22일부터 25일까지 날마다 있었다. 오른쪽 맨 아래에는 외국어를 배우는 앱이 만든 일정이라고 적혀 있다.</p>
 <h2 id="sec1">단절 — 노션에 보이는데, 우리 캘린더엔 없다</h2>
-<p>12월 21일 저녁, 내가 말했다. &quot;노션 캘린더에 ○○ 레슨 완료하기가 매일 떠 있는데, 이거 다 없애 줘.&quot; 노션 화면에는 12월 22일부터 25일까지 매일 오전 8시~8시 15분에 같은 일정이 보였다. 외국어 학습 앱이 넣어 둔 일정이다.</p>
+<p>12월 21일 저녁, 나는 늘 켜져 있는 AI 비서인 피클에게 말했다. &quot;노션 캘린더에 ○○ 레슨 완료하기가 매일 떠 있는데, 이거 다 없애 줘.&quot; 노션에는 12월 22일부터 25일까지 매일 오전 8시~8시 15분에 같은 일정이 있었다. 외국어를 배우는 앱이 넣은 일정이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-02.jpg" alt="슬라이드 2 — 기본 계정 캘린더 다섯 개엔 없었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 기본 계정 캘린더 다섯 개엔 없었다</figcaption></figure>
-<p>피클은 먼저 기본으로 연결된 구글 계정의 캘린더 다섯 개 — 휴일, 가족, 기본, 개인, 사무실 행정 — 를 2026년부터 2027년까지 뒤졌다. ○○ 관련 일정은 <strong>0건</strong>. 노션 검색도 0건이었다. 휴대폰 기기 캘린더는 응답이 없었다. 일정은 분명히 노션에 보이는데, 우리가 아는 캘린더에는 없었다.</p>
+<p>캘린더 다섯 개 위로 주황 선이 길게 그어져 있다. 가운데 큰 0은 하나도 찾지 못했다는 뜻이다. 휴일부터 사무실 행정까지 모두 보았다.</p>
+<p>피클은 내가 늘 쓰는 구글 계정부터 뒤졌다. 휴일, 가족, 기본, 개인, 사무실 행정. 캘린더 다섯 개를 2026년부터 2027년까지 살폈다. ○○이 들어간 일정은 <strong>0건</strong>이었다. 노션에서 찾아도 0건이었다. 휴대폰의 캘린더에서는 답이 오지 않았다. 분명히 보이는데 아는 곳에는 없었다.</p>
 <h2 id="sec2">연결 — 캡처 한 장이 단서가 되다</h2>
-<p>노션 자체에 적힌 일정이 아니라 <strong>노션 캘린더에 연동된 구글 캘린더에서 끌어온 이벤트</strong>로 보였다. 그러면 어느 계정의 캘린더인지가 문제다. 피클은 캡처 한 장이나 어느 캘린더인지 알려 달라고 물었고, 내가 노션 화면 캡처를 보내왔다. 캡처에는 노션의 특정 워크스페이스 페이지와 '예정된 이벤트'가 찍혀 있었다. 제목은 ○○ 레슨 완료하기, 시간은 매일 08:00~08:15. 기본 계정에 없는 이벤트가 노션에 보인다는 것은, <strong>노션에 연결된 다른 구글 계정이 있다</strong>는 뜻이었다.</p>
+<p>그럼 어디서 온 것일까? 피클은 노션에 적힌 일정이 아니라 <strong>노션 캘린더가 구글 캘린더에서 가져온 일정</strong>으로 보았다. 그렇다면 어느 계정의 캘린더인지 알아야 한다. 피클은 화면을 찍어 보내 주거나 어느 캘린더인지 알려 달라고 했다. 나는 노션 화면을 찍어 보냈다. 사진에는 노션의 한 페이지와 '예정된 이벤트'가 있었다. 제목은 ○○ 레슨 완료하기, 시간은 매일 08:00~08:15였다. 내 계정에 없는 일정이 노션에 보인다. 그렇다면 <strong>노션에 다른 구글 계정이 이어져 있다</strong>는 뜻이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-03.jpg" alt="슬라이드 3 — 노션에도 없었다: 그럼 어디 있나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 노션에도 없었다: 그럼 어디 있나</figcaption></figure>
+<p>왼쪽이 노션이고 오른쪽 점선 네모가 아직 모르는 곳이다. 둘 사이에 큰 물음표가 있다. 일정은 오른쪽 어딘가에서 노션으로 건너왔다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-04.jpg" alt="슬라이드 4 — 힌트는 캡처 한 장이었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 힌트는 캡처 한 장이었다</figcaption></figure>
+<p>찍어 보낸 화면 위에 주황 돋보기가 있다. 돋보기 안에 '예정된 이벤트'가 보인다. 이 글자 덕분에 노션에 적은 일정이 아니라 다른 곳에서 온 일정임을 알았다.</p>
 <h2 id="sec3">실제로 있었던 일 — 계정을 바꿔 찾은 숨은 캘린더</h2>
-<p>삭제 대상으로 고른 일정이 해당 계정과 반복 묶음에서 정확히 일치하는지 확인한다. 남아 있는 다른 일정은 건드리지 않고 결과를 다시 열어 본다.</p>
+<p>이제 다른 계정을 찾을 차례다. 지울 때는 조심해야 한다. 그 일정이 맞는지, 되풀이되는 같은 일정인지 먼저 본다. 다른 일정은 건드리지 않고, 지운 뒤에는 다시 열어 본다.</p>
 <h3>브라우저 계정 전환 — 두 번째 구글 계정</h3>
-<p>브라우저로 구글 캘린더를 열었다. 프로필에는 계정 두 개가 로그인돼 있었다. 기본 계정과, ○○ 태블릿으로 불리는 두 번째 구글 계정. 계정 메뉴에서 두 번째 계정으로 전환해 새 탭의 캘린더를 열었다. 처음에는 목록이 비어 보였는데, 검색을 누르자 화면이 로드되며 일정이 나타났다.</p>
+<p>인터넷 창에서 구글 캘린더를 열었다. 로그인된 계정이 두 개 있었다. 하나는 늘 쓰는 계정이고, 다른 하나는 ○○ 태블릿이라는 이름의 계정이었다. 두 번째 계정으로 바꾸어 캘린더를 열었다. 처음에는 비어 보였다. 검색을 누르자 화면이 다시 뜨면서 일정이 나타났다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-05.jpg" alt="슬라이드 5 — 브라우저 계정 전환: 두 번째 구글 계정" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 브라우저 계정 전환: 두 번째 구글 계정</figcaption></figure>
+<p>왼쪽 창은 늘 쓰는 계정이고 오른쪽 창은 두 번째 계정이다. 주황 화살표를 따라 계정을 바꾸었다. 오른쪽 사람 옆의 작은 태블릿이 이 계정의 이름을 뜻한다.</p>
 <h3>숨은 캘린더의 정체 — ○○ 태블릿 캘린더</h3>
-<p>그 계정의 캘린더 이름은 <strong>○○ 태블릿</strong>이었다. 12월 21일 일정이 UTC로는 밤 11시~11시 15분, 한국 시각으로는 오전 8시~8시 15분으로 잡혀 있었다. 제목은 ○○ 레슨 완료하기, 반복은 <strong>매일</strong>, 장소는 앱의 웹 주소, 설명에는 앱을 열고 3분 레슨을 하라는 문구가 있었다. 주최자도 ○○ 태블릿이었다. 앱이 만든 일정이 그 계정의 캘린더에 들어가 있었다. 그 계정이 노션 캘린더에 연결돼 있었던 것이다.</p>
+<p>그 계정의 캘린더 이름은 <strong>○○ 태블릿</strong>이었다. 거기에 그 일정이 있었다. 12월 21일 일정은 세계 표준시인 UTC로 밤 11시~11시 15분에 적혀 있었다. 한국 시각으로는 오전 8시~8시 15분이다. 제목은 ○○ 레슨 완료하기, 되풀이는 <strong>매일</strong>이었다. 장소 칸에는 앱의 주소가 있었고, 설명에는 앱을 열고 3분 수업을 하라고 적혀 있었다. 일정을 만든 쪽도 ○○ 태블릿이었다. 앱이 이 계정의 캘린더에 일정을 넣었고, 이 계정이 노션에 이어져 있었던 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-06.jpg" alt="슬라이드 6 — 숨은 캘린더의 정체: ○○ 태블릿 캘린더" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 숨은 캘린더의 정체: ○○ 태블릿 캘린더</figcaption></figure>
+<p>태블릿 위로 달력이 떠 있고 주황 띠가 튀어나와 있다. 이 띠가 찾던 일정이다. 오른쪽 표에는 이름, 시간, 제목, 장소, 설명, 만든 쪽이 차례로 적혀 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-07.jpg" alt="슬라이드 7 — 매일 08:00~08:15 반복, 주최자 ○○ 태블릿" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 매일 08:00~08:15 반복, 주최자 ○○ 태블릿</figcaption></figure>
+<p>숫자 8을 눕힌 모양의 길에는 끝이 없다. 08:00부터 08:15까지의 일정이 날마다 다시 나온다는 뜻이다. 그래서 하루치만 지워서는 소용이 없다.</p>
 <h3>반복 일정 전체 삭제 — All events</h3>
-<p>일정을 열어 삭제 메뉴로 들어가 '반복 일정 삭제'에서 <strong>'모든 이벤트'</strong>를 골랐다. 화면에 <strong>'Event deleted'가 두 번</strong> 떴다. 이 한 번의 삭제로 과거와 미래의 반복이 모두 사라졌다.</p>
+<p>하루치만 지우면 내일 또 나온다. 그래서 일정을 열고 '반복 일정 삭제'에서 <strong>'모든 이벤트'</strong> 를 골랐다. 화면에 지웠다는 뜻의 <strong>'Event deleted'가 두 번</strong> 떴다. 지난 일정과 앞으로 올 일정이 한꺼번에 사라졌다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-08.jpg" alt="슬라이드 8 — 반복 일정 전체 삭제: All events" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 반복 일정 전체 삭제: All events</figcaption></figure>
+<p>달력들이 줄지어 휴지통으로 들어간다. 한 장이 아니라 모두 함께 들어간다. 왼쪽에는 되풀이되는 일정 전체를 고르는 순서가 적혀 있다.</p>
 <h3>지운 뒤 확인 — 이번 주와 다음 주</h3>
-<p>삭제 뒤 이번 주(12월 20일~26일)에는 크리스마스 이브와 크리스마스 공휴일 두 개만 남았다. 다음 주도 설·새해 공휴일 두 개뿐이었다. ○○ 검색 결과도 0건이었다. 이제 노션 캘린더는 새로고침하면 비워진다.</p>
+<p>정말 지워졌는지 다시 보았다. 이번 주(12월 20일~26일)에는 크리스마스 이브와 크리스마스 공휴일 두 개만 남아 있었다. 다음 주도 설·새해 공휴일 두 개뿐이었다. ○○을 찾아도 0건이었다. 노션 캘린더도 새로 열면 비워진다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-09.jpg" alt="슬라이드 9 — 지운 뒤 확인: 이번 주와 다음 주" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 지운 뒤 확인: 이번 주와 다음 주</figcaption></figure>
+<p>두 주를 하루씩 나눈 달력이다. 칸이 거의 비어 있다. 25일의 크리스마스와 1월 1일의 새해만 보인다. 찾던 일정은 어디에도 없다.</p>
 <h2 id="sec4">숫자로 보면</h2>
-<ul><li><strong>5개</strong> — 기본 계정에서 먼저 뒤진 캘린더: 휴일·가족·기본·개인·사무실 행정</li><li><strong>0건</strong> — 거기서 찾은 ○○ 일정</li><li><strong>2개</strong> — 브라우저에 로그인돼 있던 구글 계정 수</li><li><strong>1개</strong> — 문제의 반복 일정: 매일 08:00~08:15</li><li><strong>2번</strong> — 화면에 뜬 'Event deleted'</li><li><strong>0건</strong> — 삭제 뒤 ○○ 검색 결과</li></ul>
+<ul><li><strong>5개</strong>: 늘 쓰는 계정에서 먼저 뒤진 캘린더. 휴일·가족·기본·개인·사무실 행정</li><li><strong>0건</strong>: 거기서 찾은 ○○ 일정</li><li><strong>2개</strong>: 인터넷 창에 로그인되어 있던 구글 계정</li><li><strong>1개</strong>: 매일 08:00~08:15에 되풀이되던 일정</li><li><strong>2번</strong>: 화면에 뜬 'Event deleted'</li><li><strong>0건</strong>: 지운 뒤 다시 찾은 ○○ 일정</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-10.jpg" alt="슬라이드 10 — 숫자로 보면: 5개 · 2개 계정 · 1개 반복" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 숫자로 보면: 5개 · 2개 계정 · 1개 반복</figcaption></figure>
+<p>윗줄은 찾는 과정이다. 캘린더 5개를 보았고, 0건이 나왔고, 계정은 2개였다. 아랫줄은 지운 일이다. 일정 1개를 지웠고, 알림이 2번 떴고, 다시 찾으니 0건이었다.</p>
 <h3>왜 노션에 보였나</h3>
-<p>노션 캘린더는 연결된 구글 계정의 캘린더를 그대로 끌어온다. 두 번째 계정이 노션에 연결돼 있으면, 그 계정의 일정이 노션 화면에 그대로 뜬다. <strong>기본 계정만 뒤지면 못 찾는다.</strong> 캘린더를 지울 때는 계정부터 확인해야 한다.</p>
+<p>노션 캘린더는 이어진 구글 계정의 일정을 그대로 가져와 보여 준다. 두 번째 계정이 이어져 있으면 그 계정의 일정도 함께 보인다. <strong>그래서 늘 쓰는 계정만 뒤지면 찾을 수 없다.</strong> 모르는 일정이 보이면 어떤 계정이 이어져 있는지부터 본다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-11.jpg" alt="슬라이드 11 — 왜 노션에 보였나: 노션 캘린더에 연결된 계정" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 왜 노션에 보였나: 노션 캘린더에 연결된 계정</figcaption></figure>
+<p>왼쪽부터 학습 앱, 태블릿 계정, 노션 캘린더다. 일정은 이 순서로 건너왔다. 우리는 거꾸로 오른쪽에서 왼쪽으로 따라가 찾아냈다.</p>
 <h2 id="sec5">무엇이 달라졌나 — 다시 생기지 않게 앱 연동 확인</h2>
-<p>반복 일정은 하나도 남김없이 지웠다. 다만 원래 학습 앱이 만든 일정이라, 앱 쪽에 캘린더 연동이 남아 있으면 다시 생길 수 있다. 그래서 <strong>앱 설정에서 연동을 한 번 확인</strong>해 달라고 안내했다. 일정을 지운 것에서 끝내지 않고, 다시 생기지 않게 하는 것까지가 마무리다.</p>
+<p>되풀이되던 일정은 모두 지웠다. 그러면 끝일까? 아직 하나가 남았다. 이 일정은 앱이 만든 것이다. 앱에 캘린더로 보내는 설정이 남아 있으면 다시 생길 수 있다. 피클은 <strong>앱 설정에서 이것을 한 번 확인</strong>해 달라고 했다. 보이는 일정을 지우고, 그 일정을 만드는 곳까지 보아야 끝난다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-hidden-calendar-cleanup/slide-12.jpg" alt="슬라이드 12 — 무엇이 달라졌나: 다시 생기지 않게 앱 연동 확인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 무엇이 달라졌나: 다시 생기지 않게 앱 연동 확인</figcaption></figure>
+<p>톱니바퀴 옆에 네모 세 개가 있다. 맨 아래 네모에 주황 표시가 있다. 앱이 캘린더에 일정을 넣지 못하게 설정을 확인하는 자리다. 이것까지 해야 다시 생기지 않는다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/pickle-remote-apps-script-guide/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[피클 사례 ㉑] 화면 캡처 한 장으로 같이 고치는 원격 세팅 — 홈페이지 새 글 알림 연동기</span></span></a>
