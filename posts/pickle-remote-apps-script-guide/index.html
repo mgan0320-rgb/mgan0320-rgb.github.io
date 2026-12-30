@@ -44,50 +44,63 @@
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-21">2026. 12. 21.</time></p>
       <h1 class="post-title">[피클 사례 ㉑] 화면 캡처 한 장으로 같이 고치는 원격 세팅 — 홈페이지 새 글 알림 연동기</h1>
       <p class="post-summary">홈페이지 새 글 알림 구독란을 구글 시트와 Apps Script 웹앱으로 붙였습니다. 시험 메일이 오지 않자 사용자가 보낸 편집기 캡처 한 장으로 원인을 독립 스크립트로 짚고, 고칠 두 줄을 안내해 setup과 testSendToMe까지 확인했습니다. 캡처 한 장씩 주고받으며 원격으로 같이 고친 기록입니다.</p>
-      <p class="post-meta"><span>약 4분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-meta"><span>약 5분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">단절 — 구독란은 폼 하나인데, 뒤에 세 조각이 붙는다</a></li><li><a href="#sec2">연결 — 시트와 스크립트, 웹앱, 그리고 180개 페이지</a></li><li><a href="#sec3">실제로 있었던 일 — 메일이 오지 않는다</a></li><li><a href="#sec4">숫자로 보면</a></li><li><a href="#sec5">무엇이 달라졌나 — 원격으로 같이 고치는 세팅</a></li></ol></nav>
       <div class="post-body">
-        <p>메일이 오지 않는다. 시트를 열어도 새 탭이 없다. 오류가 났느냐고 묻는다. 돌아온 것은 화면 캡처 한 장이다. 그림 안에서 원인이 보인다. 두 줄을 고치면 된다. 잠시 뒤 수신함에 시험 메일이 도착한다.</p>
-<p>홈페이지에 글을 꾸준히 올려도, 독자가 매일 들어와 새 글을 확인하지는 않는다. 그래서 <strong>새 글이 올라오면 이메일로 알려 주는 구독란</strong>을 만들었다. 이번 ㉑편은 그 구독란이 시험 메일을 보내기까지의 원격 세팅 기록이다. 이메일·시트 아이디·웹앱 주소는 가리고 쓴다.</p>
+        <p>시험 메일을 보냈다. 오지 않는다. 신청한 사람을 적을 표도 열어 본다. 있어야 할 탭이 없다. AI 비서가 화면을 찍어 보내 달라고 한다. 찍은 화면 한 장으로 어디가 틀렸는지 알 수 있을까?</p>
+<p>홈페이지에 글을 꾸준히 올려도 읽는 사람이 매일 들어와 보지는 않는다. 그래서 <strong>새 글이 올라오면 이메일로 알려 주는 신청 칸</strong>을 만들었다. 이번 ㉑편은 그 칸에서 시험 메일이 오기까지의 기록이다. 늘 켜져 있는 AI 비서인 피클과 화면을 주고받으며 고쳤다. 이메일·표의 번호·웹앱 주소는 가리고 쓴다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/cover.jpg" alt="표지 — 화면 캡처 한 장으로 같이 고치는 원격 세팅" loading="lazy" decoding="async" /></button><figcaption>표지 — 화면 캡처 한 장으로 같이 고치는 원격 세팅</figcaption></figure>
+<p>왼쪽에 새 글 한 장이 있다. 오른쪽 아래 작은 점이 읽는 사람이다. 둘 사이는 텅 비어 있다. 글이 올라와도 읽는 사람은 모른다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-01.jpg" alt="슬라이드 1 — 새 글이 올라왔는데 아무도 모른다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 새 글이 올라왔는데 아무도 모른다</figcaption></figure>
+<p>이번에는 글 아래의 작은 글씨를 보자. 필요한 것이 적혀 있다. 신청한 사람을 적을 표 하나와 메일을 보낼 프로그램 하나다. 이것으로 글과 읽는 사람을 잇는다.</p>
 <h2 id="sec1">단절 — 구독란은 폼 하나인데, 뒤에 세 조각이 붙는다</h2>
-<p>구독란의 설계는 단순했다. 홈페이지의 이메일 입력칸에 주소를 넣으면 구글 시트에 쌓이고, 새 글이 올라오면 구독자에게 메일이 가는 구조다. 그런데 이 단순한 폼 하나 뒤에 <strong>세 조각</strong>이 붙는다. 구독자를 담는 <strong>구글 시트</strong>, 폼이 주소를 보낼 <strong>Apps Script 웹앱</strong>, 웹앱 주소를 불러 쓰는 <strong>홈페이지 빌드 스크립트</strong>.</p>
+<p>하려는 일은 단순했다. 홈페이지의 칸에 이메일 주소를 넣으면 구글 시트에 쌓인다. 구글 시트는 인터넷에서 쓰는 표다. 새 글이 올라오면 신청한 사람에게 메일이 간다. 그런데 이 칸 하나 뒤에는 <strong>세 조각</strong>이 있어야 한다. 신청한 사람을 적는 <strong>구글 시트</strong>, 주소를 받아 표에 적는 작은 프로그램인 <strong>Apps Script 웹앱</strong>, 그 프로그램의 주소를 페이지마다 넣어 주는 <strong>홈페이지 빌드 스크립트</strong>다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-02.jpg" alt="슬라이드 2 — 홈페이지 새 글 알림 구독란" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 홈페이지 새 글 알림 구독란</figcaption></figure>
+<p>왼쪽 칸에 이메일을 적으면 가운데 표에 쌓인다. 새 글이 올라오면 오른쪽 주황 종이비행기가 날아간다. 순서만 보면 어렵지 않다.</p>
 <h2 id="sec2">연결 — 시트와 스크립트, 웹앱, 그리고 180개 페이지</h2>
-<p>12월 18일, 홈페이지 빌드 스크립트에 웹앱 주소를 넣고 <strong>180개 페이지</strong>를 다시 빌드해 배포했다. 실사이트에 구독 폼이 바로 나타났다. 남은 것은 스크립트의 <code>setup</code>을 실행해 구독자 탭을 만들고, <code>testSendToMe</code>로 시험 메일이 오는지 확인하는 일이었다.</p>
+<p>12월 18일, 홈페이지에 웹앱 주소를 넣었다. <strong>180개 페이지</strong>를 다시 만들어 올렸다. 신청 칸이 바로 보였다. 남은 일은 두 가지였다. <code>setup</code>을 돌려 신청한 사람을 적을 탭을 만든다. <code>testSendToMe</code>를 돌려 시험 메일이 오는지 본다. 둘 다 프로그램 안에 있는 할 일의 이름이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-03.jpg" alt="슬라이드 3 — 구글 시트 + Apps Script 웹앱" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 구글 시트 + Apps Script 웹앱</figcaption></figure>
+<p>위의 주황 조각이 Apps Script 웹앱이다. 왼쪽 아래는 홈페이지, 오른쪽 아래는 구글 시트다. 웹앱이 가운데에서 둘을 잇는다.</p>
 <h2 id="sec3">실제로 있었던 일 — 메일이 오지 않는다</h2>
 <h3>12월 18일 — 폼은 떴는데 시험 메일이 없다</h3>
-<p>그런데 시험 메일이 오지 않았다. 연결된 메일함 네 곳을 모두 뒤져 봤지만, <code>testSendToMe</code>가 보냈어야 할 메일이 어디에도 없었다. <code>setup</code>이 정상으로 돌면 구독자 탭과 머리줄이 생겨야 하는데, 시트를 열어 보니 <strong>구독자 탭은 없고 빈 시트1만</strong> 있었다. <code>setup</code>이 아예 돌지 않은 것이다.</p>
+<p>그런데 시험 메일이 오지 않았다. 피클은 이어 둔 메일함 네 곳을 모두 뒤졌다. 어디에도 없었다. <code>setup</code>이 잘 돌았다면 구독자 탭과 제목 줄이 생겨야 한다. 표를 열어 보니 <strong>구독자 탭은 없고 빈 시트1만</strong> 있었다. <code>setup</code>이 아예 돌지 않은 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-04.jpg" alt="슬라이드 4 — 12월 18일 배포: 폼은 떴는데 메일이 없다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 12월 18일 배포: 폼은 떴는데 메일이 없다</figcaption></figure>
+<p>왼쪽은 바라던 모습이다. 탭이 생기고 메일이 온다. 오른쪽 주황색은 실제 모습이다. 빈 시트1만 있고 메일함 네 곳에 아무것도 없었다.</p>
 <h3>12월 19일 — 오류 메시지 대신 캡처 한 장을 기다리다</h3>
-<p>실행 로그에 빨간 오류가 떴는지, 아니면 화면 캡처라도 보내 달라고 부탁했다. 며칠 뒤 사용자가 보내온 것은 오류 메시지가 아니라 <strong>편집기 화면 캡처 한 장</strong>이었다. 원격 세팅은 이렇게 캡처 한 장씩 주고받으며 같이 고치는 일이다.</p>
+<p>피클은 빨간 오류가 떴는지 물었다. 아니면 화면이라도 찍어 보내 달라고 했다. 며칠 뒤 나는 <strong>편집기 화면을 찍은 그림 한 장</strong>을 보냈다. 오류를 적은 글은 없었다. 서로 다른 곳에서 함께 고칠 때는 이렇게 화면을 한 장씩 주고받는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-05.jpg" alt="슬라이드 5 — 12월 19일: 시트에 탭조차 생기지 않았다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 12월 19일: 시트에 탭조차 생기지 않았다</figcaption></figure>
+<p>네모 안에 화면을 찍은 그림이 한 장 있다. 아래에는 그 한 장이면 충분했다고 적혀 있다. 제목은 12월 19일이지만 그림은 며칠 뒤에 보냈다.</p>
 <h3>12월 21일 — 캡처가 말한 것: 독립 스크립트</h3>
-<p>캡처를 보니 프로젝트 제목이 '제목 없는 프로젝트'였고, 웹앱 주소는 맞게 들어가 있었다. 다만 코드는 시트에 붙어 있는 스크립트용 형식이었다. 이 프로젝트가 시트에서 '확장 프로그램'으로 연 시트 바운드 스크립트인지, 링크로 연 독립 스크립트인지가 관건이었다. 브라우저로 같은 프로젝트를 열어 보려 했지만 편집기 화면이 끝내 로드되지 않아, 코드 화면에 보인 제목과 함수 목록으로 판단했다. <strong>이 프로젝트는 시트에 붙은 스크립트가 아니라 독립 스크립트</strong>이다. 그러면 시트를 알려 줄 코드가 없고, 실행해도 '활성 스프레드시트'가 비어 <code>setup</code>이 아무것도 하지 못한다.</p>
+<p>그림을 보니 프로젝트 제목이 '제목 없는 프로젝트'였다. 웹앱 주소는 맞게 들어가 있었다. 그런데 코드가 이상했다. 코드는 컴퓨터에게 시키는 말이다. 이 코드는 표에 붙어 있는 프로그램에서만 쓸 수 있는 것이었다. 그러면 우리 프로그램은 표에 붙어 있는 것일까, 따로 떨어져 있는 것일까? 표의 '확장 프로그램'에서 열어 만들면 표에 붙는다. 링크로 열어 만들면 따로 떨어진다. 피클이 같은 프로젝트를 직접 열어 보려 했지만 편집기 화면이 끝내 뜨지 않았다. 그래서 그림에 보이는 제목과 할 일 목록을 보고 가려냈다. <strong>이 프로젝트는 표에서 따로 떨어진 독립 스크립트였다.</strong> 떨어져 있으니 어느 표를 열지 모른다. 돌려도 열려 있는 표가 없어서 <code>setup</code>이 아무것도 하지 못했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-06.jpg" alt="슬라이드 6 — 12월 21일, 편집기 캡처 한 장" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 12월 21일, 편집기 캡처 한 장</figcaption></figure>
+<p>위 상자가 찍은 화면에서 읽은 세 가지다. 아래로 길이 둘로 나뉜다. 점선 쪽은 표에 붙은 것이고 주황 쪽은 따로 떨어진 것이다. 주황 쪽이 답이었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-07.jpg" alt="슬라이드 7 — 캡처가 말했다: 독립 스크립트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 캡처가 말했다: 독립 스크립트</figcaption></figure>
+<p>왼쪽은 프로그램, 오른쪽은 구글 시트다. 가운데 고리가 끊어져 있다. 프로그램이 표를 찾지 못한 까닭이 이것이다.</p>
 <h3>고칠 건 딱 두 줄</h3>
-<p>고칠 곳을 두 줄로 좁혀 안내했다.</p>
-<ol><li>구독자 시트의 <strong>아이디를 상수로 적는 줄</strong>을 추가한다.</li><li><code>getActiveSpreadsheet()</code>를 <strong>시트 아이디로 여는 <code>openById</code></strong>로 바꾼다.</li></ol>
-<p>저장한 뒤 함수 목록에서 <code>setup</code>을 골라 실행하면 된다. 두 줄이면 끝나는 일이었다.</p>
+<p>피클은 고칠 곳이 두 줄이라고 알려 주었다.</p>
+<ol><li>구독자 시트의 <strong>번호(아이디)를 적는 줄</strong>을 넣는다.</li><li>붙어 있는 표를 여는 <code>getActiveSpreadsheet()</code>를 <strong>번호로 표를 여는 <code>openById</code></strong> 로 바꾼다.</li></ol>
+<p>저장한 뒤 할 일 목록에서 <code>setup</code>을 골라 돌리면 된다. 두 줄만 고치면 끝나는 일이었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-08.jpg" alt="슬라이드 8 — 고칠 건 딱 두 줄: 시트 ID와 openById" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 고칠 건 딱 두 줄: 시트 ID와 openById</figcaption></figure>
+<p>왼쪽이 고치기 전, 오른쪽이 고친 뒤다. 주황색 두 줄만 달라졌다. 첫 줄에는 표의 번호를 적었고, 둘째 줄은 그 번호로 표를 연다.</p>
 <h3>setup 실행 — 구독자 탭이 생겼다</h3>
-<p>사용자가 수정한 화면을 다시 보내왔다. 고친 줄이 반영돼 있었고 실행 로그에는 시작과 완료 시각이 찍혀 있었다. 시트를 직접 열어 보니 <strong>구독자 탭</strong>이 새로 생기고 머리줄 여섯 칸 — <strong>이메일·상태·신청일·확인일·토큰·신청 페이지</strong> — 이 들어가 있었다. <code>setup</code>이 제대로 돈 것이다.</p>
+<p>나는 두 줄을 고치고 화면을 다시 찍어 보냈다. 고친 줄이 보였고, 시작한 시각과 끝난 시각도 찍혀 있었다. 표를 열어 보니 <strong>구독자 탭</strong>이 새로 생겼다. 제목 줄 여섯 칸도 있었다. <strong>이메일·상태·신청일·확인일·토큰·신청 페이지</strong>다. 토큰은 확인할 때 쓰는 비밀 글자다. 이번에는 <code>setup</code>이 제대로 돌았다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-09.jpg" alt="슬라이드 9 — setup 실행: 구독자 탭 머리줄 확인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — setup 실행: 구독자 탭 머리줄 확인</figcaption></figure>
+<p>구독자라는 이름의 탭 아래에 칸이 여섯 개 있다. 이메일부터 신청 페이지까지다. 빈 시트1만 있던 곳에 이 탭이 생겼다.</p>
 <h3>testSendToMe — 실제 수신함까지 확인</h3>
-<p>다음으로 <code>testSendToMe</code>를 실행해 달라고 했다. 잠시 뒤 수신함에 <strong>시험 메일 두 통</strong>이 도착했다. 발신자는 '미지안 건축사사무소', 제목에는 최근 글 세 편이 들어 있었고, 본문에는 최근 글 목록과 수신 거부 링크까지 정상이었다. 사용자가 &quot;오 메일도 왔네&quot;라고 답했다. 확인은 실행 화면이 아니라 <strong>실제 수신함</strong>에서 끝났다. 홈페이지 구독 폼의 <code>data-api</code>가 그 웹앱 주소로 이미 붙어 있다는 것도 함께 확인했다.</p>
+<p>다음에는 <code>testSendToMe</code>를 돌렸다. 잠시 뒤 메일함에 <strong>시험 메일 두 통</strong>이 왔다. 보낸 사람은 '미지안 건축사사무소'였다. 제목에는 최근 글 세 편이 있었다. 본문에는 최근 글 목록과 그만 받겠다는 링크가 있었다. 나는 &quot;오 메일도 왔네&quot;라고 답했다. 프로그램 화면에 끝났다고 떠도 거기서 멈추지 않았다. <strong>메일함에 정말 온 것을 보고</strong> 끝냈다. 홈페이지의 신청 칸(<code>data-api</code>)에 그 웹앱 주소가 들어 있는 것도 확인했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-11.jpg" alt="슬라이드 11 — testSendToMe: 실제 수신함까지 확인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — testSendToMe: 실제 수신함까지 확인</figcaption></figure>
+<p>메일함 그림 위에 주황색 2가 있다. 두 통이 왔다는 표시다. 메일 맨 아래에는 그만 받겠다는 링크가 있다. 오른쪽 말풍선이 내가 한 말이다.</p>
 <h2 id="sec4">숫자로 보면</h2>
-<ul><li><strong>2줄</strong> — 고친 코드: 시트 아이디 상수, <code>openById</code></li><li><strong>1개</strong> — 새로 생긴 구독자 탭</li><li><strong>6칸</strong> — 구독자 탭 머리줄: 이메일·상태·신청일·확인일·토큰·신청 페이지</li><li><strong>2통</strong> — <code>testSendToMe</code>로 도착한 시험 메일</li><li><strong>3편</strong> — 시험 메일 본문에 담긴 최근 글</li><li><strong>180개</strong> — 구독 폼이 붙은 홈페이지 페이지</li></ul>
+<ul><li><strong>2줄</strong>: 고친 코드. 표의 번호를 적는 줄과 <code>openById</code></li><li><strong>1개</strong>: 새로 생긴 구독자 탭</li><li><strong>6칸</strong>: 구독자 탭의 제목 줄. 이메일·상태·신청일·확인일·토큰·신청 페이지</li><li><strong>2통</strong>: <code>testSendToMe</code>로 온 시험 메일</li><li><strong>3편</strong>: 시험 메일에 담긴 최근 글</li><li><strong>180개</strong>: 신청 칸이 붙은 홈페이지 페이지</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-10.jpg" alt="슬라이드 10 — 숫자로 보면: 두 줄 · 탭 하나 · 두 통" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 숫자로 보면: 두 줄 · 탭 하나 · 두 통</figcaption></figure>
+<p>칸이 여섯 개다. 윗줄은 두 줄을 고쳐 탭 하나와 칸 여섯 개가 생겼다는 뜻이다. 아랫줄은 메일 2통, 글 3편, 페이지 180개다.</p>
 <h2 id="sec5">무엇이 달라졌나 — 원격으로 같이 고치는 세팅</h2>
-<p>브라우저 화면도, 편집기 화면도 그림 한 장으로 주고받았다. 피클은 캡처를 보고 원인을 짚고 두 줄을 알려 줬고, 사람은 그 두 줄을 고치고 버튼을 눌렀다. 그리고 결과는 수신함에 도착한 메일 두 통으로 확인했다. 이제 홈페이지에 새 글이 올라오면 구독자에게 메일이 간다.</p>
+<p>우리는 찍은 화면을 주고받으며 고쳤다. 피클은 그림을 보고 까닭을 찾아 두 줄을 알려 주었다. 나는 두 줄을 고치고 단추를 눌렀다. 잘되었는지는 메일함에 온 두 통으로 확인했다. 화면 한 장이면 어디가 틀렸는지 찾을 수 있었다. 이제 새 글이 올라오면 신청한 사람에게 메일이 간다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-remote-apps-script-guide/slide-12.jpg" alt="슬라이드 12 — 무엇이 달라졌나: 원격으로 같이 고치는 세팅" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 무엇이 달라졌나: 원격으로 같이 고치는 세팅</figcaption></figure>
+<p>둥근 길을 맨 위에서 오른쪽으로 돈다. 화면을 찍어 보내고, 까닭을 찾고, 사람이 고치고, 메일을 확인한다. 안 되면 처음으로 돌아가 다시 찍으면 된다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/pickle-annual-59-events/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[피클 사례 ⑳] 2027년 반복 일정 59건을 한 번에 — 공식 일정 조회부터 '3주 전 신청' 계산까지</span></span></a>
