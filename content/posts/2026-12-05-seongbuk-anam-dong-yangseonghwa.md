@@ -17,6 +17,8 @@ slug: seongbuk-anam-dong-yangseonghwa
 
 ![표지 — 성북구 안암동 단독주택·근린생활시설 양성화 사전검토](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_01.jpg)
 
+표지의 초록 테두리 안에 "현재 자료만으로는 확정 불가"라고 적었다. 표지부터 답을 못 냈다고 밝힌 셈이다. 모르는 것을 안다고 적을 수는 없었다.
+
 ## 한눈에 보는 결론
 
 - **첫째, 집으로 쓰는 넓이가 절반을 넘는가.** 대장과 늘린 부분만 계산하면 약 45.55%다. 50%에 못 미친다. 그런데 2층이 실제로 집으로 쓰였다면 76.36%가 된다.
@@ -24,6 +26,8 @@ slug: seongbuk-anam-dong-yangseonghwa
 - **셋째, 가구 수는 그대로 두는 편이 낫다.** 대장에는 "3·4층 1가구"라고 적혀 있다. 4층을 따로 떼어 다른 집으로 만들면 따질 것이 늘어난다.
 
 ![핵심 결론 — 조건부 추가검토 판정](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_02.jpg)
+
+위의 주황색 칸이 지금까지의 답이다. 아래 세 칸은 그 까닭이다. 1번은 집으로 쓰는 비율, 2번은 건물 크기, 3번은 가구 수다. 앞의 두 가지가 풀려야 주황색이 바뀐다.
 
 ## 건축물 현황
 
@@ -35,6 +39,8 @@ slug: seongbuk-anam-dong-yangseonghwa
 - 위반 표시일: 2016년 10월 10일 (4층 약 10㎡ 판넬 증축)
 
 ![대장 기준 건축물 개요](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_03.jpg)
+
+대장에서 옮긴 표다. 셋째 줄에 넓이가 두 개 있다. 193.30㎡는 대장에 적힌 넓이고, 약 203.30㎡는 4층에 늘린 약 10㎡를 더한 넓이다.
 
 ## 층별 용도와 면적
 
@@ -48,6 +54,8 @@ slug: seongbuk-anam-dong-yangseonghwa
 
 ![층별 용도와 면적](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_04.jpg)
 
+아래에서 위로 올라가듯 1층부터 읽는다. 1층은 가게, 2층은 사무소, 3층과 4층은 집이다. 둘째 줄의 2층 62.64㎡가 이 건물의 답을 쥐고 있다.
+
 ## 주거용 비율 — 45.55%와 76.36% 사이
 
 특별법은 건물의 절반 이상을 집으로 써야 받아 준다. 다 더한 넓이의 50% 이상이다.
@@ -59,11 +67,15 @@ slug: seongbuk-anam-dong-yangseonghwa
 
 ![주거용 비율 50% 요건 — 45.55% vs 76.36%](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_05.jpg)
 
+동그라미에서 초록색이 집으로 쓰는 넓이다. 절반에 조금 못 미친다. 2층을 사무소로 보았을 때의 모습이다. 2층이 집이었다면 초록색이 76.36%까지 찬다.
+
 ## 단독주택 면적 기준
 
 지금 건물은 약 203.30㎡다. 단독주택은 165㎡까지가 기본이다. 165~330㎡ 사이는 지방자치단체가 조례로 정한다. 그래서 **서울시가 조례를 만들었는지, 언제부터 어디까지 받아 주는지**를 봐야 한다. 조례가 없거나 이 건물에 맞지 않으면 여기서 막힐 수 있다.
 
 ![단독주택 면적 기준 — 기본 165㎡와 조례 구간](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_06.jpg)
+
+막대가 지금 건물의 크기다. 빨간 선은 기본 기준인 165㎡다. 막대가 선을 넘어 203.3㎡까지 갔다. 넘친 만큼은 서울시 조례가 받아 줘야 한다.
 
 ## 판정을 가른 세 가지 쟁점
 
@@ -73,6 +85,8 @@ slug: seongbuk-anam-dong-yangseonghwa
 
 ![판정을 가른 3가지 쟁점](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_07.jpg)
 
+칸이 세 개인데 답을 줄 곳이 저마다 다르다. 1번은 집에 남은 서류가, 2번은 서울시 조례가 답한다. 3번은 건축주가 4층을 떼지 않으면 된다.
+
 ## 검토항목별 판정
 
 - **기준일 이전에 다 지어졌나** — 2016년에 위반으로 적혔으니 그때 이미 있었다 / 대체로 충족
@@ -81,6 +95,8 @@ slug: seongbuk-anam-dong-yangseonghwa
 - **빠지는 땅·구조·방화·일조** — 토지이용계획확인서를 떼고 현장을 봐야 한다 / 추가 확인
 
 ![검토항목별 판정](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_08.jpg)
+
+초록색은 하나고 주황색이 셋이다. 날짜 하나만 풀렸다는 뜻이다. 빨간색은 없다. 그래서 "불가"라고 적지 않았다.
 
 ## 진행 전 확인 순서
 
@@ -93,11 +109,15 @@ slug: seongbuk-anam-dong-yangseonghwa
 
 ![진행 전 확인 순서](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_09.jpg)
 
+번호 순서대로 확인한다. 1번이 2층인 데는 까닭이 있다. 여기서 비율이 모자라면 나머지를 알아보는 일이 헛수고가 될 수 있다.
+
 ## 18개월 한시 절차
 
 사전검토 → 실측·도면 → 신고 접수(2026년 12월 17일 이후 성북구청) → 건축위 심의 → 사용승인. 이 법은 18개월만 문을 연다. 2028년 6월 16일까지다.
 
 ![18개월 한시 적용 절차](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_10.jpg)
+
+다섯 칸 가운데 이 건물은 아직 첫 칸에 있다. 2층과 조례를 확인해야 둘째 칸으로 넘어간다. 신고는 셋째 칸이다.
 
 ## 건축주 행동 가이드
 
@@ -107,6 +127,8 @@ slug: seongbuk-anam-dong-yangseonghwa
 
 ![건축주 행동 가이드](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_11.jpg)
 
+왼쪽 초록 칸에는 정리하고, 기록하고, 확인하는 일만 있다. 오른쪽 빨간 칸의 첫 줄이 공사다. 4층을 따로 떼는 공사가 가장 위험하다는 뜻이다.
+
 ## 정리
 
 이 건물은 "불가"가 아니라 **"조건부 추가검토"**다. 2층을 어떻게 썼는지, 서울시 조례가 있는지. 이 두 가지만 알면 답이 바뀔 수 있다.
@@ -114,3 +136,5 @@ slug: seongbuk-anam-dong-yangseonghwa
 지금 가장 중요한 일은 **4층을 따로 떼는 공사를 하지 않고, 지금 모습을 그대로 남겨 두는 것**이다. 왜 그런가. 공사를 하면 가구 수와 주차장을 다시 따져야 한다. 게다가 기준일 전에 있던 모습이 사라져, 그때 이미 있었다고 보여 주기도 어려워진다.
 
 ![마무리 — 미지안건축사사무소 양성화 사전진단 상담](assets/posts/seongbuk-anam-dong-yangseonghwa/slide_12.jpg)
+
+상담 안내로 끝난다. 둘째 줄에 마지막 판단은 조례와 심의로 정해진다고 적었다. 이 건물에서 남은 숙제와 같은 말이다.
