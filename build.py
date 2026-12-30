@@ -1011,7 +1011,7 @@ def page_home(posts):
         "위반건축물 양성화": None,  # 항상 최신 양성화 글 사용
         "건축물 정기점검": "inspection-ai-00-overview",
         "해체·석면": "haeche-plan-factory-case",
-        "설계·실무": "ve-agok1-school",
+        "설계·실무": "ve-yongin-school",
         "AI·자동화": None,
     }
     hero_by_cat = {}
@@ -1980,6 +1980,30 @@ def page_misc(posts):
     (ROOT / "404.html").write_text(notfound, encoding="utf-8")
 
 
+# 주소를 바꾼 글: 옛 주소로 들어오면 새 주소로 보낸다
+MOVED = {
+    "ve-agok1-school": "ve-yongin-school",
+    "ve-shinchang-middle-school": "ve-asan-middle-school",
+    "ve-tanhyeon-sports-center": "ve-goyang-sports-center",
+    "ve-wangsuk2-middle-school": "ve-namyangju-middle-school",
+    "haeche-plan-daegu-cgv": "haeche-plan-daegu-complex",
+}
+
+
+def write_moved(posts_dir):
+    for old, new in MOVED.items():
+        url = f"/posts/{new}/"
+        d = posts_dir / old
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(
+            '<!DOCTYPE html>\n<html lang="ko"><head><meta charset="utf-8">'
+            '<title>주소가 바뀌었습니다</title><meta name="robots" content="noindex">'
+            f'<link rel="canonical" href="{SITE["url"].rstrip("/")}{url}">'
+            f'<meta http-equiv="refresh" content="0; url={url}"></head>'
+            f'<body><p>글의 주소가 바뀌었습니다. <a href="{url}">새 주소로 가기</a></p></body></html>\n',
+            encoding="utf-8")
+
+
 def main():
     posts = [parse_post(p) for p in sorted(CONTENT_DIR.glob("*.md"))]
     posts.sort(key=post_sort_key, reverse=True)
@@ -1991,6 +2015,8 @@ def main():
         for child in posts_dir.iterdir():
             if child.is_dir() and child.name not in keep:
                 shutil.rmtree(child)
+
+    write_moved(posts_dir)
 
     page_home(posts)
     page_blog(posts)
