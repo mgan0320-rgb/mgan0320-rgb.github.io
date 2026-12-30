@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[피클 사례 ㉚] 잠금화면 학습 앱, 플레이스토어 등록 — 개인 vs 조직 개발자 계정 | 미지안 건축사사무소</title>
-<meta name="description" content="잠금화면에 문내가 뜬다. 답을 누르면 결과가 나온다. 앞서 디버그 APK로 만든 퀴즈 앱의 기본 형태를 내 폰에서 돌려 봤다. 12월 21..." />
+<meta name="description" content="잠금화면에 문제가 뜬다. 답을 누르면 결과가 나온다. 앞서 디버그 APK로 만든 퀴즈 앱의 기본 형태를 내 폰에서 돌려 봤다. 12월 21..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/playstore-personal-vs-org-account/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[피클 사례 ㉚] 잠금화면 학습 앱, 플레이스토어 등록 — 개인 vs 조직 개발자 계정 | 미지안 건축사사무소" />
-<meta property="og:description" content="잠금화면에 문내가 뜬다. 답을 누르면 결과가 나온다. 앞서 디버그 APK로 만든 퀴즈 앱의 기본 형태를 내 폰에서 돌려 봤다. 12월 21..." />
+<meta property="og:description" content="잠금화면에 문제가 뜬다. 답을 누르면 결과가 나온다. 앞서 디버그 APK로 만든 퀴즈 앱의 기본 형태를 내 폰에서 돌려 봤다. 12월 21..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/playstore-personal-vs-org-account/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/playstore-personal-vs-org-account/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[피클 사례 ㉚] 잠금화면 학습 앱, 플레이스토어 등록 — 개인 vs 조직 개발자 계정 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="잠금화면에 문내가 뜬다. 답을 누르면 결과가 나온다. 앞서 디버그 APK로 만든 퀴즈 앱의 기본 형태를 내 폰에서 돌려 봤다. 12월 21..." />
+<meta name="twitter:description" content="잠금화면에 문제가 뜬다. 답을 누르면 결과가 나온다. 앞서 디버그 APK로 만든 퀴즈 앱의 기본 형태를 내 폰에서 돌려 봤다. 12월 21..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/playstore-personal-vs-org-account/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -50,7 +50,7 @@
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">단절 — 폰에서 돌았다고 스토어에 올라가진 않는다</a></li><li><a href="#sec2">연결 — 두 계정 유형, 그리고 공식 문서에서 확인한 것</a></li><li><a href="#sec3">실제로 있었던 일 — 어느 쪽이 시간을 줄일 수 있는가</a></li><li><a href="#sec4">숫자로 보면</a></li><li><a href="#sec5">무엇이 달라졌나 — 스토어의 첫 관문은 계정 유형이다</a></li></ol></nav>
       <div class="post-body">
-        <p>잠금화면에 문내가 뜬다. 답을 누르면 결과가 나온다. 앞서 디버그 APK로 만든 퀴즈 앱의 기본 형태를 내 폰에서 돌려 봤다. 12월 21일에는 다른 사람도 플레이스토어에서 받아 쓸 수 있게 하려면 무엇부터 준비해야 할지 궁금했다.</p>
+        <p>잠금화면에 문제가 뜬다. 답을 누르면 결과가 나온다. 앞서 디버그 APK로 만든 퀴즈 앱의 기본 형태를 내 폰에서 돌려 봤다. 12월 21일에는 다른 사람도 플레이스토어에서 받아 쓸 수 있게 하려면 무엇부터 준비해야 할지 궁금했다.</p>
 <p><a href="/posts/pickle-daily-tools-srt-apk/">㉔편</a>에서 잠금화면 위에 문제를 띄우는 퀴즈 앱을 만들어 폰에서 돌려 봤다. 그때는 <strong>디버그 APK</strong>였다. 그렇다면 다음 질문은 이것이다. <strong>&quot;이 앱을 플레이스토어에 올릴 수 있나?&quot;</strong> 이번 ㉚편은 12월 21일 그 질문에서 출발해, <strong>개인 개발자 계정과 조직(법인) 개발자 계정</strong>을 비교한 기록이다. 앱 빌드 과정은 되풀이하지 않고 <strong>스토어 등록의 관문</strong>만 다룬다.</p>
 <blockquote><p>이 글은 2026-12-21 대화 「잠금화면 학습 앱 사례」에서 화제를 가져와, <strong>2026-12-23</strong> Google Play Console 공식 도움말 문서를 직접 확인해 썼다. 정책은 바뀔 수 있으므로 등록 전 공식 문서를 다시 확인해야 한다. 출처 링크는 글 끝에 모아 두었다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/playstore-personal-vs-org-account/cover.jpg" alt="표지 — 잠금화면 학습 앱, 플레이스토어 등록" loading="lazy" decoding="async" /></button><figcaption>표지 — 잠금화면 학습 앱, 플레이스토어 등록</figcaption></figure>
