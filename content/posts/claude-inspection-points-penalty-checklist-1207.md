@@ -136,4 +136,9 @@ AI 실무 ⑥의 **47개 점검 항목**은 보고서를 만들 때 쓰는 항�
 
 12월 7일에 체크리스트를 만들었다. 내용은 아티팩트 안에 있고 로그인하지 않아 열지 못했다. 그래도 한 줄이 남아 있어 이런 것을 만들었다는 사실은 알 수 있었다.
 
-관련 글: [2027 강의 준비 ② — 4시간 강의를 녹취로 다시 듣다](/posts/lecture-2027-inspection-story/) · [AI 실무 ⑥ — 47개 항목 보고서](/posts/ai-practice-06-inspection-ai-report/) · [AI 실무 ⑰ — 7가지 검토 태그](/posts/ai-practice-17-inspection-review/) · [점검 AI 총괄편](/posts/inspection-ai-10steps/)
+함께 읽을 글:
+
+- [2027 강의 준비 ② — 4시간 강의를 녹취로 다시 듣다](/posts/lecture-2027-inspection-story/)
+- [AI 실무 ⑥ — 47개 항목 보고서](/posts/ai-practice-06-inspection-ai-report/)
+- [AI 실무 ⑰ — 7가지 검토 태그](/posts/ai-practice-17-inspection-review/)
+- [점검 AI 총괄편](/posts/inspection-ai-10steps/)

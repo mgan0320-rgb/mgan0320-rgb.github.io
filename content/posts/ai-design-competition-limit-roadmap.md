@@ -254,4 +254,8 @@ BIM은 건물을 입체로 지으며 재료와 치수까지 함께 넣는 방법
 
 AI만으로 두 시간 안에 A3 19쪽과 그림, 도면 파일을 만들었다. 규칙 검사도 붙었다. **된 일**이다. 하지만 실제 땅과 정확한 도면, 입체 건물, 사람이 짠 쪽이 없었다. **막힌 곳**이다. 그래서 예쁜 그림을 만드는 도구는 뒤로 미룬다. **SketchUp Pro + 무료 MCP/Plomada + Affinity** 순서로 채운다. "학생 폼"처럼 보인 까닭은 그림이 아니라 그림 뒤에 있어야 할 건물이 없어서였다.
 
-관련 글: [AI 현상설계 8단계 툴체인](/posts/ai-design-competition-research-mcp/) · [AI만으로 모의 제출본 v1~v5](/posts/ai-design-competition-simulation-v1-v5/) · [스캔 평면도 → DXF 초안](/posts/scan-floorplan-to-dxf-draft/)
+함께 읽을 글:
+
+- [AI 현상설계 8단계 툴체인](/posts/ai-design-competition-research-mcp/)
+- [AI만으로 모의 제출본 v1~v5](/posts/ai-design-competition-simulation-v1-v5/)
+- [스캔 평면도 → DXF 초안](/posts/scan-floorplan-to-dxf-draft/)
