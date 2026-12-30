@@ -43,67 +43,80 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
       <h1 class="post-title">[피클 사례 ㉝] 지메일 예약 실패 시 네이버 메일로 우회 — 기관 위원회 응모 서류 발송기</h1>
-      
-      <p class="post-meta"><span>약 6분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">예약한 메일이 실패해 네이버 메일을 사용할 방법을 찾았다. 위원회 응모 서류의 발송 경로가 바뀌면 같은 메일이 두 번 가지 않게 확인할 일이 생긴다.</p>
+      <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 단절 — 예약 버튼이 먹지 않는 날</a></li><li><a href="#sec2">2. 서류 점검 — 공고문 7종과 zip 대조</a></li><li><a href="#sec3">3. 신청서의 메일 칸 확인</a></li><li><a href="#sec4">4. 네이버 메일 — 예약 대신 정각 작업</a></li><li><a href="#sec5">5. 보내기 전에 내용 카드로 먼저</a></li><li><a href="#sec6">6. 13:00 정각 — 해시 대조와 승인 카드</a></li><li><a href="#sec7">7. 발송 확인은 보낸메일함에서</a></li><li><a href="#sec8">8. 숫자로 보면</a></li><li><a href="#sec9">9. 배운 것 — 예약이 안 되면 시각에 도는 작업</a></li><li><a href="#sec10">10. 지킬 선 — 발송은 사람의 자리</a></li><li><a href="#sec11">11. 근거·한계</a></li><li><a href="#sec12">12. 마무리 — 막힌 문 말고 다른 문</a></li></ol></nav>
       <div class="post-body">
-        <p>예약한 메일이 실패해 네이버 메일을 사용할 방법을 찾았다. 위원회 응모 서류의 발송 경로가 바뀌면 같은 메일이 두 번 가지 않게 확인할 일이 생긴다.</p>
-<p><strong>예약 메일은 보낸 뒤에 지울 수 없다.</strong> 그래서 보내기 전에 세 번 확인한다 — 서류가 다 들어갔는지, 받는 주소가 맞는지, 그리고 이 내용이 내가 보여도 되는 것인지. 그런데 그 전에 도구가 막히면 이야기가 달라진다.</p>
-<p>이번 ㉝편은 2026년 12월 21일, 기관 위원회 위원 응모 서류를 <strong>오후 1시 예약</strong>으로 보내려다 지메일 웹이 예약 버튼을 먹지 않아 <strong>네이버 메일로 갈아탄 발송기</strong>이다. <a href="/posts/pickle-failover-and-dual-safety/">⑱편</a>에서 같은 날 세움터를 정부24로 우회한 이야기를 다뤘다면, 이번 글은 그중 <strong>예약 발송의 안쪽 절차</strong>를 자세히 남긴다.</p>
+        <p>메일을 다 썼다. 1시에 가도록 예약 단추를 누른다. 듣지 않는다. 다시 눌러도 오류가 뜬다. 접수는 오후 6시에 끝난다. 다른 메일로 바꾸면 되겠지만, 같은 서류가 두 번 가면 어떻게 하나?</p>
+<p><strong>메일은 한번 보내면 지울 수 없다.</strong> 그래서 보내기 전에 세 가지를 본다. 서류가 다 들어갔는지, 받는 주소가 맞는지, 이 내용을 보여 주어도 되는지다. 그런데 이날은 보내기도 전에 도구가 막혔다.</p>
+<p>이번 ㉝편은 2026년 12월 21일의 기록이다. 기관의 위원을 뽑는 데 지원하려고 서류를 <strong>오후 1시 예약</strong>으로 보내려 했다. 지메일의 예약 단추가 듣지 않아 <strong>네이버 메일로 바꿔 보냈다.</strong> 일은 늘 켜져 있는 AI 비서인 피클과 했다. <a href="/posts/pickle-failover-and-dual-safety/">⑱편</a>에서도 이날을 짧게 이야기했다. 이번에는 <strong>메일 한 통을 보내기까지의 순서</strong>를 자세히 적는다.</p>
 <blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-21 응모 서류 예약 발송 작업 기록을 근거로 썼다. 기관 이름은 <code>○○시</code>, 위원회는 「기관 위원회」로 일반화했고, 접수 메일 주소·문의 전화·계정 주소·개인 이름은 넣지 않았다. 첨부 파일의 실제 내용은 싣지 않았다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/cover.jpg" alt="표지 — 지메일 예약 실패 시 네이버 메일로 우회" loading="lazy" decoding="async" /></button><figcaption>표지 — 지메일 예약 실패 시 네이버 메일로 우회</figcaption></figure>
+<p>왼쪽 지메일에서 나온 선이 주황 가위표에서 막힌다. 선은 위로 돌아 오른쪽 네이버 메일로 간다. 아래 상자에 보낸 시각 13:00이 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-01.jpg" alt="슬라이드 1 — 지메일 예약 실패 시 네이버 메일로 우회" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 지메일 예약 실패 시 네이버 메일로 우회</figcaption></figure>
+<p>위쪽 표를 보자. 왼쪽은 할 일이고 오른쪽은 어떻게 했는지다. 네이버로 바꾸고, 보낼 내용을 먼저 보고, 두 번 확인했다. 오른쪽 아래에 2026-12-21이라고 적혀 있다.</p>
 <h2 id="sec1">1. 단절 — 예약 버튼이 먹지 않는 날</h2>
-<p>12월 21일 오전 9시 53분, 내가 공고문 접수 안내(접수 12.07~12.21 <strong>18:00</strong>, 제출처 이메일, 문의 전화)를 붙이고 말했다. <strong>&quot;파일 안에 제출 서류가 늘어났거든. 이 응모 건, 이메일로 보내자. 예약 걸어놔. 1시로. 그리고 내용도 정리하고, 네가 답장 쓰면 되잖아.&quot;</strong></p>
-<p>지메일로 초안까지 만들었는데, 웹 화면이 계속 <strong>'일시적인 오류'</strong>를 띄우며 예약 버튼이 먹지 않았다. 여러 번 시도해도 같았다. 오전 내내 같은 벽에 부딪히자, 내가 <strong>&quot;Gmail 아니고. 네이버 메일로 보내야 되는데&quot;</strong> 라고 방향을 바꿨다.</p>
+<p>12월 21일 오전 9시 53분, 나는 공고문의 접수 안내(접수 12.07~12.21 <strong>18:00</strong>, 제출처 이메일, 문의 전화)를 붙이고 말했다. <strong>&quot;파일 안에 제출 서류가 늘어났거든. 이 응모 건, 이메일로 보내자. 예약 걸어놔. 1시로. 그리고 내용도 정리하고, 네가 답장 쓰면 되잖아.&quot;</strong></p>
+<p>피클은 지메일에 보낼 글을 써 두었다. 그런데 화면에 <strong>'일시적인 오류'</strong> 가 자꾸 뜨고 예약 단추가 듣지 않았다. 여러 번 해도 똑같았다. 오전 내내 같은 자리에서 막히자 나는 방향을 바꿨다. <strong>&quot;Gmail 아니고. 네이버 메일로 보내야 되는데&quot;</strong></p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-02.jpg" alt="슬라이드 2 — 지메일 예약이 막힌 날" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 지메일 예약이 막힌 날</figcaption></figure>
+<p>왼쪽 세로줄은 그날의 시간이다. 오전에 준비했고 오후 1시에 보내려 했다. 오른쪽 주황 상자에는 지메일이 오류를 되풀이했다고 적혀 있다.</p>
 <h2 id="sec2">2. 서류 점검 — 공고문 7종과 zip 대조</h2>
-<p>첫 일은 서류가 다 있는지 보는 것이었다. 드라이브의 제출서류 폴더에서 <strong><code>건축계획_○○.zip</code>(1,679,855바이트)</strong> 을 풀어 PDF를 확인하고, 공고문의 제출서류 <strong>7종</strong>과 대조했다.</p>
+<p>보내기 전에 무엇부터 했나. 서류가 다 있는지 보았다. 인터넷의 파일 창고인 드라이브에서 <strong><code>건축계획_○○.zip</code>(1,679,855바이트)</strong> 을 받아 풀었다. zip은 여러 파일을 하나로 묶은 것이다. 안에 든 PDF를 공고문의 제출서류 <strong>7종</strong>과 하나씩 견주었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>제출서류 7종</th><th>zip 안에 있는가</th></tr></thead><tbody><tr><td>신청서</td><td>있음 (전문분야·이메일 칸 확인)</td></tr><tr><td>개인정보 수집·이용 동의서</td><td>있음 (동의 표시)</td></tr><tr><td>보안 서약서</td><td>있음 (당일 서명)</td></tr><tr><td>최종학력증명서</td><td><strong>없음</strong></td></tr><tr><td>경력증명서</td><td>있음 (<strong>8월 18일자</strong>)</td></tr><tr><td>건축사 자격증 사본</td><td>있음</td></tr><tr><td>재직증명서</td><td>있음</td></tr></tbody></table></div>
-<p><strong>두 가지를 짚어 보고했다.</strong> 최종학력증명서가 빠져 있고, 경력증명서가 8월 발급분이라는 점이다. 나는 <strong>&quot;그대로 그냥 넣어 줘&quot;</strong> 라고 했다 — 그때 경력증명서는 발급 오류로 새로 받을 수 없는 상태였다. 빠진 줄 알지만 보내는 판단은 사람이 했고, 자동은 그 판단을 기록했다.</p>
+<p><strong>피클은 두 가지를 알려 주었다.</strong> 최종학력증명서가 빠져 있었고, 경력증명서는 8월에 뗀 것이었다. 나는 <strong>&quot;그대로 그냥 넣어 줘&quot;</strong> 라고 했다. 그때는 발급 오류 때문에 경력증명서를 새로 뗄 수 없었다. 빠진 것을 알고도 보내기로 정한 것은 나다. 피클은 내가 그렇게 정했다고 적어 두었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-03.jpg" alt="슬라이드 3 — 서류 점검: 공고문 7종과 zip 대조" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 서류 점검: 공고문 7종과 zip 대조</figcaption></figure>
+<p>왼쪽은 공고문이 달라고 한 7종이고 오른쪽은 가지고 있던 6종이다. 주황 줄이 빠진 최종학력증명서다. 아래에는 그대로 넣어 달라고 한 내 말이 있다.</p>
 <h2 id="sec3">3. 신청서의 메일 칸 확인</h2>
-<p>내가 <strong>&quot;신청서의 메일을 다 바꿔 줘&quot;</strong> 라고 했다. 그래서 zip 안의 PDF 6종에서 이메일 주소를 전부 찾아봤다. 결과는 예상과 달랐다.</p>
-<ul><li>신청서의 E-mail 칸은 <strong>이미 네이버 메일 주소</strong>였다</li><li>PDF 6종 어디에도 지메일 주소는 없었다</li><li>지메일 초안은 <code>--force</code>로 지워 깔끔히 정리했다</li></ul>
-<p>&quot;바꿀 곳이 없다&quot;는 사실을 사실대로 보고하는 것도 절차의 일부다. 그러고 나서 예약 발송을 맡을 도구를 바꿨다.</p>
+<p>나는 <strong>&quot;신청서의 메일을 다 바꿔 줘&quot;</strong> 라고도 했다. 지메일 대신 네이버 주소를 적으려는 것이었다. 피클은 zip 안의 PDF 6종에서 이메일 주소를 모두 찾았다. 결과는 내 생각과 달랐다.</p>
+<ul><li>신청서의 E-mail 칸에는 <strong>이미 네이버 메일 주소</strong>가 적혀 있었다</li><li>PDF 6종 어디에도 지메일 주소는 없었다</li><li>지메일에 써 둔 글은 <code>--force</code>로 지워 정리했다</li></ul>
+<p>바꿀 곳이 없으면 없다고 말하는 것도 일이다. 그다음 메일을 보낼 도구를 바꿨다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-04.jpg" alt="슬라이드 4 — 신청서의 메일 칸 확인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 신청서의 메일 칸 확인</figcaption></figure>
+<p>왼쪽은 신청서의 이메일 칸, 오른쪽은 PDF 6종이다. 왼쪽은 이미 네이버 주소였고 오른쪽에는 지메일이 없었다. 화살표가 모이는 아래 상자에 바꿀 곳이 없다고 적혀 있다.</p>
 <h2 id="sec4">4. 네이버 메일 — 예약 대신 정각 작업</h2>
-<p>네이버 메일에는 <strong>예약 전송 기능이 없다.</strong> 그래서 예약 시각에 도는 일회성 작업을 대신 걸었다. <strong>13시 정각</strong>에 도는 작업이 초안을 만들고, 검토하고, 보내고, 보낸메일함을 확인하는 구조다.</p>
+<p>이때 쓰던 네이버 메일에는 <strong>시간을 정해 보내는 기능이 없었다.</strong> 그럼 1시에 어떻게 보낼까? 메일 대신 피클에게 시간을 정해 주었다. <strong>13시 정각</strong>이 되면 피클이 글을 쓰고, 살피고, 보내고, 보낸메일함을 본다. 한 번만 하고 끝나는 일이다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>겹</th><th>시각</th><th>하는 일</th></tr></thead><tbody><tr><td>1겹 — 발송</td><td>13:00 정각</td><td>보낸메일함 중복 확인 → 초안 생성 → 미리보기 → 해시 대조 → 발송 → 보낸메일함 확인</td></tr><tr><td>2겹 — 확인</td><td>13:30 (유연)</td><td>보낸메일함에 같은 제목이 없으면 같은 내용을 그 자리에서 다시 보내고 알림</td></tr></tbody></table></div>
-<p>한 겹이 실패해도 다음 겹이 마감 안에 받쳐 주는 구조다. 발송만 걸고 끝내지 않은 것이 핵심이다.</p>
+<p>표를 보면 할 일이 두 겹이다. 첫 번째가 실패해도 두 번째가 마감 전에 다시 보낸다. 보내는 일만 걸어 두고 끝내지 않았다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-05.jpg" alt="슬라이드 5 — 네이버 메일: 예약 대신 정각 작업" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 네이버 메일: 예약 대신 정각 작업</figcaption></figure>
+<p>왼쪽부터 쓰고, 살피고, 지문을 견주고, 13:00에 보낸다. 아래의 주황 상자가 13:30에 한 번 더 확인하는 일이다. 이 상자가 두 번째 겹이다.</p>
 <h2 id="sec5">5. 보내기 전에 내용 카드로 먼저</h2>
-<p>네이버 메일은 13시 전까지 어디에도 보이지 않는다. 그래서 내가 <strong>&quot;네이버 메일에 이거 보낸 거 내가 볼 수 있어?&quot;</strong> 라고 물었을 때, &quot;아직 보낸 게 아니라서 메일함에는 안 보여요. 13시에 내보내면 그때 보낸메일함에 남는다&quot;라고 답하고, <strong>받는사람·제목·첨부·본문 전문을 카드로</strong> 먼저 보여 드렸다. &quot;고칠 곳 있으면 1시 전에 말씀해 주세요&quot;까지.</p>
-<p>지메일이었다면 왼쪽 <strong>'예약됨' 폴더</strong>에 남아서 열어 보고 취소할 수 있었다. 네이버에는 그 화면이 없으므로, <strong>카드가 그 자리를 대신한다.</strong> 지메일 화면이 정상이면 다시 지메일로 걸 수도 있다는 선택지도 함께 안내했다.</p>
+<p>네이버 메일에서는 13시 전까지 아무것도 보이지 않는다. 그래서 내가 물었다. <strong>&quot;네이버 메일에 이거 보낸 거 내가 볼 수 있어?&quot;</strong> 피클은 이렇게 답했다. &quot;아직 보낸 게 아니라서 메일함에는 안 보여요. 13시에 내보내면 그때 보낸메일함에 남는다&quot;. 그리고 <strong>받는사람·제목·첨부·본문을 카드에</strong> 담아 먼저 보여 주었다. &quot;고칠 곳 있으면 1시 전에 말씀해 주세요&quot;라는 말도 했다.</p>
+<p>지메일이라면 왼쪽의 <strong>'예약됨' 폴더</strong>에서 열어 보고 취소할 수 있다. 네이버에는 그런 화면이 없었다. 그래서 <strong>카드를 대신 보았다.</strong> 피클은 지메일이 다시 되면 지메일로 예약할 수도 있다고 알려 주었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-06.jpg" alt="슬라이드 6 — 보내기 전에 내용 카드로 먼저" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 보내기 전에 내용 카드로 먼저</figcaption></figure>
+<p>왼쪽이 피클이 보여 준 카드다. 받는 사람, 제목, 첨부, 본문이 있다. 주황 말풍선은 1시 전에 고칠 곳을 말해 달라는 뜻이다. 보내기 전에 읽어 볼 곳이 여기뿐이었다.</p>
 <h2 id="sec6">6. 13:00 정각 — 해시 대조와 승인 카드</h2>
-<p>13시 00분 42초에 작업이 돌았다. 순서는 이랬다.</p>
-<ol><li><strong>보낸메일함에 같은 제목이 없는지</strong> 먼저 확인 — 중복 발송 방지</li><li>본문과 zip으로 <strong>초안을 만들고</strong> 내용을 검토</li><li><strong>파일 해시(sha256)</strong> 를 대조해 보내는 순간 내용이 바뀌지 않았는지 확인</li><li>발송 명령을 실행 — 네이버의 '이메일 보내기 권한을 먼저 묻기' 설정 때문에 <strong>승인 카드</strong>가 떴다</li><li>내가 <strong>&quot;이 작업에 대해 허용&quot;</strong> 을 누른 뒤(13:02) 다시 실행해 <strong>SMTP 250(접수)</strong> 응답을 받았다</li></ol>
-<p>메일 발송은 사람 이름으로 나가는 일이므로, 자동이 지나갈 수 없는 자리에 <strong>사람의 확인 한 칸</strong>을 세워 두었다.</p>
+<p>13시 00분 42초에 일이 시작되었다. 순서는 이랬다.</p>
+<ol><li><strong>보낸메일함에 같은 제목이 있는지</strong> 먼저 본다. 있으면 두 번 보내게 된다</li><li>글과 zip으로 <strong>메일을 만들고</strong> 내용을 살핀다</li><li><strong>파일 해시(sha256)</strong> 를 견준다. 해시는 파일의 지문이다. 지문이 같으면 파일이 바뀌지 않은 것이다</li><li>보내기를 누른다. 보내기 전에 먼저 묻도록 해 두었기 때문에 <strong>승인 카드</strong>가 떴다</li><li>내가 <strong>&quot;이 작업에 대해 허용&quot;</strong> 을 누른 뒤(13:02) 다시 보내자 <strong>SMTP 250(접수)</strong> 이라는 답이 왔다. 메일을 받았다는 신호다</li></ol>
+<p>메일은 내 이름으로 나간다. 그래서 보내기 바로 앞에 <strong>사람이 확인하는 자리</strong>를 하나 두었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-07.jpg" alt="슬라이드 7 — 13:00 정각: 해시 대조와 승인 카드" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 13:00 정각: 해시 대조와 승인 카드</figcaption></figure>
+<p>위에서 아래로 네 단계를 지난다. 같은 메일이 있는지 보고, 지문을 견주고, 허락을 받는다. 맨 아래 주황 칸에서 메일이 접수되었다는 답을 받았다.</p>
 <h2 id="sec7">7. 발송 확인은 보낸메일함에서</h2>
-<p>보냈다는 것은 화면이 아니라 <strong>보낸메일함</strong>이 말해 준다. 같은 제목의 메일을 보낸메일함에서 확인했다. 13시 35분에 돈 확인 작업은 메일이 이미 있어 <strong>재발송 없이 조용히</strong> 끝났다. 오후 6시 마감 전에 안착했다.</p>
-<p>공고문에는 발송 뒤 수신 확인 전화를 하라고 적혀 있었다. 그 전화는 사람 손으로 남겼다.</p>
+<p>메일이 정말 갔는지는 어디서 볼까? 성공했다는 말이 아니라 <strong>보낸메일함</strong>을 본다. 같은 제목의 메일이 거기에 있었다. 13시 35분에 확인하는 일이 돌았다. 메일이 이미 있어서 <strong>다시 보내지 않고 조용히</strong> 끝났다. 오후 6시 마감 전에 들어갔다.</p>
+<p>공고문에는 메일을 보낸 뒤 받았는지 전화로 확인하라고 적혀 있었다. 이 전화는 사람이 하기로 남겨 두었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-08.jpg" alt="슬라이드 8 — 발송 확인은 보낸메일함에서" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 발송 확인은 보낸메일함에서</figcaption></figure>
+<p>세 칸이 보낸 뒤에 한 일이다. 보낸메일함을 보았고, 확인하는 일은 조용히 끝났고, 전화는 사람에게 남겼다. 아래 주황 띠는 마감 전에 들어갔다는 뜻이다.</p>
 <h2 id="sec8">8. 숫자로 보면</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>수</th></tr></thead><tbody><tr><td>제출 서류</td><td>공고문 7종 · zip 6종</td></tr><tr><td>첨부 zip</td><td>1,679,855바이트 (1.68MB)</td></tr><tr><td>발송 예약</td><td>13:00 정각</td></tr><tr><td>확인 예약</td><td>13:30 (유연)</td></tr><tr><td>승인</td><td>13:02 &quot;이 작업에 대해 허용&quot;</td></tr><tr><td>결과</td><td>SMTP 250 · 보낸메일함 확인</td></tr><tr><td>접수 마감</td><td>18:00</td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-09.jpg" alt="슬라이드 9 — 숫자로 보면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 숫자로 보면</figcaption></figure>
+<p>맨 앞의 7 / 6은 달라고 한 서류 7종과 보낸 서류 6종이다. 아래 왼쪽의 13:02는 내가 허락한 시각이다. 마감인 18:00까지는 시간이 넉넉히 남아 있었다.</p>
 <h2 id="sec9">9. 배운 것 — 예약이 안 되면 시각에 도는 작업</h2>
-<ul><li><strong>예약 기능이 없으면 정각 작업이 예약이다</strong> — 시계를 예약 버튼으로 쓴다</li><li><strong>발송은 두 겹</strong> — 발송 작업과 확인 작업, 한 겹이 실패해도 마감 안에 받쳐 준다</li><li><strong>보내기 전 내용 카드를 사람에게</strong> — 네이버에는 '예약됨' 폴더가 없다</li><li><strong>결과는 보낸메일함이 말한다</strong> — SMTP 250도, 화면도 아니라 보낸메일함 확인까지</li><li><strong>누락은 보고하고 사람이 정한다</strong> — 빠진 서류·8월자 경력증명서를 그대로 보내기로 한 것은 대표의 판단</li></ul>
-<p>예약 메일의 기본 원칙(중복 확인·보낸 내용 카드)은 <a href="/posts/pickle-scheduled-mail-dedup/">⑤ 예약 메일 세 통이 한 통이 되기까지</a>에, 같은 날의 다른 우회는 <a href="/posts/pickle-failover-and-dual-safety/">⑱편</a>에 있다.</p>
+<ul><li><strong>예약 기능이 없으면 정각에 도는 일을 건다</strong>: 시계를 예약 단추로 쓴다</li><li><strong>보내는 일은 두 겹으로 건다</strong>: 한 번 보내고, 뒤에 한 번 확인한다. 첫 번째가 실패해도 마감 전에 다시 보낼 수 있다</li><li><strong>보내기 전에 내용을 사람에게 보여 준다</strong>: 네이버에는 '예약됨' 폴더가 없다</li><li><strong>보낸메일함까지 본다</strong>: SMTP 250이 와도 거기서 끝내지 않는다</li><li><strong>빠진 것은 알리고 사람이 정한다</strong>: 빠진 서류와 8월에 뗀 경력증명서를 그대로 보내기로 한 것은 나다</li></ul>
+<p>같은 메일이 두 번 가지 않게 하는 방법은 <a href="/posts/pickle-scheduled-mail-dedup/">⑤ 예약 메일 세 통이 한 통이 되기까지</a>에 적었다. 세움터가 막혀 정부24로 돌아간 이야기는 <a href="/posts/pickle-failover-and-dual-safety/">⑱편</a>에 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-10.jpg" alt="슬라이드 10 — 배운 것: 예약이 안 되면 시각에 도는 작업" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 배운 것: 예약이 안 되면 시각에 도는 작업</figcaption></figure>
+<p>네 칸이 배운 것이다. 윗줄은 정각에 보내고 두 겹으로 거는 것이다. 아랫줄은 사람이 먼저 읽고, 보낸메일함에서 끝을 보는 것이다.</p>
 <h2 id="sec10">10. 지킬 선 — 발송은 사람의 자리</h2>
-<p>실제 수신처와 첨부 파일을 대조하고 어느 메일함에서 발송됐는지 확인한다. 실패와 발송 완료를 다른 상태로 기록한다.</p>
-<ul><li><strong>메일은 사람 이름으로 나간다</strong> — 받는 사람에게는 발신자가 대표다</li><li><strong>보내는 순간 해시로 내용을 고정한다</strong> — 첨부가 바뀌지 않았는지 확인</li><li><strong>승인 카드 자리는 우회하지 않는다</strong> — 발송 권한 승인은 사람이 누른다</li><li><strong>수신 확인 전화는 사람이 한다</strong> — 공고문이 요구한 마지막 확인</li></ul>
+<p>받는 주소와 첨부 파일이 맞는지, 어느 메일에서 보냈는지도 본다. 보내지 못한 것과 보낸 것은 나누어 적는다. 그래야 다시 보낼지 알 수 있다.</p>
+<ul><li><strong>메일은 사람 이름으로 나간다</strong>: 받는 사람은 내가 보낸 것으로 안다</li><li><strong>보내기 바로 전에 파일의 지문을 견준다</strong>: 첨부 파일이 바뀌지 않았는지 본다</li><li><strong>승인 카드는 건너뛰지 않는다</strong>: 보내도 된다는 허락은 사람이 누른다</li><li><strong>받았는지 묻는 전화는 사람이 한다</strong>: 공고문이 하라고 한 마지막 확인이다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-11.jpg" alt="슬라이드 11 — 지킬 선: 발송은 사람의 자리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 지킬 선: 발송은 사람의 자리</figcaption></figure>
+<p>기둥 네 개가 서 있다. 기둥마다 지킬 것이 하나씩 적혀 있다. 셋째 기둥에는 승인 카드를 건너뛰지 않는다고 적혀 있다. 하나라도 빼면 안 되기 때문에 기둥으로 그렸다.</p>
 <h2 id="sec11">11. 근거·한계</h2>
-<ul><li><strong>근거</strong> — 2026-12-21 응모 서류 예약 발송 작업 기록과 발송 결과 확인</li><li><strong>확인한 것</strong> — 공고문 7종 대조 · zip 6종 · 13:00 발송 · 13:02 승인 · SMTP 250 · 보낸메일함 확인 · 13:35 확인 작업</li><li><strong>한계</strong> — 최종학력증명서가 빠진 채로 지정한 대로 보냈고, 경력증명서는 8월 18일자였다. 발급 오류로 새로 받지 못한 사정은 내가 확인했다</li><li><strong>비식별</strong> — 기관·위원회 이름, 접수 메일 주소, 문의 전화, 계정 주소는 넣지 않았다</li></ul>
+<ul><li><strong>근거</strong>: 2026-12-21 응모 서류를 예약해 보낸 기록과 보낸 결과</li><li><strong>확인한 것</strong>: 공고문 7종 견주기 · zip 6종 · 13:00 보내기 · 13:02 승인 · SMTP 250 · 보낸메일함 · 13:35 확인</li><li><strong>모자란 것</strong>: 최종학력증명서가 빠진 채로 보냈고, 경력증명서는 8월 18일에 뗀 것이다. 발급 오류로 새로 떼지 못한 것은 내가 확인했다</li><li><strong>가린 것</strong>: 기관과 위원회 이름, 접수 메일 주소, 문의 전화, 계정 주소는 넣지 않았다</li></ul>
 <h2 id="sec12">12. 마무리 — 막힌 문 말고 다른 문</h2>
-<p>지메일이 막히면 네이버로, 예약이 안 되면 정각 작업으로, 확인은 보낸메일함에서. 그리고 보내기 전에는 <strong>내용 카드로 사람의 눈을 한 번 거친다.</strong> 예약 메일을 안전하게 보내는 방법은 도구 하나에 기대지 않고 <strong>다음 수를 미리 정해 두는 것</strong>이었다.</p>
+<p>지메일이 막히면 네이버로 간다. 예약이 안 되면 정각에 보낸다. 두 번 가지 않았는지는 보낸메일함에서 본다. 그리고 보내기 전에는 <strong>사람이 내용을 한 번 읽는다.</strong> 예약 단추가 듣지 않아도 서류는 제때 들어갔다. <strong>다음에 할 일을 미리 정해 두었기 때문이다.</strong></p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-mail-failover-committee-apply/slide-12.jpg" alt="슬라이드 12 — 마무리: 막힌 문 말고 다른 문" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 마무리: 막힌 문 말고 다른 문</figcaption></figure>
+<p>왼쪽 네 줄은 막혔을 때 간 다른 길이다. 오른쪽은 이날의 숫자다. 13:00에 보냈고, 250이라는 답을 받았고, 18:00 전에 끝났다. 왼쪽 맨 아래에는 세움터 일이 같은 날이라고 되어 있지만, 그 일은 나흘 앞선 12월 17일이었다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/pickle-notion-workspace-switch/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[피클 사례 ㉜] 새 노션 워크스페이스 전환 — 5분 캘린더 동기화와 예약 감시 4개 교체</span></span></a>

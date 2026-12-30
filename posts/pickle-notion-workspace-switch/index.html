@@ -43,65 +43,78 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
       <h1 class="post-title">[피클 사례 ㉜] 새 노션 워크스페이스 전환 — 5분 캘린더 동기화와 예약 감시 4개 교체</h1>
-      
-      <p class="post-meta"><span>약 6분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">노션 워크스페이스가 바뀌면 이전에 연결한 데이터베이스와 예약이 같은 곳을 가리키지 않을 수 있다. 그 연결을 다시 찾고 감시 예약을 바꾼 기록이다.</p>
+      <p class="post-meta"><span>약 9분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 단절 — 새 워크스페이스는 &quot;찾을 수 없음&quot;</a></li><li><a href="#sec2">2. 정본 판정 — 같은 이름의 트리 두 벌</a></li><li><a href="#sec3">3. 오늘 자료 — 페이지 2건을 다시 만들기</a></li><li><a href="#sec4">4. 구글 캘린더 대조 — 빠진 3건</a></li><li><a href="#sec5">5. 예약 작업 4개 — 새 정본으로 교체</a></li><li><a href="#sec6">6. 교체 순서 — 그 자체가 절차다</a></li><li><a href="#sec7">7. 숫자로 보면</a></li><li><a href="#sec8">8. 배운 것 — 전환은 &quot;ID를 바꾸는 일&quot;</a></li><li><a href="#sec9">9. 근거·한계</a></li><li><a href="#sec10">10. 마무리 — 워크스페이스보다 정본을 먼저</a></li></ol></nav>
       <div class="post-body">
-        <p>노션 워크스페이스가 바뀌면 이전에 연결한 데이터베이스와 예약이 같은 곳을 가리키지 않을 수 있다. 그 연결을 다시 찾고 감시 예약을 바꾼 기록이다.</p>
-<p>노션은 주소만 바뀌는 것이 아니라 <strong>ID가 전부 바뀐다.</strong> 5분마다 노션 일정을 구글 캘린더로 옮기고, 매일 아침 세 개의 감시 작업이 노션에 행을 넣는 구조에서 워크스페이스가 바뀌면, 바뀐 것은 주소가 아니라 <strong>연결된 모든 ID</strong>이다.</p>
-<p>이번 ㉜편은 2026년 12월 22일 오전, 새 노션 워크스페이스로 전환한 기록이다. 정본 데이터베이스를 판정하고, 오늘 자료 2건을 다시 만들고, <strong>예약 작업 4개의 ID를 새 정본으로 교체</strong>해 기준선 47건으로 다시 돌린 과정이다.</p>
+        <p>새 노션 주소를 AI 비서에게 준다. 찾을 수 없다는 답이 온다. 다시 이으니 이번에는 이름이 똑같은 일정표가 두 개 나온다. 한쪽은 670줄, 한쪽은 669줄이다. 어느 것이 진짜일까?</p>
+<p>노션은 글과 표를 한곳에 모아 두는 프로그램이다. 워크스페이스는 그 안에서 우리 사무소가 쓰는 자리다. 자리를 옮기면 주소만 바뀌는 것이 아니라 <strong>ID가 모두 바뀐다.</strong> ID는 표와 페이지마다 붙은 번호다. 우리는 5분마다 노션 일정을 구글 캘린더로 옮긴다. 정한 시간마다 도는 다른 일 세 가지도 노션에 줄을 넣는다. 이 일들은 모두 번호를 보고 표를 찾아간다. <strong>번호가 바뀌면 모두 길을 잃는다.</strong></p>
+<p>이번 ㉜편은 2026년 12월 22일 오전의 기록이다. 새 자리로 옮기면서 진짜 일정표를 가려내고, 오늘 자료 2건을 다시 만들었다. 그리고 <strong>저절로 도는 일 4개의 번호를 새 표의 것으로 바꿨다.</strong> 다시 돌려 보니 일정 47건이 읽혔다. 일은 늘 켜져 있는 AI 비서인 피클과 했다.</p>
 <blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-22 새 노션 워크스페이스 전환 작업 기록을 근거로 썼다. 실제 데이터베이스·페이지 ID, 계정 주소, 워크스페이스 구성원 정보는 싣지 않았고, 일정의 개별 제목 중 개인 사정에 해당하는 것은 일반화했다. 노션 화면·인증 방식은 바뀔 수 있으니 실행 전에 현재 화면을 확인한다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/cover.jpg" alt="표지 — 새 노션 워크스페이스 전환" loading="lazy" decoding="async" /></button><figcaption>표지 — 새 노션 워크스페이스 전환</figcaption></figure>
+<p>왼쪽 회색 상자가 옛 자리이고 오른쪽 주황 테두리가 새 자리다. 가운데 굵은 화살표를 따라 옮겨 간다. 이사할 때처럼 옮기고 나서 할 일이 더 많았다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-01.jpg" alt="슬라이드 1 — 새 노션 워크스페이스 전환" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 새 노션 워크스페이스 전환</figcaption></figure>
+<p>아래 두 상자에 할 일이 적혀 있다. 왼쪽은 5분마다 캘린더를 맞추는 일과 저절로 도는 일 4개다. 오른쪽은 진짜 표를 가려 번호 4개를 바꾸는 일이다.</p>
 <h2 id="sec1">1. 단절 — 새 워크스페이스는 &quot;찾을 수 없음&quot;</h2>
-<p>12월 22일 오전 8시 45분, 내가 새 노션 링크를 붙이고 말했다. <strong>&quot;노션 페이지가 바뀌었어. 여기로 변경해 줘. 오늘 일정하고 구글 노션 페이지 작성하고.&quot;</strong></p>
-<p>그런데 그 링크를 열면 <code>not_found</code>가 떴다. 연결 목록을 보니 피클에 붙어 있는 것은 <strong>옛 워크스페이스 하나</strong>뿐이었다. 같은 이름의 계정이 두 개이고, 피클의 노션 연결이 옛 워크스페이스 쪽에 붙어 있던 것이다. 내가 노션 권한 화면 캡처 두 장을 보내 왔고, 캡처에서 <strong>맨 위가 아니라 맨 아래의 워크스페이스가 선택돼 있는데도 &quot;현재 선택한 페이지가 없습니다&quot;</strong> 인 상태를 확인했다.</p>
-<p>다시 연결하면서 내가 <strong>새 워크스페이스</strong>(미지안건축사사무소 워크스페이스)를 고르자, 09시 36분에 연결이 성공했다. 문제는 계정이 아니라 <strong>어느 워크스페이스에 연결됐는가</strong>였다.</p>
+<p>12월 22일 오전 8시 45분, 나는 새 노션 링크를 붙이고 말했다. <strong>&quot;노션 페이지가 바뀌었어. 여기로 변경해 줘. 오늘 일정하고 구글 노션 페이지 작성하고.&quot;</strong></p>
+<p>그런데 피클이 링크를 열자 <code>not_found</code>가 떴다. 찾을 수 없다는 뜻이다. 까닭은 무엇이었나. 피클에 이어진 것은 <strong>옛 워크스페이스 하나</strong>뿐이었다. 같은 이름의 계정이 두 개인데, 피클은 옛 워크스페이스 쪽에 이어져 있었다. 나는 노션의 권한 화면을 두 장 찍어 보냈다. 화면에서는 <strong>맨 위가 아니라 맨 아래의 워크스페이스가 골라져 있었다. 그런데도 &quot;현재 선택한 페이지가 없습니다&quot;</strong> 라고 나왔다.</p>
+<p>다시 이으면서 내가 <strong>새 워크스페이스</strong>(미지안건축사사무소 워크스페이스)를 골랐다. 09시 36분에 이어졌다. 계정이 틀린 것이 아니었다. <strong>어느 워크스페이스에 이어졌는지</strong>가 문제였다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-02.jpg" alt="슬라이드 2 — 단절: 새 워크스페이스는 &quot;찾을 수 없음&quot;" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 단절: 새 워크스페이스는 &quot;찾을 수 없음&quot;</figcaption></figure>
+<p>위에서 내려오던 선이 가운데에서 꺾여 끊어졌다. 옆의 주황 상자가 까닭이다. 피클이 옛 자리에 이어져 있었다. 아래에서 09:36에 다시 이어졌다.</p>
 <h2 id="sec2">2. 정본 판정 — 같은 이름의 트리 두 벌</h2>
-<p>연결되자마자 새 워크스페이스에서 <strong>같은 이름의 트리가 두 벌</strong> 발견됐다. 루트 「미지안 업무일정 v.02」와 「업무일정-BACK UP」 → 「미지안 업무일정 v.02 (2026.12.21.)」. 어느 쪽이 진짜인지 가려야 했다.</p>
+<p>이어지자마자 새 워크스페이스에서 <strong>이름이 같은 묶음이 두 벌</strong> 나왔다. 하나는 맨 위에 있는 「미지안 업무일정 v.02」다. 다른 하나는 「업무일정-BACK UP」 안에 있는 「미지안 업무일정 v.02 (2026.12.21.)」다. 앞으로 쓸 진짜를 정본, 만약을 위해 베껴 둔 것을 백업이라고 한다. 어느 쪽이 정본인지 가려야 했다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>후보</th><th>행 수</th><th>판정</th></tr></thead><tbody><tr><td>루트 「미지안 업무일정 v.02」의 일정관리 DB</td><td>670</td><td><strong>정본</strong></td></tr><tr><td>「업무일정-BACK UP」의 일정관리 DB</td><td>669</td><td>백업 — 쓰지 않음</td></tr></tbody></table></div>
-<p>판정 근거는 세 가지였다.</p>
-<ol><li><strong>루트 페이지 본문에 박힌 임베드</strong> — 루트 본문이 가리키는 data source가 정본 후보다</li><li><strong>Project relation</strong> — 정본 후보의 행들이 모두 루트 쪽 Project 페이지를 가리킨다</li><li><strong>최근 편집</strong> — 09:47~09:48 동시 편집(진행상태·날짜 변경)이 정본 후보에서 일어났다</li></ol>
-<p>반대로 오전 09:40에 생긴 「일일 브리핑」 행은 <strong>백업 쪽에 들어가 있었다.</strong> 브리핑 기록 경로가 옛 ID를 잡고 있을 수 있다는 경고도 함께 남겼다.</p>
+<p>가려낸 근거는 세 가지다.</p>
+<ol><li><strong>맨 위 페이지에 붙은 표</strong>: 맨 위 페이지의 본문에 붙어 있는 표(data source)가 정본 후보다</li><li><strong>이어진 Project</strong>: 정본 후보의 줄들은 모두 맨 위 쪽의 Project 페이지로 이어져 있다</li><li><strong>마지막으로 고친 때</strong>: 09:47~09:48에 진행상태와 날짜가 함께 바뀐 곳이 정본 후보였다</li></ol>
+<p>그런데 오전 09:40에 생긴 「일일 브리핑」 줄은 <strong>백업 쪽에 들어가 있었다.</strong> 아침 소식을 적는 일이 옛 번호를 보고 있을 수 있다. 피클은 이것도 조심하라고 적어 두었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-03.jpg" alt="슬라이드 3 — 정본 판정: 같은 이름의 트리 두 벌" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 정본 판정: 같은 이름의 트리 두 벌</figcaption></figure>
+<p>왼쪽 진한 상자가 670줄, 오른쪽 회색 상자가 669줄이다. 한 줄 차이라 줄 수만 보아서는 가리기 어렵다. 아래에 근거가 적혀 있고, 왼쪽이 진짜로 정해졌다.</p>
 <h2 id="sec3">3. 오늘 자료 — 페이지 2건을 다시 만들기</h2>
-<p>새 워크스페이스에는 오늘 올린 자료 두 건이 없었다. 기존 작업 원고를 그대로 써서 <strong>중복이 없음을 확인한 뒤</strong> 새로 만들었다.</p>
+<p>새 워크스페이스에는 오늘 올린 자료 두 건이 없었다. 써 둔 원고가 있었다. <strong>같은 것이 이미 있지 않은지 확인한 뒤</strong> 그 원고로 새로 만들었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>만든 것</th><th>내용</th><th>규모</th></tr></thead><tbody><tr><td>하위 페이지 ①</td><td>주택법 시행령 일부개정법률안 의견조회</td><td>블록 56개 (callout 1·h2 7·h3 4·표 4·불릿 22·번호 12)</td></tr><tr><td>하위 페이지 ②</td><td>2026년 목조주택 표준설계도서(변경) 정리</td><td>블록 40개 (callout 1·h2 7·표 3·불릿 25·번호 3)</td></tr><tr><td>일정관리 행 2건</td><td>날짜 2026-12-22 · 작업자 서재원 · Project relation</td><td>상태 포함</td></tr><tr><td>업무일지</td><td><code>#### 261222(화)</code> 제목 + 요약 불릿 2건</td><td>맨 위에 추가</td></tr></tbody></table></div>
-<p>옛 워크스페이스의 판과 <strong>블록 수·종류가 같은지</strong>를 확인해 새로 만든 페이지가 같은 내용임을 확인했다. 업무일지도 기존 <code>261221(일)</code> 아래를 건드리지 않고 맨 위에 오늘 제목만 올렸다.</p>
+<p>새로 만든 페이지가 옛것과 같은지는 어떻게 알았나. <strong>블록의 수와 종류가 같은지</strong> 견주었다. 블록은 노션에서 글이나 표를 담는 한 칸이다. 업무일지도 전에 쓴 <code>261221(일)</code> 부분은 건드리지 않았다. 맨 위에 오늘 제목만 올렸다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-04.jpg" alt="슬라이드 4 — 오늘 자료: 페이지 2건 다시 만들기" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 오늘 자료: 페이지 2건 다시 만들기</figcaption></figure>
+<p>두 상자가 다시 만든 페이지다. 왼쪽은 블록 56개, 오른쪽은 40개다. 옛 페이지와 이 수가 같은지 보았다. 아래에는 같은 것이 이미 있는지 확인했다고 적혀 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-05.jpg" alt="슬라이드 5 — 일정관리 행 2건 · 업무일지 1건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 일정관리 행 2건 · 업무일지 1건</figcaption></figure>
+<p>위의 진한 상자가 업무일지의 오늘 제목이다. 화살표 아래 주황 상자에는 요약 두 줄이 들어갔다. 어제까지 쓴 것은 그대로 두고 맨 위에만 더했다.</p>
 <h2 id="sec4">4. 구글 캘린더 대조 — 빠진 3건</h2>
-<p>새 노션에 오늘 일정이 다 있는지 구글 캘린더와 대조했다. 오늘 캘린더에 있는 일정은 <strong>11건</strong>, 그중 새 노션에 행이 없는 일정이 <strong>3건</strong>이었다. 모두 사무실(행정) 종일 일정으로, 옛 워크스페이스 DB에서 전날 저녁에 만든 행이 새 워크스페이스 복사본에 들어오지 않은 것이다.</p>
-<ul><li><strong>3건은 목록만 보고했다</strong> — 임의로 추가하지 않았다</li><li>노션만 12-22로 옮겨졌고 캘린더에는 12-18에 남은 일정도 발견했다</li><li>새 노션에 없는 일정은 사람이 판단할 사항으로 남겼다</li></ul>
-<p>자동이 할 일은 <strong>찾아서 보고하는 것까지</strong>이고, 없는 행을 지어 넣는 것은 사람이 정할 일이다.</p>
+<p>새 노션에 오늘 일정이 다 있을까? 구글 캘린더와 견주었다. 오늘 캘린더에 있는 일정은 <strong>11건</strong>이었다. 그 가운데 새 노션에 없는 것이 <strong>3건</strong>이었다. 모두 하루 종일로 잡힌 사무실 일이었다. 전날 저녁에 옛 워크스페이스에서 만든 줄이 새 워크스페이스로 옮겨 오지 않은 것이다.</p>
+<ul><li><strong>3건은 목록만 알려 주었다</strong>: 마음대로 넣지 않았다</li><li>노션에서는 12-22로 옮겼는데 캘린더에는 12-18에 남은 일정도 찾았다</li><li>새 노션에 없는 일정을 어떻게 할지는 사람이 정하도록 남겼다</li></ul>
+<p>피클이 할 일은 <strong>찾아서 알려 주는 것까지</strong>다. 없는 줄을 넣을지는 사람이 정한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-06.jpg" alt="슬라이드 6 — 구글 캘린더 대조: 빠진 3건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 구글 캘린더 대조: 빠진 3건</figcaption></figure>
+<p>큰 동그라미가 오늘 캘린더의 일정 11건이다. 오른쪽 주황 부분이 새 노션에 없는 3건이다. 오른쪽 위 상자에는 알리기만 하고 넣지 않았다고 적혀 있다.</p>
 <h2 id="sec5">5. 예약 작업 4개 — 새 정본으로 교체</h2>
-<p>이제 이 워크스페이스를 쓰는 <strong>예약 작업 4개</strong>의 ID를 전부 새 정본으로 바꿨다.</p>
+<p>이제 이 노션을 쓰는 <strong>예약 작업 4개</strong>의 번호를 모두 새 정본의 것으로 바꿨다. 예약 작업은 정한 시간마다 저절로 도는 일이다. 나라장터는 나라에서 일을 맡길 때 공고를 올리는 곳이고, 입찰은 그 일을 맡겠다고 값을 적어 내는 것이다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>예약 작업</th><th>주기</th><th>바꾼 것</th></tr></thead><tbody><tr><td>노션 일정 → 구글 캘린더 동기화</td><td>5분</td><td><code>check.sh</code>의 data source ID · <code>action.md</code>의 DB·Project ID</td></tr><tr><td>대한건축사협회 모집공고 자동 확인</td><td>매일 08:30</td><td>노션 DB·Project·업무일지 페이지 ID</td></tr><tr><td>건축사협회 명부 메일 자동 저장</td><td>1시간</td><td>노션 일정관리 DB·사무관리 Project ID</td></tr><tr><td>나라장터 3종 입찰 자동 감시</td><td>매일 08:15</td><td>노션 일정관리 DB·Project ID</td></tr></tbody></table></div>
-<p>5분 동기화는 동기화를 잠시 멈춰 둔 상태였다. <code>paused: true</code>를 빼고 <strong>옛 스냅샷을 지운 뒤</strong> <code>check</code>를 돌려 <code>exit_code: 0</code>, <strong>total: 47</strong> 기준선을 확인했다. 다음 실행은 09:57:09이었다.</p>
+<p>5분마다 캘린더를 맞추는 일은 잠시 멈춰 둔 상태였다. 멈추라는 표시인 <code>paused: true</code>를 뺐다. 전에 읽어 둔 <strong>옛 기록(스냅샷)도 지웠다.</strong> 그리고 <code>check</code>를 돌렸다. 잘 끝났다는 <code>exit_code: 0</code>이 나왔고, 읽은 일정은 <strong>total: 47</strong>이었다. 앞으로 바뀐 것을 찾을 때 이 47건과 견준다. 다음에 도는 때는 09:57:09였다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-07.jpg" alt="슬라이드 7 — 예약 작업 4개: 새 정본으로 교체" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 예약 작업 4개: 새 정본으로 교체</figcaption></figure>
+<p>네 상자가 저절로 도는 일이다. 5분, 08:30, 1시간, 08:15로 도는 때가 모두 다르다. 하지만 모두 같은 노션을 본다. 그래서 네 개를 함께 바꿔야 했다.</p>
 <h2 id="sec6">6. 교체 순서 — 그 자체가 절차다</h2>
-<ol><li><strong>정본 ID 확정</strong> — 일정관리 DB의 <em>data source ID</em>, Project DB, 업무일지, Project 페이지</li><li><strong>파일 전부 grep</strong> — <code>check.sh</code>와 <code>action.md</code>에 남은 옛 ID를 하나씩 찾아 교체</li><li><strong>일시정지 해제 · 옛 스냅샷 삭제</strong> — 남은 상태가 새 기준선을 방해하지 않게</li><li><strong>check로 기준선 확인</strong> — <code>exit_code: 0</code>, total 47</li></ol>
-<p>주의할 점은 <strong>DB ID와 data source ID가 다르다</strong>는 것이다. 노션은 데이터베이스와 그 안의 데이터 소스를 별개의 ID로 갖는다. 루트 페이지에 박혀 있는 것은 data source이고, 예약 작업이 읽어야 하는 것도 그쪽이다. 검색 결과 첫 번째에 잡히는 ID를 그대로 쓰면 백업을 읽게 된다.</p>
+<ol><li><strong>정본의 번호를 정한다</strong>: 일정관리 표의 <em>data source ID</em>, Project 표, 업무일지, Project 페이지</li><li><strong>파일을 모두 뒤진다(grep)</strong>: <code>check.sh</code>와 <code>action.md</code>에 남은 옛 번호를 하나씩 찾아 바꾼다</li><li><strong>멈춤을 풀고 옛 기록을 지운다</strong>: 남은 기록이 있으면 새로 세는 데 방해가 된다</li><li><strong>check로 처음 숫자를 본다</strong>: <code>exit_code: 0</code>, total 47</li></ol>
+<p>조심할 것이 있다. <strong>DB ID와 data source ID는 다르다.</strong> 노션은 표를 담는 그릇과 그 안의 내용에 번호를 따로 붙인다. DB ID는 그릇의 번호이고 data source ID는 내용의 번호다. 맨 위 페이지에 붙어 있는 것은 data source다. 예약 작업이 읽어야 하는 것도 그쪽이다. 검색해서 맨 처음 나온 번호를 그대로 쓰면 백업을 읽게 된다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-08.jpg" alt="슬라이드 8 — 교체 순서: 그 자체가 절차다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 교체 순서: 그 자체가 절차다</figcaption></figure>
+<p>왼쪽에서 오른쪽으로 네 단계다. 번호를 정하고, 옛 번호를 찾아 바꾸고, 옛 기록을 지운다. 끝의 주황 상자에서 47이 나오면 잘 바뀐 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-09.jpg" alt="슬라이드 9 — 주의: DB ID와 data source ID는 다르다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 주의: DB ID와 data source ID는 다르다</figcaption></figure>
+<p>왼쪽은 해야 할 것, 오른쪽 주황은 하지 말아야 할 것이다. 맨 위 페이지에 붙은 번호를 쓴다. 백업의 번호나 검색에서 처음 나온 번호는 쓰지 않는다.</p>
 <h2 id="sec7">7. 숫자로 보면</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>수</th></tr></thead><tbody><tr><td>같은 이름의 트리</td><td>2벌 → 정본 1벌</td></tr><tr><td>정본 vs 백업 행</td><td>670 · 669</td></tr><tr><td>교체한 예약 작업</td><td>4개</td></tr><tr><td>동기화 기준선</td><td>47건</td></tr><tr><td>오늘 캘린더 일정</td><td>11건 (그중 새 노션 누락 3건)</td></tr><tr><td>다시 만든 자료</td><td>페이지 2 · 행 2 · 업무일지 1</td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-10.jpg" alt="슬라이드 10 — 숫자로 보면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 숫자로 보면</figcaption></figure>
+<p>다섯 칸에 그날의 숫자가 있다. 넷째 주황 칸의 47건이 새로 센 처음 숫자다. 마지막 칸의 11건 중 3건은 사람이 정하도록 남긴 일정이다.</p>
 <h2 id="sec8">8. 배운 것 — 전환은 &quot;ID를 바꾸는 일&quot;</h2>
-<ul><li><strong>같은 이름이 둘이면 정본 근거를 남긴다</strong> — 임베드·relation·최근 편집 세 가지</li><li><strong>ID는 이름이 아니라 임베드에서 확인한다</strong> — 검색 첫 결과를 믿지 않는다</li><li><strong>예약 작업 파일을 전부 grep한다</strong> — <code>check.sh</code>와 <code>action.md</code> 양쪽 모두</li><li><strong>누락은 보고하고 사람이 정한다</strong> — 자동이 지어 넣지 않는다</li></ul>
-<p>노션 일정이 5분 만에 캘린더에 걸리는 구조 자체는 <a href="/posts/pickle-notion-to-calendar/">③ 노션에 쓰면 캘린더에 걸린다</a>에, 노션 구조를 다시 짠 이야기는 <a href="/posts/notion-time-smart-system-coaching/">㉗편</a>에 있다.</p>
+<ul><li><strong>이름이 같은 것이 둘이면 어느 것이 진짜인지 근거를 적는다</strong>: 붙어 있는 표, 이어진 Project, 마지막으로 고친 때 세 가지</li><li><strong>번호는 이름이 아니라 페이지에 붙은 표에서 확인한다</strong>: 맨 처음 나온 검색 결과를 믿지 않는다</li><li><strong>예약 작업 파일을 모두 뒤진다</strong>: <code>check.sh</code>와 <code>action.md</code> 둘 다</li><li><strong>빠진 것은 알리고 사람이 정한다</strong>: 피클이 마음대로 넣지 않는다</li></ul>
+<p>노션에 적으면 5분 만에 캘린더에 들어가는 이야기는 <a href="/posts/pickle-notion-to-calendar/">③ 노션에 쓰면 캘린더에 걸린다</a>에 있다. 노션을 다시 짠 이야기는 <a href="/posts/notion-time-smart-system-coaching/">㉗편</a>에 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-11.jpg" alt="슬라이드 11 — 배운 것: 전환은 &quot;ID를 바꾸는 일&quot;" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 배운 것: 전환은 &quot;ID를 바꾸는 일&quot;</figcaption></figure>
+<p>네 칸이 배운 것이다. 윗줄은 진짜를 가리는 방법이고 아랫줄은 바꾼 뒤에 할 일이다. 오른쪽 아래의 주황 글씨가 사람이 정한다는 말이다.</p>
 <h2 id="sec9">9. 근거·한계</h2>
-<p>새 데이터베이스와 캘린더의 일정을 비교해 기준선과 연결 상태를 확인한다. 이전 계정에 쓰거나 중복 동기화되지 않는지 살핀다.</p>
-<ul><li><strong>근거</strong> — 2026-12-22 새 노션 워크스페이스 전환 작업 기록과 예약 작업 설정 변경 기록</li><li><strong>실측값</strong> — 트리 2벌 중 정본 1벌, 행 670·669, 예약 작업 4개, 기준선 47건, 오늘 캘린더 11건 중 누락 3건</li><li><strong>한계</strong> — 새 워크스페이스의 전체 내용 이관은 이 글의 범위가 아니다. 누락 3건은 보고만 하고 추가하지 않았다</li><li><strong>비식별</strong> — 데이터베이스·페이지 ID, 계정 주소, 워크스페이스 구성원 정보는 넣지 않았다</li></ul>
+<p>옮긴 뒤에는 새 표와 캘린더의 일정을 견주어 숫자가 맞는지 본다. 옛 계정에 적고 있지 않은지, 같은 일정이 두 번 들어가지 않는지도 살핀다.</p>
+<ul><li><strong>근거</strong>: 2026-12-22 새 노션 워크스페이스로 옮긴 기록과 예약 작업을 바꾼 기록</li><li><strong>확인한 숫자</strong>: 묶음 2벌 가운데 정본 1벌, 줄 670·669, 예약 작업 4개, 처음 읽은 일정 47건, 오늘 캘린더 11건 가운데 빠진 3건</li><li><strong>모자란 것</strong>: 새 워크스페이스로 내용을 모두 옮기는 일은 이 글에서 다루지 않는다. 빠진 3건은 알리기만 하고 넣지 않았다</li><li><strong>가린 것</strong>: 표와 페이지의 ID, 계정 주소, 워크스페이스를 함께 쓰는 사람의 정보는 넣지 않았다</li></ul>
 <h2 id="sec10">10. 마무리 — 워크스페이스보다 정본을 먼저</h2>
-<p>워크스페이스를 바꾼다는 것은 새 주소를 연결하는 일이 아니라 <strong>새 정본을 찾아 모든 ID를 다시 꽂는 일</strong>이다. 정본이 정해지면 나머지는 교체이고, 교체가 끝나면 5분 동기화가 다시 돌기 시작한다. 그 첫 기준선이 47건이었다.</p>
+<p>워크스페이스를 바꿀 때는 새 주소만 이으면 되는 것이 아니다. <strong>어느 표가 진짜인지 찾고, 모든 번호를 그 표의 것으로 바꿔야 한다.</strong> 이름이 같던 두 일정표 가운데 670줄짜리가 진짜였다. 번호를 바꾸자 5분마다 도는 일이 다시 돌았다. 처음 읽은 일정이 47건이었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-notion-workspace-switch/slide-12.jpg" alt="슬라이드 12 — 마무리: 워크스페이스보다 정본을 먼저" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 마무리: 워크스페이스보다 정본을 먼저</figcaption></figure>
+<p>세 층을 아래에서 위로 읽는다. 옛것과 백업을 가려내고, 진짜를 찾고, 번호를 바꾼다. 맨 아래 큰 숫자 47건은 다시 돌기 시작할 때 읽은 일정의 수다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/pickle-kma-notion-zip-migration/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[피클 사례 ㉛] KMA 노션 433MB 통째 이관 — 132페이지·143DB·1,192행 복사와 링크 복원</span></span></a>
