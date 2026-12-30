@@ -50,58 +50,58 @@
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 두 개의 질문</a></li><li><a href="#sec2">2. 조사도 3부작 — 고정 스레드 세 개</a></li><li><a href="#sec3">3. 콘크리트 강도 측정 위치도 — 4개 층, 7개 측정점, #1~#14</a></li><li><a href="#sec4">4. 부재변형 조사 위치도 — 12개 측정점</a></li><li><a href="#sec5">5. 프롬프트 규칙 세 가지</a></li><li><a href="#sec6">6. 질문 2 — 차면시설 1,800·940</a></li><li><a href="#sec7">7. 법령을 따라간다 — 2미터까지가 전부다</a></li><li><a href="#sec8">8. 결론 — 법정 규격이 아니라 관행이다</a></li><li><a href="#sec9">9. 대안 기준은 어떻게 세우는가</a></li><li><a href="#sec10">10. 정리 — 두 질문의 공통점</a></li></ol></nav>
       <div class="post-body">
-        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
-<p>정기점검 현장에서 손그림으로 찍어 온 조사 위치를 도면으로 옮기는 일은 늘 번거롭습니다. 스캔한 현황도 위에 점을 찍고, 번호를 다시 적고, 표를 또 만듭니다. 이번 글은 그 병목을 AI에게 맡긴 <strong>조사도 프롬프트 3부작</strong>과, 설계·민원에서 반복해서 만나는 <strong>차면시설 1,800·940mm</strong>의 법적 뿌리를 함께 정리한 기록입니다.</p>
-<p>두 주제는 하나로 이어집니다. <strong>&quot;그 숫자가 어디서 왔는지 끝까지 묻는다&quot;</strong>는 것입니다.</p>
+        <p>현장에서 돌아온 저녁, 책상 위에 손으로 그린 종이가 놓여 있다. 점이 찍혀 있고 번호가 적혀 있다. 이것을 현황도 위에 올리려면 종이를 보고 선을 긋고, 숫자를 다시 적고, 표를 또 만들어야 한다. 그 옆에는 민원에서 받은 질문 하나가 떠 있다. 차면시설은 왜 그 높이인가.</p>
+<p>정기점검 현장에서 손그림으로 찍어 온 조사 위치를 도면으로 옮기는 일은 늘 번거롭다. 스캔한 현황도 위에 점을 찍고, 번호를 다시 적고, 표를 또 만든다. 이번 글은 그 병목을 AI에게 맡긴 <strong>조사도 프롬프트 3부작</strong>과, 설계·민원에서 반복해서 만나는 <strong>차면시설 1,800·940mm</strong>의 법적 뿌리를 함께 정리한 기록이다.</p>
+<p>두 주제는 하나로 이어진다. <strong>&quot;그 숫자가 어디서 왔는지 끝까지 묻는다&quot;</strong>는 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-01.jpg" alt="슬라이드 1 — 현장 조사도 프롬프트 3부작 + 차면시설 1,800·940" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 현장 조사도 프롬프트 3부작 + 차면시설 1,800·940</figcaption></figure>
 <h2 id="sec1">1. 두 개의 질문</h2>
 <ul><li><strong>질문 1</strong> — 손그림 조사 위치를 언제나 편집 가능한 도면 위에 올릴 수 있는가?</li><li><strong>질문 2</strong> — 차면시설의 높이 1,800mm, 너비 940mm는 법이 정한 규격인가?</li></ul>
-<p>첫째 질문은 2026년 8월과 10월에 걸친 ChatGPT 고정 스레드 세 개에서, 둘째 질문은 10월의 「차면시설 자료 찾기」 스레드에서 출발했습니다.</p>
+<p>첫째 질문은 2026년 8월과 10월에 걸친 ChatGPT 고정 스레드 세 개에서, 둘째 질문은 10월의 「차면시설 자료 찾기」 스레드에서 출발했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-02.jpg" alt="슬라이드 2 — 두 개의 질문" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 두 개의 질문</figcaption></figure>
 <h2 id="sec2">2. 조사도 3부작 — 고정 스레드 세 개</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>스레드</th><th>다룬 날</th><th>무엇을 만들었나</th></tr></thead><tbody><tr><td>건물 기울기 위치도 제작</td><td>2026.08.20</td><td>기울기 조사 위치도</td></tr><tr><td>기울기 조사도 프롬프트 작성</td><td>2026.08.20·08.26</td><td>위치도를 다시 뽑는 프롬프트</td></tr><tr><td>부재변형 조사도 작성</td><td>2026.08.20·10.26·10.27</td><td>부재변형 측정 위치도</td></tr></tbody></table></div>
-<p>같은 일을 세 번 반복해서 다시 찾게 되면, 그 대화가 <strong>고정 스레드</strong>로 남습니다. 고정 스레드가 곧 업무 자산입니다.</p>
+<p>같은 일을 세 번 반복해서 다시 찾게 되면, 그 대화가 <strong>고정 스레드</strong>로 남는다. 고정 스레드가 곧 업무 자산이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-03.jpg" alt="슬라이드 3 — 조사도 3부작: 고정 스레드 세 개" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 조사도 3부작: 고정 스레드 세 개</figcaption></figure>
 <h2 id="sec3">3. 콘크리트 강도 측정 위치도 — 4개 층, 7개 측정점, #1~#14</h2>
-<p>첫 번째 산출물은 <strong>콘크리트 강도 측정 위치도</strong>입니다. 조건은 이랐습니다.</p>
-<ul><li><strong>4개 층</strong>, <strong>7개 측정점</strong></li><li>번호는 <strong>#1~#14</strong> — 점마다 번호가 2개씩 붙습니다.</li><li>현장에서 손그림으로 가져온 7개 점의 위치를 <strong>건축물현황도</strong> 위에 얹습니다.</li><li>결과물은 <strong>PPT(편집 가능한 개체)</strong> 와 <strong>PNG·PDF</strong>.</li></ul>
+<p>첫 번째 산출물은 <strong>콘크리트 강도 측정 위치도</strong>이다. 조건은 이랬다.</p>
+<ul><li><strong>4개 층</strong>, <strong>7개 측정점</strong></li><li>번호는 <strong>#1~#14</strong> — 점마다 번호가 2개씩 붙는다.</li><li>현장에서 손그림으로 가져온 7개 점의 위치를 <strong>건축물현황도</strong> 위에 얹는다.</li><li>결과물은 <strong>PPT(편집 가능한 개체)</strong> 와 <strong>PNG·PDF</strong>.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-04.jpg" alt="슬라이드 4 — 콘크리트 강도 측정 위치도" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 콘크리트 강도 측정 위치도</figcaption></figure>
-<p>핵심은 &quot;손그림 7점&quot;을 도면에 그대로 옮기는 것이 아니라, <strong>도면 위의 좌표로 다시 확정</strong>하는 것입니다. 손그림이 도면이 되는 순서는 이렇습니다.</p>
+<p>핵심은 &quot;손그림 7점&quot;을 도면에 그대로 옮기는 것이 아니라, <strong>도면 위의 좌표로 다시 확정</strong>하는 것이다. 손그림이 도면이 되는 순서는 이렇다.</p>
 <ol><li>현장 손그림에서 7개 점의 <strong>층·위치·번호</strong>를 읽는다.</li><li>그것을 <strong>표</strong>로 먼저 확정한다. (층, 번호 #1~#14, 위치 설명)</li><li>표의 각 행을 현황도의 <strong>해당 위치</strong>에 매핑한다.</li><li>매핑이 끝난 다음에야 도면을 그린다.</li></ol>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-05.jpg" alt="슬라이드 5 — 손그림 7점이 도면이 되기까지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 손그림 7점이 도면이 되기까지</figcaption></figure>
 <h2 id="sec4">4. 부재변형 조사 위치도 — 12개 측정점</h2>
-<p>두 번째 산출물은 <strong>부재변형 조사 위치도</strong>입니다. 보 축을 <strong>X1·X2 / Y1·Y2</strong>로 잡고, <strong>12개 측정점(B2)</strong> 을 표시합니다. 측정값도 함께 적습니다(예: 43).</p>
-<p>초안에서는 도면 위의 배치와 숫자가 틀렸습니다. 프롬프트를 반복해서 <strong>틀린 배치·숫자를 교정</strong>해 나갔습니다.</p>
+<p>두 번째 산출물은 <strong>부재변형 조사 위치도</strong>이다. 보 축을 <strong>X1·X2 / Y1·Y2</strong>로 잡고, <strong>12개 측정점(B2)</strong> 을 표시한다. 측정값도 함께 적는다(예: 43).</p>
+<p>초안에서는 도면 위의 배치와 숫자가 틀렸다. 프롬프트를 반복해서 <strong>틀린 배치·숫자를 교정</strong>해 나갔다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-06.jpg" alt="슬라이드 6 — 부재변형 조사 위치도" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 부재변형 조사 위치도</figcaption></figure>
 <h2 id="sec5">5. 프롬프트 규칙 세 가지</h2>
-<p>세 스레드에서 반복해서 쓴 규칙은 세 가지입니다.</p>
-<ul><li><strong>&quot;지우지 말고 다시 그려라.&quot;</strong> 기존 도면을 부분 수정하다 선이 겹치는 것보다, 전체를 다시 그리게 하는 편이 정확합니다.</li><li><strong>좌표·층·점 번호를 표로 먼저 확정한 뒤 도면에 매핑.</strong> 표와 도면이 어긋나면 표가 기준입니다.</li><li><strong>글씨·화살표가 깨질 때의 수정 순서.</strong> 이미지 재생성 전에 표를 다시 확인하고, 깨진 부분만 짚어 고칩니다.</li></ul>
+<p>세 스레드에서 반복해서 쓴 규칙은 세 가지다.</p>
+<ul><li><strong>&quot;지우지 말고 다시 그려라.&quot;</strong> 기존 도면을 부분 수정하다 선이 겹치는 것보다, 전체를 다시 그리게 하는 편이 정확하다.</li><li><strong>좌표·층·점 번호를 표로 먼저 확정한 뒤 도면에 매핑.</strong> 표와 도면이 어긋나면 표가 기준이다.</li><li><strong>글씨·화살표가 깨질 때의 수정 순서.</strong> 이미지 재생성 전에 표를 다시 확인하고, 깨진 부분만 짚어 고친다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-07.jpg" alt="슬라이드 7 — 프롬프트 규칙 세 가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 프롬프트 규칙 세 가지</figcaption></figure>
 <h2 id="sec6">6. 질문 2 — 차면시설 1,800·940</h2>
-<p>이제 두 번째 질문입니다. 검토 대상은 <strong>○○지구 ○○블록</strong> 공공주택지구의 차면시설이었습니다. 사양은 이랬습니다.</p>
+<p>이제 두 번째 질문이다. 검토 대상은 <strong>○○지구 ○○블록</strong> 공공주택지구의 차면시설이었다. 사양은 이랬다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>높이</td><td><strong>1,800mm</strong></td></tr><tr><td>너비</td><td><strong>940mm</strong></td></tr><tr><td>알루미늄 바</td><td>지름 <strong>D40</strong></td></tr><tr><td>판재</td><td>불투명 폴리카보네이트 <strong>T3</strong></td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-08.jpg" alt="슬라이드 8 — 질문 2: 차면시설 1,800·940" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 질문 2: 차면시설 1,800·940</figcaption></figure>
 <h2 id="sec7">7. 법령을 따라간다 — 2미터까지가 전부다</h2>
-<p>차면시설의 법적 근거는 두 곳입니다.</p>
+<p>차면시설의 법적 근거는 두 곳이다.</p>
 <blockquote><p><strong>「건축법 시행령」 제55조(창문 등의 차면시설)</strong> — 인접 대지경계선으로부터 직선거리 2미터 이내에 이웃 주택의 내부가 보이는 창문 등을 설치하는 경우에는 차면시설(遮面施設)을 설치하여야 한다.</p></blockquote>
 <blockquote><p><strong>「민법」 제243조(차면시설의무)</strong> — 경계로부터 2미터 이내의 거리에서 이웃 주택의 내부를 관망할 수 있는 창이나 마루를 설치하는 경우에는 <strong>적당한</strong> 차면시설을 하여야 한다.</p></blockquote>
-<p>여기에 <strong>법제처 법령해석 22-0156</strong>(2022.08.19)이 붙습니다. 건축법 시행령 제44조의 &quot;창문등&quot;과 제55조의 &quot;창문 등&quot;은 다르며, 제55조에 따른 <strong>&quot;창문 등&quot;에는 출입구가 포함되지 않는다</strong>는 해석입니다. 출입구에는 차면시설을 설치하지 않아도 된다는 결론입니다.</p>
-<p>그런데 세 문헌 어디에도 <strong>1,800mm·940mm라는 숫자는 없습니다.</strong> 시행령은 &quot;2미터 이내&quot;와 &quot;차면시설을 설치하여야 한다&quot;, 민법은 &quot;적당한 차면시설&quot;이라고만 합니다.</p>
+<p>여기에 <strong>법제처 법령해석 22-0156</strong>(2022.08.19)이 붙는다. 건축법 시행령 제44조의 &quot;창문등&quot;과 제55조의 &quot;창문 등&quot;은 다르며, 제55조에 따른 <strong>&quot;창문 등&quot;에는 출입구가 포함되지 않는다</strong>는 해석이다. 출입구에는 차면시설을 설치하지 않아도 된다는 결론이다.</p>
+<p>그런데 세 문헌 어디에도 <strong>1,800mm·940mm라는 숫자는 없다.</strong> 시행령은 &quot;2미터 이내&quot;와 &quot;차면시설을 설치하여야 한다&quot;, 민법은 &quot;적당한 차면시설&quot;이라고만 한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-09.jpg" alt="슬라이드 9 — 법령을 따라간다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 법령을 따라간다</figcaption></figure>
-<p>참고로 법제처 해석 <strong>18-0323</strong>(2018.11.02)은 사용승인 뒤 차면시설을 임의로 철거한 경우 허가권자가 시정명령을 할 수 있다고 봤습니다. 차면시설은 설치만이 아니라 <strong>유지</strong>까지 법령 위반 사유가 됩니다.</p>
+<p>참고로 법제처 해석 <strong>18-0323</strong>(2018.11.02)은 사용승인 뒤 차면시설을 임의로 철거한 경우 허가권자가 시정명령을 할 수 있다고 봤다. 차면시설은 설치만이 아니라 <strong>유지</strong>까지 법령 위반 사유가 된다.</p>
 <h2 id="sec8">8. 결론 — 법정 규격이 아니라 관행이다</h2>
-<p>건축법 시행령 제55조, 민법 제243조, 법제처 해석 22-0156을 대조한 결과는 이렇습니다.</p>
+<p>건축법 시행령 제55조, 민법 제243조, 법제처 해석 22-0156을 대조한 결과는 이렇다.</p>
 <ul><li><strong>1,800·940은 법정 규격이 아니다.</strong></li><li>관행과 지자체 기준, 공공주택지구 설계 기준에서 굳어진 값이다.</li><li>규격이 법에 없다고 해서 설치 의무가 없는 것은 아니다 — 시행령 제55조의 의무는 그대로 있다.</li><li>다만 그 <strong>치수</strong>를 고를 때는 법이 아니라 성능과 현장 조건이 기준이 된다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-10.jpg" alt="슬라이드 10 — 결론: 법정 규격이 아니라 관행이다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 결론: 법정 규격이 아니라 관행이다</figcaption></figure>
 <h2 id="sec9">9. 대안 기준은 어떻게 세우는가</h2>
-<p>숫자가 법에 없다면, 무엇을 근거로 설계해야 할까요. 이번 검토에서 정리한 순서는 이렇습니다.</p>
+<p>숫자가 법에 없다면, 무엇을 근거로 설계해야 할까. 이번 검토에서 정리한 순서는 이렇다.</p>
 <ul><li><strong>시선 차단 성능</strong>을 먼저 본다 — 이웃 내부가 보이지 않는가.</li><li><strong>높이·너비·재질</strong>을 성능으로 설명한다 — &quot;관행이 1,800이라서&quot;가 아니라 &quot;이 높이·재질이 시선을 막는다&quot;.</li><li><strong>내구성과 유지관리</strong> — 바람·비·자외선에 견디고, 다시 설치할 수 있는가.</li><li><strong>해외 사례 비교</strong>는 참고자료로만 쓴다 — 국내 법령에 없는 숫자를 해외 기준으로 대신 채우지는 않는다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-11.jpg" alt="슬라이드 11 — 대안 기준을 어떻게 세울까" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 대안 기준을 어떻게 세울까</figcaption></figure>
 <h2 id="sec10">10. 정리 — 두 질문의 공통점</h2>
 <ul><li>손그림을 도면으로: <strong>근거를 표로 먼저 확정하고 매핑</strong>한다.</li><li>1,800·940을 법령 추적: <strong>조문·해석을 대조해 숫자의 출처를 확인</strong>한다.</li><li>숫자가 어디서 왔는지 끝까지 묻는다.</li></ul>
-<p><strong>남은 확인</strong> — 이번 정리에서는 ○○지구의 설계 기준 원문과 해당 지자체 조례의 구체 문구까지는 확인하지 못했습니다. 발주처·지자체 기준 원문을 확보하면 이 글에 덧붙일 예정입니다.</p>
+<p><strong>남은 확인</strong> — 이번 정리에서는 ○○지구의 설계 기준 원문과 해당 지자체 조례의 구체 문구까지는 확인하지 못했다. 발주처·지자체 기준 원문을 확보하면 이 글에 덧붙일 예정이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-drawing-prompts-and-screen/slide-12.jpg" alt="슬라이드 12 — 정리: 두 질문의 공통점" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 두 질문의 공통점</figcaption></figure>
-<blockquote><p>관행은 나쁜 것이 아닙니다. 다만 관행을 법으로 착각하면, 근거 없는 숫자를 근거 있는 척하게 됩니다. <strong>숫자에는 출처를 붙이자</strong>는 것이 이번 정리의 결론입니다.</p></blockquote>
+<blockquote><p>관행은 나쁜 것이 아니다. 다만 관행을 법으로 착각하면, 근거 없는 숫자를 근거 있는 척하게 된다. <strong>숫자에는 출처를 붙이자</strong>는 것이 이번 정리의 결론이다.</p></blockquote>
       </div>
       <div class="post-tags"><span class="tag">#정기점검</span><span class="tag">#조사위치도</span><span class="tag">#기울기조사</span><span class="tag">#부재변형</span><span class="tag">#콘크리트강도</span><span class="tag">#프롬프트</span><span class="tag">#차면시설</span><span class="tag">#건축법시행령55조</span><span class="tag">#법제처해석</span></div>
       <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="inspection-drawing-prompts-and-screen" data-title="&quot;[정기점검 실무] 손그림 7점을 현황도 위에 — 조사도 프롬프트 3부작과 차면시설 1,800·940의 뿌리&quot;">
