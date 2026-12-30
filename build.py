@@ -1217,7 +1217,7 @@ FRIENDS = [
      "클립보드와 펜을 든 점박이 아기 소 혜리"),
     ("04-dami", "희야", "대리",
      "작지만 알찬 상상력을 지녔습니다. 계약·세금계산서를 척척 챙깁니다. “그럼 이거 먼저 맞춰 둘게요.”",
-     "계산기를 든 분홍빛 아기 돼지 희야"),
+     "계산기를 든 크림빛 닭 희야"),
     ("05-moa", "피그", "비서",
      "다 챙기는 비서입니다. “제가 할게요.”",
      "라일락색 도넛 모양의 비서 피그, 작은 수첩을 들고 있다"),
@@ -1273,7 +1273,7 @@ def page_about(posts):
         slug, name, role, line, alt = item
         return (
             f'<li class="friend-card">'
-            f'<img class="friend-sheet" src="/assets/friends/{slug}.jpg?v=261229e" width="800" height="800" '
+            f'<img class="friend-sheet" src="/assets/friends/{slug}.jpg?v=261230a" width="800" height="800" '
             f'alt="{esc(alt)}" loading="lazy" decoding="async">'
             f'<div class="friend-body">'
             f'<div class="friend-head"><h3 class="friend-name">{esc(name)}</h3></div>'
@@ -1290,7 +1290,7 @@ def page_about(posts):
   </div></div>
   <p class="friends-intro">미지안 건축사사무소의 식구들을 닮은 아홉 친구가 있습니다. 도면을 그리고, 현장을 뛰고, 하나하나 검토하고, 그림으로 설명합니다. 오늘도 미지안에서 일하고 있습니다.</p>
   <figure class="friends-lineup">
-    <img src="/assets/friends/lineup.jpg?v=261229e" width="1344" height="756" alt="미지안 친구들 아홉 명이 나란히 선 모습 — 토끼 미지, 조랑말 포니, 아기 소 혜리, 아기 돼지 희야, 도넛 피그, 소년 화가 므즈, 올빼미 피티, 당나귀 로드, 캥거루 미나" loading="lazy" decoding="async">
+    <img src="/assets/friends/lineup.jpg?v=261230a" width="1344" height="756" alt="미지안 친구들 아홉 명이 나란히 선 모습 — 토끼 미지, 조랑말 포니, 아기 소 혜리, 닭 희야, 도넛 피그, 소년 화가 므즈, 올빼미 피티, 당나귀 로드, 캥거루 미나" loading="lazy" decoding="async">
     <figcaption>왼쪽부터 미지 · 포니 · 혜리 · 희야 · 피그 · 므즈 · 피티 · 로드 · 미나</figcaption>
   </figure>
   <ul class="friends-grid">{friend_cards}</ul>
