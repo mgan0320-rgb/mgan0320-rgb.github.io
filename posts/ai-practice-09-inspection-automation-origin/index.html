@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑨] 일주일 걸리던 점검보고서 입력이 36분이 되었다 — 정기점검 자동화 프로그램, 왜 만들었나 | 미지안 건축사사무소</title>
-<meta name="description" content="점검보고서 한 건을 입력하는 데 일주일이 걸리던 일을 자동화해 36분으로 줄인 기록이다. 시간이 줄어든 과정에서 어떤 입력을 기계에 맡겼는..." />
+<meta name="description" content="점검보고서 한 건을 시스템에 넣는 데 거의 일주일이 걸렸다. 창 47개를 하나씩 열고 글과 사진을 넣었다. 이 일을 프로그램에 맡기자 넣는..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-09-inspection-automation-origin/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑨] 일주일 걸리던 점검보고서 입력이 36분이 되었다 — 정기점검 자동화 프로그램, 왜 만들었나 | 미지안 건축사사무소" />
-<meta property="og:description" content="점검보고서 한 건을 입력하는 데 일주일이 걸리던 일을 자동화해 36분으로 줄인 기록이다. 시간이 줄어든 과정에서 어떤 입력을 기계에 맡겼는..." />
+<meta property="og:description" content="점검보고서 한 건을 시스템에 넣는 데 거의 일주일이 걸렸다. 창 47개를 하나씩 열고 글과 사진을 넣었다. 이 일을 프로그램에 맡기자 넣는..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-09-inspection-automation-origin/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-09-inspection-automation-origin/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑨] 일주일 걸리던 점검보고서 입력이 36분이 되었다 — 정기점검 자동화 프로그램, 왜 만들었나 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="점검보고서 한 건을 입력하는 데 일주일이 걸리던 일을 자동화해 36분으로 줄인 기록이다. 시간이 줄어든 과정에서 어떤 입력을 기계에 맡겼는..." />
+<meta name="twitter:description" content="점검보고서 한 건을 시스템에 넣는 데 거의 일주일이 걸렸다. 창 47개를 하나씩 열고 글과 사진을 넣었다. 이 일을 프로그램에 맡기자 넣는..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-09-inspection-automation-origin/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,73 +43,86 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-13">2026. 12. 13.</time></p>
       <h1 class="post-title">[AI 실무 ⑨] 일주일 걸리던 점검보고서 입력이 36분이 되었다 — 정기점검 자동화 프로그램, 왜 만들었나</h1>
-      
-      <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">점검보고서 한 건을 시스템에 넣는 데 거의 일주일이 걸렸다. 창 47개를 하나씩 열고 글과 사진을 넣었다. 이 일을 프로그램에 맡기자 넣는 시간이 36분이 되었다. 왜 만들었고 무엇을 맡겼는지 적었다.</p>
+      <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 만든 것 — 47개 항목에 글과 사진을 넣는 프로그램</a></li><li><a href="#sec2">2. 출발 — 한 건에 거의 일주일</a></li><li><a href="#sec3">3. 그다음 — 엑셀 초안, 그런데 초안도 오래 걸린다</a></li><li><a href="#sec4">4. 발표 자료 네 개를 겹쳐 보면 — 버전이 올라간다</a></li><li><a href="#sec5">5. 점수를 작게 받은 날</a></li><li><a href="#sec6">6. 그 고민이 학교로 — 방송통신대 AI 학과, 그리고 파이썬</a></li><li><a href="#sec7">7. 숫자 — 사진 200장, 클릭 2,000번, 한 시간</a></li><li><a href="#sec8">8. 사진 분류의 두 가지 방식</a></li><li><a href="#sec9">9. 휴먼 에러 — 데이터가 안 차도 보고서를 썼다</a></li><li><a href="#sec10">10. 원칙 — 세팅 먼저, 입력 나중</a></li><li><a href="#sec11">11. 프로그램은 어떻게 움직이나 — 미리 보기</a></li><li><a href="#sec12">12. 다음 세 편</a></li></ol></nav>
       <div class="post-body">
-        <p>점검보고서 한 건을 입력하는 데 일주일이 걸리던 일을 자동화해 36분으로 줄인 기록이다. 시간이 줄어든 과정에서 어떤 입력을 기계에 맡겼는지가 궁금했다.</p>
+        <p>창을 하나 연다. 글을 붙인다. 사진을 올린다. 저장한다. 다음 창을 연다. 이 일을 47번 한다. 아까 어디까지 했더라. 다시 열어 본다. 이렇게 거의 일주일이 갔다. 지금은 넣는 데 36분이 걸린다. 무엇이 달라졌을까.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/cover.jpg" alt="표지 — 일주일이 36분이 되었다" loading="lazy" decoding="async" /></button><figcaption>표지 — 일주일이 36분이 되었다</figcaption></figure>
+<p>막대가 일곱 개다. 하루에 하나씩, 일주일이다. 갈수록 짧아진다. 아래 상자의 36분이 지금 걸리는 시간이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-01.jpg" alt="슬라이드 1 — 표지 — 일주일이 36분이 되었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 일주일이 36분이 되었다</figcaption></figure>
-<p>⑥~⑧편은 AI 스튜디오에서 만든 앱 이야기였다. 이번부터 네 편은 조금 다르다. <strong>내가 직접 만든 프로그램</strong>이다. 정기점검 현장에서 돌아와 생애이력 시스템에 보고서를 넣는 일, 그 일을 기계에 넘긴 기록이다.</p>
-<p>⑨편은 왜 만들었는지, ⑩편은 설치, ⑪편은 엑셀 두 개, ⑫편은 프로그램이 실제로 무엇을 하는지다. 프로그램 하나를 네 번에 나눠 쓰는 이유는 간단하다. 한 편에 다 담으면, 설치에서 막힌 분이 나머지를 못 읽는다.</p>
+<p>왼쪽은 일주일짜리 달력이다. 오른쪽은 47칸 체크리스트다. 가운데 주황색 단추를 누르면 칸이 차례로 채워진다.</p>
+<p>⑥~⑧편은 AI 스튜디오에서 만든 앱 이야기였다. 이번부터 네 편은 <strong>내가 직접 만든 프로그램</strong> 이야기다. 정기점검을 하고 돌아와 생애이력 시스템에 보고서를 넣는다. 그 일을 프로그램에 맡겼다. 생애이력은 건물을 점검하고 고친 일을 적어 두는 정부 시스템이다.</p>
+<p>⑨편은 왜 만들었는지다. ⑩편은 설치, ⑪편은 엑셀 두 개, ⑫편은 실제로 돌아가는 모습이다. 왜 네 편으로 나눴을까. 한 편에 다 넣으면 설치에서 막힌 사람이 뒤를 읽지 못하기 때문이다.</p>
 <h2 id="sec1">1. 만든 것 — 47개 항목에 글과 사진을 넣는 프로그램</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-02.jpg" alt="슬라이드 2 — 만든 것: 47개 항목에 글과 사진을 넣는 프로그램" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 만든 것: 47개 항목에 글과 사진을 넣는 프로그램</figcaption></figure>
-<p>건축물 생애이력 관리시스템에 정기점검 결과를 넣는 일은, 항목 하나하나가 작은 창으로 열린다. 창마다 계량평가 항목이 있고, 글을 쓰는 칸이 있고, 사진을 올리는 자리가 있다. 그 창이 <strong>47개</strong>이다. 법규유지 17, 기능유지 9, 에너지 및 친환경 2, 구조안전 9, 화재안전 10.</p>
-<p>이 프로그램은 그 47개 창을 차례로 열고, 엑셀에 적어 둔 글을 넣고, 폴더에 나눠 둔 사진을 올리고, 저장한다. 준비물은 세 가지다.</p>
+<p>왼쪽부터 네 단계다. 엑셀에 글을 쓴다. 사진을 47개 폴더에 나눈다. 검은 창에서 엔터를 누른다. 마지막으로 시스템에 들어간다. 앞의 둘은 사람이 한다.</p>
+<p>생애이력 시스템에서는 항목마다 작은 창이 열린다. 창 안에 점수를 고르는 자리, 글을 쓰는 칸, 사진을 올리는 자리가 있다. 창은 모두 <strong>47개</strong>다. 법규유지 17, 기능유지 9, 에너지 및 친환경 2, 구조안전 9, 화재안전 10이다.</p>
+<p>프로그램은 창 47개를 차례로 연다. 엑셀에 적어 둔 글을 넣는다. 폴더에 나눠 둔 사진을 올린다. 저장한다. 준비할 것은 세 가지다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>준비물</th><th>무엇</th></tr></thead><tbody><tr><td>엑셀 보고서</td><td>항목마다 개선사항·성능개선사항·비고·근거 법령을 적어 둔 표 (47항목 × 3줄 = 142행)</td></tr><tr><td>사진 폴더</td><td>47개 소항목 이름으로 나눠 둔 폴더</td></tr><tr><td>실행 파일</td><td>프로그램 본체와 설정 파일</td></tr></tbody></table></div>
-<p>실행은 엑셀에서 시작한다. 노란 버튼 <strong>「자동입력 / 실행」</strong> 을 누르면 실행 파일·보고서 파일·사진 폴더를 차례로 고르는 창이 뜨고, 검은 명령 창이 하나 열린다. 그 창에서 엔터를 한 번 누르면 나머지는 프로그램이 한다. ⑫편에서 이 과정을 한 줄씩 따라간다.</p>
+<p>엑셀에서 시작한다. 노란 버튼 <strong>「자동입력 / 실행」</strong> 을 누른다. 실행 파일, 보고서 파일, 사진 폴더를 차례로 고른다. 검은 창이 하나 열린다. 거기서 엔터를 한 번 누르면 나머지는 프로그램이 한다. ⑫편에서 하나씩 따라가 본다.</p>
 <h2 id="sec2">2. 출발 — 한 건에 거의 일주일</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-03.jpg" alt="슬라이드 3 — 출발: 한 건에 거의 일주일" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 출발: 한 건에 거의 일주일</figcaption></figure>
-<p>처음에는 손으로 넣었다. 점검보고서 한 건을 시스템에 입력하는 데 <strong>거의 일주일</strong>이 걸렸다. 현장에 다녀와서 사진을 정리하고, 항목별로 글을 쓰고, 시스템 창 47개를 하나씩 열어 붙여 넣는 일이었다.</p>
-<p>오래 걸린 것보다 더 힘들었던 것은 두 가지다. <strong>오류가 많았고</strong>, <em>어디에 무엇을 작성했는지 기억도 잘 안 났다.</em> 47개 창을 오가다 보면 아까 쓴 문장을 다시 쓰고, 사진을 두 번 올리고, 어떤 항목은 비어 있다. 그걸 확인하려면 47개를 다시 열어 봐야 한다.</p>
+<p>책상 위에 종이가 쌓여 있다. 바닥으로 떨어질 것 같은 종이도 있다. 벽의 시계는 계속 간다. 한 건에 일주일이 걸리던 때를 그린 것이다.</p>
+<p>처음에는 손으로 넣었다. 보고서 한 건에 <strong>거의 일주일</strong>이 걸렸다. 사진을 정리한다. 항목마다 글을 쓴다. 창 47개를 하나씩 열어 붙여 넣는다.</p>
+<p>오래 걸리는 것보다 더 힘든 일이 두 가지 있었다. <strong>틀린 곳이 많았다.</strong> 그리고 <em>어디에 무엇을 썼는지 기억도 잘 안 났다.</em> 창 47개를 오가다 보면 아까 쓴 글을 또 쓴다. 사진을 두 번 올린다. 어떤 항목은 비어 있다. 확인하려면 47개를 다시 열어야 한다.</p>
 <h2 id="sec3">3. 그다음 — 엑셀 초안, 그런데 초안도 오래 걸린다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-04.jpg" alt="슬라이드 4 — 그다음: 엑셀 초안" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 그다음: 엑셀 초안</figcaption></figure>
-<p>그래서 시스템에 바로 쓰지 않고 <strong>엑셀에 먼저 정리</strong>하기 시작했다. 항목별로 문장을 미리 다 써 두고, 시스템에는 옮겨 적기만 하는 방식이다. 이렇게 하면 순서가 흔들리지 않고, 빠진 항목도 표에서 바로 보인다.</p>
-<p>그런데 여기서 또 막혔다. <strong>엑셀 초안을 만드는 것도 시간이 너무 오래 걸렸다.</strong> 47개 항목마다 세 줄씩, 근거 법령까지 붙이면 표 한 장이 금방 서너 시간이 된다. 일주일이 사흘로 줄었을 뿐, 여전히 사람이 대부분을 쓰고 있었다.</p>
+<p>컴퓨터에 엑셀이 떠 있다. 그런데 옆의 종이는 아직 높다. 엑셀을 써도 사람이 채워야 할 것이 그만큼 남아 있었다.</p>
+<p>그래서 시스템에 바로 쓰지 않고 <strong>엑셀에 먼저 썼다.</strong> 글을 미리 다 써 두고 시스템에는 옮기기만 했다. 순서가 헷갈리지 않았다. 빠진 항목도 표에서 바로 보였다.</p>
+<p>그런데 또 막혔다. <strong>엑셀에 쓰는 데도 시간이 너무 오래 걸렸다.</strong> 47개 항목마다 세 줄씩 쓰고 근거가 되는 법까지 붙인다. 표 한 장에 서너 시간이 금방 갔다. 일주일이 사흘로 줄었다. 그래도 거의 다 사람이 썼다.</p>
 <h2 id="sec4">4. 발표 자료 네 개를 겹쳐 보면 — 버전이 올라간다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-05.jpg" alt="슬라이드 5 — 발표 자료 네 개를 겹쳐 보면" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 발표 자료 네 개를 겹쳐 보면</figcaption></figure>
-<p>국토안전관리원 발표 자료가 네 해 있다. <strong>2020년, 2023년, 2025년, 2026년.</strong> 최우수상 발표 때 쓴 자료들이다. 네 개를 나란히 놓고 보면, 이 일을 해 온 방식이 <strong>계속 업그레이드</strong>되어 있다. 처음에는 엑셀 초안을 운영하는 단계였다. 어느 순간부터는 시스템에 직접 입력하는 쪽으로 넘어간다.</p>
-<p>자료를 겹쳐 보면 보이는 것이 하나 더 있다. 매년 같은 일을 하면서도 <strong>매번 손이 늘어났다</strong>는 것이다. 항목은 그대로인데 사진이 늘고, 요구되는 근거가 늘고, 확인할 것이 늘었다.</p>
+<p>계단 네 칸에 해가 적혀 있다. 2020, 2023, 2025, 2026이다. 맨 위 주황 칸에서 시스템에 직접 넣기 시작했다고 적혀 있다.</p>
+<p>국토안전관리원에서 발표한 자료가 네 해 있다. <strong>2020년, 2023년, 2025년, 2026년.</strong> 최우수상 발표 때 쓴 것이다. 나란히 놓고 보면 일하는 방법이 해마다 달라졌다. 처음에는 엑셀에 먼저 썼다. 어느 때부터는 시스템에 직접 넣었다.</p>
+<p>하나가 더 보인다. 해마다 <strong>손이 더 갔다.</strong> 항목 수는 그대로다. 그런데 사진이 늘고 붙일 근거가 늘고 확인할 것이 늘었다.</p>
 <h2 id="sec5">5. 점수를 작게 받은 날</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-06.jpg" alt="슬라이드 6 — 점수를 작게 받은 날" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 점수를 작게 받은 날</figcaption></figure>
-<p>직접 입력하면서 <strong>점수를 너무 작게 받았다.</strong> 같은 현장, 같은 사진인데 손으로 넣은 보고서의 점수가 기대보다 낮게 나왔다. 그때부터 &quot;자동화할 수 없을까&quot;를 고민하기 시작했다.</p>
-<p>돌아보면 그때의 문제는 판단이 아니라 <strong>반복</strong>이었다. 사진 47묶음을 옮겨 담고, 같은 서식을 47번 채우고, 저장 알림을 47번 넘기는 일. 그 일에서 사람이 지치면 판단이 흐려지고, 판단이 흐려지면 점수가 내려간다.</p>
+<p>계기판의 바늘이 0 가까이에 있다. 점수가 낮았다는 뜻으로 그린 것이다. 실제 점수는 아니다. 옆의 물음표가 그때의 고민이다. 왜 낮을까. 줄일 방법은 없을까.</p>
+<p>직접 넣으면서 <strong>점수를 너무 작게 받았다.</strong> 같은 현장이고 같은 사진이다. 그런데 손으로 넣은 보고서의 점수가 생각보다 낮았다. 그때부터 &quot;자동화할 수 없을까&quot;를 고민했다.</p>
+<p>돌아보면 판단을 못해서가 아니었다. <strong>같은 일을 너무 많이 되풀이해서</strong>였다. 사진 47묶음을 옮긴다. 같은 칸을 47번 채운다. 저장했다는 알림을 47번 닫는다. 그러다 지치면 볼 것을 놓친다. 놓치면 점수가 내려간다.</p>
 <h2 id="sec6">6. 그 고민이 학교로 — 방송통신대 AI 학과, 그리고 파이썬</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-07.jpg" alt="슬라이드 7 — 그 고민이 학교로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 그 고민이 학교로</figcaption></figure>
-<p>그 고민이 <strong>방송통신대 AI 학과에 진학</strong>하는 계기가 됐다. 자동화에 관심이 가면서 자연스럽게 <strong>파이썬</strong>을 하게 됐고, 파이썬을 하면서 &quot;이건 내가 직접 만들 수 있겠다&quot;는 확신이 생겼다.</p>
-<p>지금 돌아보면 순서가 재미있다. 건축을 하다가 AI를 배운 것이 아니라, <strong>건축 업무에서 막힌 지점이 나를 AI 쪽으로 데려갔다.</strong> 배운 것을 쓸 곳이 이미 정해져 있었던 셈이다.</p>
+<p>왼쪽은 건물 평면도다. 오른쪽은 파이썬 코드다. 선이 둘을 잇는다. 도면을 그리던 사람이 코드를 배우게 된 이야기다.</p>
+<p>그 고민 때문에 <strong>방송통신대 AI 학과에 들어갔다.</strong> 자동화를 알아보다가 <strong>파이썬</strong>을 배웠다. 파이썬은 컴퓨터에게 일을 시키는 말이다. 배우다 보니 &quot;이건 내가 직접 만들 수 있겠다&quot;는 생각이 들었다.</p>
+<p>AI를 배우려고 시작한 일이 아니었다. <strong>건축 일을 하다 막혀서 AI를 배우게 됐다.</strong> 배운 것을 어디에 쓸지는 이미 정해져 있었다.</p>
 <h2 id="sec7">7. 숫자 — 사진 200장, 클릭 2,000번, 한 시간</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-08.jpg" alt="슬라이드 8 — 숫자: 사진 200장, 클릭 2,000번" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 숫자: 사진 200장, 클릭 2,000번</figcaption></figure>
-<p>이 일이 얼마나 반복인지 숫자로 보면 이렇다. 사진을 <strong>약 200장</strong> 올리려면 보고서 한 번에 <strong>클릭이 2,000번</strong> 필요했다. 사진 한 장에 열 번쯤. 그리고 <strong>자동화를 해도 계속 눌러야 해서 한 시간쯤</strong> 걸린다.</p>
-<p>이 마지막 문장이 이 프로그램의 성격을 정한다. 이 프로그램은 <strong>사람 대신 판단하는 프로그램이 아니다.</strong> 사람이 이미 정해 둔 것을, 사람 대신 <strong>빠짐없이, 같은 순서로</strong> 누르는 프로그램이다.</p>
+<p>작은 사진이 가득 깔려 있다. 그 위로 마우스 화살표가 흩어져 있다. 가운데 숫자가 2,000이다. 사진 한 장마다 열 번쯤 눌러야 했다.</p>
+<p>얼마나 되풀이하는 일이었을까. 사진 <strong>약 200장</strong>을 올리려면 보고서 한 번에 <strong>클릭이 2,000번</strong> 필요했다. 사진 한 장에 열 번쯤이다. <strong>자동화를 해도 계속 눌러야 해서 한 시간쯤</strong> 걸렸다.</p>
+<p>이 프로그램은 <strong>사람 대신 판단하지 않는다.</strong> 사람이 정해 둔 것을 <strong>빠뜨리지 않고 같은 순서로</strong> 눌러 줄 뿐이다.</p>
 <h2 id="sec8">8. 사진 분류의 두 가지 방식</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-09.jpg" alt="슬라이드 9 — 사진 분류의 두 가지 방식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 사진 분류의 두 가지 방식</figcaption></figure>
-<p>사진을 항목별로 나누는 일에도 두 가지 방식이 있었다.</p>
-<p><strong>2023년 발표 자료의 방식</strong>은 구글에서 내려받은 도구를 쓰는 것이었다. 사진을 띄워 놓고 <strong>단축키 1·2·3·4를 눌러</strong> 폴더로 보낸다. 당시에는 폴더를 가족 이름(딸·아들 등)처럼 알아보기 쉬운 이름으로 두고, 그 키에 하나씩 물려 두었다. 키 네 개로 네 갈래를 빠르게 나누는 방식이다.</p>
-<p><strong>내가 택한 방식</strong>은 조금 달랐다. 사진을 <strong>드래그앤드롭으로 소항목에 먼저 나눈다.</strong> 47개 폴더를 화면에 펼쳐 놓고, 사진을 끌어다 놓는 것이다. 키 하나로 보내는 것보다 손은 느리지만, <strong>어디로 보냈는지가 눈에 보인다.</strong></p>
+<p>왼쪽은 숫자 키 네 개다. 누르면 폴더 네 곳으로 간다. 오른쪽은 사진을 끌어다 놓는 모습이다. 주황 화살표가 어디로 가는지 눈에 보인다.</p>
+<p>사진을 항목별로 나누는 방법도 두 가지였다.</p>
+<p><strong>2023년 발표 자료의 방법</strong>은 구글에서 내려받은 도구를 썼다. 사진을 띄워 놓고 <strong>1·2·3·4 키를 누르면</strong> 폴더로 간다. 폴더는 딸, 아들처럼 가족 이름으로 지었다. 알아보기 쉽게 하려고 그랬다. 키 네 개로 네 곳에 빠르게 나눈다.</p>
+<p><strong>내가 고른 방법</strong>은 다르다. 사진을 <strong>마우스로 끌어다 항목 폴더에 먼저 넣는다.</strong> 폴더 47개를 펼쳐 놓고 하나씩 놓는다. 키를 누르는 것보다 느리다. 대신 <strong>어디에 넣었는지 눈에 보인다.</strong></p>
 <h2 id="sec9">9. 휴먼 에러 — 데이터가 안 차도 보고서를 썼다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-10.jpg" alt="슬라이드 10 — 휴먼 에러" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 휴먼 에러</figcaption></figure>
-<p>문제는 그다음이었다. 예전에는 <strong>데이터가 다 차면 보고서를 쓰고, 안 차도 보고서를 썼다.</strong> 마감이 있으니까. 빈 폴더를 남겨 둔 채로 보고서를 넘기면, 그 항목은 사진 없이 문장만 있는 보고서가 된다.</p>
-<p>그 사이에 <strong>휴먼 에러</strong>가 생기고 <strong>감점</strong>을 받았다. 사진은 많은데 엉뚱한 폴더에 들어가 있거나, 폴더는 비었는데 보고서에는 &quot;양호&quot;라고 적혀 있는 식이다. 47개를 눈으로 다시 확인하지 않으면 알 수 없는 종류의 실수다.</p>
+<p>왼쪽 폴더는 비어 있다. 오른쪽 보고서는 다 쓴 모습이다. 가운데에 큰 ×표가 있다. 둘이 맞지 않는데도 보고서를 냈다는 뜻이다.</p>
+<p>문제는 그다음이었다. 예전에는 <strong>사진이 다 차면 보고서를 썼다. 다 차지 않아도 썼다.</strong> 마감이 있어서였다. 폴더를 비워 둔 채 보고서를 넘기면 그 항목에는 사진 없이 글만 남는다.</p>
+<p>그러다 <strong>사람이 하는 실수</strong>가 생기고 <strong>점수가 깎였다.</strong> 사진은 많은데 엉뚱한 폴더에 있다. 폴더는 비었는데 보고서에는 &quot;양호&quot;라고 적혀 있다. 47개를 눈으로 다시 보지 않으면 알 수 없는 실수다.</p>
 <h2 id="sec10">10. 원칙 — 세팅 먼저, 입력 나중</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-11.jpg" alt="슬라이드 11 — 원칙: 세팅 먼저, 입력 나중" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 원칙: 세팅 먼저, 입력 나중</figcaption></figure>
-<p>입력 시간이 줄어든 사실과 실제 검토 결과가 정확한지를 따로 본다. 자동으로 채운 항목을 엑셀과 보고서 화면에서 대조한다.</p>
-<p>그래서 순서를 바꿨다. <strong>&quot;세팅을 먼저 다 한 다음에 입력한다.&quot;</strong> 사진 분류가 끝나고, 엑셀 표가 다 채워진 다음에야 시스템 창을 연다. 이 순서를 지키면 빈 폴더를 들고 보고서를 쓰는 일이 없어진다.</p>
-<p>보고서는 계량평가와 정성평가로 나뉜다. 사진을 올린 뒤, <strong>정성평가(위반인지·도면이 있는지 등)는 사람이 먼저 판단하고 클릭</strong>해야 한다. 이 부분은 지금도 사람 몫이다. 프로그램이 대신하는 것은 그 판단을 <strong>옮겨 적는 일</strong>이다.</p>
-<p>⑪편에서 이 두 엑셀을 한 장씩 펼쳐 보겠다. 47개 폴더를 어떻게 짝지었는지, 보고서 표가 왜 3줄씩 묶여 있는지가 이 원칙의 실제 모습이다.</p>
+<p>왼쪽 톱니바퀴가 준비다. 다 맞물려야 벨트가 움직인다. 그다음 오른쪽에서 보고서가 들어간다. 준비를 건너뛰고 오른쪽부터 갈 수는 없다.</p>
+<p>빨라진 것과 맞게 들어간 것은 다르다. 프로그램이 채운 뒤에도 엑셀과 보고서 화면을 맞춰 본다.</p>
+<p>그래서 순서를 바꿨다. <strong>&quot;세팅을 먼저 다 한 다음에 입력한다.&quot;</strong> 사진을 다 나누고 엑셀을 다 채운다. 그다음에 시스템을 연다. 이렇게 하면 빈 폴더를 두고 보고서를 쓰는 일이 없다.</p>
+<p>보고서에는 두 가지 평가가 있다. 계량평가는 점수로 매긴다. 정성평가는 법을 어겼는지, 도면이 있는지 따져 본다. 사진을 올린 뒤 <strong>정성평가는 사람이 먼저 판단하고 눌러야</strong> 한다. 지금도 사람이 한다. 프로그램은 그 판단을 <strong>옮겨 적는다.</strong></p>
+<p>⑪편에서 엑셀 두 개를 펼쳐 보겠다. 폴더 47개를 어떻게 짝지었는지, 표가 왜 3줄씩 묶여 있는지 볼 수 있다.</p>
 <h2 id="sec11">11. 프로그램은 어떻게 움직이나 — 미리 보기</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-09-inspection-automation-origin/slide-12.jpg" alt="슬라이드 12 — 정리: 프로그램이 한 일과 사람이 한 일" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 프로그램이 한 일과 사람이 한 일</figcaption></figure>
-<p>마지막으로 프로그램이 하는 일을 한 줄로 적어 두겠다. <strong>파이썬이 셀레니움으로 크롬을 열고, 로그인한 뒤, 보고서 시작점을 눌러 47개 항목을 순차로 입력한다.</strong> 사람은 로그인과 시작점까지만 하면 된다.</p>
-<p>시연 동영상도 있다. 설치 안내 페이지에 사진 분류와 생애이력, 두 편이 올라가 있다.</p>
-<p>프로그램 폴더 이름에 붙은 날짜는 260707, 엑셀 두 개에 붙은 날짜는 260722이다. 그 사이에 만든 것이고, 그 뒤로도 손을 봤다. 폴더 안 <code>logs</code>에는 2026년 6월 29일부터 실행 기록이 남아 있다. 그 기록 한 건을 ⑫편에서 그대로 읽어 보겠다.</p>
-<p>한 가지는 미리 밝혀 두겠다. <strong>36분은 로그에 남은 '입력' 구간이다.</strong> 그 전에 현장 사진을 고르고 엑셀 표를 채우는 시간은 따로 든다. 자동화가 없앤 것은 일주일 전체가 아니라, 그중 <strong>시스템 앞에 앉아 있던 시간</strong>이다. 그래도 그 시간이 사라지고 나니, 남은 시간을 엑셀을 더 잘 쓰는 데 쓸 수 있게 됐다.</p>
+<p>왼쪽은 사람이 채운 엑셀이다. 가운데 시계가 36분이다. 오른쪽은 프로그램이다. 오전 9시 43분에 시작해 10시 19분에 끝났다. 그동안 사진을 165번 저장했다.</p>
+<p>프로그램이 하는 일을 한 줄로 적으면 이렇다. <strong>파이썬이 셀레니움으로 크롬을 열고, 로그인한 뒤, 보고서 시작점을 눌러 47개 항목을 차례로 넣는다.</strong> 셀레니움은 인터넷 창을 사람 대신 눌러 주는 도구다. 사람은 로그인하고 시작점을 누르는 데까지만 한다.</p>
+<p>돌아가는 영상도 있다. 설치 안내 페이지에 사진 분류와 생애이력, 두 편을 올려 두었다.</p>
+<p>프로그램 폴더에는 260707이라는 날짜가 붙어 있다. 엑셀 두 개에는 260722가 붙어 있다. 그 사이에 만들었고 그 뒤에도 고쳤다. <code>logs</code> 폴더에는 2026년 6월 29일부터 일한 기록이 남아 있다. ⑫편에서 그 가운데 한 건을 읽어 본다.</p>
+<p>하나는 미리 밝혀 둔다. <strong>36분은 기록에 남은 '입력' 시간이다.</strong> 사진을 고르고 엑셀을 채우는 시간은 따로 든다. 일주일이 모두 사라진 것이 아니다. 그 가운데 <strong>시스템 앞에 앉아 누르던 시간</strong>이 사라졌다. 그 시간에 엑셀을 더 꼼꼼히 쓸 수 있게 됐다.</p>
 <h2 id="sec12">12. 다음 세 편</h2>
-<ul><li><strong>⑩편 — 설치</strong>: 다운로드 다섯 개, 압축 풀기, 추가 프로그램 두 개(SeleniumBasic 필수·ChromeSetup 선택), 그리고 검은 창이 켜졌다 꺼질 때의 해결법.</li><li><strong>⑪편 — 엑셀 두 개</strong>: 생애이력 자동화 엑셀과 사진분류 자동화 엑셀. 47행과 142행이 어떻게 짝을 이루는지.</li><li><strong>⑫편 — 프로그램 실행</strong>: 셀레니움이 크롬을 열고, 47개 창을 열고, 사진마다 메모를 저장하고, 마지막에 전체저장을 누르는 36분.</li></ul>
+<ul><li><strong>⑩편, 설치</strong>: 내려받을 것 다섯 개, 압축 풀기, 더 깔 프로그램 두 개(SeleniumBasic 필수·ChromeSetup 선택), 검은 창이 켜졌다 꺼질 때 할 일.</li><li><strong>⑪편, 엑셀 두 개</strong>: 생애이력 엑셀과 사진분류 엑셀. 47행과 142행이 어떻게 짝을 이루는지.</li><li><strong>⑫편, 실행</strong>: 크롬이 열리고 창 47개가 열린다. 사진마다 메모를 저장하고 마지막에 전체저장을 누른다. 그 36분을 본다.</li></ul>
 <hr />
-<p><em>이 글은 프로그램 폴더의 <code>config.json</code>·<code>scenario.json</code>·<code>NOTICE.txt</code>·<code>logs</code>와, 내려받은 엑셀 두 개·보고서 양식, 그리고 안내 페이지의 문구에서 확인한 내용만 적었다. 47개 항목과 묶음별 개수, 142행은 보고서 양식 파일에서, 사진 저장 165번과 36분은 2026년 6월 29일 실행 로그에서 확인했다. 제작 동기와 그 사이의 판단은 내가 직접 말한 것을 표현만 다듬어 적었고, 원문에 없는 수치·날짜·법령 조문은 만들지 않았다. 실제 건축물명·주소·계약금액은 넣지 않았다.</em></p>
+<p><em>이 글은 프로그램 폴더의 <code>config.json</code>·<code>scenario.json</code>·<code>NOTICE.txt</code>·<code>logs</code>, 내려받은 엑셀 두 개와 보고서 양식, 안내 페이지에서 확인한 것만 적었다. 47개 항목과 묶음별 개수, 142행은 보고서 양식에서 봤다. 사진 저장 165번과 36분은 2026년 6월 29일 기록에서 봤다. 왜 만들었는지는 내가 직접 말한 것을 다듬어 적었다. 원문에 없는 수치·날짜·법령 조문은 만들지 않았다. 실제 건물 이름·주소·계약금액은 넣지 않았다.</em></p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/ai-practice-08-quantitative-eval/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[AI 실무 ⑧] 아무 사진도 없이 A등급이 나왔다 — 47개 항목 계량평가 앱에서 이름이 판정을 이긴 이유</span></span></a>

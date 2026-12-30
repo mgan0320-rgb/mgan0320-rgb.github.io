@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑪] 세팅 먼저, 입력 나중 — 자동화를 떠받치는 엑셀 두 개 | 미지안 건축사사무소</title>
-<meta name="description" content="자동화 프로그램을 열기 전에 두 엑셀 파일을 준비해야 한다. 여기서 항목 이름이나 칸이 어긋나면 뒤의 보고서 입력도 틀어진다." />
+<meta name="description" content="프로그램을 켜기 전에 엑셀부터 채운다. 하나는 사진을 47개 폴더로 나눈다. 다른 하나는 프로그램을 부른다. 보고서 양식에는 글을 쓴다...." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-11-two-excels/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑪] 세팅 먼저, 입력 나중 — 자동화를 떠받치는 엑셀 두 개 | 미지안 건축사사무소" />
-<meta property="og:description" content="자동화 프로그램을 열기 전에 두 엑셀 파일을 준비해야 한다. 여기서 항목 이름이나 칸이 어긋나면 뒤의 보고서 입력도 틀어진다." />
+<meta property="og:description" content="프로그램을 켜기 전에 엑셀부터 채운다. 하나는 사진을 47개 폴더로 나눈다. 다른 하나는 프로그램을 부른다. 보고서 양식에는 글을 쓴다...." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-11-two-excels/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-11-two-excels/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑪] 세팅 먼저, 입력 나중 — 자동화를 떠받치는 엑셀 두 개 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="자동화 프로그램을 열기 전에 두 엑셀 파일을 준비해야 한다. 여기서 항목 이름이나 칸이 어긋나면 뒤의 보고서 입력도 틀어진다." />
+<meta name="twitter:description" content="프로그램을 켜기 전에 엑셀부터 채운다. 하나는 사진을 47개 폴더로 나눈다. 다른 하나는 프로그램을 부른다. 보고서 양식에는 글을 쓴다...." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-11-two-excels/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,83 +43,96 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-13">2026. 12. 13.</time></p>
       <h1 class="post-title">[AI 실무 ⑪] 세팅 먼저, 입력 나중 — 자동화를 떠받치는 엑셀 두 개</h1>
-      
-      <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">프로그램을 켜기 전에 엑셀부터 채운다. 하나는 사진을 47개 폴더로 나눈다. 다른 하나는 프로그램을 부른다. 보고서 양식에는 글을 쓴다. 표가 비어 있으면 빈 보고서가 나온다.</p>
+      <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 엑셀 두 개, 역할이 다르다</a></li><li><a href="#sec2">2. 사진분류 엑셀 — 다섯 열</a></li><li><a href="#sec3">3. 47행의 폴더 이름</a></li><li><a href="#sec4">4. 사진분류 실행 — 폴더 두 개를 고른다</a></li><li><a href="#sec5">5. 이름을 정하는 일</a></li><li><a href="#sec6">6. 그 이름이 시스템의 사진 설명이 된다</a></li><li><a href="#sec7">7. 보고서 양식 — 142행의 구조</a></li><li><a href="#sec8">8. 세 줄이 세 칸으로</a></li><li><a href="#sec9">9. 항목명이 열쇠다</a></li><li><a href="#sec10">10. 생애이력 엑셀 — 노란 버튼과 세 칸</a></li><li><a href="#sec11">11. 순서 — 사진 먼저, 표 다음, 시스템 마지막</a></li><li><a href="#sec12">12. 정리 — 세팅이 곧 보고서</a></li></ol></nav>
       <div class="post-body">
-        <p>자동화 프로그램을 열기 전에 두 엑셀 파일을 준비해야 한다. 여기서 항목 이름이나 칸이 어긋나면 뒤의 보고서 입력도 틀어진다.</p>
+        <p>프로그램은 깔았다. 이제 버튼을 누르면 될까. 아직 아니다. 사진이 폴더에 들어 있어야 한다. 표에 글이 채워져 있어야 한다. 비어 있으면 프로그램은 빈 채로 넣는다. 그래서 엑셀부터 연다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/cover.jpg" alt="표지 — 세팅 먼저, 입력 나중" loading="lazy" decoding="async" /></button><figcaption>표지 — 세팅 먼저, 입력 나중</figcaption></figure>
+<p>표가 두 개다. 왼쪽 사진분류 엑셀은 47행이고 오른쪽 보고서 양식은 142행이다. 줄 수가 다른 까닭은 한 항목이 오른쪽에서 세 줄을 쓰기 때문이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-01.jpg" alt="슬라이드 1 — 표지 — 세팅 먼저, 입력 나중" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 세팅 먼저, 입력 나중</figcaption></figure>
-<p>⑩편까지는 프로그램을 놓는 일이었다. 이번 편은 그 프로그램에 <strong>무엇을 먹일지</strong>다. 파일은 엑셀 두 개와 보고서 양식 한 장, 셋이다. 이름은 비슷하지만 역할이 전혀 다르다.</p>
-<ul><li><strong>사진분류 자동화 엑셀</strong> — 사진을 47개 폴더로 나누고 이름을 바꾼다.</li><li><strong>생애이력 자동화 엑셀</strong> — 프로그램을 부르고, 파일 세 개를 지정한다.</li><li><strong>보고서 양식</strong> — 항목마다 시스템에 넣을 문장을 담는다.</li></ul>
-<p>세 파일 모두 이 글에서 바로 내려받을 수 있다. 엑셀의 아이디·비밀번호 칸에는 배포용 공용 계정이 미리 들어 있다. 그대로 두고 쓰면 되고, 이 계정은 구글 시트의 허용 목록을 조회하고 사용 기록을 남기는 데 쓰인다.</p>
-<p><strong><a href="/assets/files/inspection-photoclass-macro.xlsm">사진분류 자동화 엑셀 내려받기 (XLSM, 33KB)</a></strong> — 「사진분류」 버튼이 든 엑셀. 아이디·비밀번호 칸(D1·D2)에 공용 계정이 들어 있다.</p>
-<p><strong><a href="/assets/files/inspection-lifecycle-macro.xlsm">생애이력 자동화 엑셀 내려받기 (XLSM, 32KB)</a></strong> — 「자동입력 / 실행」 버튼이 든 엑셀. 아이디·비밀번호 칸(C14·C15)에 공용 계정이 들어 있다.</p>
-<p><strong><a href="/assets/files/inspection-report-template.xlsx">보고서 양식 내려받기 (XLSX, 26KB)</a></strong> — 항목 47개 × 3줄, 142행짜리 표.</p>
+<p>왼쪽이 준비하는 엑셀이고 오른쪽이 넣는 엑셀이다. 주황 선이 왼쪽에서 오른쪽으로 간다. 왼쪽을 먼저 채워야 오른쪽이 일한다.</p>
+<p>⑩편에서는 프로그램을 깔았다. 이번에는 프로그램에 <strong>무엇을 넣어 줄지</strong> 이야기한다. 파일은 셋이다. 이름은 비슷하지만 하는 일이 다르다.</p>
+<ul><li><strong>사진분류 자동화 엑셀</strong>: 사진을 47개 폴더로 나누고 이름을 바꾼다.</li><li><strong>생애이력 자동화 엑셀</strong>: 프로그램을 부르고 파일이 어디 있는지 알려 준다.</li><li><strong>보고서 양식</strong>: 항목마다 시스템에 넣을 글을 쓴다.</li></ul>
+<p>셋 다 이 글에서 바로 받을 수 있다. 엑셀의 아이디·비밀번호 칸에는 함께 쓰는 계정이 미리 들어 있다. 그대로 두면 된다. 이 계정으로 구글 시트에서 쓸 수 있는 사람인지 확인하고 쓴 기록을 남긴다.</p>
+<p><strong><a href="/assets/files/inspection-photoclass-macro.xlsm">사진분류 자동화 엑셀 내려받기 (XLSM, 33KB)</a></strong>: 「사진분류」 버튼이 있다. 아이디·비밀번호 칸(D1·D2)에 함께 쓰는 계정이 들어 있다.</p>
+<p><strong><a href="/assets/files/inspection-lifecycle-macro.xlsm">생애이력 자동화 엑셀 내려받기 (XLSM, 32KB)</a></strong>: 「자동입력 / 실행」 버튼이 있다. 아이디·비밀번호 칸(C14·C15)에 함께 쓰는 계정이 들어 있다.</p>
+<p><strong><a href="/assets/files/inspection-report-template.xlsx">보고서 양식 내려받기 (XLSX, 26KB)</a></strong>: 항목 47개 × 3줄, 142행짜리 표다.</p>
 <h2 id="sec1">1. 엑셀 두 개, 역할이 다르다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-02.jpg" alt="슬라이드 2 — 엑셀 두 개, 역할이 다르다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 엑셀 두 개, 역할이 다르다</figcaption></figure>
-<p>두 엑셀 모두 매크로가 들어 있다. 그래서 파일 확장자가 <code>.xlsm</code>이다. 매크로가 하는 일은 다르다.</p>
+<p>파일 셋을 위에서부터 본다. 맨 위는 사진을 폴더로 보낸다. 가운데는 프로그램을 켠다. 맨 아래는 글을 담는다.</p>
+<p>두 엑셀에는 모두 매크로가 있다. 매크로는 엑셀이 정해진 일을 스스로 하게 만든 것이다. 그래서 파일 이름이 <code>.xlsm</code>으로 끝난다. 하는 일은 서로 다르다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>파일</th><th>버튼</th><th>매크로가 하는 일</th></tr></thead><tbody><tr><td>사진분류 자동화 엑셀</td><td>「사진분류」</td><td>원본 폴더의 사진을 골라 47개 폴더로 복사하고 이름을 바꾼다</td></tr><tr><td>생애이력 자동화 엑셀</td><td>「자동입력 / 실행」</td><td>프로그램을 부르고, 실행 파일·보고서·사진 폴더를 넘긴다</td></tr></tbody></table></div>
 <h2 id="sec2">2. 사진분류 엑셀 — 다섯 열</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-03.jpg" alt="슬라이드 3 — 사진분류 엑셀: 다섯 열" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 사진분류 엑셀: 다섯 열</figcaption></figure>
-<p>시트는 한 장이다. 열은 다섯이다.</p>
+<p>다섯 열 가운데 A열만 주황색이다. 폴더 이름이 여기 있다. A, B, C는 사람이 적고 D, E는 매크로가 채운다.</p>
+<p>시트는 한 장이고 열은 다섯 개다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>열</th><th>머리글</th><th>무엇을 적나</th></tr></thead><tbody><tr><td>A</td><td>폴더이름</td><td>47개 소항목 이름</td></tr><tr><td>B</td><td>파일명</td><td>원본 사진 이름에서 찾을 글자</td></tr><tr><td>C</td><td>변경파일명</td><td>폴더에 넣을 때 붙일 이름</td></tr><tr><td>D</td><td>작업결과</td><td>매크로가 채운다 (<code>복사완료</code>)</td></tr><tr><td>E</td><td>복사된 경로</td><td>매크로가 채운다</td></tr></tbody></table></div>
-<p>A열부터 47줄이다. 머리글 아래에 <code>1-1대지의조경</code>부터 <code>5-10지하층</code>까지 한 줄씩 들어 있다.</p>
+<p>A열은 47줄이다. <code>1-1대지의조경</code>부터 <code>5-10지하층</code>까지 한 줄에 하나씩 있다.</p>
 <h2 id="sec3">3. 47행의 폴더 이름</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-04.jpg" alt="슬라이드 4 — 47행의 폴더 이름" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 47행의 폴더 이름</figcaption></figure>
-<p>폴더 이름은 매뉴얼의 항목 번호와 이름을 붙여 만든다. <code>1-1대지의조경</code>, <code>1-6건폐율</code>, <code>2-1급수성능</code>, <code>5-4방화구획</code>, <code>5-10지하층</code> 같은 식이다.</p>
+<p>오른쪽 숫자를 보자. 17, 9, 2, 9, 10을 더하면 47이다. 가운데 표의 항목 이름은 묶음과 맞지 않게 그려진 곳이 있다. 이름은 아래 표를 보면 된다.</p>
+<p>폴더 이름은 매뉴얼의 번호와 이름을 붙여 만든다. <code>1-1대지의조경</code>, <code>1-6건폐율</code>, <code>2-1급수성능</code>, <code>5-4방화구획</code>, <code>5-10지하층</code>처럼 쓴다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>묶음</th><th>폴더 수</th><th>예</th></tr></thead><tbody><tr><td>1. 법규유지</td><td>17</td><td><code>1-1대지의조경</code>, <code>1-16세부기준1</code>, <code>1-16세부기준2</code></td></tr><tr><td>2. 기능유지</td><td>9</td><td><code>2-1급수성능</code>, <code>2-9승강기성능</code></td></tr><tr><td>3. 에너지 및 친환경</td><td>2</td><td><code>3-1건물에너지</code>, <code>3-2인증여부</code></td></tr><tr><td>4. 구조안전</td><td>9</td><td><code>4-3지반침하</code>, <code>4-5구조육안점검</code></td></tr><tr><td>5. 화재안전</td><td>10</td><td><code>5-1실내피난성능</code>, <code>5-10지하층</code></td></tr><tr><td><strong>합계</strong></td><td><strong>47</strong></td><td></td></tr></tbody></table></div>
-<p>눈에 걸리는 것이 하나 있다. <strong><code>1-16</code>이 두 줄</strong>이다. 세부기준1과 세부기준2. 매뉴얼의 한 항목이 두 줄로 나뉜 자리이고, 폴더도 두 개로 나뉜다. ⑥⑦편에서 이 중복이 만든 작은 사고를 적었는데, 이 표에서는 처음부터 두 이름을 다르게 적어 두었다.</p>
+<p>눈에 걸리는 것이 하나 있다. <strong><code>1-16</code>이 두 줄</strong>이다. 세부기준1과 세부기준2다. 매뉴얼의 한 항목을 둘로 나눈 자리라 폴더도 두 개다. ⑦편에서 이것 때문에 폴더 하나가 비었던 일을 적었다. 이 표에는 처음부터 이름을 다르게 적어 두었다.</p>
 <h2 id="sec4">4. 사진분류 실행 — 폴더 두 개를 고른다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-05.jpg" alt="슬라이드 5 — 사진분류 실행: 폴더 두 개를 고른다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 사진분류 실행: 폴더 두 개를 고른다</figcaption></figure>
-<p>「사진분류」 버튼을 누르면 창이 두 번 뜬다. <strong>현장사진 폴더</strong>와 <strong>저장할 상위폴더</strong>이다. 첫 번째에서 원본 사진이 든 폴더를, 두 번째에서 47개 폴더를 만들 위치를 고른다.</p>
-<p>끝나면 D열에 <code>복사완료</code>, E열에 복사된 경로가 채워진다. 그리고 안내가 하나 뜬다. <em>&quot;선택한 폴더로 총 N번의 사진 복사가 완료되었습니다!&quot;</em></p>
-<p>여기서 중요한 것은 <strong>복사</strong>라는 점이다. 원본 사진은 그대로 남는다. 분류를 두 번 해도 사진이 사라지지 않는다.</p>
+<p>가운데가 원본 사진 폴더다. 거기서 주황 선이 47개 폴더로 퍼진다. 원본은 그 자리에 그대로 있다.</p>
+<p>「사진분류」 버튼을 누르면 창이 두 번 뜬다. 처음은 <strong>현장사진 폴더</strong>다. 찍어 온 사진이 있는 곳을 고른다. 다음은 <strong>저장할 상위폴더</strong>다. 47개 폴더를 만들 곳을 고른다.</p>
+<p>끝나면 D열에 <code>복사완료</code>가 찬다. E열에는 어디로 갔는지가 찬다. 안내도 뜬다. <em>&quot;선택한 폴더로 총 N번의 사진 복사가 완료되었습니다!&quot;</em></p>
+<p>옮기는 것이 아니라 <strong>복사</strong>한다. 원본 사진은 그대로 남는다. 두 번 해도 사진이 사라지지 않는다.</p>
 <h2 id="sec5">5. 이름을 정하는 일</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-06.jpg" alt="슬라이드 6 — 이름을 정하는 일" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 이름을 정하는 일</figcaption></figure>
-<p>B열에는 원본 사진에서 <strong>찾을 글자</strong>를 적는다. 두 가지 방법이 있다.</p>
-<ul><li><strong>파일명 뒷4자리</strong> — 예를 들어 <code>2052</code>. 사진 이름이 <code>20240430_102052.jpg</code>라면 끝 네 글자가 겹친다.</li><li><strong>한글 파일 이름 전체</strong> — <code>건축물대장</code>, <code>토지이용계획</code>처럼 이름 자체로 구분되는 사진.</li></ul>
-<p>C열은 <strong>변경파일명</strong>이다. 폴더에 넣을 때 붙일 이름이다. 사진 한 장에 이름 하나, 규칙은 표에 적힌 그대로다.</p>
+<p>가위가 파일 이름의 끝 네 글자를 자른다. 2052다. 이 네 글자로 사진을 찾는다. 이름이 한글이면 자르지 않고 그대로 쓴다.</p>
+<p>B열에는 원본 사진 이름에서 <strong>찾을 글자</strong>를 적는다. 방법은 두 가지다.</p>
+<ul><li><strong>이름 뒤 4자리</strong>: 예를 들어 <code>2052</code>라고 적는다. <code>20240430_102052.jpg</code>의 끝 네 글자와 같다.</li><li><strong>한글 이름 전체</strong>: <code>건축물대장</code>, <code>토지이용계획</code>처럼 이름만 보고 아는 사진에 쓴다.</li></ul>
+<p>C열은 <strong>변경파일명</strong>이다. 폴더에 넣을 때 붙일 새 이름이다. 사진 한 장에 이름 하나를 적는다.</p>
 <h2 id="sec6">6. 그 이름이 시스템의 사진 설명이 된다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-07.jpg" alt="슬라이드 7 — 그 이름이 시스템의 사진 설명이 된다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 그 이름이 시스템의 사진 설명이 된다</figcaption></figure>
-<p>여기서 두 엑셀이 만난다. ⑫편에서 자세히 쓰겠지만, 프로그램은 사진을 올릴 때 <strong>파일 이름에서 확장자를 떼어 메모로 저장</strong>한다. <code>대지의조경.jpg</code>를 올리면 그 사진의 설명이 <code>대지의조경</code>이 된다.</p>
-<p>즉 C열에 적은 이름이 <strong>시스템에 보이는 사진 설명</strong>이 된다. 이름을 대충 붙이면 설명도 대충 남는다. 이름을 정하는 일이 곧 설명을 쓰는 일이다.</p>
+<p>가위가 이번에는 <code>.jpg</code>를 자른다. 남은 이름이 압정으로 사진에 붙는다. 이것이 시스템에서 보이는 사진 설명이다.</p>
+<p>여기서 적은 이름이 뒤에서 또 쓰인다. 프로그램은 사진을 올릴 때 <strong>파일 이름에서 <code>.jpg</code>를 떼고 메모로 저장</strong>한다. <code>대지의조경.jpg</code>를 올리면 사진 설명이 <code>대지의조경</code>이 된다.</p>
+<p>C열에 적은 이름이 <strong>시스템에 보이는 사진 설명</strong>이다. 이름을 대충 지으면 설명도 대충 남는다. 그러니 이름을 지을 때 설명을 쓴다고 생각한다.</p>
 <h2 id="sec7">7. 보고서 양식 — 142행의 구조</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-08.jpg" alt="슬라이드 8 — 보고서 양식: 142행의 구조" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 보고서 양식: 142행의 구조</figcaption></figure>
-<p>③ 보고서 양식은 표가 크다. <strong>머리글 1행 + 47개 항목 × 3줄 = 142행</strong>이다. 한 항목이 세 줄을 차지한다.</p>
+<p>주황 테두리 안에 세 줄이 있다. 한 항목이 쓰는 자리다. 이 묶음이 47번 이어지고 맨 위에 머리글이 한 줄 있다.</p>
+<p>보고서 양식은 표가 길다. <strong>머리글 1행 + 47개 항목 × 3줄 = 142행</strong>이다. 한 항목이 세 줄을 쓴다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>열</th><th>무엇</th></tr></thead><tbody><tr><td>C</td><td>항목번호 (<code>1.1.1</code> ~ <code>5.3.4</code>)</td></tr><tr><td>D</td><td>항목명 (<code>대지의 조경</code>, <code>옥상의 조경</code> …)</td></tr><tr><td>E</td><td>그 줄의 이름 — 개선사항(위법) / 성능개선사항 / 비고</td></tr><tr><td>F</td><td>내용 (F~O열 병합)</td></tr><tr><td>P</td><td>근거 및 관련 법령 (P~Y열 병합)</td></tr></tbody></table></div>
-<p>세 줄의 E열에는 차례로 <strong>개선사항(위법)</strong>, <strong>성능개선사항</strong>, <strong>비고</strong>가 적혀 있다. 이 세 줄이 시스템 창의 세 칸과 그대로 대응한다.</p>
+<p>E열을 위에서부터 읽으면 <strong>개선사항(위법)</strong>, <strong>성능개선사항</strong>, <strong>비고</strong>다. 시스템 창에도 똑같이 세 칸이 있다.</p>
 <h2 id="sec8">8. 세 줄이 세 칸으로</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-09.jpg" alt="슬라이드 9 — 세 줄이 세 칸으로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 세 줄이 세 칸으로</figcaption></figure>
-<p>프로그램의 설정 파일에는 이 대응이 그대로 적혀 있다. 항목명을 찾은 다음,</p>
-<ul><li>F열 첫 줄 → <strong>개선사항(위법)</strong> 칸</li><li>F열 둘째 줄 → <strong>성능개선사항</strong> 칸</li><li>F열 셋째 줄 → <strong>비고</strong> 칸</li><li>P열 → <strong>근거 및 관련 법령</strong> 칸</li></ul>
-<p>표를 예쁘게 만드는 것이 목적이 아니다. <strong>표의 줄 순서가 시스템 창의 칸 순서와 같아야</strong> 프로그램이 헷갈리지 않는다. 그래서 3줄이 고정이다.</p>
+<p>왼쪽 엑셀의 세 줄이 오른쪽 창의 세 칸으로 곧게 간다. 화살표가 서로 엇갈리지 않는다. 순서가 같기 때문이다.</p>
+<p>프로그램은 항목 이름을 찾은 다음 이렇게 넣는다.</p>
+<ul><li>F열 첫 줄은 <strong>개선사항(위법)</strong> 칸으로</li><li>F열 둘째 줄은 <strong>성능개선사항</strong> 칸으로</li><li>F열 셋째 줄은 <strong>비고</strong> 칸으로</li><li>P열은 <strong>근거 및 관련 법령</strong> 칸으로</li></ul>
+<p>표를 예쁘게 하려고 세 줄로 만든 것이 아니다. <strong>표의 줄 순서와 시스템의 칸 순서가 같아야</strong> 프로그램이 헷갈리지 않는다. 그래서 세 줄을 바꾸지 않는다.</p>
 <h2 id="sec9">9. 항목명이 열쇠다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-10.jpg" alt="슬라이드 10 — 항목명이 열쇠다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 항목명이 열쇠다</figcaption></figure>
-<p>프로그램이 시스템 창을 찾는 방법은 하나다. <strong>D열의 항목명</strong>으로 찾는다. 예를 들어 창 안의 항목명 칸에 <code>대지의 조경</code>이 떠 있으면, 표에서 <code>대지의 조경</code> 줄을 찾아 그 아래 세 줄을 읽는다.</p>
-<p>그런데 D열은 세 줄에 걸쳐 <strong>병합</strong>되어 있어서, 이름이 첫 줄에만 있다. 그래서 프로그램은 이름이 빈 칸을 만나면 <strong>위에서 아래로 채워 읽는다.</strong> 병합을 풀지 않아도 되는 이유다.</p>
+<p>왼쪽 큰 칸이 세 줄을 합친 항목 이름이다. 이름은 하나인데 오른쪽 세 칸을 모두 채운다. 이 이름을 보고 어느 창인지 안다.</p>
+<p>프로그램은 표에서 어디를 읽을지 어떻게 알까. <strong>D열의 항목명</strong>을 본다. 시스템 창에 <code>대지의 조경</code>이 떠 있으면 표에서도 <code>대지의 조경</code>을 찾는다. 그리고 그 세 줄을 읽는다.</p>
+<p>D열은 세 줄이 한 칸으로 <strong>합쳐져</strong> 있다. 컴퓨터가 보면 이름은 첫 줄에만 있고 아래 두 줄은 비어 있다. 그래서 빈 칸을 만나면 <strong>위의 이름을 그대로 이어서 읽게</strong> 했다. 합친 칸을 풀지 않아도 된다.</p>
 <h2 id="sec10">10. 생애이력 엑셀 — 노란 버튼과 세 칸</h2>
-<p>엑셀의 열과 기준 항목을 원래 양식에 대조한 뒤 시험 입력한다. 입력되지 않은 칸을 사람 대신 추정해 채우지 않게 설정한다.</p>
-<p>② 생애이력 엑셀은 표가 아니라 <strong>작업대</strong>이다. 시트 맨 위에 한 줄이 적혀 있다. <strong>&quot;노란색 칸 이동 금지&quot;</strong>. 매크로가 읽는 자리라서 옮기면 안 된다.</p>
+<p>엑셀을 채웠으면 원래 양식과 맞춰 보고 먼저 시험해 본다. 비어 있는 칸은 비어 있는 채로 둔다. 프로그램이 짐작해서 채우지 않게 한다.</p>
+<p>② 생애이력 엑셀은 글을 쓰는 표가 아니다. 프로그램을 켜는 <strong>스위치</strong>다. 맨 위에 <strong>&quot;노란색 칸 이동 금지&quot;</strong> 라고 적혀 있다. 매크로가 그 자리를 읽기 때문이다.</p>
 <p>그 아래에 세 줄이 있다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>줄</th><th>이름</th><th>옆 칸</th></tr></thead><tbody><tr><td>7</td><td>실행 파일</td><td><code>BLCM.exe</code>의 위치 — &quot;실행 파일이 있는곳 클릭&quot;</td></tr><tr><td>8</td><td>보고서 파일</td><td>보고서 양식의 위치 — &quot;보고서 파일이 있는곳 클릭&quot;</td></tr><tr><td>9</td><td>사진 파일</td><td>사진 폴더의 위치 — &quot;사진인 폴더가 있는곳 클릭&quot;</td></tr></tbody></table></div>
-<p>「자동입력 / 실행」을 누르면 이 세 자리를 차례로 묻고, 고른 경로가 C열에 적힌다. 다음에 다시 실행할 때는 이 경로를 그대로 쓴다. ⑫편의 시작이 이 버튼이다.</p>
+<p>「자동입력 / 실행」을 누르면 세 가지가 어디 있는지 차례로 묻는다. 고르면 C열에 적힌다. 다음에는 적힌 것을 그대로 쓴다. ⑫편은 이 버튼을 누르는 데서 시작한다.</p>
 <h2 id="sec11">11. 순서 — 사진 먼저, 표 다음, 시스템 마지막</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-11.jpg" alt="슬라이드 11 — 순서: 사진 먼저, 표 다음, 시스템 마지막" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 순서: 사진 먼저, 표 다음, 시스템 마지막</figcaption></figure>
-<p>⑨편에서 적은 원칙이 여기서 구체적인 순서가 된다.</p>
-<ol><li><strong>사진을 47개 폴더로 나눈다</strong> — 사진분류 엑셀.</li><li><strong>보고서 표 142행을 채운다</strong> — 보고서 양식.</li><li><strong>그다음에 시스템을 연다</strong> — 생애이력 엑셀과 프로그램.</li></ol>
-<p>이 순서를 지키면 <strong>빈 폴더를 들고 보고서를 쓰는 일</strong>이 없어진다. ⑨편에서 휴먼 에러와 감점의 원인이었던 그 장면이다. 시스템을 열기 전에 47개 폴더가 다 찼는지, 142행이 다 찼는지가 표에서 한눈에 보인다.</p>
+<p>왼쪽부터 사진, 표, 시스템이다. 시스템만 주황색이다. 가장 나중에 연다.</p>
+<p>⑨편에서 준비를 먼저 하고 나중에 넣는다고 했다. 순서로 적으면 이렇다.</p>
+<ol><li><strong>사진을 47개 폴더로 나눈다.</strong> 사진분류 엑셀을 쓴다.</li><li><strong>보고서 표 142행을 채운다.</strong> 보고서 양식을 쓴다.</li><li><strong>그다음에 시스템을 연다.</strong> 생애이력 엑셀과 프로그램을 쓴다.</li></ol>
+<p>이렇게 하면 <strong>폴더를 비워 둔 채 보고서를 쓰는 일</strong>이 없다. ⑨편에서 점수가 깎였던 까닭이 이것이었다. 시스템을 열기 전에 표만 보면 빠진 곳이 보인다.</p>
 <h2 id="sec12">12. 정리 — 세팅이 곧 보고서</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-11-two-excels/slide-12.jpg" alt="슬라이드 12 — 정리: 세팅이 곧 보고서" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 세팅이 곧 보고서</figcaption></figure>
-<p>이 두 엑셀을 만들고 나서 알게 된 것은, 자동화의 절반이 <strong>표를 잘 만드는 일</strong>이라는 점이다.</p>
-<p>폴더 이름, 사진 이름, 표의 문장 — 셋 다 사람이 정한다. 프로그램은 정해진 것을 순서대로 옮기기만 한다. 그래서 프로그램이 아무리 빨라도, 표가 비어 있으면 빈 보고서가 나온다.</p>
-<p>반대로 말하면 이렇다. <strong>표를 채우는 시간이 곧 보고서의 품질</strong>이다. 자동화가 줄여 준 것은 시스템 앞에 앉아 있던 시간이고, 그 시간을 표를 더 잘 쓰는 데 쓸 수 있게 됐다.</p>
-<p>다음 편은 마지막이다. 이 엑셀과 이 폴더를 들고 프로그램이 실제로 무엇을 하는지, 로그에 남은 36분을 한 줄씩 읽어 보겠다.</p>
+<p>왼쪽에서 사람이 손으로 표를 채운다. 벨트를 타고 오른쪽으로 간다. 기계는 온 것을 그대로 옮긴다. 왼쪽이 비면 오른쪽도 빈다.</p>
+<p>두 엑셀을 만들고 나서 알았다. 자동화의 절반은 <strong>표를 잘 만드는 일</strong>이다.</p>
+<p>폴더 이름, 사진 이름, 표에 쓴 글은 모두 사람이 정한다. 프로그램은 차례로 옮기기만 한다. 아무리 빨라도 표가 비어 있으면 빈 보고서가 나온다.</p>
+<p>그래서 <strong>표를 채우는 데 시간을 써야 보고서가 좋아진다.</strong> 프로그램 덕분에 시스템 앞에 앉아 있던 시간이 줄었다. 그 시간을 표를 쓰는 데 쓴다.</p>
+<p>다음이 마지막 편이다. 이 엑셀과 폴더를 가지고 프로그램이 일한 36분을 한 줄씩 읽어 본다.</p>
 <hr />
-<p><em>이 글은 내려받은 엑셀 두 개와 보고서 양식을 직접 열어 시트·열·행·버튼 매크로 이름을 확인하고 적었다. 47행, 142행(머리글 1 + 47×3), D열 항목명과 F·P열의 대응은 파일 안에서 확인했다. 사진 이름이 메모로 들어가는 동작은 프로그램의 설정 파일에서 확인했다. 내려받기 링크로 붙인 세 파일은 계정 칸의 공용 계정까지 원본 그대로다. 실제 건축물명·주소·계약금액은 넣지 않았다.</em></p>
+<p><em>이 글은 엑셀 두 개와 보고서 양식을 직접 열어 시트·열·행·버튼 이름을 확인하고 적었다. 47행, 142행(머리글 1 + 47×3), D열 항목명과 F·P열의 짝은 파일 안에서 봤다. 사진 이름이 메모로 들어가는 것은 프로그램의 설정 파일에서 봤다. 붙인 세 파일은 공용 계정까지 원본 그대로다. 실제 건물 이름·주소·계약금액은 넣지 않았다.</em></p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/ai-practice-10-inspection-automation-install/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내</span></span></a>
