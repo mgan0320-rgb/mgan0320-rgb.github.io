@@ -1581,9 +1581,12 @@ def page_posts(posts):
         def nav_item(p, label, arrow):
             if not p:
                 return '<span class="postnav-item is-empty"></span>'
-            return (f'<a class="postnav-item" href="{p["href"]}">'
-                    f'<span class="postnav-label">{label}</span>'
-                    f'<span class="postnav-title">{arrow} {esc(p["title"])}</span></a>')
+            is_next = label == '다음 글'
+            icon = f'<span class="postnav-arrow" aria-hidden="true">{arrow}</span>'
+            text = (f'<span class="postnav-text"><span class="postnav-label">{label}</span>'
+                    f'<span class="postnav-title">{esc(p["title"])}</span></span>')
+            return (f'<a class="postnav-item {"is-next" if is_next else "is-prev"}" href="{p["href"]}">'
+                    + (text + icon if is_next else icon + text) + '</a>')
 
         tags = "".join(f'<span class="tag">#{esc(t)}</span>' for t in post["tags"])
         if post["supplement"]:
@@ -1616,16 +1619,16 @@ def page_posts(posts):
       <div class="post-body">
         {body_html}
       </div>
+      <nav class="post-nav" aria-label="다른 글">
+        {nav_item(prev_post, '이전 글', '&larr;')}
+        {nav_item(next_post, '다음 글', '&rarr;')}
+      </nav>
       {f'<div class="post-tags">{tags}</div>' if tags else ''}
       {post_widget(post)}
       {post_comments(post)}
       <p class="disclaimer">
         {post['disclaimer'].format(d=post['display_date'])}
       </p>
-      <nav class="post-nav" aria-label="다른 글">
-        {nav_item(prev_post, '이전 글', '&larr;')}
-        {nav_item(next_post, '다음 글', '&rarr;')}
-      </nav>
       {ebook_cta()}
     </div>
   </article>
