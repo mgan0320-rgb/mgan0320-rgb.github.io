@@ -2,6 +2,7 @@
 title: 건축사의 노션 ⑲ — 건축주와 직원이 같은 회의록을 열 때
 thumb_alt: 건축사의 노션 ⑲ — 공유·권한·계정 분리
 supplement_title: 슬라이드 12장과 실습 자료 · 공유·권한·계정 분리
+supplement_open: 1
 date: 2026-12-30
 category: AI·자동화
 sub_category: 노션 20편
@@ -13,6 +14,8 @@ slug: notion-19-sharing-permissions-accounts
 ---
 
 건축주에게 회의록 한 장을 보여 주려 한다. 직원은 내용을 고쳐야 한다. 건축주는 읽고 의견만 남기면 된다.
+
+![표지 — 건축사의 노션 ⑲ 공유·권한·계정 분리](assets/posts/notion-19-sharing-permissions-accounts/cover.jpg)
 
 ## 같은 문서인데 두 사람에게 같은 권한을 줘야 할까.
 
@@ -34,8 +37,6 @@ slug: notion-19-sharing-permissions-accounts
 
 <!-- supplement -->
 
-![표지 — 건축사의 노션 ⑲ 공유·권한·계정 분리](assets/posts/notion-19-sharing-permissions-accounts/cover.jpg)
-
 *(표지 금고 상자의 `STARTER KIT`는 ⑱편 스타터 키트 상자를 꾸민 글자다. 평면도의 `WORKSPACE`·`MEETING`·`ARCHIVE`·`TERRACE`도 그림을 꾸민 방 이름이다.)*
 
 ## ⑱편에 이어 — 공유·권한·계정 분리
@@ -53,6 +54,8 @@ slug: notion-19-sharing-permissions-accounts
 ### 사무소 열쇠 꾸러미 — 마스터 키, 직원 출입증, 외부 열람증, 보관함 잠금, 금고
 
 ![슬라이드 2 — 사무소 열쇠 꾸러미: 마스터 키, 직원 출입증, 외부 열람증, 보관함 잠금, 금고](assets/posts/notion-19-sharing-permissions-accounts/slide-02.jpg)
+
+열쇠고리 하나에 다섯 가지가 걸려 있다. 큰 열쇠는 주인 것이다. 사진이 붙은 출입증은 직원 것이다. ‘VISITOR’는 손님 것이다. 카드 모양은 밖에서 쓰는 도구 것이다. 오른쪽 자물쇠는 실수와 도난을 막는다. 사람마다 다른 것을 준다.
 
 *(슬라이드 2 출입증 그림의 `STAFF ACCESS`·`VISITOR`는 꾸미는 글자다. 실제 기능 이름이 아니다.)*
 
@@ -73,6 +76,8 @@ slug: notion-19-sharing-permissions-accounts
 
 ![슬라이드 3 — 세 종류의 사람(과 도구): 멤버 · 게스트 · 연결](assets/posts/notion-19-sharing-permissions-accounts/slide-03.jpg)
 
+사무소 평면도다. 넓은 방의 발자국은 직원이다. 어디든 다닌다. 오른쪽 아래 작은 방에는 손님과 연결한 도구가 있다. 이들은 초대받은 방에만 들어간다. 오른쪽 표에 셋이 할 수 있는 일이 적혀 있다.
+
 - **멤버(Member)** — 같은 사무소 사람이다. 워크스페이스를 다 보고 새 페이지를 만든다. **제한 멤버(Restricted member)**는 정해 준 팀스페이스와 페이지만 본다. 유료 플랜에서 한 자리(시트)를 쓴다.
 - **게스트(Guest)** — 바깥 사람이다(거래처·외주·건축주). 페이지 하나에 초대한다. 그 페이지와 아래 페이지를 본다. 워크스페이스 전체·그룹·설정·결제는 못 본다. 멤버를 부르거나 연결을 더할 수도 없다.
 - **연결(Connection)** — 노션 밖 도구(피클 같은 AI 비서·자동화)를 페이지에 붙인다. `•••` → `More` → `Connections` → `Add connections`. 붙인 페이지와 아래 페이지를 읽고 쓴다.
@@ -88,6 +93,8 @@ slug: notion-19-sharing-permissions-accounts
 ### 사례 2 — 권한은 다섯 단계, 일반 액세스는 세 단계
 
 ![슬라이드 4 — 권한은 다섯 단계, 일반 액세스는 세 단계](assets/posts/notion-19-sharing-permissions-accounts/slide-04.jpg)
+
+표 왼쪽은 할 수 있는 일을 다섯 단계로 나눴다. 위로 갈수록 많이 할 수 있다. 맨 아래는 읽기만 한다. 오른쪽은 누가 들어올 수 있는지다. 초대한 사람, 우리 사무소 모두, 주소를 아는 누구나로 나뉜다. 아래 화살표는 누르는 순서다.
 
 - **공유하는 법** — 페이지 위 `Share` → 이름이나 이메일을 찾는다 → 권한을 고른다 → `Invite`. 워크스페이스 밖 이메일이면 게스트로 초대한다. `Skip for now`를 눌러 멤버로 올리지 않는다. `Share` 안에는 링크 복사와 `Publish` 탭도 있다.
 - **권한은 5단계다(notion.com/help/sharing-and-permissions, 2026-12-30 확인).** *(처음 원고에는 네 단계로 세었다. 공식 도움말에는 데이터베이스 페이지에만 쓰는 `Can edit content`까지 다섯 단계가 있다. 그래서 다섯 단계로 고쳤다.)*
@@ -107,6 +114,8 @@ slug: notion-19-sharing-permissions-accounts
 
 ![슬라이드 5 — 페이지 잠금: 내용은 Lock page, 구조는 Lock database](assets/posts/notion-19-sharing-permissions-accounts/slide-05.jpg)
 
+왼쪽 보관함은 통째로 잠겨 있다. 페이지를 잠그면 모두 읽기만 한다. 오른쪽 서류함은 틀만 단단하고 서랍은 열린다. 표를 잠그면 칸은 못 바꾸지만 내용은 적을 수 있다. 가운데 글을 본다. 이 자물쇠는 실수를 막는 것이다. 남을 막는 것이 아니다.
+
 - **`Lock page`** — 페이지 위 `•••` → `Lock page`. 바로 모두가 읽기만 할 수 있다. 나도 못 고친다. 페이지 위쪽 이름 옆에 `Locked`가 붙는다.
 - **다시 열기** — `Locked` → `Unlock for me`(나만 연다. 남에게는 그대로 잠겨 있다) 또는 `Unlock for everyone`(모두에게 연다).
 - **`Lock database`** — 데이터베이스의 보기와 칸을 잠근다. 내용은 계속 고칠 수 있다. 보기와 칸은 못 바꾼다.
@@ -120,6 +129,8 @@ slug: notion-19-sharing-permissions-accounts
 ### 사례 4 — 연결은 페이지 단위로: `미지안 업무일정 v.02`에 「사용 권한 없음」이 떴다
 
 ![슬라이드 6 — 연결은 페이지 단위로: 미지안 업무일정 v.02에 「사용 권한 없음」이 떴다](assets/posts/notion-19-sharing-permissions-accounts/slide-06.jpg)
+
+위쪽 전선은 가운데가 끊겨 있다. 피클이 우리 페이지를 찾지 못했다. 아래쪽 전선은 이어졌다. 전선 위의 단추 세 개를 차례로 누른 것이다. 도구도 사람과 같다. 페이지에 붙여 주지 않으면 보지 못한다.
 
 - **2026-12-21에 겪은 일** — 새 워크스페이스의 `미지안 업무일정 v.02` 페이지 주소를 피클에게 열게 했다. 「이 페이지에 대한 사용 권한 없음」이 떴다. 워크스페이스가 바뀌었는데 페이지를 연결에 맡기지 않았기 때문이다.
 - **이렇게 풀었다.** 페이지 위 `•••` → `More` → `Connections` → `Add connections` → `Pickle`을 붙였다. **2026-12-22 09:36**에 `미지안건축사사무소 워크스페이스`로 다시 연결했다. 페이지가 보이는 것을 확인했다.
@@ -137,6 +148,8 @@ slug: notion-19-sharing-permissions-accounts
 
 ![슬라이드 7 — 계정 분리: 사무소 계정과 개인 계정을 다른 고리에 건다](assets/posts/notion-19-sharing-permissions-accounts/slide-07.jpg)
 
+열쇠고리가 두 개다. 왼쪽 파란 고리는 사무소 일이다. 오른쪽 보라색 고리는 개인 일이다. 가운데 띠로 두 계정을 오간다. 하지만 열쇠는 섞지 않는다. 아래 글처럼 섞이면 검색할 때 뒤엉키고 남에게 보일 수도 있다.
+
 - **미지안은 이렇게 나눠 쓴다.** 지메일 계정이 넷이다. 주 업무 메일 `○○@○○`(일일브리핑·드라이브) · 실무 메일 `○○@○○`(정기점검·정보공개청구) · 노션·홈페이지 문의 메일 `○○@○○` · 기기·보안 알림만 받는 `○○@○○`.
 - **노션은 문의 메일 계정(`○○@○○`) 하나로 따로 쓴다.** 워크스페이스 이름은 `미지안건축사사무소 워크스페이스`다. `notion me`로 확인한 연결 사용자는 `미지안건축사사무소`다(2026-12-30).
 - **왜 나눌까.** 업무 공간에 개인 메일과 개인 메모가 섞이면 찾을 때 함께 나온다. 바깥 사람에게 페이지를 공유할 때 엉뚱한 메모까지 따라갈 수 있다(①편).
@@ -151,6 +164,8 @@ slug: notion-19-sharing-permissions-accounts
 ### 사례 6 — 2단계 인증: 비밀번호가 새어도 금고 한 겹 더
 
 ![슬라이드 8 — 2단계 인증: 비밀번호가 새어도 금고 한 겹 더](assets/posts/notion-19-sharing-permissions-accounts/slide-08.jpg)
+
+금고 문에 잠금 장치가 두 개 있다. 위는 열쇠 구멍이다. 비밀번호다. 아래는 숫자판이다. 휴대폰으로 받은 번호를 넣는다. 둘 다 맞아야 열린다. 왼쪽 봉투 여섯 장은 비상용 번호다. 휴대폰을 잃어버렸을 때 쓴다. 금고 밖에 따로 둔다.
 
 - **켜는 곳** — `Settings` → `{이름}` → `Account security` → `2-step verification` 옆 `Add verification method` → `Code from authenticator`(인증 앱) 또는 `Text me a code`(문자).
 - **공식 도움말(notion.com/help/two-step-verification, 2026-12-30 확인)** — 2단계 인증은 모든 플랜에서 된다. 비밀번호로 로그인할 때 쓴다. 구글·SSO로 로그인하면 그 계정의 인증을 따른다. SSO는 회사 계정 하나로 여러 곳에 들어가는 방법이다.
@@ -167,6 +182,8 @@ slug: notion-19-sharing-permissions-accounts
 
 ![슬라이드 9 — 공유·권한에서 자주 하는 실수 3가지](assets/posts/notion-19-sharing-permissions-accounts/slide-09.jpg)
 
+평면도에 빨간 표시가 셋이다. 왼쪽은 손님이 온 사무실을 다닐 수 있다고 여긴 실수다. 가운데는 자물쇠를 벽으로 여긴 실수다. 고칠 수 있는 사람은 자물쇠도 푼다. 오른쪽은 함께 보는 문서에 비밀번호를 적어 둔 실수다.
+
 - **실수 ① 게스트가 워크스페이스를 다 본다고 생각한다.** 게스트는 초대한 페이지와 그 아래 페이지만 본다 → 아래 페이지에 민감한 메모가 있으면 먼저 치우거나 권한을 따로 준다.
 - **실수 ② 페이지를 잠그면 못 본다고 생각한다.** `Lock page`는 편집 권한이 있는 사람이 끌 수 있다. 아래 페이지에는 걸리지 않는다 → 못 보게 하려면 `Share`에서 권한을 낮춘다.
 - **실수 ③ 본문을 확인하지 않고 공유하거나 연결한다.** 미지안에서도 예전 페이지에 업무메일 비밀번호 메모가 그대로 남아 있던 것을 찾았다(2026-12-25) → 공유하기 전에 비밀번호·계좌·연락처를 지운다. 비밀번호 보관함에 따로 둔다.
@@ -180,6 +197,8 @@ slug: notion-19-sharing-permissions-accounts
 ## ③ 미지안 노션 화면으로 따라하기 — 내 사무소 공유·권한 세팅 5단계
 
 ![슬라이드 10 — 따라하기: 내 사무소 공유·권한 세팅 5단계](assets/posts/notion-19-sharing-permissions-accounts/slide-10.jpg)
+
+왼쪽 문에서 시작해 점선을 따라 걷는다. 기둥이 다섯 개 있다. 누가 있는지 본다. 페이지를 나눈다. 도구를 잇는다. 중요한 문서를 잠근다. 마지막에 계정과 2단계 인증을 챙긴다. 기둥마다 누를 단추가 적혀 있다.
 
 *(**먼저 밝힐 것이 있다.** 아래 다섯 단계는 노션 화면의 실제 메뉴 이름대로 적었다. 10절에서 `회의록` DB를 외부 감리원 한 명에게 `Can comment`로 공유하는 이야기는 **지어낸 예시**다. `회의록` DB는 ⑱편의 「이 글을 위한 복사용 템플릿」을 썼다고 가정한 것이다. 감리원과 권한도 실제 사례가 아니다. 5절의 `일정관리` 공유 범위도 **이 글을 위한 제안**이다. 멤버와 게스트 수는 노션 API로 볼 수 없어 확인하지 못했다. 12-30에 노션 AI 회의록 `내 회의` DB(21행)를 확인했다. 그래도 이 글의 공유 예시는 ⑱편 템플릿을 가정한 그대로 둔다.)*
 
@@ -205,6 +224,12 @@ slug: notion-19-sharing-permissions-accounts
 
 ## ④ 복사용 템플릿 — 공유·권한 세팅 5줄 체크리스트
 
+![슬라이드 11 — 복사용 템플릿: 공유·권한 세팅 5줄 체크리스트](assets/posts/notion-19-sharing-permissions-accounts/slide-11.jpg)
+
+점검표에 빈 네모가 다섯 개 있다. 첫 줄은 사람 수를 보는 일이다. 무료에서는 2명이 되면 쓸 수 있는 블록이 줄어든다. 마지막 줄은 비상용 번호 6개를 보관하는 일이다. 하나씩 하고 표시한다.
+
+*(슬라이드 11은 줄여 적은 것이다. 1번에는 `Settings → Members·Guests 확인 (무료 플랜 1명 5,000 / 2명 이상 1,000 블록 한도)`에 `멤버 추가 한도 주의`를 더했다. 2번의 권한은 `Full access/Can edit/Can comment/Can view` 네 개라 `Can edit content`가 빠졌다. 3번에는 `•••`가 없다. 4번은 `(자료 편집 가능)`, 5번은 `Add another account 세팅 및 Add verification method + 백업 코드 6개 보관`이라고 적혀 있다. 위 체크리스트는 원래 자료 11절대로 적었다.)*
+
 아래 다섯 줄을 복사한다. 내 사무소의 공유와 권한을 점검한다. *(5절의 `일정관리` 공유 범위는 이 글을 위한 제안이다. ③절의 `회의록` DB 공유는 지어낸 예시다.)*
 
 - [ ] 1. `Settings` → `Members`·`Guests` — 멤버·게스트 목록 확인, 무료 플랜 블록 한도(1명 5,000 / 2명 이상 1,000) 확인
@@ -212,10 +237,6 @@ slug: notion-19-sharing-permissions-accounts
 - [ ] 3. 외부 도구는 `•••` → `More` → `Connections` → `Add connections` — 붙인 페이지만 본다
 - [ ] 4. 기준 문서는 `•••` → `Lock page`, DB 구조는 `Lock database`(자료는 계속 편집)
 - [ ] 5. 전환 목록 → `Add another account` · `Settings` → `{이름}` → `Account security` → `Add verification method` + 백업 코드 6개
-
-![슬라이드 11 — 복사용 템플릿: 공유·권한 세팅 5줄 체크리스트](assets/posts/notion-19-sharing-permissions-accounts/slide-11.jpg)
-
-*(슬라이드 11은 줄여 적은 것이다. 1번에는 `Settings → Members·Guests 확인 (무료 플랜 1명 5,000 / 2명 이상 1,000 블록 한도)`에 `멤버 추가 한도 주의`를 더했다. 2번의 권한은 `Full access/Can edit/Can comment/Can view` 네 개라 `Can edit content`가 빠졌다. 3번에는 `•••`가 없다. 4번은 `(자료 편집 가능)`, 5번은 `Add another account 세팅 및 Add verification method + 백업 코드 6개 보관`이라고 적혀 있다. 위 체크리스트는 원래 자료 11절대로 적었다.)*
 
 다 하면 권한 설정이 끝난다(공유 대상·권한 표 + 페이지 잠금 + 2단계 인증). 다음 편에서는 페이지를 바깥에 공개한다.
 
@@ -238,16 +259,18 @@ slug: notion-19-sharing-permissions-accounts
 
 ## 정리 — 다음 편 ⑳ 예고
 
+![슬라이드 12 — 정리 및 다음 편 ⑳ 예고](assets/posts/notion-19-sharing-permissions-accounts/slide-12.jpg)
+
+네 방에 오늘 배운 것이 있다. 사람, 권한, 잠금, 계정이다. 가운데 둥근 자리에서 네 방이 만난다. 하나만 챙기지 말고 넷을 함께 본다. 오른쪽 아래 도장은 다음 편이다. 노션을 밖에 보여 주는 방법을 본다.
+
+*(슬라이드 12는 네 칸 요약으로 줄어 있다. 미지안에서 확인한 것은 없다. 오른쪽 위 `02 [권한]` 계단 그림에는 `Full access`·`Can edit`·`Can comment`·`Can view` 네 칸에 `General access`를 한 칸처럼 얹었다. 그래서 `Can edit content`가 빠졌다. 권한 다섯 단계와 여는 범위 세 단계는 원래 자료 4·12절과 슬라이드 4가 맞다. `2-Factor Authentication`은 영문 설명이다.)*
+
 - 사람: 멤버(안 사람) · 게스트(바깥 사람, 무료 10명) · 연결(도구, 붙인 페이지와 아래 페이지) · 제한 멤버(유료).
 - 권한: `Full access` · `Can edit` · `Can edit content`(DB 페이지) · `Can comment` · `Can view` / 누구에게 열까: `Only people invited` · `Everyone at {워크스페이스}` · `Anyone on the web with link`.
 - 잠금: `Lock page`는 편집 권한이 있으면 끌 수 있다. 아래 페이지는 따로 잠근다 · `Lock database`는 보기와 칸을 잠근다. 내용은 고칠 수 있다.
 - 계정: 계정 목록에서 `Add another account`(`Alt+Shift+숫자`, 90일 뒤 풀린다) · `Log out of all devices` · 2단계 인증(인증 앱·문자, 백업 코드 6개).
 - 미지안에서 확인한 것: 워크스페이스 `미지안건축사사무소 워크스페이스` · `notion me` 연결 사용자 `미지안건축사사무소` · 페이지를 고친 것은 사람 1명·연결 1개.
 - 이 편을 마치면 권한 설정이 남는다. 공유 대상·권한 표 + 페이지 잠금 + 2단계 인증이다.
-
-![슬라이드 12 — 정리 및 다음 편 ⑳ 예고](assets/posts/notion-19-sharing-permissions-accounts/slide-12.jpg)
-
-*(슬라이드 12는 네 칸 요약으로 줄어 있다. 미지안에서 확인한 것은 없다. 오른쪽 위 `02 [권한]` 계단 그림에는 `Full access`·`Can edit`·`Can comment`·`Can view` 네 칸에 `General access`를 한 칸처럼 얹었다. 그래서 `Can edit content`가 빠졌다. 권한 다섯 단계와 여는 범위 세 단계는 원래 자료 4·12절과 슬라이드 4가 맞다. `2-Factor Authentication`은 영문 설명이다.)*
 
 다음 ⑳편에서는 **공개 페이지와 홈페이지**를 본다. 노션 페이지를 공개하고, 홈페이지의 시리즈와 미니앱에 잇는다. 노션 안에서 만든 것을 바깥에 보여 준다.
 
