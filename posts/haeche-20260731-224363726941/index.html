@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>가설울타리와 외줄비계가 바람에 버티는지 계산하는 서식 — 소규모 자립형 가시설물 구조안전성 검토 | 미지안 건축사사무소</title>
-<meta name="description" content="가설울타리와 외줄비계는 바람을 받는 구조물이다. 검토 서식에서 높이와 간격, 풍하중과 지지 조건을 어떻게 입력하는지 확인했다." />
+<meta name="description" content="공사장 울타리는 바람을 등지고 선다. 강한 바람이 불면 넘어질까, 버틸까. 그것을 계산해 주는 엑셀을 열어 보았다. 무엇을 넣고 무엇을 보..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/haeche-20260731-224363726941/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="가설울타리와 외줄비계가 바람에 버티는지 계산하는 서식 — 소규모 자립형 가시설물 구조안전성 검토 | 미지안 건축사사무소" />
-<meta property="og:description" content="가설울타리와 외줄비계는 바람을 받는 구조물이다. 검토 서식에서 높이와 간격, 풍하중과 지지 조건을 어떻게 입력하는지 확인했다." />
+<meta property="og:description" content="공사장 울타리는 바람을 등지고 선다. 강한 바람이 불면 넘어질까, 버틸까. 그것을 계산해 주는 엑셀을 열어 보았다. 무엇을 넣고 무엇을 보..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/haeche-20260731-224363726941/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/haeche-20260731-224363726941/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="가설울타리와 외줄비계가 바람에 버티는지 계산하는 서식 — 소규모 자립형 가시설물 구조안전성 검토 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="가설울타리와 외줄비계는 바람을 받는 구조물이다. 검토 서식에서 높이와 간격, 풍하중과 지지 조건을 어떻게 입력하는지 확인했다." />
+<meta name="twitter:description" content="공사장 울타리는 바람을 등지고 선다. 강한 바람이 불면 넘어질까, 버틸까. 그것을 계산해 주는 엑셀을 열어 보았다. 무엇을 넣고 무엇을 보..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/haeche-20260731-224363726941/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,63 +43,72 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>해체·석면<span class="slash">/</span><time datetime="2026-12-14">2026. 12. 14.</time></p>
       <h1 class="post-title">가설울타리와 외줄비계가 바람에 버티는지 계산하는 서식 — 소규모 자립형 가시설물 구조안전성 검토</h1>
-      
-      <p class="post-meta"><span>약 9분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">공사장 울타리는 바람을 등지고 선다. 강한 바람이 불면 넘어질까, 버틸까. 그것을 계산해 주는 엑셀을 열어 보았다. 무엇을 넣고 무엇을 보면 되는지 적었다.</p>
+      <p class="post-meta"><span>약 11분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 2026년 7월에 링크만 올렸던 글입니다</a></li><li><a href="#sec2">2. 이 서식은 2024년 1월에 한 번 고쳤습니다</a></li><li><a href="#sec3">3. 파일을 열면 시트 다섯 개입니다</a></li><li><a href="#sec4">4. 입력은 여덟 칸입니다</a></li><li><a href="#sec5">5. 풍하중부터 — 기본풍속과 지표면조도</a></li><li><a href="#sec6">6. 판정은 다섯 가지입니다</a></li><li><a href="#sec7">7. 이 서식이 가정하는 것 열네 가지</a></li><li><a href="#sec8">8. 계산의 출발점 — 재현기간 500년, 풍하중계수 0.65</a></li><li><a href="#sec9">9. 지반은 '사질토 느슨한 상태'로 가정합니다</a></li><li><a href="#sec10">10. 검토할 수 없는 경우</a></li><li><a href="#sec11">11. 실무에서 이 서식이 쓰이는 자리</a></li><li><a href="#sec12">12. 정리</a></li><li><a href="#sec13">자료 내려받기</a></li></ol></nav>
       <div class="post-body">
-        <p>가설울타리와 외줄비계는 바람을 받는 구조물이다. 검토 서식에서 높이와 간격, 풍하중과 지지 조건을 어떻게 입력하는지 확인했다.</p>
-<p>바람이 분다. 가설울타리가 그 바람을 등에 지고 선다. 넘어지는가, 버티는가. 그 답은 엑셀 서식 한 장 안에서 나온다. 시트가 다섯이고, 사람이 넣는 값은 여덟 칸뿐이다. 숫자 몇 개를 넣으면 판정 다섯 줄이 뒤따라 나온다.</p>
+        <p>바람이 분다. 공사장 울타리가 바람을 그대로 받는다. 옆에는 사람이 걸어 다닌다. 이 울타리는 넘어지지 않을까.</p>
+<p>그 답을 엑셀 한 개로 알아볼 수 있다. 시트는 다섯 장이고 사람이 넣는 값은 몇 개뿐이다. 넣고 나면 괜찮은지 아닌지가 다섯 줄로 나온다.</p>
 <h2 id="sec1">1. 2026년 7월에 링크만 올렸던 글입니다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-01.jpg" alt="슬라이드 1 — 1. 2026년 7월에 링크만 올렸던 글 — 가시설물 검토 서식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 1. 2026년 7월에 링크만 올렸던 글 — 가시설물 검토 서식</figcaption></figure>
-<p>2026년 7월 31일, 「소규모 자립형 가시설물 구조안전성 검토」라는 제목으로 건축물관리지원센터 자료실 주소 하나만 올렸다. 본문은 &quot;가설울타리, 외줄비계 구조안전성 검토 서식이다&quot; 한 줄이었다.</p>
-<p>이번에 파일을 내려받아 열어 보았다. <strong>시트 다섯 개짜리 엑셀</strong>이고, 안에서 바람과 지반을 계산해 다섯 가지 판정을 낸다. 어떤 값을 넣고 무엇이 나오는지 정리했다.</p>
+<p>왼쪽부터 값을 넣고, 계산하고, 결과가 나온다. 가운데 톱니바퀴가 바람과 땅을 계산하는 곳이다. 오른쪽 방패가 다섯 가지 결과다.</p>
+<p>2026년 7월 31일에 「소규모 자립형 가시설물 구조안전성 검토」라는 제목으로 건축물관리지원센터 자료실 주소 하나만 올렸다. 글은 &quot;가설울타리, 외줄비계 구조안전성 검토 서식이다&quot; 한 줄이었다. 가설울타리는 공사하는 동안만 세우는 울타리다. 비계는 높은 곳에서 일하려고 세우는 발판이고, 외줄비계는 기둥을 한 줄로만 세운 비계다.</p>
+<p>이번에는 파일을 받아 열어 보았다. <strong>시트 다섯 개짜리 엑셀</strong>이다. 바람과 땅을 계산해서 다섯 가지를 봐 준다.</p>
 <h2 id="sec2">2. 이 서식은 2024년 1월에 한 번 고쳤습니다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-02.jpg" alt="슬라이드 2 — 2024년 1월 수정 — 지지말뚝 분담폭 1m, Pa·Pp 수식 오류" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 2024년 1월 수정 — 지지말뚝 분담폭 1m, Pa·Pp 수식 오류</figcaption></figure>
-<p>배포 페이지는 「소규모 자립형 가시설물(가설울타리, 외줄비계) 구조안전성 검토 서식 <strong>수정 알림</strong>」이라는 제목으로 2024년 1월 26일에 올라와 있다. 수정사항은 두 줄이다.</p>
-<ul><li>활동·전도 검토 시 <strong>지지말뚝의 분담폭은 1m를 적용</strong></li><li><strong>Pa, Pp 검토 수식의 오류 수정</strong></li></ul>
-<p>Pa는 주동토압, Pp는 수동토압이다. 흙이 밀어내는 힘과 흙이 버티는 힘이다. 이 두 식에 오류가 있어서 고쳤다는 뜻이다. 첨부파일 이름도 <code>자립형 가시설물 검토 서식_수정.xlsx</code>이다.</p>
-<p><strong>2024년 1월 이전에 받은 파일이 있다면 다시 받는다.</strong> 토압 식이 틀린 파일로 계산하면 활동·전도 판정이 실제와 달라진다.</p>
+<p>두 줄이 2024년 1월에 고친 것이다. 아래 빨간 경고를 본다. 그 전에 받은 파일로는 넘어지는지 보는 결과가 틀릴 수 있다.</p>
+<p>자료실에는 「소규모 자립형 가시설물(가설울타리, 외줄비계) 구조안전성 검토 서식 <strong>수정 알림</strong>」이라는 제목으로 2024년 1월 26일에 올라와 있다. 고친 것은 두 줄이다.</p>
+<ul><li>밀리는지, 넘어지는지 볼 때 <strong>땅에 박은 말뚝 하나가 맡는 너비는 1m로 본다</strong></li><li><strong>Pa, Pp를 계산하는 식이 틀려서 고쳤다</strong></li></ul>
+<p>Pa는 흙이 미는 힘이고, Pp는 흙이 버티는 힘이다. 이 두 식이 틀렸다는 말이다. 첨부파일 이름도 <code>자립형 가시설물 검토 서식_수정.xlsx</code>이다.</p>
+<p><strong>2024년 1월보다 먼저 받은 파일이 있다면 다시 받는다.</strong> 흙의 힘을 틀리게 계산하면 넘어지는지 보는 결과도 틀린다.</p>
 <h2 id="sec3">3. 파일을 열면 시트 다섯 개입니다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-03.jpg" alt="슬라이드 3 — 시트 다섯 개 — 입력, 개요, 풍하중, 부재 검토, 그리고 숨김 시트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 시트 다섯 개 — 입력, 개요, 풍하중, 부재 검토, 그리고 숨김 시트</figcaption></figure>
-<p>내려받은 파일은 <strong>1,141,505바이트</strong>이다. 시트는 다섯 개인데, 눈에 보이는 것은 네 개다.</p>
+<p>시트 다섯 개를 줄로 적었다. 맨 아래 줄에만 자물쇠가 있다. 숨겨 둔 시트다. 오른쪽의 빨간 글자처럼 함부로 열어 고치지 않는다.</p>
+<p>받은 파일은 <strong>1,141,505바이트</strong>다. 시트는 다섯 개인데 눈에 보이는 것은 네 개다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>시트</th><th>크기</th><th>역할</th></tr></thead><tbody><tr><td>검토 내용</td><td>120행 × 27열</td><td>공사 정보와 치수를 넣는 입력 창</td></tr><tr><td>(검토결과 1) 개요</td><td>35행 × 22열</td><td>검토 개요와 적용 기준 정리</td></tr><tr><td>(검토결과 2) 풍하중</td><td>70행 × 47열</td><td>바람을 힘으로 바꾸는 계산</td></tr><tr><td>(검토결과 3) 부재 검토</td><td>116행 × 47열</td><td>부재별 응력·변위·활동·전도 검토</td></tr><tr><td>숨기기</td><td>83행 × 66열</td><td>기준 표(풍력계수·보정계수 등) 보관, <strong>숨김</strong></td></tr></tbody></table></div>
-<p>마지막 시트가 숨김인 이유가 있다. 중간 계산에 쓰는 계수 표를 모아 둔 곳이라, 실수로 고치지 않게 숨겨 둔 것이다. <strong>이 시트를 풀어 고치면 검토 결과 전체가 달라진다.</strong></p>
+<p>마지막 시트는 숨겨져 있다. 계산에 쓰는 숫자표를 모아 둔 곳이다. 모르고 고치지 않게 숨긴 것이다. <strong>이 시트를 열어 숫자를 고치면 결과가 모두 달라진다.</strong></p>
 <h2 id="sec4">4. 입력은 여덟 칸입니다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-04.jpg" alt="슬라이드 4 — 입력은 여덟 칸 — 기본풍속부터 근입깊이까지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 입력은 여덟 칸 — 기본풍속부터 근입깊이까지</figcaption></figure>
-<p>입력 창은 짧다. 실제로 사람이 넣는 값은 여덟 개다.</p>
+<p>오른쪽 그림이 알기 쉽다. 똑바로 선 것이 기둥, 비스듬한 것이 받침 막대다. 빨간 화살표가 땅에 박은 깊이다. 왼쪽 표에는 여덟 줄이 있고, 아홉 번째인 이 깊이는 그림 옆에 따로 적혀 있다.</p>
+<p>사람이 넣는 칸은 많지 않다. 아래 표에는 아홉 줄이 있다. 계산에 쓰지 않는 공사 이름을 빼면 여덟 개다. 주주는 똑바로 선 기둥이고, 지주는 그 기둥을 비스듬히 받치는 막대다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>순서</th><th>입력값</th><th>단위</th><th>시트의 예시</th></tr></thead><tbody><tr><td>1</td><td>공사명</td><td>—</td><td>(가상의 예시)</td></tr><tr><td>2</td><td>검토 위치</td><td>—</td><td>(가상의 예시)</td></tr><tr><td>3</td><td>기본풍속 V0</td><td>m/s</td><td>28</td></tr><tr><td>4</td><td>지표면조도구분</td><td>A~D</td><td>C</td></tr><tr><td>5</td><td>주주 높이 H</td><td>m</td><td>4</td></tr><tr><td>6</td><td>주주 간격 B</td><td>m</td><td>1.2</td></tr><tr><td>7</td><td>지주 높이 h</td><td>m</td><td>2.8</td></tr><tr><td>8</td><td>주주와 지주 거리 b</td><td>m</td><td>2</td></tr><tr><td>9</td><td>근입깊이 L</td><td>m</td><td>1.8</td></tr></tbody></table></div>
-<p>예시 값은 서식에 들어 있던 것이고, 실제 현장 값이 아니다. 여기서 눈여겨볼 것은 <strong>근입깊이</strong>이다. 말뚝을 땅에 얼마나 박았는지를 말한다. 이 값 하나가 활동·전도 판정을 좌우한다.</p>
+<p>예시 값은 파일에 처음부터 들어 있던 것이다. 실제 현장 값이 아니다. 여기서 가장 볼 것은 <strong>근입깊이</strong>다. 기둥을 땅에 얼마나 깊이 박았는지를 말한다. 얕게 박으면 밀리거나 넘어진다.</p>
 <h2 id="sec5">5. 풍하중부터 — 기본풍속과 지표면조도</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-05.jpg" alt="슬라이드 5 — 풍하중 계산 — 설계풍속 Vd와 설계속도압 pf" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 풍하중 계산 — 설계풍속 Vd와 설계속도압 pf</figcaption></figure>
-<p>첫 계산은 바람이다. 서식에 적힌 순서를 그대로 옮기면 이렇다.</p>
+<p>아래 네 그림이 둘레의 모습이다. 그런데 이 그림은 A와 D가 뒤바뀌어 있다. 높은 건물이 빽빽한 곳이 A(0.33), 막을 것 없는 바닷가가 D(0.10)다. 맨 위 식에 붙은 Iw와 Ct의 설명도 바뀌었다. 본문에 적은 것을 본다.</p>
+<p>가장 먼저 바람을 계산한다. 파일에 적힌 식은 이렇다.</p>
 <div class="code-block"><pre><code>설계풍속 Vd = V0 × Kzr × Kzt × Ct × Iw
 설계속도압 pf = 1/2 × ρ × Vd² × Gf × Cf</code></pre></div>
-<ul><li><strong>V0 (기본풍속)</strong> — 지역별 값. 시트에 KDS 41 12 00 5.5.2 표가 참고로 들어 있다.</li><li><strong>Kzr (풍속 고도분포계수)</strong> — 지표면조도구분에 따라 지수가 달라진다. A 0.33, B 0.22, C 0.15, D 0.10이다.</li><li><strong>Kzt (지형계수)</strong> — 서식 기본값은 1.0이다. 산·언덕·경사지의 영향을 받지 않는 지역 기준이다.</li><li><strong>Ct (풍속할증)</strong> — 1.1. 태풍이 오는 때를 감안한 값이다.</li><li><strong>Iw (중요도계수)</strong> — 가시설 존치 기간으로 정한다. <code>T = 1/(1-p(1/n))</code>, <code>Iw = 0.56 + 0.1 ln T</code>.</li><li><strong>ρ (공기밀도)</strong> — 1.22 N·s²/m⁴.</li><li><strong>Cf (풍력계수)</strong> — 정압과 부압을 따로 계산한다. 충실률(유효면적 ÷ 외곽 전면적)이 0.1 미만이면 다른 계수를 쓴다.</li></ul>
-<p>여기서 실무자가 자주 놓치는 것이 <strong>지표면조도구분</strong>이다. 도심 한복판인데 A로 넣으면 풍속이 작게 잡힌다. A는 바다·호수 같은 평탄한 지역, D는 고층 건물이 빽빽한 도심이다. 현장 사진을 보고 고른다.</p>
+<ul><li><strong>V0(기본풍속)</strong>: 지역마다 정해진 바람의 빠르기다. 시트에 KDS 41 12 00 5.5.2 표가 들어 있다.</li><li><strong>Kzr(높이에 따른 숫자)</strong>: 둘레가 어떤 곳인지에 따라 달라진다. A 0.33, B 0.22, C 0.15, D 0.10을 쓴다.</li><li><strong>Kzt(땅 모양에 따른 숫자)</strong>: 처음 값은 1.0이다. 산이나 언덕이 없는 곳이라는 뜻이다.</li><li><strong>Ct(더 세게 잡는 숫자)</strong>: 1.1이다. 태풍이 올 때를 생각한 값이다.</li><li><strong>Iw(중요한 정도)</strong>: 얼마나 오래 세워 두는지로 정한다. <code>T = 1/(1-p(1/n))</code>, <code>Iw = 0.56 + 0.1 ln T</code>.</li><li><strong>ρ(공기의 무게)</strong>: 1.22 N·s²/m⁴이다.</li><li><strong>Cf(바람을 받는 정도)</strong>: 앞에서 미는 바람과 뒤에서 당기는 바람을 따로 계산한다. 막힌 넓이가 전체의 0.1보다 작으면 다른 숫자를 쓴다.</li></ul>
+<p>여기서 자주 틀리는 것이 <strong>지표면조도구분</strong>이다. 둘레에 바람을 막아 줄 것이 얼마나 있는지를 A부터 D까지로 나눈 것이다. A는 높은 건물이 빽빽한 큰 도시 한복판이고, D는 막을 것이 없는 바닷가다. 바닷가인데 A로 넣으면 바람이 실제보다 약하게 계산된다. 현장 사진을 보고 고른다. 전에는 이 글에 A와 D를 거꾸로 적었다. 이번에 바로잡았다.</p>
 <h2 id="sec6">6. 판정은 다섯 가지입니다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-06.jpg" alt="슬라이드 6 — 판정은 다섯 가지 — 주주·지주·횡대·변위·활동전도" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 판정은 다섯 가지 — 주주·지주·횡대·변위·활동전도</figcaption></figure>
-<p>입력 창 아래쪽에 판정 다섯 줄이 있다. 각 줄은 부재 검토 시트의 특정 셀을 읽어 <code>O.K</code> 또는 <code>N.G</code>를 찍는다.</p>
+<p>한 줄이 결과 하나다. 첫 줄 기둥은 칸 세 개를 다 지나야 O.K에 닿는다. 아래 빨간 글을 놓치지 않는다. 여기에 나오지 않는 두 가지는 다른 시트에서 봐야 한다.</p>
+<p>값을 넣는 시트 아래쪽에 결과가 다섯 줄로 나온다. 괜찮으면 <code>O.K</code>, 안 되면 <code>N.G</code>다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>판정</th><th>무엇을 보나</th></tr></thead><tbody><tr><td>① 주주</td><td>축응력·휨응력·전단응력 <strong>세 가지</strong>를 모두 통과해야 O.K</td></tr><tr><td>② 지주</td><td>압축응력 하나로 O.K</td></tr><tr><td>③ 횡대</td><td>휨응력과 전단응력을 통과해야 O.K</td></tr><tr><td>④ 변위</td><td>처짐이 허용치 이내여야 O.K</td></tr><tr><td>⑤ 활동·전도</td><td>활동 안전율 1.5 이상, 전도 안전율 2.0 이상</td></tr></tbody></table></div>
-<p>주주는 세 가지를 <strong>모두</strong> 통과해야 한다. 하나만 걸려도 N.G이다. 그래서 주주가 N.G로 나오면 어느 항목에서 걸렸는지 부재 검토 시트를 열어 확인해야 한다. 축응력인지, 휨인지, 전단인지에 따라 대응이 다르다.</p>
-<p>여기에 한 가지 알아 둘 것이 있다. 부재 검토 시트는 주주의 <strong>조합응력</strong>(<code>fb/fba + fc/fca</code>)과 지주의 <strong>인장응력</strong>(<code>P/A ≤ 0.6Fy</code>)도 계산해 O.K/N.G를 찍는다. 그런데 맨 위의 요약 판정은 그 두 칸을 읽지 않는다. 요약이 O.K여도 조합응력이나 지주 인장에서 N.G가 떠 있을 수 있다는 뜻이다. <strong>요약만 보고 넘기지 말고 부재 검토 시트를 한 번 훑어본다.</strong></p>
-<p>변위 허용치는 <code>(주주 높이 − 근입깊이) × 1000 ÷ 150</code>, 즉 지상에 드러난 높이의 1/150이다.</p>
+<p>기둥(주주)은 세 가지를 <strong>모두</strong> 통과해야 한다. 누르는 힘, 휘는 힘, 자르는 힘이다. 하나만 걸려도 N.G다. N.G가 나오면 부재 검토 시트를 열어 어디서 걸렸는지 본다. 걸린 곳에 따라 고치는 방법이 다르다.</p>
+<p>하나 더 알아 둘 것이 있다. 부재 검토 시트는 두 가지를 더 계산한다. 기둥이 눌리면서 휠 때의 힘(<code>fb/fba + fc/fca</code>)과 받침 막대가 당겨지는 힘(<code>P/A ≤ 0.6Fy</code>)이다. 그런데 맨 앞의 결과 다섯 줄에는 이 두 가지가 나오지 않는다. 앞에서는 O.K인데 뒤에서는 N.G일 수 있다. <strong>앞장만 보고 넘기지 말고 부재 검토 시트도 한 번 본다.</strong></p>
+<p>기둥이 얼마나 휘어도 되는지는 <code>(주주 높이 − 근입깊이) × 1000 ÷ 150</code>이다. 땅 위로 나온 높이의 1/150까지다.</p>
 <h2 id="sec7">7. 이 서식이 가정하는 것 열네 가지</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-07.jpg" alt="슬라이드 7 — 서식이 가정하는 열네 가지 — 벗어나면 검토 불가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 서식이 가정하는 열네 가지 — 벗어나면 검토 불가</figcaption></figure>
-<p>서식 마지막 장에 「적용사항」이 열네 줄로 적혀 있다. 이 가정을 벗어나면 계산 자체가 성립하지 않는다.</p>
+<p>열네 가지 가운데 큰 것 네 개를 그렸다. 자, 쇠파이프, 저울추, 책이다. 높이는 4m까지고 파이프 굵기도 정해져 있다. 하나라도 다르면 이 파일을 쓰지 않는다.</p>
+<p>파일 마지막 장에 「적용사항」이 열네 줄 적혀 있다. 이 조건에 맞지 않으면 계산을 믿을 수 없다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>번호</th><th>가정</th></tr></thead><tbody><tr><td>1</td><td>KDS 21 60 22 : 2022 비계 및 안전시설물 설계기준 적용</td></tr><tr><td>2</td><td>패널 자중 0.1kN/㎡, <strong>주주 높이 최대 4.0m 이하</strong></td></tr><tr><td>3</td><td>강관 Φ48.6mm, t=2.3mm, Fy=355MPa, E=210,000MPa</td></tr><tr><td>4</td><td>강관 중량 0.069N/mm</td></tr><tr><td>5</td><td>쌍줄비계 전면 또는 외줄비계에 적용하는 풍력저감계수 적용</td></tr><tr><td>6</td><td>풍력저감계수 충실률 Φ=1.00</td></tr><tr><td>7</td><td>비계 위치 보정계수 — 독립적으로 지지되는 비계</td></tr><tr><td>8</td><td>지형계수 1.0 (산·언덕·경사지 영향 없음)</td></tr><tr><td>9</td><td>공기밀도 ρ=1.22 N·s²/m⁴</td></tr><tr><td>10</td><td>풍속할증 Ct=1.1</td></tr><tr><td>11</td><td>형상보정계수 — 망이나 패널이 지면에 붙어 설치되는 경우</td></tr><tr><td>12</td><td>클램프 등 부속품은 안전인증기준 또는 KS F 8013 적합</td></tr><tr><td>13</td><td>활동·전도 검토 시 지지말뚝 분담폭 1m</td></tr><tr><td>14</td><td><strong>가시설물이 적용사항과 상이한 경우에는 검토 불가</strong></td></tr></tbody></table></div>
-<p>14번이 가장 중요하다. 이 서식은 <strong>정해진 규격의 가설울타리·외줄비계만</strong> 검토한다. 강관 지름이 다르거나, 높이가 4m를 넘거나, 패널이 다르면 이 서식으로 계산하면 안 된다. 그때는 구조기술사의 검토가 필요하다.</p>
+<p>14번이 가장 중요하다. 이 파일은 <strong>정해진 크기의 가설울타리와 외줄비계만</strong> 본다. 쇠파이프 굵기가 다르거나, 높이가 4m를 넘거나, 판이 다르면 쓰면 안 된다. 그때는 구조기술사에게 맡긴다. 구조기술사는 건물이 버티는지 계산하는 전문가다.</p>
 <h2 id="sec8">8. 계산의 출발점 — 재현기간 500년, 풍하중계수 0.65</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-08.jpg" alt="슬라이드 8 — 재현기간 500년, 부재검토에는 0.65 — 풍하중을 두 번 계산하는 이유" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 재현기간 500년, 부재검토에는 0.65 — 풍하중을 두 번 계산하는 이유</figcaption></figure>
-<p>(검토결과 1) 개요 시트에 검토 기준 여섯 개가 적혀 있다.</p>
+<p>위 칸이 아주 센 바람이다. 가운데 동그라미에서 0.65를 곱한다. 아래 칸이 실제로 쓰는 값이다. 두 숫자가 다른 까닭이 이 동그라미다.</p>
+<p>개요 시트에는 기준으로 삼은 문서가 여섯 개 적혀 있다.</p>
 <ul><li>KDS 21 10 00 : 2022 가설시설물 설계기준</li><li>KDS 21 60 22 : 2022 비계 및 안전시설물 설계기준</li><li>KDS 41 12 00 : 2022 건축물 설계하중</li><li>KDS 41 30 10 : 2022 건축물 강구조 설계기준</li><li>KS F 8002 : 2022 강관비계용 부재</li><li>KS F 3566 : 2018 일반 구조용 탄소 강관</li></ul>
-<p>그리고 두 개의 숫자가 더 붙는다. <strong>풍하중은 재현기간 500년에 대한 값</strong>이고, <strong>부재검토 시에는 풍하중계수 0.65를 적용</strong>한다. 가시설이 영구 구조물이 아니라 공사 기간만 서 있는 임시 구조물이라, 500년 빈도의 바람을 기준으로 잡되 부재 검토에서는 0.65를 곱해 낮춰 잡는 것이다.</p>
-<p>이 0.65는 활동·전도 검토에도 똑같이 들어간다. 그래서 풍하중 계산값과 부재 검토에 쓰이는 값이 다르다. 시트에서 두 숫자가 다른 이유가 이것이다.</p>
+<p>그리고 숫자가 두 개 더 있다. <strong>바람은 500년에 한 번 올 만큼 센 바람</strong>으로 잡는다. 그리고 <strong>기둥과 막대를 볼 때는 0.65를 곱한다.</strong> 울타리는 공사하는 동안만 서 있다. 그래서 아주 센 바람을 기준으로 삼되 조금 낮춰서 본다.</p>
+<p>이 0.65는 밀리는지, 넘어지는지 볼 때도 똑같이 곱한다. 그래서 바람 시트의 숫자와 부재 시트의 숫자가 다르다. 틀린 것이 아니다.</p>
 <h2 id="sec9">9. 지반은 '사질토 느슨한 상태'로 가정합니다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-09.jpg" alt="슬라이드 9 — 지반은 사질토 느슨한 상태 — N=10, 표토 1m 공제" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 지반은 사질토 느슨한 상태 — N=10, 표토 1m 공제</figcaption></figure>
-<p>활동·전도 검토는 흙과의 싸움이다. 서식은 지반을 이렇게 가정한다.</p>
+<p>땅을 옆에서 자른 모습이다. 빗금 친 맨 위 1m는 계산에서 뺀다. 그 아래 화살표가 흙이 기둥을 붙잡는 힘이다. 깊이 박을수록 이 화살표가 늘어난다.</p>
+<p>울타리가 넘어지지 않게 붙잡아 주는 것은 흙이다. 파일은 땅을 이렇게 정해 놓았다.</p>
 <div class="code-block"><pre><code>N치 = 10회
 흙의 단위중량 γ = 18 kN/㎥
 내부마찰각 Φ = √(12 × N) + 15
@@ -107,26 +116,29 @@
 수동토압계수 Kp = (1 + sinΦ) / (1 − sinΦ)
 Pa = 0.5 × Ka × γ × d²
 Pp = 0.5 × Kp × γ × d²</code></pre></div>
-<p>N치 10은 <strong>사질토의 느슨한 상태</strong>이다. 현장 지반이 이보다 무르면 계산보다 위험하다. 지반조사 결과가 있으면 N치를 그 값으로 바꿔야 한다.</p>
-<p>수동토압에서는 <strong>표토 1m를 공제</strong>한다. 땅 위 1m는 다져지지 않아 흙으로 치지 않는다는 뜻이다. 그리고 지지말뚝 하나가 부담하는 폭은 <strong>1m</strong>로 본다. 2024년 1월 수정에서 명시된 부분이다.</p>
+<p>N치는 땅이 얼마나 단단한지 재는 숫자다. 10이면 <strong>모래땅이고 조금 느슨하다</strong>는 뜻이다. 우리 현장의 땅이 이보다 무르면 계산보다 위험하다. 땅을 조사한 결과가 있으면 그 숫자로 바꾼다.</p>
+<p>흙이 버티는 힘을 계산할 때는 <strong>맨 위 1m를 뺀다.</strong> 겉의 흙은 잘 다져지지 않아서 붙잡아 주지 못한다고 보는 것이다. 그리고 말뚝 하나가 맡는 너비는 <strong>1m</strong>로 본다. 2024년 1월에 고치면서 적힌 내용이다.</p>
 <h2 id="sec10">10. 검토할 수 없는 경우</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-10.jpg" alt="슬라이드 10 — 검토할 수 없는 다섯 경우" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 검토할 수 없는 다섯 경우</figcaption></figure>
-<p>이 서식은 만능이 아니다. 검토가 성립하지 않는 경우를 정리하면 이렇다.</p>
-<ul><li>가설울타리·외줄비계가 아닌 가시설(흙막이, 시스템비계 등)</li><li>주주 높이가 4.0m를 넘는 경우</li><li>강관 규격이 Φ48.6 × 2.3mm가 아닌 경우</li><li>지반이 사질토가 아니거나 N치가 10과 크게 다른 경우</li><li>풍하중을 받는 면이 지면에 붙어 있지 않은 경우(가림막이 떠 있는 경우)</li></ul>
-<p>이 중 하나라도 해당하면 계산 결과를 그대로 쓸 수 없다. 서식 14번 적용사항이 &quot;상이한 경우에는 검토 불가&quot;라고 못 박은 이유다.</p>
+<p>빨간 가위표가 다섯 개다. 흙막이, 너무 높은 기둥, 다른 굵기의 파이프, 다른 땅, 떠 있는 판이다. 우리 현장이 여기에 있으면 이 파일을 닫는다.</p>
+<p>이 파일을 쓸 수 없는 곳도 있다.</p>
+<ul><li>가설울타리나 외줄비계가 아닌 것(흙막이, 시스템비계 등)</li><li>기둥 높이가 4.0m를 넘는 것</li><li>쇠파이프 크기가 Φ48.6 × 2.3mm가 아닌 것</li><li>모래땅이 아니거나 N치가 10과 많이 다른 곳</li><li>바람을 받는 판이 땅에서 떠 있는 것</li></ul>
+<p>하나라도 해당하면 결과를 그대로 쓸 수 없다. 14번에 &quot;상이한 경우에는 검토 불가&quot;라고 적힌 까닭이다.</p>
 <h2 id="sec11">11. 실무에서 이 서식이 쓰이는 자리</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-11.jpg" alt="슬라이드 11 — 실무에서 이 서식이 놓이는 자리 — 해체계획서 제7장" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 실무에서 이 서식이 놓이는 자리 — 해체계획서 제7장</figcaption></figure>
-<p>입력한 치수와 실제 현장 조건, 구조검토 결과를 함께 확인한다. 서식이 계산한 값만으로 다른 구조물의 안전성을 단정하지 않는다.</p>
-<p>해체계획서 제7장은 「가시설물 설치계획 및 구조안전성 검토」이다. 소규모 해체 현장에서 가설울타리나 외줄비계를 세우면, 이 장에 <strong>구조안전성 검토 결과</strong>를 붙여야 한다. 그때 쓰는 서식이 이것이다.</p>
-<p>왜 이 계산이 필요한지 생각해 보면 답이 나온다. 가설울타리는 <strong>도로와 인도를 향해 서 있다.</strong> 바람에 넘어지면 지나가던 사람에게 떨어진다. 외줄비계는 해체하는 건물을 감싸고 서 있다. 이게 무너지면 작업자와 잔재물이 함께 쏟아진다. 영구 구조물보다 오래 서 있지 않지만, 서 있는 동안의 책임은 같다.</p>
-<p>그래서 검토서에는 <strong>근입깊이와 지반 가정</strong>을 반드시 적는다. &quot;N치 10, 사질토&quot;라고 적어 두면, 나중에 문제가 생겼을 때 무엇을 전제로 계산했는지 확인할 수 있다.</p>
+<p>왼쪽 현장에서 잰 값이 가운데 엑셀을 지나 오른쪽 계획서에 묶인다. 첫 칸이 틀리면 뒤의 두 칸도 틀린다. 그래서 깊이와 땅은 현장에서 잰다.</p>
+<p>넣은 치수가 현장과 같은지 먼저 맞춰 본다. 이 결과로 다른 시설까지 안전하다고 말하지는 않는다.</p>
+<p>해체계획서는 건물을 어떻게 헐지 적은 서류다. 그 제7장이 「가시설물 설치계획 및 구조안전성 검토」다. 작은 건물을 헐면서 울타리나 외줄비계를 세우면 여기에 <strong>버티는지 계산한 결과</strong>를 붙여야 한다. 그때 이 파일을 쓴다.</p>
+<p>왜 계산까지 해야 할까. 울타리는 <strong>도로와 인도 옆에 서 있다.</strong> 바람에 넘어지면 지나가던 사람이 다친다. 외줄비계가 무너지면 일하던 사람과 부서진 조각이 함께 떨어진다. 잠깐 서 있는 것이라도 서 있는 동안은 버텨야 한다.</p>
+<p>그래서 검토서에는 <strong>기둥을 박은 깊이와 땅의 조건</strong>을 꼭 적는다. &quot;N치 10, 사질토&quot;라고 적어 두면 나중에 어떤 땅으로 보고 계산했는지 알 수 있다.</p>
 <h2 id="sec12">12. 정리</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363726941/slide-12.jpg" alt="슬라이드 12 — 정리 — 수정본 확인, 여덟 칸 입력, 다섯 판정" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리 — 수정본 확인, 여덟 칸 입력, 다섯 판정</figcaption></figure>
-<ul><li>「소규모 자립형 가시설물 구조안전성 검토」 서식은 <strong>2024년 1월 26일</strong> 수정본이다(지지말뚝 분담폭 1m, Pa·Pp 수식 오류 수정).</li><li>파일은 <strong>1,141,505바이트</strong>, 시트 다섯 개(숨김 1개)이고, 입력은 여덟 칸이다.</li><li>바람을 힘으로 바꾸고, 부재 네 가지와 변위, 활동·전도까지 <strong>다섯 가지 판정</strong>을 낸다.</li><li>적용사항 열네 가지를 벗어나면 <strong>검토 불가</strong>이다. 그때는 구조기술사 검토로 가야 한다.</li></ul>
+<p>네 칸이 이 글의 정리다. 오른쪽 아래 빨간 칸에 도장이 찍혀 있다. 조건을 벗어나면 전문가에게 맡기라는 뜻이다.</p>
+<ul><li>「소규모 자립형 가시설물 구조안전성 검토」 파일은 <strong>2024년 1월 26일</strong>에 고친 것을 쓴다(말뚝 하나가 맡는 너비 1m, Pa·Pp 식 수정).</li><li>파일은 <strong>1,141,505바이트</strong>, 시트는 다섯 개(숨긴 것 1개)다. 공사 이름을 빼고 여덟 칸을 넣는다.</li><li>바람을 힘으로 바꾸고, 기둥과 막대, 휘는 정도, 밀리고 넘어지는 것까지 <strong>다섯 가지</strong>를 본다.</li><li>열네 가지 조건에 맞지 않으면 <strong>쓸 수 없다.</strong> 그때는 구조기술사에게 맡긴다.</li></ul>
 <h2 id="sec13">자료 내려받기</h2>
-<p><strong><a href="https://www.kbmsc.or.kr/page/library_2/library_2_12.html">건축물관리지원센터 자료실 — 자립형 가시설물 검토 서식(수정)</a></strong> — 첨부 <code>자립형 가시설물 검토 서식_수정.xlsx</code></p>
+<p><strong><a href="https://www.kbmsc.or.kr/page/library_2/library_2_12.html">건축물관리지원센터 자료실: 자립형 가시설물 검토 서식(수정)</a></strong> (첨부 <code>자립형 가시설물 검토 서식_수정.xlsx</code>)</p>
 <hr />
-<p><em>이 글은 건축물관리지원센터 자료실의 해당 페이지(library_2_12)에서 <code>자립형 가시설물 검토 서식_수정.xlsx</code>를 직접 내려받아(1,141,505바이트) 시트 다섯 개의 구성·입력칸·계산식·판정 셀·기준 표를 열어 확인하고 적었다. 시트별 행·열 수(120×27, 35×22, 70×47, 116×47, 숨김 83×66), 입력 여덟 칸과 예시 값, 설계풍속·설계속도압 식, 고도분포계수(A 0.33·B 0.22·C 0.15·D 0.10), Iw·Ct·ρ 값, 판정 다섯 가지와 연결 셀(Q29·Q40·Q52·Q65·Q77·Q84·Q88·Q102·Q108), 활동 안전율 1.5와 전도 안전율 2.0, 변위 허용치(지상 높이 1/150), 지반 가정(N=10, γ=18kN/㎥, Φ=√(12N)+15), 표토 1m 공제는 모두 시트의 식과 값에서 그대로 옮겼다. 적용사항 열네 줄과 검토 기준 여섯 개는 서식의 「적용사항」·「검토 및 참고기준」에 적힌 문구이며, 2024년 1월 26일 수정사항 두 줄은 배포 페이지 공지에서 확인했다. 서식에 들어 있던 예시 공사명·주소는 옮기지 않았다. 계산 결과의 정확성을 별도로 검증하지는 않았고, 실제 현장 적용 시에는 지반조사 결과와 구조기술사 검토를 함께 확인해야 한다.</em></p>
+<p><em>이 글은 건축물관리지원센터 자료실의 해당 페이지(library_2_12)에서 <code>자립형 가시설물 검토 서식_수정.xlsx</code>를 직접 받아(1,141,505바이트) 열어 보고 썼다. 시트의 크기(120×27, 35×22, 70×47, 116×47, 숨김 83×66), 넣는 칸과 예시 값, 바람을 계산하는 식, 높이에 따른 숫자(A 0.33·B 0.22·C 0.15·D 0.10), Iw·Ct·ρ 값, 결과 다섯 가지와 이어진 칸(Q29·Q40·Q52·Q65·Q77·Q84·Q88·Q102·Q108), 밀림 안전율 1.5와 넘어짐 안전율 2.0, 휘어도 되는 정도(땅 위 높이의 1/150), 땅의 조건(N=10, γ=18kN/㎥, Φ=√(12N)+15), 겉흙 1m를 빼는 것은 모두 시트에서 옮겼다. 적용사항 열네 줄과 기준 여섯 개는 파일의 「적용사항」·「검토 및 참고기준」에 적힌 글이다. 2024년 1월 26일에 고친 두 줄은 자료실 공지에서 확인했다. 파일에 들어 있던 예시 공사 이름과 주소는 옮기지 않았다. 계산 결과가 정확한지는 따로 확인하지 않았다. 실제 현장에서는 땅을 조사한 결과를 보고 구조기술사에게 확인받아야 한다.</em></p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/haeche-20260731-224363724821/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">해체장비 계산을 대신해 주는 엑셀 — 해체계획서 적정성 사전검토 Tool(장비편)을 열어 보았습니다</span></span></a>
