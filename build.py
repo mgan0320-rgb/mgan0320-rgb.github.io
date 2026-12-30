@@ -693,6 +693,7 @@ def parse_post(path):
         "html": render_markdown(story.strip(), title),
         "supplement": render_markdown(supplement.strip(), title),
         "thumb_alt": meta.get("thumb_alt"),
+        "supplement_open": bool(meta.get("supplement_open")),
         "supplement_title": meta.get("supplement_title", "참고 자료"),
         "read_time": read_time(story),
         "url": f"{SITE['url']}/posts/{slug}/",
@@ -1593,7 +1594,10 @@ def page_posts(posts):
             # 본문과 자료를 나누되, 종전 목차 주소(#sec1 등)는 자료의 같은 항목을 가리킨다.
             notes, sections = with_toc(post["supplement"])
             headings = []
+            # supplement_open 을 켠 글은 접지 않고 그림과 설명을 그대로 펼친다.
             body_html = (
+                post["html"] + "<hr />" + toc_html(sections) + notes
+            ) if post["supplement_open"] else (
                 post["html"]
                 + '<hr /><details class="post-supplement">'
                 + '<summary style="cursor:pointer;padding:.8em 0;font-weight:700">'
