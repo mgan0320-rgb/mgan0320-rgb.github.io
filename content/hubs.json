@@ -1,0 +1,276 @@
+[
+ {
+  "url": "/inspection/",
+  "category": "건축물 정기점검",
+  "name": "정기점검 글",
+  "h1": "건축물 정기점검 {n}편",
+  "desc": "건축물 정기점검 글 {n}편을 차례로 모았다. 점검 전에 모을 서류, 현장에서 만난 문제 49가지, AI로 보고서를 쓰는 법이 있다.",
+  "lead": "건축물을 정기점검하며 적은 글이다. 점검 전에 모을 서류와 현장에서 만난 문제를 적었다. AI로 보고서를 쓰는 법도 있다. 처음이라면 점검 준비부터 읽는다. 찾는 말이 있으면 아래 칸에 적는다.",
+  "first": [
+   "inspection-ai-00-overview",
+   "점검 준비부터 읽기"
+  ],
+  "second": [
+   "issue",
+   "현장 문제 49편 보기"
+  ],
+  "parts": [
+   {
+    "id": "ready",
+    "name": "점검 준비",
+    "note": "점검하러 가기 전에 서류 아홉 가지를 모은다",
+    "prefix": "inspection-ai-0"
+   },
+   {
+    "id": "issue",
+    "name": "현장 문제",
+    "note": "점검하며 만난 문제를 번호 순서로 본다",
+    "prefix": "inspection-issue-"
+   },
+   {
+    "id": "report",
+    "name": "보고서와 기록",
+    "note": "보고서를 쓰고 현장에서 받은 질문에 답한다",
+    "slugs": [
+     "jeomgeom-20260807-224371245579",
+     "inspection-field-advice-5cases",
+     "field-law-qa-six-personal",
+     "inspection-field-records-nov-dec-2026",
+     "inspection-drawing-prompts-and-screen",
+     "external-structure-office-inspection-collab",
+     "law-item-extraction-inspection-review",
+     "peb-bracing-fireproofing-law",
+     "jiphap-building-common-part-dispute",
+     "inspection-small-self-checklist",
+     "next-inspection-notice-safety-diagnosis-agency",
+     "design-brief-and-safety-estimate"
+    ]
+   },
+   {
+    "id": "ai",
+    "name": "점검과 AI",
+    "note": "사진을 나누고 보고서를 쓰는 일을 AI와 함께 한다",
+    "slugs": [
+     "inspection-ai-10steps",
+     "ai-practice-06-inspection-ai-report",
+     "ai-practice-07-photo-classifier",
+     "ai-practice-08-quantitative-eval",
+     "ai-practice-09-inspection-automation-origin",
+     "ai-practice-10-inspection-automation-install",
+     "ai-practice-11-two-excels",
+     "ai-practice-12-automation-run",
+     "ai-practice-13-structural-inspection-photo-album",
+     "ai-practice-17-inspection-review",
+     "ai-practice-18-management-plan",
+     "ai-practice-19-longterm-repair-plan",
+     "structural-reinforcement-review-3step",
+     "inspection-ai-multi-bot-notion-process",
+     "claude-inspection-points-penalty-checklist-1207",
+     "inspection-agency-manual-proposal-ops",
+     "ax-contest-excel-macro-contract"
+    ]
+   }
+  ]
+ },
+ {
+  "url": "/ai/",
+  "category": "AI·자동화",
+  "name": "AI 글",
+  "h1": "건축사의 AI {n}편",
+  "desc": "건축사사무소에서 AI를 쓰며 적은 글 {n}편을 차례로 모았다. AI 고르기, 클로드, 건축 AI 도구, 피클, 노션이 있다.",
+  "lead": "건축사사무소에서 AI에게 일을 맡겨 본 이야기다. 어떤 AI를 고를지부터 적었다. 처음이라면 AI 고르기부터 읽는다. 찾는 말이 있으면 아래 칸에 적는다.",
+  "first": [
+   "llm-series-01-chatgpt-guide",
+   "AI 고르기부터 읽기"
+  ],
+  "second": [
+   "pickle",
+   "피클 이야기 보기"
+  ],
+  "parts": [
+   {
+    "id": "llm",
+    "name": "AI 고르기",
+    "note": "챗GPT, 제미나이, 클로드를 하나씩 알아본다",
+    "prefix": "llm-series-"
+   },
+   {
+    "id": "claude",
+    "name": "클로드",
+    "note": "클로드를 깔고 파일과 메일을 맡긴다",
+    "slugs": [
+     "claude-desktop-5min-setup",
+     "claude-workflow-handover-rules",
+     "claude-inspection-flow-and-folders",
+     "claude-cowork-folder-cleanup",
+     "claude-cowork-brief-summary",
+     "claude-cowork-rename-convert",
+     "claude-cowork-receipts-to-excel",
+     "claude-cowork-research-to-deck",
+     "claude-morning-brief-40days",
+     "claude-cowork-excel-merge-analysis",
+     "claude-connectors-mcp-intro",
+     "claude-gmail-email-assistant",
+     "claude-canva-design-agent",
+     "claude-notion-knowledge-agent",
+     "claude-fireflies-connector-wrapup",
+     "claude-skills-agent-expertise",
+     "claude-work-automation-practice-workbook"
+    ]
+   },
+   {
+    "id": "tools",
+    "name": "건축 AI 도구",
+    "note": "땅을 보고 도면과 그림을 만든다",
+    "prefix": "ai-tool-explore-"
+   },
+   {
+    "id": "practice",
+    "name": "AI 실무",
+    "note": "질문하는 법부터 발표 자료 만드는 법까지 해 본다",
+    "slugs": [
+     "ai-practice-01-metaprompt-research-recording",
+     "ai-practice-02-slides-video-visual",
+     "ai-practice-03-web-miniapp-calculator",
+     "ai-practice-04-workshop-prep-toolkit",
+     "ai-practice-05-reference-cardnews-shorts",
+     "ai-practice-14-exam-generator",
+     "ai-practice-15-lecture-ppt-workflow",
+     "ai-practice-16-mijian-toolkit-miniapp",
+     "ai-practice-20-hometax-tax-invoice",
+     "ai-practice-22-committee-docs",
+     "ai-practice-23-genspark-slides"
+    ],
+    "extra": "6~13편과 17~19편은 <a href=\"/inspection/#ai\">점검과 AI</a>에 있다"
+   },
+   {
+    "id": "design",
+    "name": "공모·입찰·도면",
+    "note": "공고를 찾고 도면을 옮긴다",
+    "slugs": [
+     "bid-auto-01-excel-macro",
+     "bid-auto-02-g2b",
+     "bid-auto-03-design-competition",
+     "bid-auto-04-kapt-briefing",
+     "claude-design-competition-automation",
+     "claude-design-competition-02-docs-and-hub",
+     "youth-healing-center-design-competition",
+     "ai-design-competition-research-mcp",
+     "ai-design-competition-simulation-v1-v5",
+     "ai-design-competition-limit-roadmap",
+     "meodaeno-ai-architect-3min-design",
+     "research-5plus1-two-bids-1216",
+     "contest-award-documents-1201",
+     "ai-pdf-to-cad-vector",
+     "scan-floorplan-to-dxf-draft",
+     "hand-sketch-to-floorplan",
+     "autocad-quick-tips-draworder-start"
+    ]
+   },
+   {
+    "id": "lecture",
+    "name": "강의 준비",
+    "note": "교안과 발표 자료를 AI와 함께 만든다",
+    "slugs": [
+     "inspection-training-review",
+     "lecture-2027-inspection-story",
+     "lecture-report-accident-ppt",
+     "lecture-act-evaluation-ppt",
+     "lecture-opening-ai-time-direction",
+     "lecture-building-safety-public-officials",
+     "public-institution-lecture-bundle",
+     "fire-disaster-lecture-notebooks",
+     "architect-lecturer-ai-strategy-2027",
+     "claude-ai-practice-lecture1-toc-261018",
+     "chatgpt-critical-literacy-250418",
+     "genspark-pdf-decks-four-requests-1223",
+     "genspark-performance-design-highrise-fire-strategy-260411",
+     "visually-impaired-welfare-fire-evacuation-slides",
+     "ai-20261014-224441320131",
+     "ai-20261014-224441320759",
+     "ai-workshop-prep-portal",
+     "ai-workshop-portal-guide"
+    ]
+   },
+   {
+    "id": "pickle",
+    "name": "피클",
+    "note": "메일, 일정, 서류를 피클에게 맡긴다",
+    "numbered": "^(?:[①-⑳]|\\[피클 사례)",
+    "slugs": [
+     "pickle-ai-agent-introduction"
+    ]
+   },
+   {
+    "id": "team",
+    "name": "여러 AI와 함께",
+    "note": "AI끼리 서로 확인하게 하고 기록을 남긴다",
+    "slugs": [
+     "ai-delkko-first-collaboration",
+     "ai-delkko-deep-dive-pros-cons",
+     "settok-multi-ai-chatroom-guide",
+     "settok-deep-dive-pros-cons",
+     "ai5-group-chat-notion-miniapp",
+     "pickle-vs-muse-ai-collaboration",
+     "muse-work-log-2026-12-24",
+     "pickle-three-ai-notion-record-db-sync",
+     "claude-record-db-60rows-daily-log",
+     "ai-browser-extension-chrome-edge-guide",
+     "pickle-remote-login-claude-chatgpt-1210",
+     "chatgpt-ai-agent-slides-261021",
+     "chatgpt-project-archive-checklist",
+     "seoul-office-worker-ai-habits-5"
+    ]
+   },
+   {
+    "id": "make",
+    "name": "홈페이지·앱·책",
+    "note": "글을 모아 홈페이지와 앱, 책을 만든다",
+    "slugs": [
+     "ai-markdown-github-website-guide",
+     "homepage-renewal-dec9-12-admin-seo-grid",
+     "website-21posts-slides-renewal",
+     "website-ai-category-subtabs",
+     "website-anonymize-and-migration-cleanup",
+     "website-promotion-strategy",
+     "pickle-newsletter-dopost-redeploy-fix",
+     "bird-muse-naver-blog-migration",
+     "gemini-notebook-slides-blog-drafts-1204-1208",
+     "today-5min-japhak-miniapp",
+     "hanmunje-series-source-review",
+     "hanmunje-realestate-1692-review",
+     "pickle-epub2-4vols-793pages-auto-build",
+     "pickle-bookk-5vols-3d-cover-submit",
+     "ai-2027-monetization-platform-comparison",
+     "pickle-ai-side-hustle-factcheck"
+    ]
+   },
+   {
+    "id": "office",
+    "name": "사무소 일",
+    "note": "명함과 소개서를 만들고 할 일을 챙긴다",
+    "slugs": [
+     "ai-logo-business-card-case",
+     "office-company-intro-proposal",
+     "office-app-web-planning-four-flows",
+     "yangseonghwa-pr-roles-credentials",
+     "yangseonghwa-blog-planning-gemini-0811",
+     "genspark-design-dashboard-leftovers",
+     "id-photo-passport-photo-rules",
+     "notion-schedule-51-dashboard-reorg-1128-1212",
+     "notion-public-profile-page",
+     "pickle-owner-todo-card-print",
+     "pickle-lifecycle-3accounts-8am",
+     "gifticon-expiry-alert-trip-1128-1201",
+     "pickle-galaxy-tab-sync-guide"
+    ]
+   },
+   {
+    "id": "notion",
+    "name": "노션",
+    "note": "노션을 처음 켜는 날부터 차례로 본다",
+    "notion": true
+   }
+  ]
+ }
+]

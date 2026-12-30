@@ -28,3 +28,19 @@
   .nh-list img { grid-column: 3; grid-row: 1; }
   .nh-no { font-size: 20px; }
 }
+/* 정기점검·AI 차례에서 더 쓰는 것 */
+.nh-part h2 small { margin-left: 4px; color: var(--muted); font-size: 17px; font-weight: 650; letter-spacing: 0; }
+.nh-part-head p a { text-decoration: underline; text-underline-offset: 3px; }
+.nh-list.no-num a { grid-template-columns: 168px 1fr; }
+.nh-find { margin-top: 28px; }
+.nh-find label { display: block; margin-bottom: 8px; font-size: 18px; font-weight: 700; }
+.nh-find input { box-sizing: border-box; width: min(100%, 480px); min-height: 52px; padding: 10px 14px; border: 2px solid var(--ink); border-radius: 2px; background: #fff; color: var(--ink); font: inherit; font-size: 18px; }
+.nh-find input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.nh-find p { min-height: 1.7em; margin: 8px 0 0; color: var(--muted); }
+.nh-go { margin: 0; }
+.hub-wide .nh-map a { box-sizing: border-box; height: 100%; grid-template-columns: 7.6em 1fr; }
+.nh-part[hidden], .nh-list li[hidden], .nh-find[hidden] { display: none; }
+@media (max-width: 640px) {
+  .nh-list.no-num a { grid-template-columns: 1fr 92px; }
+  .nh-list.no-num img { grid-column: 2; }
+}
