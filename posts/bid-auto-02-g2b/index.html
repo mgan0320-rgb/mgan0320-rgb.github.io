@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화..." />
+<meta name="description" content="검색하면 공고가 8건 나온다. 그런데 우리가 들어갈 수 있는 것은 몇 개일까. 하나씩 열어 자격을 보는 일이 검색보다 오래 걸렸다. 그 일..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/bid-auto-02-g2b/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화..." />
+<meta property="og:description" content="검색하면 공고가 8건 나온다. 그런데 우리가 들어갈 수 있는 것은 몇 개일까. 하나씩 열어 자격을 보는 일이 검색보다 오래 걸렸다. 그 일..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/bid-auto-02-g2b/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/bid-auto-02-g2b/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화..." />
+<meta name="twitter:description" content="검색하면 공고가 8건 나온다. 그런데 우리가 들어갈 수 있는 것은 몇 개일까. 하나씩 열어 자격을 보는 일이 검색보다 오래 걸렸다. 그 일..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/bid-auto-02-g2b/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,49 +43,64 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-10">2026. 12. 10.</time></p>
       <h1 class="post-title">&quot;[입찰 공고 자동화 ②] 나라장터 — 검색보다 '참가할 수 있나'가 먼저&quot;</h1>
-      <p class="post-summary">입찰 공고 자동화 시리즈 두 번째, 나라장터입니다. 엑셀 매크로가 하던 '설계·성남' 검색에 VE(경기) 검색을 더하고, 공고마다 상세 화면을 열어 건축사사무소가 단독으로 참가할 수 있는지 판단한 뒤, 입찰서 제출 시작 시각에 맞춰 노션 일정을 만드는 방식을 정리했습니다.</p>
-      <p class="post-meta"><span>약 3분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">검색하면 공고가 8건 나온다. 그런데 우리가 들어갈 수 있는 것은 몇 개일까. 하나씩 열어 자격을 보는 일이 검색보다 오래 걸렸다. 그 일을 AI에게 맡기고, 입찰이 열리는 시각에 달력을 만들게 한 이야기다.</p>
+      <p class="post-meta"><span>약 4분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">같은 검색, 다른 결과</a></li><li><a href="#sec2">두 갈래로 찾는다</a></li><li><a href="#sec3">건축사사무소가 단독으로 들어갈 수 있나</a></li><li><a href="#sec4">공고 1건 = 일정 1개, 입찰이 열리는 순간에</a></li><li><a href="#sec5">처음엔 따로, 지금은 함께</a></li><li><a href="#sec6">마치며</a></li></ol></nav>
       <div class="post-body">
-        <p>공고 목록이 화면에 쏟아진다. 학교 급식실, 하천 정비, 정수장 보강. 이름만으로는 알 수 없다. 우리가 들어갈 수 있는 곳인지. 커서가 공고 하나를 연다. 또 하나를 연다. 하루가 그렇게 간다.</p>
-<p><a href="/posts/bid-auto-01-excel-macro/">① 엑셀 매크로</a>는 나라장터 검색 화면까지 열어 주었다. 하지만 정작 하루 중 가장 시간이 드는 일은 그다음, <strong>&quot;이 중에 우리가 들어갈 수 있는 공고가 있나&quot;</strong>를 하나씩 열어 보는 일이었다. 이번 편은 그 판단까지 AI에게 맡긴 나라장터 편이다.</p>
+        <p>'설계'를 찾으니 공고가 나온다. 학교 급식실이 있다. 하천 정비가 있다. 정수장 보강도 있다. 이름만 봐서는 모른다. 하나를 열어 본다. 또 하나를 열어 본다. 이 가운데 우리가 들어갈 수 있는 것은 무엇일까.</p>
+<p><a href="/posts/bid-auto-01-excel-macro/">① 엑셀 매크로</a>는 나라장터에서 찾는 것까지 해 주었다. 하지만 시간이 가장 많이 드는 일은 그다음이었다. <strong>&quot;이 중에 우리가 들어갈 수 있는 공고가 있나&quot;</strong> 를 하나씩 열어 보는 일이다. 이번 편은 그 일까지 AI에게 맡긴 이야기다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/cover.jpg" alt="표지 — 나라장터 입찰 공고" loading="lazy" decoding="async" /></button><figcaption>표지 — 나라장터 입찰 공고</figcaption></figure>
+<p>돋보기에서 나온 줄이 사람 머리로 이어진다. 찾는 것과 고르는 것은 다른 일이라는 뜻이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/fig-01.jpg" alt="그림 1 — 시리즈 지도" loading="lazy" decoding="async" /></button><figcaption>그림 1 — 시리즈 지도</figcaption></figure>
+<p>네 칸 가운데 둘째 칸이 진하다. 이 글의 자리다. 아래에는 이번에 다룰 세 가지가 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-02.jpg" alt="슬라이드 2 — 검색 다음에 남는 일" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 검색 다음에 남는 일</figcaption></figure>
+<p>왼쪽에서 말 하나를 넣었는데 오른쪽으로 네 갈래가 나온다. 맨 아래 주황에는 가위표가 있다. 우리가 들어갈 수 없는 공고다.</p>
 <h2 id="sec1">같은 검색, 다른 결과</h2>
-<p>매크로의 기본값이었던 공고명 '설계', 공고기관 '성남'으로 오늘 검색해 보면 8건이 나온다.</p>
+<p>매크로가 찾던 그대로 공고명 '설계', 공고기관 '성남'으로 찾아 보면 8건이 나온다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/screen-g2b-result.jpg" alt="나라장터 검색 결과 실제 화면 — 설계, 공고기관 성남" loading="lazy" decoding="async" /></button><figcaption>나라장터 검색 결과 실제 화면 — 설계, 공고기관 성남</figcaption></figure>
-<p>학교 급식실, 광역BRT 실시설계, 정수장 보강, 하천 정비… 같은 '설계'라도 성격이 다 다르다. 이 중에는 건축사사무소가 참가할 수 없는 전기·통신·소방 설계나 엔지니어링 용역도 섞여 있다. 목록만 보고는 알 수 없고, 공고마다 상세 화면을 열어 업종·면허 조건을 봐야 한다.</p>
+<p>진짜 나라장터 화면이다. 아래 표에 여덟 줄이 있다. 파란 글씨를 누르면 공고가 열린다. 이 표만으로는 어떤 면허가 필요한지 보이지 않는다.</p>
+<p>학교 급식실, 광역BRT 실시설계, 정수장 보강, 하천 정비가 있다. 모두 '설계'인데 하는 일은 다르다. 전기·통신·소방 설계처럼 건축사사무소가 들어갈 수 없는 것도 섞여 있다. 목록만 봐서는 모른다. 하나씩 열어 어떤 면허가 필요한지 봐야 한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/capture-01.jpg" alt="캡처 1 — 검색 결과를 보는 AI의 기준" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 검색 결과를 보는 AI의 기준</figcaption></figure>
+<p>왼쪽이 앞의 화면이고 오른쪽 세 칸이 AI가 하는 일이다. 하나씩 열어 보고, 겹치면 묶고, 자격을 본다.</p>
 <h2 id="sec2">두 갈래로 찾는다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-03.jpg" alt="슬라이드 3 — 두 갈래로 찾습니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 두 갈래로 찾습니다</figcaption></figure>
-<p>검색은 두 갈래다. 기간은 최근 1개월, 실공고, 입찰마감 제외, 업무 전체다.</p>
-<ul><li><strong>VE</strong>: 공고명에 대문자 'VE', 공고기관에 '경기'</li><li><strong>설계</strong>: 공고명에 '설계', 공고기관에 '성남' — 엑셀 매크로의 기본값 그대로</li></ul>
-<p>두 검색 모두 <strong>마지막 페이지까지</strong> 확인하고, 같은 공고는 공고번호와 차수로 한 건으로 합친다.</p>
+<p>깔때기가 둘이다. 하나는 VE, 하나는 설계다. 둘에서 나온 것이 가운데 주황 동그라미로 모인다.</p>
+<p>찾는 길은 둘이다. 최근 1개월에 올라온 진짜 공고 가운데 아직 마감되지 않은 것을 본다. 업무는 전체를 고른다.</p>
+<ul><li><strong>VE</strong>: 공고명에 대문자 'VE', 공고기관에 '경기'를 넣는다. VE는 설계를 살펴 돈과 쓸모를 더 좋게 하는 일이다</li><li><strong>설계</strong>: 공고명에 '설계', 공고기관에 '성남'을 넣는다. 엑셀 매크로가 찾던 그대로다</li></ul>
+<p>둘 다 <strong>마지막 페이지까지</strong> 본다. 같은 공고가 두 번 나오면 공고번호와 차수로 한 건으로 묶는다. 차수는 같은 공고를 몇 번째 냈는지다.</p>
 <h2 id="sec3">건축사사무소가 단독으로 들어갈 수 있나</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-04.jpg" alt="슬라이드 4 — 참가 자격에 따른 세 갈래 판단" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 참가 자격에 따른 세 갈래 판단</figcaption></figure>
-<p>AI가 공고마다 상세 화면을 열어 업종·면허 조건을 보고 세 갈래로 나눈다.</p>
+<p>종이 한 장이 세 갈래로 나뉜다. 달력에 넣을 것, 사람이 볼 것, 적어만 둘 것이다. 가운데 물음표가 중요하다.</p>
+<p>AI가 공고를 하나씩 열어 어떤 면허가 필요한지 본다. 그리고 셋으로 나눈다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>판단</th><th>기준</th><th>처리</th></tr></thead><tbody><tr><td>일정 생성</td><td>건축사사무소가 단독으로 참가할 수 있는 면허 그룹에 포함</td><td>노션 일정 만들기</td></tr><tr><td>확인 필요</td><td>공동수급 필수, 업종이 확인되지 않음</td><td>브리핑에 올려 사람이 판단</td></tr><tr><td>제외</td><td>건설엔지니어링·전기·통신·소방 전용</td><td>기록만</td></tr></tbody></table></div>
-<p>저희 사무소는 건축사사무소 면허로 참가할 수 있는 공고에만 입찰한다. 그래서 이 판단이 검색보다 중요했다. 애매한 것은 AI가 '제외'로 넘기지 않고 '확인 필요'로 올리게 했다. 놓치는 것보다 한 번 더 보는 쪽이 낫기 때문이다.</p>
+<p>우리 사무소는 건축사사무소 면허로 들어갈 수 있는 공고에만 입찰한다. 그래서 찾는 것보다 고르는 것이 중요했다. 헷갈리는 것은 버리지 않게 했다. '제외'가 아니라 '확인 필요'로 올리라고 했다. 놓치는 것보다 한 번 더 보는 편이 낫다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-05.jpg" alt="슬라이드 5 — 애매한 것은 제외가 아니라 확인 필요" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 애매한 것은 제외가 아니라 확인 필요</figcaption></figure>
+<p>저울 왼쪽은 조용히 놓치는 일, 오른쪽은 사람이 한 번 더 보는 일이다. 저울은 오른쪽으로 기울어 있다. 우리는 이쪽을 골랐다.</p>
 <h2 id="sec4">공고 1건 = 일정 1개, 입찰이 열리는 순간에</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-06.jpg" alt="슬라이드 6 — 공고 하나가 일정 하나가 됩니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 공고 하나가 일정 하나가 됩니다</figcaption></figure>
-<p>참가할 수 있는 공고는 노션 '나라장터(입찰)' 프로젝트에 일정으로 들어간다.</p>
-<ul><li><strong>날짜</strong>는 실제 <strong>입찰서 제출이 시작되는 시각</strong>이다. 확인하지 못하면 만들지 않고 보류한다.</li><li><strong>제목</strong>은 <code>{공고명} 설계 입찰 시작</code> 또는 <code>… VE 입찰 시작</code>이다.</li><li>저장하기 전에 공고 <strong>직접 링크를 열어 제목과 번호를 대조</strong>한다.</li><li>본문 맨 앞에는 <strong>📌 핵심 요약</strong>을 둔다. 입찰서 제출 시작·마감, 개찰, 자격등록 마감, 참가 지역, 낙찰하한율, 낙찰방법, 기초금액이다.</li></ul>
+<p>공고 한 장이 달력 한 칸이 된다. 여러 장을 한 칸에 몰아넣지 않는다.</p>
+<p>들어갈 수 있는 공고는 노션 '나라장터(입찰)' 프로젝트에 일정으로 들어간다.</p>
+<ul><li><strong>날짜</strong>는 <strong>입찰서를 낼 수 있게 되는 시각</strong>이다. 시각을 확인하지 못하면 만들지 않고 미룬다.</li><li><strong>제목</strong>은 <code>{공고명} 설계 입찰 시작</code> 또는 <code>… VE 입찰 시작</code>이다.</li><li>저장하기 전에 공고 <strong>링크를 열어 제목과 번호가 맞는지</strong> 본다.</li><li>맨 앞에는 <strong>📌 핵심 요약</strong>을 둔다. 입찰서를 내는 때와 마감, 열어 보는 때(개찰), 자격등록 마감, 들어갈 수 있는 지역, 낙찰하한율, 낙찰방법, 기초금액을 적는다. 기초금액은 값을 셈하는 바탕이 되는 돈이다. 낙찰하한율은 그보다 얼마까지 낮게 써도 되는지 정한 비율이다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-07.jpg" alt="슬라이드 7 — 일정 본문 맨 앞의 핵심 요약" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 일정 본문 맨 앞의 핵심 요약</figcaption></figure>
-<p>핵심 요약에는 <strong>검토용 투찰 금액</strong>도 들어간다. 공개된 기초금액과 공고의 낙찰하한율로 계산하되, 조건이 단순할 때만 계산하고 복잡한 조건이 붙으면 보류한다. 추첨번호 후보도 함께 적지만, AI는 &quot;어느 번호가 유리하다는 근거는 없고 최종 결정은 담당자&quot;라고 반드시 함께 쓴다. 금액과 번호는 어디까지나 <strong>검토용 가정</strong>이다.</p>
+<p>돋보기가 종이 맨 위의 주황 띠를 비춘다. 꼭 알아야 할 것을 맨 앞에 둔다. 아래 긴 글은 나중에 읽어도 된다.</p>
+<p>핵심 요약에는 <strong>살펴보기용 투찰 금액</strong>도 있다. 투찰 금액은 우리가 적어 낼 값이다. 공개된 기초금액과 낙찰하한율로 셈한다. 조건이 간단할 때만 셈하고 복잡하면 미룬다. 추첨번호도 몇 개 적는다. 다만 AI는 &quot;어느 번호가 유리하다는 근거는 없고 최종 결정은 담당자&quot;라고 꼭 함께 쓴다. 금액도 번호도 <strong>살펴보려고 해 본 가정</strong>이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-08.jpg" alt="슬라이드 8 — 검토용 투찰 금액과 추첨번호" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 검토용 투찰 금액과 추첨번호</figcaption></figure>
+<p>왼쪽 계산기는 AI, 오른쪽 도장은 사람이다. 가운데 점선이 둘을 나눈다. AI가 셈한 값은 참고이고 정하는 것은 사람이다.</p>
 <h2 id="sec5">처음엔 따로, 지금은 함께</h2>
-<p>나라장터 검색은 처음에 별도의 예약 작업으로 돌렸다. 그런데 같은 시각에 다른 작업들도 돌다 보니 같은 공고가 두 번 등록될 위험이 보였다. 지금은 ③ 설계공모, ④ K아파트와 함께 <strong>매일 오전 8시 하나의 통합 작업</strong>으로 돈다. 그 이야기는 <a href="/posts/bid-auto-04-kapt-briefing/">④편</a>에서 이어진다.</p>
+<p>나라장터 찾기는 처음에 따로 돌렸다. 그런데 같은 시각에 다른 일들도 돌고 있었다. 같은 공고가 두 번 들어갈 수 있었다. 그래서 지금은 ③ 설계공모, ④ K아파트와 묶어 <strong>날마다 오전 8시에 한 번</strong> 돌린다. 그 이야기는 <a href="/posts/bid-auto-04-kapt-briefing/">④편</a>에서 이어진다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-09.jpg" alt="슬라이드 9 — 처음엔 따로, 지금은 함께" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 처음엔 따로, 지금은 함께</figcaption></figure>
+<p>작은 톱니 셋이 큰 톱니 하나로 이어진다. 따로 돌던 일을 하나로 묶었다. 그래서 같은 공고가 두 번 들어가지 않는다.</p>
 <h2 id="sec6">마치며</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-10.jpg" alt="슬라이드 10 — 사람이 하는 일은 무엇이 남았나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 사람이 하는 일은 무엇이 남았나</figcaption></figure>
-<p>엑셀 매크로가 &quot;화면까지 데려다주는&quot; 도구였다면, 지금의 AI는 <strong>&quot;들어갈 수 있는 공고만 골라 달력에 꽂아 주는&quot;</strong> 동료다. 입찰 담당 직원은 아침에 달력을 열어, 입찰이 열리는 시각과 핵심 요약만 보고 움직인다.</p>
+<p>왼쪽은 되풀이하는 일이라 기계가 한다. 오른쪽은 생각하고 책임지는 일이라 사람에게 남는다.</p>
+<p>엑셀 매크로는 화면 앞까지 데려다주었다. 지금의 AI는 <strong>들어갈 수 있는 공고만 골라 달력에 꽂아 준다.</strong> 입찰을 맡은 직원은 아침에 달력을 연다. 언제 열리는지와 핵심 요약만 보고 움직인다. 학교 급식실과 하천 정비 사이에서 하나씩 열어 보던 일은 이제 AI가 한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-11.jpg" alt="슬라이드 11 — 검색에서 달력까지, 달라진 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 검색에서 달력까지, 달라진 것</figcaption></figure>
+<p>왼쪽은 어지러운 시계, 오른쪽은 달력 옆에 선 사람이다. 찾느라 쓰던 시간이 달력 보는 일로 바뀌었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/bid-auto-02-g2b/slide-12.jpg" alt="슬라이드 12 — 정리, 판단 기준을 문서로 남기기" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리, 판단 기준을 문서로 남기기</figcaption></figure>
+<p>지붕을 두 기둥이 받친다. 하나는 기계가 찾는 일, 하나는 사람이 정하는 일이다. 맨 아래 받침은 글로 적어 둔 기준이다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/bid-auto-01-excel-macro/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">&quot;[입찰 공고 자동화 ①] 엑셀 매크로로 시작했다 — VBA가 크롬을 대신 눌러 주던 시절&quot;</span></span></a>
