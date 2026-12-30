@@ -4,35 +4,53 @@ date: 2026-12-23
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, 스킬, Skill, SKILL.md, skill-creator, 빌트인, 커스텀, 파트너, 커넥터, 에이전트, Agent Skills, 마크다운, 업무자동화, AI에이전트, 경비정산, 영수증, 프롬프트
-summary: 같은 업무를 맡길 때마다 질문과 기준을 다시 입력하는 일이 있었다. 스킬 파일에 반복해서 지켜야 하는 기준을 넣는 이유다.
+summary: 같은 말을 또 했다. 이 순서대로 해 줘. 이 표 모양으로 해 줘. 매번 시키는 말을 한 번만 적어 두면 AI가 알아서 꺼내 쓴다. 그것이 스킬이다. 만드는 법과, 내려받아 바로 쓸 수 있는 영수증 정리 스킬을 담았다.
 cover: assets/posts/claude-skills-agent-expertise/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑯ — 스킬(Skill): 에이전트에게 전문성 부여하기
 slug: claude-skills-agent-expertise
 order: 42
 ---
 
-같은 업무를 맡길 때마다 질문과 기준을 다시 입력하는 일이 있었다. 스킬 파일에 반복해서 지켜야 하는 기준을 넣는 이유다.
+영수증을 정리해 달라고 한다. 날짜부터 적어 달라고 한다. 부가세 칸도 달라고 한다. 다음 달에 또 시킨다. 칸 순서가 달라졌다. 다시 처음부터 말한다. 한 번만 가르치면 안 될까.
 
-[①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, [⑧편](/posts/claude-cowork-research-to-deck/)에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, [⑨편](/posts/claude-morning-brief-40days/)에서 평일 7:54 모닝 브리프를 40일 돌렸고, [⑩편](/posts/claude-cowork-excel-merge-analysis/)에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, [⑪편](/posts/claude-connectors-mcp-intro/)에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했고, [⑫편](/posts/claude-gmail-email-assistant/)에서 Gmail 커넥터를 이메일 비서 에이전트로 부려 봤고, [⑬편](/posts/claude-canva-design-agent/)에서 Canva 커넥터로 디자인 초안을 뽑았고, [⑭편](/posts/claude-notion-knowledge-agent/)에서 Notion 커넥터로 회의록·프로젝트 DB·리서치를 기록하는 에이전트를 만들었고, [⑮편](/posts/claude-fireflies-connector-wrapup/)에서 Fireflies로 회의록 전담 에이전트를 만들고 커넥터 4종을 정리했다.
+앞에서 한 일은 아래 글에 있다.
 
-이번 **⑯편**은 **스킬(Skill) — 에이전트에게 전문성 부여하기**이다. 커넥터로 손과 발을 달아 줬다면, 이제 **한 번만 가르치면 같은 규칙으로 알아서 꺼내 쓰는 업무 매뉴얼**을 심어 줄 차례다. 스킬의 3가지 유형(빌트인·커스텀·파트너), `SKILL.md`의 구조, 그리고 **"클로드에게 스킬 만들어 달라고 하기"**를 중심으로 정리했다.
+- [①편](/posts/claude-desktop-5min-setup/): 클로드 데스크톱 앱 설치
+- [②편](/posts/claude-workflow-handover-rules/): 폴더와 이름 정하기
+- [③편](/posts/claude-inspection-flow-and-folders/): 정기점검 13단계와 폴더 만들기
+- [④편](/posts/claude-cowork-folder-cleanup/): 코워크(Cowork)에 폴더 정리 맡기기. 코워크는 클로드가 내 컴퓨터의 폴더에서 일하는 기능이다
+- [⑤편](/posts/claude-cowork-brief-summary/): 100쪽 공고서를 한 장으로 줄이기
+- [⑥편](/posts/claude-cowork-rename-convert/): 사진·서류의 이름과 형식 바꾸기
+- [⑦편](/posts/claude-cowork-receipts-to-excel/): 영수증 10장을 엑셀로 옮기기
+- [⑧편](/posts/claude-cowork-research-to-deck/): 자료를 찾아 PPT·Word·PDF 3종 만들기
+- [⑨편](/posts/claude-morning-brief-40days/): 평일 7:54 아침 알림을 40일 받아 보기
+- [⑩편](/posts/claude-cowork-excel-merge-analysis/): 모양이 다른 엑셀 5개 합치기
+- [⑪편](/posts/claude-connectors-mcp-intro/): 커넥터(Connectors)와 MCP가 무엇인지
+- [⑫편](/posts/claude-gmail-email-assistant/): Gmail을 연결해 메일 맡기기
+- [⑬편](/posts/claude-canva-design-agent/): Canva로 디자인 초안 만들기
+- [⑭편](/posts/claude-notion-knowledge-agent/): Notion에 회의록·프로젝트 표·찾은 자료 적기
+- [⑮편](/posts/claude-fireflies-connector-wrapup/): Fireflies로 회의 받아쓰기, 커넥터 4종 모아 보기
+
+이번 **⑯편**은 **스킬(Skill)** 이다. 앞에서 커넥터로 AI에게 손과 발을 달아 주었다. 커넥터는 Claude를 다른 프로그램과 이어 주는 선이다. 이제는 **일하는 방법을 적은 설명서**를 준다. 한 번 가르치면 다음부터 알아서 꺼내 쓴다. 스킬의 3가지 종류(빌트인·커스텀·파트너), `SKILL.md`라는 파일의 생김새, 그리고 **클로드에게 스킬을 만들어 달라고 하는 방법**을 차례로 본다.
 
 > **확인 기준 안내.** 이 글은 Anthropic Claude Docs(Agent Skills), Claude Help Center(스킬 관련 문서), Agent Skills 공개 표준(`agentskills.io`), `anthropics/skills` GitHub 저장소를 **2026년 12월 23일** 기준으로 확인해 정리했다. 기능·화면·플랜 조건은 바뀔 수 있으니 설정 전에 공식 문서를 한 번 더 확인해야 한다. 개인 이름·이메일 주소·사업명·지번은 쓰지 않았고, 예시는 모두 비식별(○○)이다. 설명용 도해 2장과 노트북 발표자 슬라이드 12장, 그리고 내려받아 쓸 수 있는 스킬 샘플(ZIP)로 구성했다.
 
 ![슬라이드 1 — 클로드랑 친해지기 ⑯ 스킬(Skill)](assets/posts/claude-skills-agent-expertise/slide-01.jpg)
 
+왼쪽 두꺼운 책이 일하는 방법을 적은 책이다. 오른쪽 쪽지에는 지난번에 손과 발을 달았다고 적혀 있다. 이번에는 이 책을 준다.
+
 ## 1. 왜 스킬이 필요한가 — "신입 직원을 6개월 차 경력직으로"
 
-실제 자료 한 건으로 스킬을 시험하면서 지시가 어느 부분에서 적용됐는지 확인한다. 결과가 달라졌다면 사용한 기준을 다시 읽고 수정한다.
+스킬을 만들면 진짜 자료 하나로 시험한다. 내가 적은 것이 어디에 쓰였는지 본다. 결과가 다르면 적은 글을 다시 읽고 고친다.
 
-⑪~⑮편에서 커넥터로 에이전트의 **손과 발**을 달아 줬다. 이메일을 읽고, 노션에 적고, 캔바로 디자인하고, 회의를 녹음했다. 그런데 며칠만 지나면 이런 말이 나온다.
+⑪~⑮편에서 AI의 **손과 발**을 달았다. 메일을 읽고, 노션에 적고, 캔바로 그리고, 회의를 녹음했다. 그런데 며칠 지나면 또 이렇게 말하게 된다.
 
 - "이 순서대로 해."
 - "이메일은 이 양식대로 써."
 - "양식 다시 줘… 아, 퇴사했으니 또 달라졌네."
 - "하지 말라니까 왜 해?"
 
-능력은 생겼는데, **매번 같은 지시를 반복**해야 한다. 직원에게 온보딩 매뉴얼을 주듯, **클로드에게 우리 사무소의 업무 매뉴얼을 심어 두는 것** — 그것이 **스킬(Skill)**이다. 한 번만 가르치면 다음부터는 같은 규칙으로 알아서 꺼내 쓴다. 맥락(컨텍스트)이 그대로 쌓인다.
+할 줄은 아는데 **같은 말을 자꾸 해야** 한다. 새 직원이 오면 일하는 방법을 적은 종이를 준다. **클로드에게도 우리 사무소의 종이를 준다.** 그것이 **스킬(Skill)** 이다. 한 번 가르치면 다음에도 같은 방법으로 한다.
 
 | | 스킬 없이 | 스킬이 있으면 |
 | --- | --- | --- |
@@ -43,34 +61,36 @@ order: 42
 
 > **한 줄 요지 — "한 번만 가르치면, 다음부터는 같은 규칙으로 알아서 꺼내 쓴다."**
 
-신입 직원이 첫날에는 하나하나 물어보지만, 6개월 차 경력직처럼 일하게 되는 것 — 그 차이를 만드는 것이 스킬이다.
+새 직원은 첫날에 하나하나 묻는다. 여섯 달이 지나면 묻지 않는다. 그 사이에 배운 것을 적어 준 것이 스킬이다.
 
 ![슬라이드 2 — 왜 스킬이 필요한가](assets/posts/claude-skills-agent-expertise/slide-02.jpg)
 
+왼쪽에는 같은 말이 빙빙 돈다. 이 순서대로, 이 양식대로. 오른쪽에서는 종이가 한 줄로 지나간다. 적어 두었기 때문이다.
+
 ## 2. 스킬의 3가지 유형 — 빌트인 · 커스텀 · 파트너
 
-Anthropic 도움말 문서는 스킬을 크게 **앤트로픽 스킬(빌트인)**, **커스텀 스킬**, **조직 제공 스킬(Team·Enterprise)**, **파트너 스킬**로 나눈다. 개인 사용자 기준으로 실무에서 만나는 것은 **3가지 유형**이다.
+Anthropic 도움말은 스킬을 넷으로 나눈다. **앤트로픽 스킬(빌트인)**, **커스텀 스킬**, **조직 제공 스킬(Team·Enterprise)**, **파트너 스킬**이다. 혼자 쓰는 사람은 이 가운데 **3가지**를 만난다.
 
 ### ① 빌트인(Built-in) 스킬 — 앤트로픽이 기본 제공
 
-앤트로픽이 만들어 제공하는 문서 생성 능력이다. **Excel·Word·PowerPoint·PDF** 파일을 만드는 스킬이 대표적이고, 코드 실행과 파일 생성이 켜져 있으면 **모든 사용자에게 자동으로 적용**된다. 따로 켤 것도, 부를 것도 없다.
+클로드를 만든 앤트로픽이 처음부터 넣어 둔 것이다. **Excel·Word·PowerPoint·PDF** 파일을 만드는 스킬이 있다. 코드 실행과 파일 생성이 켜져 있으면 **누구에게나 저절로** 된다. 켤 것도 부를 것도 없다.
 
-작업을 시키면 화면에 **"생각 중"** 과정이 펼쳐지는데, 그걸 펼쳐 보면 **어떤 스킬을 꺼내 쓰는지** 볼 수 있다. "보고서를 엑셀로 정리해 줘" 하면 Excel 스킬이, "PDF로 만들어 줘" 하면 PDF 스킬이 불려 나오는 식이다.
+일을 시키면 화면에 **"생각 중"** 이 나온다. 눌러 펼치면 **어떤 스킬을 꺼냈는지** 보인다. "보고서를 엑셀로 정리해 줘" 하면 Excel 스킬이 나온다. "PDF로 만들어 줘" 하면 PDF 스킬이 나온다.
 
 ### ② 커스텀(Custom) 스킬 — 내가 내 계정에 만드는 맞춤형
 
-사무소의 **양식·규칙·프로세스**를 `SKILL.md`라는 파일로 적어 업로드하는 스킬이다. 내 계정에서만 작동하고, 내가 원하는 대로 고칠 수 있다.
+우리 사무소의 **양식·규칙·일하는 순서**를 `SKILL.md`라는 파일에 적어 올린다. 내 계정에서만 쓴다. 언제든 내가 고친다.
 
 - "경비 정산표는 이 열 순서로" → 경비 정산 스킬
-- "과업지시서는 이 항목으로" → 과업지시서 분석 스킬
-- "아침 브리핑은 이 양식으로" → 브리핑 스킬
+- "과업지시서는 이 항목으로" → 과업지시서 읽기 스킬
+- "아침 브리핑은 이 양식으로" → 아침 알림 스킬
 
 ### ③ 파트너(Partner) 스킬 — 서비스사가 직접 만든 전문 스킬
 
-**Notion·Figma·Atlassian·Canva** 같은 서비스 회사가 직접 만든 스킬이다. **스킬 디렉터리(Skills Directory)**에서 설치하고, 해당 서비스의 **커넥터와 연결하면 시너지가 커진다.** 2025년 12월 Anthropic이 스킬을 공개 표준으로 공개하면서 함께 연 파트너 디렉터리가 현재까지 이어지고 있다.
+**Notion·Figma·Atlassian·Canva** 같은 회사가 직접 만든 스킬이다. **스킬 디렉터리(Skills Directory)** 라는 목록에서 설치한다. **그 회사의 커넥터와 함께 쓰면 더 좋다.** 2025년 12월에 Anthropic이 스킬 만드는 약속을 누구나 쓰게 내놓았다. 이 목록도 그때 열렸다.
 
-- 디렉터리에서 설치한 스킬은 **보기 전용**이다. 고치고 싶으면 **복사본을 내려받아 수정**해 내 스킬로 다시 올린다.
-- 설치는 `Customize`(또는 `Plugins`) → `Skills` 탭 → Discover → 원하는 스킬 `Add` → 설치되면 기본으로 켜진다.
+- 목록에서 받은 스킬은 **읽기만 된다.** 고치려면 **한 벌을 내려받아 고치고** 내 스킬로 다시 올린다.
+- 설치는 `Customize`(또는 `Plugins`) → `Skills` 탭 → Discover → 원하는 스킬 `Add`다. 설치하면 켜져 있다.
 
 | 구분 | 빌트인 | 커스텀 | 파트너 |
 | --- | --- | --- | --- |
@@ -82,9 +102,11 @@ Anthropic 도움말 문서는 스킬을 크게 **앤트로픽 스킬(빌트인)*
 
 ![슬라이드 3 — 스킬의 3가지 유형](assets/posts/claude-skills-agent-expertise/slide-03.jpg)
 
+폴더 세 개다. 톱니는 처음부터 있는 것, 체크판은 내가 만든 것, 악수는 다른 회사가 만든 것이다. 우리 양식을 넣는 곳은 가운데다.
+
 ## 3. 커넥터 vs 스킬 — 한눈에 구분
 
-⑮편에서 다룬 커넥터와 스킬은 자주 헷갈리지만, 한 줄로 가르면 이렇다.
+커넥터와 스킬은 자주 헷갈린다. 한 줄로 가르면 이렇다.
 
 | | 커넥터 (Connector) | 스킬 (Skill) |
 | --- | --- | --- |
@@ -94,18 +116,20 @@ Anthropic 도움말 문서는 스킬을 크게 **앤트로픽 스킬(빌트인)*
 | 비유 | 출입증·전화선 | 업무 매뉴얼 |
 | 함께 쓰면 | MCP 커넥터는 **도구**를 주고 | 스킬은 **그 도구를 쓰는 방법**을 가르친다 |
 
-Gmail 커넥터만 있으면 메일을 **읽을 수는** 있지만, 어떤 양식으로 요약할지는 **스킬**이 알려 준다. 커넥터로 Gmail에 접근하고, 스킬로 정의된 양식에 맞춰 요약하는 것이다.
+Gmail 커넥터가 있으면 메일을 **읽을 수 있다.** 어떤 모양으로 줄일지는 **스킬**이 알려 준다. 커넥터는 문을 열어 주고, 스킬은 들어가서 할 일을 알려 준다.
 
 > **비슷한 것들과의 차이.** **프로젝트**는 항상 로드되는 정적인 배경 지식이고, **스킬**은 필요할 때만 꺼내 쓰는 절차 지식이다. **사용자 지정 지침**은 모든 대화에 적용되지만, 스킬은 관련 있는 작업일 때만 로드된다. 그래서 스킬은 많이 설치해도 평소에는 이름과 설명만 컨텍스트에 올라간다(스킬당 약 100토큰).
 
 ![슬라이드 4 — 커넥터 vs 스킬](assets/posts/claude-skills-agent-expertise/slide-04.jpg)
 
+왼쪽에는 다리, 오른쪽에는 펼친 책이 있다. 가운데 퍼즐이 맞물린다. 다리로 건너가고, 책을 보며 일한다.
+
 ## 4. `SKILL.md` 구조 — 프런트매터 + 마크다운 본문
 
-스킬의 핵심 파일은 `SKILL.md` 한 장이다. 두 부분으로 되어 있다.
+가장 중요한 파일은 `SKILL.md` 한 장이다. 두 부분으로 되어 있다.
 
-1. **YAML 프런트매터** — 맨 위 `---`와 `---` 사이에 스킬의 이름과 설명을 적는 영역
-2. **마크다운 본문** — 그 아래, 에이전트가 실제로 따를 매뉴얼 본체
+1. **맨 윗부분(YAML 프런트매터)**: `---`와 `---` 사이다. 스킬의 이름과 설명을 적는다
+2. **아랫부분(마크다운 본문)**: AI가 따라 할 방법을 적는다. 마크다운은 `#`나 `-` 같은 기호로 제목과 목록을 나타내는 간단한 글쓰기다
 
 ```markdown
 ---
@@ -127,7 +151,7 @@ description: 영수증·경비 내역을 날짜, 사용처, 항목, 내용, 공�
 
 ### 프런트매터 필드
 
-Agent Skills 공개 표준(`agentskills.io/specification`)과 Claude Docs 기준이다.
+Agent Skills 공개 표준(`agentskills.io/specification`)과 Claude Docs에 적힌 것이다.
 
 | 필드 | 필수 | 규칙 |
 | --- | --- | --- |
@@ -142,7 +166,7 @@ Agent Skills 공개 표준(`agentskills.io/specification`)과 Claude Docs 기준
 
 ### 가장 중요한 것은 `description`
 
-에이전트는 **이 설명을 보고 이 스킬을 꺼내 쓸지 말지 판단**한다. 설명이 모호하면 엉뚱한 때 활성화되거나, 필요할 때 무시된다. 그래서 무엇을 하는지뿐 아니라 **어떤 말이 나오면 꺼내야 하는지(트리거·입력·출력)**를 구체적으로 적는다.
+AI는 **이 설명을 보고 꺼내 쓸지 말지 정한다.** 흐릿하게 쓰면 엉뚱할 때 나오거나, 필요할 때 안 나온다. 그래서 무엇을 하는지만 적지 않는다. **어떤 말이 나오면 꺼내야 하는지, 무엇을 받아 무엇을 내놓는지**도 적는다.
 
 ```text
 ✗ 나쁜 예:  "경비 정산을 도와줍니다."
@@ -151,13 +175,15 @@ Agent Skills 공개 표준(`agentskills.io/specification`)과 Claude Docs 기준
             지출 증빙 정리 요청을 받을 때 사용한다. 금액이 불명확하면 '확인 필요'로 표시한다."
 ```
 
-Claude Docs의 작성 지침도 같은 말을 한다. "`description`은 **무엇을 하는지와 언제 사용할지**를 모두 담아야 하며, 그러지 않으면 Claude가 알아보지 못한다." `name`·`description` 모두 **XML 태그(`<`, `>`)**와 `name`의 경우 `anthropic`·`claude` 예약어는 쓸 수 없다.
+Claude Docs도 같은 말을 한다. "`description`은 **무엇을 하는지와 언제 사용할지**를 모두 담아야 하며, 그러지 않으면 Claude가 알아보지 못한다." 쓰면 안 되는 것도 있다. `name`·`description`에는 **XML 태그(`<`, `>`)** 를 쓰지 않는다. `name`에는 `anthropic`·`claude`라는 말을 쓰지 않는다.
 
 ![슬라이드 5 — SKILL.md 구조와 description](assets/posts/claude-skills-agent-expertise/slide-05.jpg)
 
+왼쪽이 파일 속이다. 위쪽에 이름과 설명, 아래쪽에 방법이 있다. 오른쪽 빨간 칸과 초록 칸을 견준다. 초록 칸은 언제 꺼내는지까지 적었다.
+
 ## 5. 폴더 구조와 선택 파일 — `scripts` · `references` · `assets`
 
-스킬은 **하나의 폴더**이다. 최소한 `SKILL.md` 하나만 있으면 작동하고, 복잡해지면 아래 폴더를 곁들인다.
+스킬은 **폴더 하나**다. `SKILL.md` 하나만 있어도 된다. 일이 복잡하면 아래 폴더를 더한다.
 
 ```text
 expense-receipt-organizer/
@@ -177,44 +203,44 @@ expense-receipt-organizer/
 | `references/` | 상세 문서, 분류 표, 매뉴얼 보충 | 필요할 때만 읽는다 |
 | `assets/` | 템플릿, 이미지, 조회표, 스키마 | 출력에 쓸 때만 읽는다 |
 
-이렇게 세 단계로 나눠서 불러오는 것을 **프로그레시브 디스클로저(progressive disclosure)** 라고 한다. ① 메타데이터(약 100토큰, 항상) → ② `SKILL.md` 본문(활성화될 때, 5,000토큰 이하 권장) → ③ 리소스(필요할 때만). 그래서 큰 자료도 컨텍스트를 평소에 차지하지 않는다.
+한꺼번에 다 읽지 않는다. 세 번에 나누어 읽는다. 이것을 **프로그레시브 디스클로저(progressive disclosure)** 라고 한다. ① 이름과 설명(약 100토큰, 늘) → ② `SKILL.md` 본문(쓸 때만, 5,000토큰 이하 권장) → ③ 딸린 자료(필요할 때만). 토큰은 AI가 글을 세는 단위다. 책꽂이의 책을 제목만 보다가 필요한 것만 펼치는 것과 같다. 그래서 자료가 많아도 평소에는 자리를 차지하지 않는다.
 
 ### 코드 실행과 플랜 — 실제로 쓸 수 있나
 
-- **스킬은 코드 실행(Code execution and file creation)이 켜져 있어야 작동**한다.
-- Anthropic 도움말 기준으로 **Free·Pro·Max·Ultra·Team·Enterprise 모두** 스킬을 쓸 수 있다.
-- 코드 실행과 파일 생성은 **Free·Pro·Max·Ultra는 기본 활성화**, **Team은 조직 차원에서 기본 활성화(소유자가 끌 수 있음)**, **Enterprise는 새 조직 기준 기본 활성화지만 네트워크 접근은 기본 꺼짐**이다.
-- 설정 경로: Free·Pro·Max·Ultra는 **Settings > Capabilities**에서 `Code execution and file creation`(최신 화면에서는 `Create and edit files`)을 확인한다. 켜져 있지 않으면 스킬이 회색으로 보인다.
-- **패키지**: 앤트로픽 문서 스킬들이 쓰는 파이썬 라이브러리는 **pandas·numpy·matplotlib** 등이다. Claude와 Claude Code는 스킬을 불러올 때 **PyPI·npm**에서 패키지를 설치할 수 있다. 반면 **API의 스킬은 런타임 패키지 설치가 안 되어** 미리 설치된 패키지만 쓴다.
-- 스크립트 경로는 `python3 ${CLAUDE_SKILL_DIR}/scripts/make_expense_xlsx.py`처럼 쓴다. Claude Code와 Cowork이 `${CLAUDE_SKILL_DIR}`를 스킬 폴더 경로로 바꿔 주고, claude.ai 채팅에서는 스킬 폴더째 코드 실행 샌드박스로 복사되므로 `scripts/render.py`처럼 상대 경로도 알아볼 수 있게 적어 둔다.
-- **ZIP 구조**: 업로드용 ZIP은 **스킬 폴더 자체를 최상위**에 둔다. `expense-receipt-organizer-skill.zip` 안에 `expense-receipt-organizer/SKILL.md`가 있는 식이다. 파일만 ZIP 루트에 있으면 안 된다.
+- **스킬은 코드 실행(Code execution and file creation)이 켜져 있어야** 된다.
+- **Free·Pro·Max·Ultra·Team·Enterprise 모두** 스킬을 쓸 수 있다. Anthropic 도움말에서 보았다.
+- 코드 실행은 **Free·Pro·Max·Ultra에서는 처음부터 켜져 있다.** **Team은 회사 전체에 켜져 있고 소유자가 끌 수 있다.** **Enterprise는 새로 만든 조직이면 켜져 있다. 다만 인터넷 연결은 꺼져 있다.**
+- 켜는 곳: Free·Pro·Max·Ultra는 **Settings > Capabilities**에서 `Code execution and file creation`(새 화면에서는 `Create and edit files`)을 본다. 꺼져 있으면 스킬이 회색이다.
+- **딸린 프로그램(패키지)**: 앤트로픽의 문서 스킬은 **pandas·numpy·matplotlib** 같은 파이썬 꾸러미를 쓴다. 파이썬은 컴퓨터에게 일을 시키는 말이다. Claude와 Claude Code는 스킬을 부를 때 **PyPI·npm**에서 꾸러미를 받을 수 있다. **API로 쓰는 스킬은 그때 받지 못한다.** 미리 있는 것만 쓴다.
+- 프로그램이 있는 자리는 `python3 ${CLAUDE_SKILL_DIR}/scripts/make_expense_xlsx.py`처럼 적는다. Claude Code와 Cowork이 `${CLAUDE_SKILL_DIR}`를 스킬 폴더 자리로 바꾼다. claude.ai 채팅에서는 폴더가 통째로 옮겨진다. 그래서 `scripts/render.py`처럼 짧은 자리도 함께 적어 둔다.
+- **ZIP 모양**: **스킬 폴더가 맨 위에** 있어야 한다. `expense-receipt-organizer-skill.zip`을 열면 `expense-receipt-organizer/SKILL.md`가 나와야 한다. 파일만 덩그러니 있으면 안 된다.
 
 ![슬라이드 6 — 폴더 구조와 코드 실행](assets/posts/claude-skills-agent-expertise/slide-06.jpg)
 
+왼쪽 폴더 안에 '필수'라고 붙은 것은 SKILL.md 하나다. 오른쪽에는 켜는 단추가 있다. 이것이 꺼져 있으면 아무것도 안 된다.
+
 ## 6. 실습 ① — 수동으로 만드는 방법 (구조 이해용, 짧게)
 
-바탕화면에 폴더를 하나 만들고, 메모장으로 `SKILL.md`를 쓰고, 폴더째 ZIP으로 압축해 올리는 방법이다. **구조가 이렇게 생겼다는 것만 알면 충분**하다.
+바탕화면에 폴더를 만든다. 메모장으로 `SKILL.md`를 쓴다. 폴더째 ZIP으로 묶어 올린다. **이렇게 생겼다는 것만 알면 된다.**
 
-1. 바탕화면에 폴더 하나 만들기 — 이름이 곧 `name` (예: `expense-receipt-organizer`)
-2. 메모장이나 편집기로 그 안에 `SKILL.md` 작성 — `---` 프런트매터 + 마크다운 본문
-3. 폴더째 ZIP으로 압축 — 폴더에서 우클릭 → `ZIP 파일로 압축` (폴더가 ZIP의 최상위에 오게)
-4. Claude에서 업로드 — `Plugins`(또는 `Customize`) → `Skills` → `Add` → `Upload skill` → ZIP 선택 → 토글 켜기
+1. 바탕화면에 폴더 하나를 만든다. 폴더 이름이 곧 `name`이다 (예: `expense-receipt-organizer`)
+2. 메모장으로 그 안에 `SKILL.md`를 쓴다. 위에 `---` 부분, 아래에 방법을 적는다
+3. 폴더째 ZIP으로 묶는다. 폴더에서 오른쪽 단추 → `ZIP 파일로 압축` (폴더가 맨 위에 오게)
+4. Claude에 올린다. `Plugins`(또는 `Customize`) → `Skills` → `Add` → `Upload skill` → ZIP 고르기 → 켜기
 
-직접 해 보면 ZIP 구조·프런트매터·인코딩 같은 데서 실수가 잦다. 그래서 실전에서는 다음 절의 방법을 쓴다.
-
-![슬라이드 7 — 클로드에게 스킬 만들어 달라고 하기](assets/posts/claude-skills-agent-expertise/slide-07.jpg)
+직접 해 보면 자주 틀린다. ZIP 모양이 다르거나, 윗부분을 잘못 쓰거나, 글자가 깨진다. 그래서 다음 방법을 쓴다.
 
 ## 7. 실습 ② — 가장 쉬운 방법: 클로드에게 "스킬 만들어 줘" (Skill Creator)
 
-우리는 IT 전문가가 아니다. 그래서 실전 메인 방법은 **클로드에게 대화로 스킬을 만들어 달라고 시키는 것**이다. **"스킬이 스킬을 만든다"** — Anthropic이 제공하는 **`skill-creator`** 스킬이 그 일을 한다.
+우리는 IT 전문가가 아니다. 그래서 **클로드에게 말로 만들어 달라고 한다.** **스킬이 스킬을 만든다.** Anthropic이 만든 **`skill-creator`** 라는 스킬이 그 일을 한다.
 
-`skill-creator`는 사용자와 대화해 스킬의 의도를 잡고, `SKILL.md`와 폴더 구조를 만들고, 테스트 프롬프트로 검증까지 돕는 Anthropic의 스킬이다. 공식 문서는 "Claude가 스킬 초안을 함께 쓰게 하려면 **`skill-creator` 스킬을 쓰라고 요청**한 뒤, 나온 결과를 고치라"고 안내한다.
+`skill-creator`는 무엇을 하고 싶은지 나에게 묻는다. `SKILL.md`와 폴더를 만든다. 시험할 말을 만들어 잘 되는지 보는 일도 돕는다. 공식 문서도 "Claude가 스킬 초안을 함께 쓰게 하려면 **`skill-creator` 스킬을 쓰라고 요청**한 뒤, 나온 결과를 고치라"고 한다.
 
 ### 켜는 순서
 
-1. **Settings > Capabilities**에서 `Code execution and file creation` 켜기
-2. **Customize > Skills**에서 `skill-creator` 스킬 켜기 (Anthropic 제공으로 표시된다)
-3. 대화에서 요청: "`skill-creator`로 ○○ 스킬을 만들어 줘"
+1. **Settings > Capabilities**에서 `Code execution and file creation`을 켠다
+2. **Customize > Skills**에서 `skill-creator`를 켠다 (Anthropic이 만들었다고 나온다)
+3. 말로 시킨다: "`skill-creator`로 ○○ 스킬을 만들어 줘"
 
 ### 4단계 — 말로 요청 → 초안 → 검토·저장 → 재사용·업데이트
 
@@ -236,19 +262,25 @@ skill-creator로 우리 사무소 경비 정산 스킬을 만들어 줘.
 
 ![클로드에게 스킬 만들어 달라고 하기 — skill-creator 4단계](assets/posts/claude-skills-agent-expertise/skill-creator-workflow.png)
 
+왼쪽 회색은 손으로 만드는 길, 오른쪽은 말로 만드는 길이다. 우리는 오른쪽으로 간다. 맨 아래 남색 칸의 말을 그대로 복사해 쓴다.
+
+![슬라이드 7 — 클로드에게 스킬 만들어 달라고 하기](assets/posts/claude-skills-agent-expertise/slide-07.jpg)
+
+번호 네 개를 따라간다. 말하고, 초안을 받고, 읽고 묶고, 다시 쓴다. 3번의 빨간 글씨를 조심한다. 폴더째 묶어야 한다.
+
 ## 8. 샘플 스킬 — 경비·영수증 정산 스킬 (세무사 제출용)
 
-건축사사무소에서 매달·분기마다 반복하는 **경비/영수증 정산**을 예제로 스킬 하나를 실제로 만들어 두었다. 아래 ZIP을 내려받아 클로드에 올리면 바로 쓸 수 있다.
+건축사사무소는 달마다, 석 달마다 **영수증을 정리한다.** 그래서 이것으로 스킬 하나를 만들어 두었다. 아래 ZIP을 내려받아 클로드에 올리면 바로 쓴다.
 
-- **[경비·영수증 정산 스킬 다운로드 (ZIP, 6.7KB)](/assets/downloads/claude-skills-agent-expertise/expense-receipt-organizer-skill.zip)** — `expense-receipt-organizer/` 폴더째 들어 있다: `SKILL.md` · `references/expense-categories.md` · `assets/expense-sheet-template.csv` · `assets/example-items.json` · `scripts/make_expense_xlsx.py`
+- **[경비·영수증 정산 스킬 다운로드 (ZIP, 6.7KB)](/assets/downloads/claude-skills-agent-expertise/expense-receipt-organizer-skill.zip)**: `expense-receipt-organizer/` 폴더째 들어 있다. `SKILL.md` · `references/expense-categories.md` · `assets/expense-sheet-template.csv` · `assets/example-items.json` · `scripts/make_expense_xlsx.py`
 
 ### 스킬이 하는 일
 
-- **입력**: 영수증 사진·PDF, 카드 사용 내역 문자, 메모, 표 형식 텍스트
-- **출력**: 엑셀 정산표 — 열 순서는 **날짜 · 사용처 · 항목 · 내용 · 공급가액 · 부가세 · 합계**
-- **항목 분류**: 교통비 · 식비 · 소모품비 · 인쇄·도서비 · 통신비 · 교육·강의비 · 접대비 · 기타
-- **금액 규칙**: 부가세 포함 금액만 있을 때 `부가세 = 합계 ÷ 11` 반올림, `공급가액 = 합계 − 부가세`. 면세·간이영수증은 부가세 0 또는 "확인 필요"
-- **원칙**: 모르는 금액·상호·날짜는 지어내지 않고 **"확인 필요"**로 표시. 세무 판단(공제 여부·계정과목 확정)은 하지 않고 "세무사 확인"으로 표시
+- **넣는 것**: 영수증 사진·PDF, 카드 문자, 메모, 표로 된 글
+- **나오는 것**: 엑셀 정산표. 칸 순서는 **날짜 · 사용처 · 항목 · 내용 · 공급가액 · 부가세 · 합계**다. 공급가액은 세금을 뺀 값이다
+- **나누기**: 교통비 · 식비 · 소모품비 · 인쇄·도서비 · 통신비 · 교육·강의비 · 접대비 · 기타
+- **돈 계산**: 부가세가 든 값만 있으면 `부가세 = 합계 ÷ 11`을 반올림한다. `공급가액 = 합계 − 부가세`다. 세금이 없는 것(면세)이나 간이영수증은 부가세 0 또는 "확인 필요"다
+- **약속**: 모르는 돈·가게·날짜는 지어내지 않고 **"확인 필요"** 라고 적는다. 세금에 관한 판단(공제가 되는지, 어느 항목인지)은 하지 않는다. "세무사 확인"이라고 적는다
 
 ### `SKILL.md` 앞부분
 
@@ -275,7 +307,7 @@ metadata:
 
 ### 결과 예시
 
-**입력**: `2026-12-05 ○○택시 ○○역→○○ 사무소 12,000원` / `2026-12-05 ○○식당 점심 식대 44,000원` / `2026-12-06 ○○문구 A4 용지·토너 33,000원`
+**넣은 것**: `2026-12-05 ○○택시 ○○역→○○ 사무소 12,000원` / `2026-12-05 ○○식당 점심 식대 44,000원` / `2026-12-06 ○○문구 A4 용지·토너 33,000원`
 
 | 날짜 | 사용처 | 항목 | 내용 | 공급가액 | 부가세 | 합계 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -284,22 +316,24 @@ metadata:
 | 2026-12-06 | ○○문구 | 소모품비 | A4 용지·토너 | 30,000 | 3,000 | 33,000 |
 | **합계** | | | | **80,909** | **8,091** | **89,000** |
 
-항목별 소계: 교통비 12,000 · 식비 44,000 · 소모품비 33,000 / 확인 필요 항목: 없음
+항목마다 더하면 교통비 12,000 · 식비 44,000 · 소모품비 33,000이다. 확인 필요 항목은 없다.
 
 ### 업로드하고 써 보는 순서
 
 1. 위 ZIP을 내려받는다.
-2. Claude에서 `Plugins`(또는 `Customize`) → `Skills` → `Add` → `Upload skill` → ZIP 선택 → 업로드 후 토글 켜기
-3. 대화에서 시켜 본다: "이 영수증들 경비 정산표로 정리해 줘" → 스킬이 자동으로 불려 나오는지 "생각 중"에서 확인한다.
-4. 안 불려 나오면 `description`의 트리거 문구를 손보거나, "경비 정산 스킬 써서 정리해 줘"처럼 이름을 불러 준다.
+2. Claude에서 `Plugins`(또는 `Customize`) → `Skills` → `Add` → `Upload skill` → ZIP 고르기 → 올린 뒤 켜기
+3. 시켜 본다. "이 영수증들 경비 정산표로 정리해 줘" → "생각 중"을 펼쳐 스킬이 나왔는지 본다.
+4. 나오지 않으면 `description`의 말을 고친다. 아니면 "경비 정산 스킬 써서 정리해 줘"처럼 이름을 부른다.
 
 > **스크립트 직접 돌려 보기.** `scripts/make_expense_xlsx.py`는 행 목록(JSON)을 받아 정산표·항목별 소계·확인 필요 3개 시트의 엑셀을 만든다: `python3 expense-receipt-organizer/scripts/make_expense_xlsx.py expense-receipt-organizer/assets/example-items.json expense-sheet.xlsx`. 빌트인 Excel 스킬이 켜져 있으면 스킬이 알아서 엑셀 파일을 만들어 주므로, 스크립트는 코드 실행 환경에서 같은 결과를 재현할 때 쓴다.
 
 ![슬라이드 8 — 경비·영수증 정산 스킬 예시](assets/posts/claude-skills-agent-expertise/slide-08.jpg)
 
+왼쪽 구겨진 종이에 적힌 한 줄이 오른쪽에서 표의 한 줄이 된다. 가운데 초록 칸이 스킬이다. 가게와 지역 이름은 예시다.
+
 ## 9. 그 밖의 스킬 아이디어 — 과업지시서 분석, 매일 브리핑 → Notion
 
-한 번 저장해 두고, 쓰면서 마음에 안 드는 부분만 계속 고치면 된다.
+한 번 만들어 두고, 쓰면서 마음에 안 드는 곳만 고친다.
 
 | 스킬 | 하는 일 | 입력 → 출력 |
 | --- | --- | --- |
@@ -317,9 +351,11 @@ metadata:
 
 ![슬라이드 9 — 스킬 아이디어](assets/posts/claude-skills-agent-expertise/slide-09.jpg)
 
+카드 네 장이 다음에 만들 스킬이다. 저마다 '출력'이 적혀 있다. 무엇이 나오는지부터 정한다.
+
 ## 10. 여러 스킬 조합 — 시나리오 설계와 복잡한 작업
 
-스킬은 따로따로 부르지 않아도 **필요한 것이 알아서 조합**된다. 큰 작업 하나를 스킬 여러 개가 나눠 맡는다.
+스킬은 하나씩 부르지 않아도 된다. **필요한 것끼리 알아서 모인다.** 큰일 하나를 여럿이 나누어 한다.
 
 | 조합 | 흐름 |
 | --- | --- |
@@ -329,89 +365,99 @@ metadata:
 
 ### 내 업무에 맞는 스킬 시나리오 설계 6단계
 
-1. **반복되는 병목 찾기** — 매주·매달 같은 순서로 다시 설명하는 일
-2. **입력과 출력을 한 문장으로** — "○○를 받아 △△ 표로 바꾼다"
-3. **그 문장을 `description`으로** — 무엇을 + 언제(트리거)
-4. **클로드에게 만들게 하기** — "skill-creator로 ○○ 스킬 만들어 줘"
-5. **테스트 프롬프트로 검증** — 실제 요청 문장으로 불려 나오는지 확인
-6. **수정·업데이트** — 안 맞는 부분만 다시 고쳐 달라고 하기
+1. **되풀이하는 일을 찾는다.** 매주, 매달 같은 말로 다시 설명하는 일이다
+2. **무엇을 받아 무엇을 내놓는지 한 문장으로 쓴다.** "○○를 받아 △△ 표로 바꾼다"
+3. **그 문장을 `description`에 넣는다.** 무엇을 하는지와 언제 꺼내는지를 쓴다
+4. **클로드에게 만들게 한다.** "skill-creator로 ○○ 스킬 만들어 줘"
+5. **시험한다.** 평소에 쓰는 말로 시켜서 나오는지 본다
+6. **고친다.** 안 맞는 곳만 다시 고쳐 달라고 한다
 
 > **한 스킬은 한 가지 일에 집중.** 큰 일은 스킬 여러 개로 나누는 게 조합하기 쉽다. Anthropic 문서도 "여러 개의 집중된 스킬이 하나의 큰 스킬보다 잘 조합된다"고 안내한다.
 
 ![슬라이드 10 — 여러 스킬 조합과 시나리오 설계](assets/posts/claude-skills-agent-expertise/slide-10.jpg)
 
+스킬이 블록처럼 끼워진다. 윗줄은 읽고, 표로 만들고, PDF로 뽑는다. 색이 다른 것은 만든 곳이 다르다는 뜻이다.
+
 ![스킬 3가지 유형 · 커넥터 vs 스킬 · SKILL.md 구조](assets/posts/claude-skills-agent-expertise/skills-3types-and-structure.png)
+
+이 글을 한 장에 모았다. 위는 스킬 세 종류, 가운데는 커넥터와 스킬, 아래는 폴더와 파일 속이다. 만들 때 옆에 펼쳐 둔다.
 
 ## 11. 체크리스트 · 트러블슈팅 · 보안
 
-**만들기 전 체크리스트**
+**만들기 전에 본다.**
 
-- □ **코드 실행과 파일 생성**이 켜져 있나? — Settings > Capabilities (팀·기업은 조직 설정)
-- □ `skill-creator` 스킬을 켰나? — Customize > Skills
-- □ 스킬은 **한 가지 반복 업무**에 집중했나?
-- □ `description`에 **무엇을 + 언제(트리거) + 입력·출력**이 들어갔나?
+- □ **코드 실행과 파일 생성**이 켜져 있나? Settings > Capabilities에서 본다 (팀·기업은 회사 설정)
+- □ `skill-creator`를 켰나? Customize > Skills에서 본다
+- □ 스킬이 **되풀이하는 일 한 가지**만 하나?
+- □ `description`에 **무엇을 + 언제 + 받는 것과 내놓는 것**이 있나?
 - □ `name`이 폴더 이름과 같나? (소문자·숫자·하이픈)
-- □ `SKILL.md` 본문이 500줄 아래인가? 긴 자료는 `references/`로 뺐나?
-- □ ZIP은 **스킬 폴더째 최상위**에 있나?
-- □ 예시·프롬프트에 개인 이름·이메일·사업명이 없나? (○○ 비식별)
+- □ `SKILL.md`가 500줄보다 짧은가? 긴 자료는 `references/`로 옮겼나?
+- □ ZIP은 **스킬 폴더가 맨 위에** 있나?
+- □ 예시와 시키는 말에 사람 이름·이메일·사업명이 없나? (○○로 가리기)
 
-**트러블슈팅 — 안 될 때 이 순서로 본다.**
+**안 되면 이 순서로 본다.**
 
-- **스킬이 안 보인다 / 회색이다** — 코드 실행과 파일 생성이 꺼져 있을 수 있다. Free·Pro·Max·Ultra는 Settings > Capabilities, Team·Enterprise는 조직 설정(Owner)에서 켠다.
-- **Claude가 스킬을 안 쓴다** — 스킬 토글이 켜져 있는지, `description`이 "무엇을 + 언제"를 담았는지, 요청을 더 명확히 말했는지 확인한다. 그래도 안 되면 "○○ 스킬 써서 해 줘"처럼 이름을 불러 본다.
-- **업로드 메뉴가 없다** — Team·Enterprise는 소유자가 `User-created skills`를 꺼 두었거나, Enterprise 사용자 지정 역할에 `Create skills` 권한이 없을 수 있다.
-- **필드가 무시된다** — 공개 표준 필드(`name`·`description`·`license`·`compatibility`·`metadata`·`allowed-tools`)를 쓰는 게 안전하다.
-- **스크립트가 안 돈다** — 필요한 패키지(openpyxl 등)가 없거나 네트워크 접근이 꺼져 있을 수 있다. Enterprise는 네트워크 접근이 기본 꺼짐이다.
+- **스킬이 안 보인다 / 회색이다**: 코드 실행과 파일 생성이 꺼져 있을 수 있다. Free·Pro·Max·Ultra는 Settings > Capabilities, Team·Enterprise는 회사 설정(Owner)에서 켠다.
+- **Claude가 스킬을 안 쓴다**: 스킬이 켜져 있는지, `description`에 "무엇을 + 언제"가 있는지 본다. 더 또렷하게 말해 본다. 그래도 안 되면 "○○ 스킬 써서 해 줘"라고 이름을 부른다.
+- **올리는 메뉴가 없다**: Team·Enterprise는 소유자가 `User-created skills`를 꺼 두었을 수 있다. Enterprise에서는 내 역할에 `Create skills`가 없을 수 있다.
+- **적은 것이 무시된다**: 모두가 함께 쓰는 여섯 칸(`name`·`description`·`license`·`compatibility`·`metadata`·`allowed-tools`)만 쓰는 것이 안전하다.
+- **프로그램이 안 돈다**: 필요한 꾸러미(openpyxl 등)가 없거나 인터넷 연결이 꺼져 있을 수 있다. Enterprise는 처음에 꺼져 있다.
 
-**보안·비식별 주의**
+**조심할 것**
 
-- **신뢰할 수 있는 스킬만** — 남이 만든 스킬은 `SKILL.md`와 스크립트를 검토한 뒤 켠다. 악성 스킬은 코드 실행 권한으로 데이터를 빼낼 수 있다.
-- **비밀번호·API 키를 스킬에 넣지 않는다** — 스킬 파일은 공유하는 모든 사람에게 그대로 간다. 외부 서비스는 커넥터로 각자 계정으로 로그인한다.
-- **세무 판단은 하지 않게** — 정리 도구가 판단까지 하지 않도록 "세무사 확인"으로 남기게 쓴다.
-- **개인정보는 ○○로** — 스킬 예시·프롬프트·샘플 파일에 개인 이름·연락처·계좌번호를 넣지 않는다.
+- **믿을 수 있는 스킬만 켠다.** 남이 만든 스킬은 `SKILL.md`와 프로그램을 읽어 본 뒤 켠다. 나쁜 스킬은 내 자료를 빼낼 수 있다.
+- **비밀번호와 비밀 열쇠(API 키)를 넣지 않는다.** 스킬 파일을 나누면 받은 사람 모두가 본다. 다른 서비스는 커넥터로 각자 로그인한다.
+- **세금 판단은 시키지 않는다.** 정리만 하게 한다. "세무사 확인"이라고 남기게 한다.
+- **개인정보는 ○○로 가린다.** 예시·시키는 말·샘플 파일에 이름·연락처·계좌번호를 넣지 않는다.
 
 ![슬라이드 11 — 체크리스트·트러블슈팅·보안](assets/posts/claude-skills-agent-expertise/slide-11.jpg)
 
+위 초록 칸은 잘 돌게 하는 것, 아래 빨간 칸은 조심할 것이다. 비밀번호를 넣지 말라는 줄을 꼭 읽는다.
+
 ## 12. 다음 장 예고 — ⑰편 스킬 실전 사례편
 
-이번 편은 스킬의 **개념 · 3가지 유형 · `SKILL.md` · 클로드로 스킬 만들기**까지였다.
+이번에는 스킬이 **무엇인지, 3가지 종류, `SKILL.md`, 클로드에게 만들어 달라고 하기**까지 했다.
 
-다음 **⑰편**은 **스킬 실전 사례편**이다. 실제 업무 스킬을 만들어 쓰고, 여러 스킬을 조합한 사례를 다룬다.
+다음 **⑰편**은 **스킬을 정말로 써 본 이야기**다. 우리 일에 쓸 스킬을 만들고 여럿을 이어 쓴다.
 
 ![슬라이드 12 — 다음 장 예고 ⑰편 스킬 실전 사례편](assets/posts/claude-skills-agent-expertise/slide-12.jpg)
+
+왼쪽 아래에서 계단이 올라간다. 아래에는 이번에 한 일, 위에는 다음에 할 일이 있다. 다음에는 만든 스킬을 써 본다.
 
 ## 13. 체크리스트 & 주의사항
 
 ### 스킬 사용 전 체크리스트
 
-- □ 스킬의 3가지 유형(빌트인·커스텀·파트너)을 구분할 수 있는가?
-- □ 커넥터(어디에 접근)와 스킬(어떻게 일하는가)의 차이를 설명할 수 있는가?
+- □ 스킬의 3가지 종류(빌트인·커스텀·파트너)를 말할 수 있는가?
+- □ 커넥터(어디에 들어가나)와 스킬(어떻게 일하나)을 구별하는가?
 - □ 코드 실행과 파일 생성이 켜져 있는가?
-- □ `SKILL.md`에 프런트매터 `name`·`description`을 넣었는가?
-- □ `description`에 "무엇을 + 언제"와 트리거 단어를 적었는가?
-- □ ZIP은 폴더째 최상위 구조인가?
-- □ 샘플 스킬(`expense-receipt-organizer`)을 업로드해 테스트해 봤는가?
-- □ 반복 업무 하나를 스킬 후보로 정했는가?
+- □ `SKILL.md`에 `name`·`description`을 넣었는가?
+- □ `description`에 "무엇을 + 언제"와 꺼낼 때의 말을 적었는가?
+- □ ZIP은 폴더가 맨 위에 있는가?
+- □ 샘플 스킬(`expense-receipt-organizer`)을 올려 시험해 보았는가?
+- □ 되풀이하는 일 하나를 스킬로 만들기로 정했는가?
 
 ### 주의사항 · 확인 기준
 
-- **확인 시점**: 2026-12-23. Anthropic Claude Platform Docs(Agent Skills 개요·작성 지침), Claude Docs(`claude.com/docs/skills/how-to`), Claude Help Center(What are skills / Use skills in Claude / How to create custom skills / Create and edit files with Claude / Browse skills, connectors, and plugins), Agent Skills 공개 표준(`agentskills.io/specification`), `anthropics/skills` 저장소에서 확인했다.
-- **프런트매터**: 표준 필수 필드는 `name`·`description`. 선택은 `license`·`compatibility`·`metadata`·`allowed-tools`. Help Center에는 `dependencies`가 안내되지만 공개 표준 목록에는 없어, 예제는 `compatibility`를 썼다.
-- **코드 실행**: 스킬은 코드 실행과 파일 생성이 켜져 있어야 한다. Free·Pro·Max·Ultra·Team·Enterprise 모두 가능하며, Free·Pro·Max·Ultra·Team은 기본 활성화, Enterprise는 새 조직 기준 기본 활성화·네트워크 접근은 기본 꺼짐이다.
-- **패키지**: 문서 스킬은 pandas·numpy·matplotlib 등을 쓰고, Claude와 Claude Code는 스킬 로딩 시 PyPI·npm 설치가 가능하다. API 스킬은 런타임 설치가 되지 않는다.
-- **파트너 스킬**: Notion·Figma·Atlassian·Canva 등이 스킬 디렉터리에 참여한다. 디렉터리 설치 스킬은 보기 전용이라 고치려면 복사본을 내려받아 수정한다.
-- **비식별**: 이 글에는 개인 이름·이메일 주소·사업명·상세 지번을 넣지 않았다. 예시는 모두 비식별 일반 사례다.
+- **언제 확인했나**: 2026-12-23. Anthropic Claude Platform Docs(Agent Skills 개요·작성 지침), Claude Docs(`claude.com/docs/skills/how-to`), Claude Help Center(What are skills / Use skills in Claude / How to create custom skills / Create and edit files with Claude / Browse skills, connectors, and plugins), Agent Skills 공개 표준(`agentskills.io/specification`), `anthropics/skills` 저장소에서 보았다.
+- **맨 윗부분**: 꼭 써야 하는 것은 `name`·`description`이다. 써도 되고 안 써도 되는 것은 `license`·`compatibility`·`metadata`·`allowed-tools`다. Help Center에는 `dependencies`도 나온다. 그런데 공개 표준 목록에는 없다. 그래서 예제에는 `compatibility`를 썼다.
+- **코드 실행**: 켜져 있어야 스킬이 된다. Free·Pro·Max·Ultra·Team·Enterprise 모두 쓸 수 있다. Free·Pro·Max·Ultra·Team은 처음부터 켜져 있다. Enterprise는 새 조직이면 켜져 있고 인터넷 연결은 꺼져 있다.
+- **꾸러미**: 문서 스킬은 pandas·numpy·matplotlib 등을 쓴다. Claude와 Claude Code는 스킬을 부를 때 PyPI·npm에서 받을 수 있다. API 스킬은 받지 못한다.
+- **파트너 스킬**: Notion·Figma·Atlassian·Canva 등이 목록에 있다. 받은 스킬은 읽기만 된다. 고치려면 한 벌을 내려받아 고친다.
+- **가린 것**: 사람 이름·이메일 주소·사업명·자세한 지번을 넣지 않았다. 예시는 모두 이름을 가린 보통의 경우다.
 
 ## 14. 마무리
 
-- **⑯편의 한 줄**: **"한 번만 가르치면, 다음부터는 같은 규칙으로 알아서 꺼내 쓴다."**
-- **3가지 유형**: 빌트인(앤트로픽 기본 제공 — Excel·Word·PowerPoint·PDF) · 커스텀(내가 만드는 `SKILL.md`) · 파트너(Notion·Figma·Atlassian·Canva가 만든 스킬, 디렉터리에서 설치).
-- **커넥터 vs 스킬**: 커넥터 = 어디에 접근(통로), 스킬 = 어떻게 일하는가(규칙·양식·노하우). 함께 쓸 때 시너지.
-- **`SKILL.md`**: YAML 프런트매터(`name`·`description`) + 마크다운 본문. **`description`이 가장 중요** — 무엇을 + 언제(트리거).
-- **폴더**: 최소 `SKILL.md` 하나. `scripts/`·`references/`·`assets/`는 필요할 때만. ZIP은 폴더째 최상위.
-- **실전 방법**: "클로드에게 스킬 만들어 달라고 하기" — `skill-creator`로 ① 말로 요청 → ② 초안 → ③ 검토·저장 → ④ 재사용·업데이트. **스킬이 스킬을 만든다.**
-- **샘플**: 경비·영수증 정산 스킬(`expense-receipt-organizer`)은 이 글의 ZIP으로 내려받아 바로 업로드해 볼 수 있다.
-- **다음 편 예고** — ⑰편 **스킬 실전 사례편**: 실제 업무 스킬과 스킬 조합 사례.
+- **⑯편을 한 줄로**: **"한 번만 가르치면, 다음부터는 같은 규칙으로 알아서 꺼내 쓴다."**
+- **3가지 종류**: 빌트인(처음부터 있는 Excel·Word·PowerPoint·PDF) · 커스텀(내가 만드는 `SKILL.md`) · 파트너(Notion·Figma·Atlassian·Canva가 만든 것, 목록에서 설치).
+- **커넥터와 스킬**: 커넥터는 어디에 들어가는지, 스킬은 어떻게 일하는지다. 함께 쓰면 좋다.
+- **`SKILL.md`**: 위에 `name`·`description`, 아래에 방법을 쓴다. **`description`이 가장 중요하다.** 무엇을, 언제 하는지 쓴다.
+- **폴더**: `SKILL.md` 하나면 된다. `scripts/`·`references/`·`assets/`는 필요할 때 더한다. ZIP은 폴더가 맨 위다.
+- **만드는 법**: `skill-creator`에게 말한다. ① 말하기 → ② 초안 → ③ 읽고 올리기 → ④ 다시 쓰고 고치기. **스킬이 스킬을 만든다.**
+- **샘플**: 영수증 정리 스킬(`expense-receipt-organizer`)을 위 ZIP으로 바로 올려 볼 수 있다.
+- **다음 편** ⑰편 **스킬을 정말로 써 본 이야기**.
+
+다음 달에도 영수증을 정리한다. 이번에는 칸 순서를 말하지 않아도 된다. 이미 적어 두었다.
 
 ## 15. 참고 출처
 
