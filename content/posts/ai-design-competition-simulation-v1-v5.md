@@ -218,4 +218,8 @@ v5는 흰 바탕에 금빛 한 색만 썼다. 19쪽을 모두 다시 짰다. 무
 
 마지막 줄이 다음에 할 일이다. 실제 땅과 제대로 된 입체 모양이 필요하다. 그때는 연습이 아니라 진짜 설계가 된다.
 
-관련 글: [AI 현상설계 8단계 툴체인 — 공모별 규정부터 사례·MCP까지](/posts/ai-design-competition-research-mcp/) · [AI 현상설계의 벽과 도구 로드맵](/posts/ai-design-competition-limit-roadmap/) · [스캔 평면도 → DXF 초안](/posts/scan-floorplan-to-dxf-draft/)
+함께 읽을 글:
+
+- [AI 현상설계 8단계 툴체인 — 공모별 규정부터 사례·MCP까지](/posts/ai-design-competition-research-mcp/)
+- [AI 현상설계의 벽과 도구 로드맵](/posts/ai-design-competition-limit-roadmap/)
+- [스캔 평면도 → DXF 초안](/posts/scan-floorplan-to-dxf-draft/)

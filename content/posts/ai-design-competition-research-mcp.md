@@ -247,4 +247,8 @@ AI로 설계공모를 할 때 처음 할 일은 그림 그리기가 아니다. *
 
 첫 줄과 마지막 줄이 같은 말이다. 안내서부터 읽는다. 그림은 그다음이다.
 
-관련 글: [AI만으로 모의 제출본 v1~v5](/posts/ai-design-competition-simulation-v1-v5/) · [AI 현상설계의 벽과 도구 로드맵](/posts/ai-design-competition-limit-roadmap/) · [현상설계 준비를 클로드로 자동화한 기록](/posts/claude-design-competition-automation/)
+함께 읽을 글:
+
+- [AI만으로 모의 제출본 v1~v5](/posts/ai-design-competition-simulation-v1-v5/)
+- [AI 현상설계의 벽과 도구 로드맵](/posts/ai-design-competition-limit-roadmap/)
+- [현상설계 준비를 클로드로 자동화한 기록](/posts/claude-design-competition-automation/)

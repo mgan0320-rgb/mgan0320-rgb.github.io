@@ -143,4 +143,8 @@ slug: chatgpt-stair-handrail-height-250511
 
 누가 난간 높이를 물으면 이제 숫자부터 말하지 않는다. 먼저 묻는다. "계단입니까, 옥상입니까, 창문입니까?"
 
-관련 글: [기준 연구 ① — 이 숫자는 어디서 왔나](/posts/research-standards-4track-c1/) · [소방 Q&A — 별표 2·비상경보설비·소방시설 검토](/posts/fire-safety-qa-three-questions/) · [사무소 Q&A — 외벽·필로티 불연재는 언제부터였나](/posts/office-law-qa-six-exterior-piloti/)
+함께 읽을 글:
+
+- [기준 연구 ① — 이 숫자는 어디서 왔나](/posts/research-standards-4track-c1/)
+- [소방 Q&A — 별표 2·비상경보설비·소방시설 검토](/posts/fire-safety-qa-three-questions/)
+- [사무소 Q&A — 외벽·필로티 불연재는 언제부터였나](/posts/office-law-qa-six-exterior-piloti/)
