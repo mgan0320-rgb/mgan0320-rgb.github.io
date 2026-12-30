@@ -48,6 +48,7 @@ import html
 import json
 import re
 import shutil
+import unicodedata
 from collections import Counter
 from datetime import date
 from pathlib import Path
@@ -1607,16 +1608,17 @@ def page_posts(posts):
         else:
             body_html, headings = with_toc(post["html"])
 
-        # 노션 연재 글은 위아래에서 33편 차례(/notion/)로 돌아간다.
-        in_notion = notion_no(post)
-        back_link = (
-            f'<a class="back-link" href="{NOTION_URL}"><span aria-hidden="true">&larr;</span> 노션 33편 차례</a>'
-            if in_notion else
-            '<a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>'
+        # 차례 페이지가 있는 글은 위아래에서 그 차례로 돌아간다. 노션 연재는 /notion/, 나머지는 분야별 차례다.
+        hub = next((h for h in HUBS if h["category"] == post["category"]), None)
+        hub_link = (
+            (NOTION_URL, "노션 33편 차례") if notion_no(post)
+            else (hub["url"], hub["name"] + " 차례") if hub else None
         )
+        back_url, back_label = hub_link or ("/blog/", "사례·작업 노트")
+        back_link = f'<a class="back-link" href="{back_url}"><span aria-hidden="true">&larr;</span> {back_label}</a>'
         series_link = (
-            f'      <p><a class="ghost" href="{NOTION_URL}">노션 33편 차례 보기 <span aria-hidden="true">&rarr;</span></a></p>\n'
-            if in_notion else ""
+            f'      <p><a class="ghost" href="{back_url}">{back_label} 보기 <span aria-hidden="true">&rarr;</span></a></p>\n'
+            if hub_link else ""
         )
 
         body = f"""
@@ -1757,6 +1759,115 @@ def page_notion(posts):
     target.write_text(intro + field_layout(body, "/", "blog"), encoding="utf-8")
 
 
+# ---------------------------------------------------------------- 분야별 차례 (/inspection/ · /ai/)
+# 묶음과 순서는 content/hubs.json 에 적는다. 새 글이 묶음에 없으면 맨 끝 '새로 올린 글'에 저절로 들어간다.
+
+HUBS = json.loads((ROOT / "content/hubs.json").read_text(encoding="utf-8"))
+HUB_NO = re.compile(r"#(\d+)\]|[①-⑳㉑-㉟㊱-㊿]")
+
+
+def hub_no(title):
+    """제목 앞머리의 편 번호(#01, ①, ㉑ …). 없으면 None."""
+    m = HUB_NO.search(re.split(r"(?<=\]) ", title)[0] if title.startswith("[") else title[:1])
+    if not m:
+        return None
+    return int(m[1]) if m[1] else int(unicodedata.numeric(m[0]))
+
+
+def hub_groups(hub, posts):
+    """hubs.json 의 묶음마다 글을 순서대로 담는다. 한 글은 한 묶음에만 들어간다."""
+    left = {p["slug"]: p for p in posts if p["category"] == hub["category"]}
+    notion = [left.pop(p["slug"]) for p in posts if p["slug"] in left and notion_no(p)]
+    title_of = lambda p: p["title"].strip('"')
+    groups = []
+    for part in hub["parts"]:
+        if part.get("notion"):
+            groups.append((part, notion))
+            continue
+        rows = [left.pop(s) for s in part.get("slugs", []) if s in left]
+        if "prefix" in part:
+            rows += [left.pop(s) for s in sorted(s for s in left if s.startswith(part["prefix"]))]
+        if "numbered" in part:
+            found = [p for p in left.values() if re.search(part["numbered"], title_of(p))]
+            rows += [left.pop(p["slug"]) for p in sorted(found, key=lambda p: hub_no(title_of(p)) or 0)]
+        groups.append((part, rows))
+    if left:
+        rest = sorted(left.values(), key=post_sort_key, reverse=True)
+        groups.append(({"id": "new", "name": "새로 올린 글", "note": "아직 묶음에 넣지 않은 글이다"}, rest))
+    return groups
+
+
+def page_hub(hub, posts):
+    groups = hub_groups(hub, posts)
+    by_slug = {p["slug"]: p for p in posts}
+    total = sum(len(rows) for _, rows in groups)
+
+    def row(p, numbered):
+        full = p["title"].strip('"')
+        no = hub_no(full)
+        bare = re.sub(r"^(\[[^\]]*\]|[①-⑳])\s*", "", full)
+        title, _, topic = bare.partition(" — ")
+        small = f"assets/hub-thumbs/{p['slug']}.webp"
+        src = "/" + small if (ROOT / small).exists() else thumb_for(p)
+        num = f'<span class="nh-no">{no if no is not None else ""}</span>' if numbered else ""
+        sub = f'<span class="nh-topic">{esc(topic)}</span>' if topic else ""
+        return (
+            f'<li><a href="{p["href"]}">{num}'
+            f'<img src="{src}" alt="" width="400" height="250" loading="lazy" decoding="async">'
+            f'<span><strong>{esc(title)}</strong>{sub}</span></a></li>'
+        )
+
+    def section(part, rows):
+        note = part["note"] + (". " + part["extra"] if part.get("extra") else "")
+        top = (f'<section class="nh-part" id="{part["id"]}"><div class="nh-part-head">'
+               f'<h2>{part["name"]} <small>{len(rows)}편</small></h2><p>{note}</p></div>')
+        if part.get("notion"):
+            return top + f'<p class="nh-go"><a class="primary" href="{NOTION_URL}">노션 {len(rows)}편 차례 보기 <i aria-hidden="true">&rarr;</i></a></p></section>'
+        # 한 묶음에서 번호가 겹치면(여러 연재가 섞이면) 번호를 보이지 않는다.
+        nos = [n for n in (hub_no(p["title"].strip('"')) for p in rows) if n is not None]
+        numbered = len(nos) > len(rows) / 2 and len(set(nos)) == len(nos)
+        return top + (f'<ol class="nh-list{"" if numbered else " no-num"}">'
+                      + "".join(row(p, numbered) for p in rows) + "</ol></section>")
+
+    groups = [(part, rows) for part, rows in groups if rows]
+    maps = "".join(
+        f'<li><a href="#{part["id"]}"><strong>{part["name"]}</strong><span>{len(rows)}편. {part["note"]}</span></a></li>'
+        for part, rows in groups
+    )
+    first, first_label = hub["first"]
+    second, second_label = hub["second"]
+    h1 = hub["h1"].format(n=total)
+    body = f"""
+<main class="post-main hub-wide">
+  <header class="nh-hero"><div class="shell">
+    <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+    <h1>{h1}</h1>
+    <p class="nh-lead">{hub['lead']}</p>
+    <div class="nh-actions">
+      <a class="primary" href="{by_slug[first]['href']}">{first_label} <i aria-hidden="true">&rarr;</i></a>
+      <a class="ghost" href="#{second}">{second_label}</a>
+    </div>
+  </div></header>
+  <nav class="nh-map" aria-labelledby="nh-map-title"><div class="shell">
+    <h2 id="nh-map-title">무엇부터 볼까</h2>
+    <ul>{maps}</ul>
+    <div class="nh-find" hidden><label for="nh-q">제목에서 찾기</label>
+      <input id="nh-q" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div>
+  </div></nav>
+  <div class="shell">{"".join(section(part, rows) for part, rows in groups)}</div>
+</main>
+<script src="/assets/js/hub.js?v={asset_version(ROOT / 'assets/js/hub.js')}" defer></script>
+"""
+    css = f'<link rel="stylesheet" href="/assets/css/notion.css?v={asset_version(ROOT / "assets/css/notion.css")}" />\n</head>'
+    intro = head(
+        f"{h1} 차례 | {SITE['name']}", hub["desc"].format(n=total), SITE["url"] + hub["url"],
+        SITE["url"] + thumb_for(by_slug[first]), stylesheet="home.css",
+    ).replace("</head>", css, 1)
+    target = ROOT / hub["url"].strip("/") / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(intro + field_layout(body, "/", "blog"), encoding="utf-8")
+
+
 # ---------------------------------------------------------------- 기타 파일
 
 def write_feed(ordered, limit=60):
@@ -1812,6 +1923,7 @@ def page_misc(posts):
         (f"{SITE['url']}/contact/", last, "0.7"),
         (f"{SITE['url']}{HANMUNJE_URL}", last, "0.7"),
         (f"{SITE['url']}{NOTION_URL}", last, "0.7"),
+        *((SITE["url"] + hub["url"], last, "0.7") for hub in HUBS),
     ]
     body_urls = "".join(
         f"  <url><loc>{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>\n"
@@ -1879,6 +1991,8 @@ def main():
     page_contact(posts)
     page_posts(posts)
     page_notion(posts)
+    for hub in HUBS:
+        page_hub(hub, posts)
     page_misc(posts)
     page_admin()
 

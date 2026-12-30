@@ -40,7 +40,7 @@
 <main class="post-main">
   <article class="post-article">
     <header class="post-head"><div class="shell">
-      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      <a class="back-link" href="/ai/"><span aria-hidden="true">&larr;</span> AI 글 차례</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-22">2026. 12. 22.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ⑦] 영수증·경조사비 사진 10장, 폴더째 맡겨 엑셀까지 — 멀티파일 처리 실습</h1>
       <p class="post-summary">월말이면 영수증을 펴 놓고 계산기를 두드렸다. 한 장을 빼먹으면 처음부터 다시 셌다. 영수증 사진 10장을 폴더째 맡겨 엑셀로 받아 보았다. AI가 틀린 두 곳을 말로 고친 이야기도 적었다.</p>
@@ -217,6 +217,7 @@ wb.save("경비영수증/receipts-summary-sample.xlsx")</code></pre></div>
 <ul><li><strong>폴더째 맡긴다.</strong> 영수증 10~30장과 경조사비 증빙을 하나씩 올리지 않고 <strong>엑셀(.xlsx)</strong> 로 받는다.</li><li><strong>왜 잘 읽나</strong>: 영수증은 날짜·가게·금액·결제·물건이 늘 비슷한 자리에 있다. <strong>밝은 곳에서 · 그림자 없이 · 똑바로</strong> 찍으면 더 잘 읽는다.</li><li><strong>마법이 아니다</strong>: 클로드 안의 작은 컴퓨터에서 <strong>파이썬과 <code>openpyxl</code></strong> 로 <code>.xlsx</code>를 만든다. 내가 깔 것은 없다.</li><li><strong>다섯 걸음</strong>: ① 폴더 연결 → ② 한꺼번에 읽기 → ③ 엑셀 만들기(&quot;알잘딱깔센&quot;) → ④ 말로 고치기 → ⑤ 세무사 양식 채우기</li><li><strong>10장의 결과</strong>: 처음 471,200원 → 2건 고침(4번 43,000→48,000원 · 8번 기타→경조사비) → 마지막 <strong>476,200원</strong></li><li><strong>조심할 것</strong>: 카드번호·전화번호·승인번호는 가린다. 회사에 규칙이 있으면 먼저 묻는다.</li><li><strong>내려받을 것 3가지</strong>: 마지막 엑셀 · 세무사 양식 · 영수증 10장이 든 zip</li></ul>
 <blockquote><p>이 글의 슬라이드 12장은 크림·남색·주황 청사진 스타일의 로컬 도해로 직접 렌더링했다. 영수증·엑셀·수치는 모두 가상(비식별) 샘플로 만든 실습 결과다.</p></blockquote>
       </div>
+      <p><a class="ghost" href="/ai/">AI 글 차례 보기 <span aria-hidden="true">&rarr;</span></a></p>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/inspection-ai-multi-bot-notion-process/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">정기점검 AI 협업 프로세스와 폴더 체계 — 노션 프로젝트 한 줄로 피클·Claude 잇기</span></span></a>
         <a class="postnav-item is-next" href="/posts/claude-cowork-research-to-deck/"><span class="postnav-text"><span class="postnav-label">다음 글</span><span class="postnav-title">[클로드랑 친해지기 ⑧] 설계공모 레퍼런스 조사부터 PPT·워드·PDF 3종 보고서까지 한 번에</span></span><span class="postnav-arrow" aria-hidden="true">&rarr;</span></a>
