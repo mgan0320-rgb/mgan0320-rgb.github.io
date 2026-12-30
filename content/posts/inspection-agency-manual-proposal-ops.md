@@ -21,6 +21,8 @@ slug: inspection-agency-manual-proposal-ops
 
 ![표지 — 점검기관의 운영 체계를 AI와 만들다](assets/posts/inspection-agency-manual-proposal-ops/cover.jpg)
 
+도면 표처럼 칸이 네 개 나뉘어 있다. 위에서부터 무엇을 바꾸려 했는지, 무엇을 만들었는지, 언제 했는지, 누가 했는지다. 셋째 칸을 보면 2026년 8월 4일부터 9월 1일까지 약 한 달의 일이다.
+
 ## 1. 기록으로 확인된 다섯 줄
 
 | 날짜 | 유형 | 제목 |

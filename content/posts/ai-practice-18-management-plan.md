@@ -17,6 +17,8 @@ slug: ai-practice-18-management-plan
 
 ![표지 — 표 8개와 HWP 12개 모듈](assets/posts/ai-practice-18-management-plan/cover.jpg)
 
+제목에 숫자가 두 개 있다. 표 8개와 모듈 12개다. 왼쪽 네모들이 표, 오른쪽 톱니바퀴들이 모듈이다. 모듈은 한 가지 일만 하는 작은 프로그램이다.
+
 ![슬라이드 1 — 표지: 관리계획서의 뼈대](assets/posts/ai-practice-18-management-plan/slide-01.jpg)
 
 왼쪽이 표이고 오른쪽 톱니바퀴가 작은 프로그램들이다. 주황 선을 따라 표의 값이 프로그램으로 들어간다. 그림에는 표가 아홉 칸 그려져 있지만 실제로는 여덟 개다.

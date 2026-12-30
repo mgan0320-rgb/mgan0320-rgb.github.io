@@ -21,6 +21,8 @@ slug: external-structure-office-inspection-collab
 
 ![표지 — 외부 구조사무소와 함께하는 점검·보고서](assets/posts/external-structure-office-inspection-collab/cover.jpg)
 
+맨 위가 제목이고 아래로 줄이 다섯 개 있다. 첫 두 줄은 남아 있는 기록의 이름이다. 가운데 줄이 이 글에서 하려는 이야기다. 구조 전문가와 한 팀으로 점검하는 일이다.
+
 ## 1. 기록으로 확인된 두 줄
 
 | 항목 | 값 |

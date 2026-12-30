@@ -21,6 +21,8 @@ slug: structural-reinforcement-review-3step
 
 ![표지 — 구조강화점검 3단 워크플로](assets/posts/structural-reinforcement-review-3step/cover.jpg)
 
+기둥과 보로 된 건물 뼈대가 있다. 그 위에 주황색 점 세 개가 선으로 이어진다. 1번이 지침, 2번이 1차 검토, 3번이 보완 지시서다. 이 글은 이 세 점을 차례로 따라간다.
+
 ## 1. 기록으로 확인된 세 문서
 
 | 날짜 | 종류 | 제목 | 연결 대화 |

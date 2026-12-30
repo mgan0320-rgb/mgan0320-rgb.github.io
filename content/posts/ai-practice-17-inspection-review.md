@@ -17,6 +17,8 @@ slug: ai-practice-17-inspection-review
 
 ![표지 — 남이 쓴 정기점검 보고서를 반려하기까지](assets/posts/ai-practice-17-inspection-review/cover.jpg)
 
+종이와 톱니바퀴와 화살표가 있다. 가운데 톱니바퀴에는 돋보기가 달려 있다. 남이 쓴 보고서를 하나씩 들여다보는 일이라는 뜻이다. 주황색 글씨 '반려'는 고쳐 오라고 돌려보내는 것이다.
+
 ![슬라이드 1 — 표지: 보고서와 시스템, 두 곳을 오간다](assets/posts/ai-practice-17-inspection-review/slide-01.jpg)
 
 왼쪽 보고서가 가운데 톱니바퀴를 지난다. 괜찮으면 오른쪽으로 간다. 틀린 곳이 있으면 아래 주황 화살표를 따라 되돌아온다. 이 글은 되돌아오는 이야기다.
