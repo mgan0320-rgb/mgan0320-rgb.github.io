@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
-<link rel="stylesheet" href="/assets/css/home.css?v=185b85cbaf" />
+<link rel="stylesheet" href="/assets/css/home.css?v=95a66567b4" />
 </head>
 <body>
 <a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
@@ -201,6 +201,10 @@ wb.save("경비영수증/receipts-summary-sample.xlsx")</code></pre></div>
 <ul><li><strong>⑦편은 멀티파일 처리다.</strong> 영수증 10~30장과 경조사비 증빙을 <strong>하나씩 올리지 않고 폴더째 맡겨</strong>, 한 번에 분석해 <strong>엑셀(.xlsx)</strong> 로 받는다.</li><li><strong>왜 잘 읽나</strong> — 영수증은 날짜·가게명·금액·결제수단·품목이 정형 구조라서 반복 추출에 강하다. 잘 찍는 팁은 <strong>밝은 자연광 · 그림자 없이 · 수평 정면</strong>.</li><li><strong>마법이 아닌 원리</strong> — Claude 내부의 리눅스 가상 머신에서 <strong>Python + <code>openpyxl</code></strong> 로 <code>.xlsx</code>를 만든다. 별도 설치·설정 없이 기본 환경, PDF 추가 출력도 같은 원리.</li><li><strong>5단계</strong> — ① 폴더 지정(공유) → ② 멀티파일 일괄 분석 → ③ 엑셀 자동 생성(&quot;알잘딱깔센&quot;) → ④ 말로 오류 수정 → ⑤ 세무사 양식 스타일 유지 입력.</li><li><strong>실측 10장</strong> — 1차 471,200원 → 오류 2건 수정(4번 43,000→48,000원 · 8번 기타→경조사비) → 최종 <strong>476,200원</strong>. 합계 <code>SUM</code>·카테고리 <code>SUMIF</code> 수식 검증, 양식 스타일 유지 확인.</li><li><strong>보안</strong> — 카드번호·전화번호·승인번호는 가리고(마스킹), 회사·기관 보안 정책이 있으면 보안 담당자에게 먼저 확인한다.</li><li><strong>다운로드 3종</strong> — 최종 정리본 xlsx · 세무사 양식 입력본 xlsx · 가상 샘플 10장이 든 데모 zip.</li></ul>
 <blockquote><p>이 글의 슬라이드 12장은 크림·남색·주황 청사진 스타일의 로컬 도해로 직접 렌더링했다. 영수증·엑셀·수치는 모두 가상(비식별) 샘플로 만든 실습 결과다.</p></blockquote>
       </div>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item is-prev" href="/posts/inspection-ai-multi-bot-notion-process/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">정기점검 AI 협업 프로세스와 폴더 체계 — 노션 프로젝트 한 줄로 피클·Claude 잇기</span></span></a>
+        <a class="postnav-item is-next" href="/posts/claude-cowork-research-to-deck/"><span class="postnav-text"><span class="postnav-label">다음 글</span><span class="postnav-title">[클로드랑 친해지기 ⑧] 설계공모 레퍼런스 조사부터 PPT·워드·PDF 3종 보고서까지 한 번에</span></span><span class="postnav-arrow" aria-hidden="true">&rarr;</span></a>
+      </nav>
       <div class="post-tags"><span class="tag">#클로드</span><span class="tag">#Claude</span><span class="tag">#ClaudeCowork</span><span class="tag">#코워크</span><span class="tag">#영수증정리</span><span class="tag">#경비정산</span><span class="tag">#경조사비</span><span class="tag">#엑셀자동화</span><span class="tag">#openpyxl</span><span class="tag">#Python</span><span class="tag">#세무양식</span><span class="tag">#멀티파일</span><span class="tag">#AI에이전트</span><span class="tag">#업무자동화</span></div>
       <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="claude-cowork-receipts-to-excel" data-title="[클로드랑 친해지기 ⑦] 영수증·경조사비 사진 10장, 폴더째 맡겨 엑셀까지 — 멀티파일 처리 실습">
   <div class="post-react-inner">
@@ -241,10 +245,6 @@ wb.save("경비영수증/receipts-summary-sample.xlsx")</code></pre></div>
       <p class="disclaimer">
         이 글은 2026. 12. 22. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
       </p>
-      <nav class="post-nav" aria-label="다른 글">
-        <a class="postnav-item" href="/posts/inspection-ai-multi-bot-notion-process/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 정기점검 AI 협업 프로세스와 폴더 체계 — 노션 프로젝트 한 줄로 피클·Claude 잇기</span></a>
-        <a class="postnav-item" href="/posts/claude-cowork-research-to-deck/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; [클로드랑 친해지기 ⑧] 설계공모 레퍼런스 조사부터 PPT·워드·PDF 3종 보고서까지 한 번에</span></a>
-      </nav>
       <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
   <div class="ebook-card">
     <p class="rubric"><span class="dot"></span>부크크 출간 준비 중</p>
