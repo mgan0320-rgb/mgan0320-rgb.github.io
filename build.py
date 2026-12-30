@@ -622,6 +622,13 @@ def render_markdown(body, title=""):
     return "\n".join(out)
 
 
+def unquote_value(value):
+    """머리말 값 전체를 감싼 큰따옴표를 벗긴다. 문장 속 따옴표는 그대로 둔다."""
+    if re.fullmatch(r'"(?:[^"\\]|\\.)*"', value):
+        return value[1:-1].replace('\\"', '"')
+    return value
+
+
 def parse_post(path):
     text = path.read_text(encoding="utf-8")
     meta, body = {}, text
@@ -631,7 +638,7 @@ def parse_post(path):
             for line in parts[1].strip().split("\n"):
                 if ":" in line:
                     k, v = line.split(":", 1)
-                    meta[k.strip()] = v.strip()
+                    meta[k.strip()] = unquote_value(v.strip())
             body = parts[2]
 
     title = meta.get("title", path.stem)
