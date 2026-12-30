@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기 | 미지안 건축사사무소</title>
-<meta name="description" content="다른 점검자가 작성한 보고서를 읽다가 어떤 항목은 보완 또는 반려가 필요했다. 일곱 가지 검토 태그를 만들고 AI가 잘못 읽은 내용을 수정했다." />
+<meta name="description" content="다른 사람이 쓴 정기점검 보고서를 읽고 틀린 곳을 찾았다. 고칠 것에 일곱 가지 이름표를 붙여 돌려보냈다. AI도 한 번 잘못 읽었다. 사..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-17-inspection-review/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기 | 미지안 건축사사무소" />
-<meta property="og:description" content="다른 점검자가 작성한 보고서를 읽다가 어떤 항목은 보완 또는 반려가 필요했다. 일곱 가지 검토 태그를 만들고 AI가 잘못 읽은 내용을 수정했다." />
+<meta property="og:description" content="다른 사람이 쓴 정기점검 보고서를 읽고 틀린 곳을 찾았다. 고칠 것에 일곱 가지 이름표를 붙여 돌려보냈다. AI도 한 번 잘못 읽었다. 사..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-17-inspection-review/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-17-inspection-review/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="다른 점검자가 작성한 보고서를 읽다가 어떤 항목은 보완 또는 반려가 필요했다. 일곱 가지 검토 태그를 만들고 AI가 잘못 읽은 내용을 수정했다." />
+<meta name="twitter:description" content="다른 사람이 쓴 정기점검 보고서를 읽고 틀린 곳을 찾았다. 고칠 것에 일곱 가지 이름표를 붙여 돌려보냈다. AI도 한 번 잘못 읽었다. 사..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-17-inspection-review/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,80 +43,92 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-14">2026. 12. 14.</time></p>
       <h1 class="post-title">[AI 실무 ⑰] 남이 쓴 정기점검 보고서를 반려하기까지 — 7가지 검토 태그와 AI 오독 교정기</h1>
-      
-      <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">다른 사람이 쓴 정기점검 보고서를 읽고 틀린 곳을 찾았다. 고칠 것에 일곱 가지 이름표를 붙여 돌려보냈다. AI도 한 번 잘못 읽었다. 사람이 읽어도 헷갈리는 문장이었다.</p>
+      <p class="post-meta"><span>약 9분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 같은 보고서가 두 곳에 있다</a></li><li><a href="#sec2">2. 검토는 무엇을 보는가 — 47개 소항목과 일곱 개의 태그</a></li><li><a href="#sec3">3. 실측 — 사진 137장, 폴더 35개, 검증 51항목</a></li><li><a href="#sec4">4. 네 번의 PDF 비교, 다섯 건의 판정 변경</a></li><li><a href="#sec5">5. AI가 틀린 장면 — &quot;제가 비고 문장을 잘못 읽었습니다&quot;</a></li><li><a href="#sec6">6. 총괄표가 말하지 않는 것 — 84/90에 C가 나올 수 없다</a></li><li><a href="#sec7">7. 법령 근거는 허가일 기준으로 단다</a></li><li><a href="#sec8">8. 문서 자체의 어긋남도 잡는다</a></li><li><a href="#sec9">9. 제출 버튼은 사람이 누른다</a></li><li><a href="#sec10">10. 남은 숙제</a></li></ol></nav>
       <div class="post-body">
-        <p>다른 점검자가 작성한 보고서를 읽다가 어떤 항목은 보완 또는 반려가 필요했다. 일곱 가지 검토 태그를 만들고 AI가 잘못 읽은 내용을 수정했다.</p>
-<p><a href="/posts/ai-practice-16-mijian-toolkit-miniapp/">⑯편</a>은 상담 자리에서 쓰는 계산기였다. 이번 ⑰편은 결이 또 다르다. <strong>남이 쓴 보고서를 읽고, 틀린 곳을 찾아 돌려보내는 일</strong>이다.</p>
+        <p>보고서에는 &quot;양호&quot;라고 적혀 있다. 그 옆 비고에는 &quot;미설치&quot;라고 적혀 있다. 무엇이 맞을까. 다른 점검자가 쓴 보고서다. 어디를 어떻게 고쳐 달라고 해야 할까.</p>
+<p><a href="/posts/ai-practice-16-mijian-toolkit-miniapp/">⑯편</a>은 상담할 때 쓰는 계산기 이야기였다. 이번에는 <strong>남이 쓴 보고서를 읽고 틀린 곳을 찾아 돌려보내는 일</strong>이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/cover.jpg" alt="표지 — 남이 쓴 정기점검 보고서를 반려하기까지" loading="lazy" decoding="async" /></button><figcaption>표지 — 남이 쓴 정기점검 보고서를 반려하기까지</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-01.jpg" alt="슬라이드 1 — 표지: 보고서와 시스템, 두 곳을 오간다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지: 보고서와 시스템, 두 곳을 오간다</figcaption></figure>
+<p>왼쪽 보고서가 가운데 톱니바퀴를 지난다. 괜찮으면 오른쪽으로 간다. 틀린 곳이 있으면 아래 주황 화살표를 따라 되돌아온다. 이 글은 되돌아오는 이야기다.</p>
 <h2 id="sec1">1. 같은 보고서가 두 곳에 있다</h2>
-<p>건축물 정기점검은 보고서 한 부로 끝나지 않는다. 점검자가 A4 보고서를 쓰고, 같은 내용을 생애이력 관리시스템에 항목별로 다시 입력한다. 보고서에는 서술이 들어가고, 시스템에는 판정과 비고가 들어간다. 형식이 다르니 사람이 두 번 쓴다.</p>
-<p>문제는 여기서 생긴다. <strong>두 곳이 어긋난다.</strong> 보고서에는 &quot;양호&quot;라고 썼는데 비고에 &quot;미설치&quot;라고 남아 있거나, 항목 점수를 고쳤는데 총괄표 등급이 따라오지 않거나, 요약 세 쪽과 본문 의견란에 같은 문장이 두 번 들어가 있거나. 하나하나는 작은데, 이 상태로 제출하면 접수처에서 되돌아온다.</p>
-<p>그래서 검토를 맡겼다. 역할은 &quot;대신 써 주기&quot;가 아니라 <strong>매 반복마다 대조해서 어긋남을 잡아 주기</strong>다. 내가 PDF를 올리면, 이전 판과 비교해 &quot;잘 반영된 부분 / 고칠 부분 / 확인만 부탁할 부분&quot;으로 나눠 보고하는 방식이다.</p>
+<p>정기점검은 보고서를 한 번 쓰고 끝나지 않는다. A4 보고서를 쓴다. 같은 내용을 생애이력 시스템에도 항목마다 넣는다. 생애이력은 건물을 점검하고 고친 일을 적는 정부 시스템이다. 보고서에는 글을 쓰고 시스템에는 판정과 비고를 넣는다. 모양이 달라 사람이 두 번 쓴다.</p>
+<p>그러다 <strong>두 곳의 말이 달라진다.</strong> 보고서에는 &quot;양호&quot;인데 비고에는 &quot;미설치&quot;다. 항목 점수를 고쳤는데 전체 표의 등급은 그대로다. 같은 문장이 두 번 들어가 있다. 하나씩 보면 작은 일이다. 이대로 내면 되돌아온다.</p>
+<p>그래서 AI에게 살펴봐 달라고 했다. 대신 써 달라는 것이 아니다. <strong>고칠 때마다 맞춰 보고 다른 곳을 찾아 달라는 것</strong>이다. PDF를 올리면 지난번 것과 비교한다. &quot;잘 반영된 부분 / 고칠 부분 / 확인만 부탁할 부분&quot;으로 나눠 알려 준다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-02.jpg" alt="슬라이드 2 — 문제: 보고서와 시스템이 따로 논다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 문제: 보고서와 시스템이 따로 논다</figcaption></figure>
+<p>왼쪽 종이에는 '양호', 오른쪽 시스템에는 '미설치'가 있다. 가운데에서 번개가 친다. 같은 항목인데 두 말이 다르다.</p>
 <h2 id="sec2">2. 검토는 무엇을 보는가 — 47개 소항목과 일곱 개의 태그</h2>
-<p>검토 기준은 매뉴얼이 아니라 사무소가 만든 지침이다. 보고서 작성 AI지침 v1.1에 47개 소항목이 있고, 계량평가 지침에 판정 기준과 배점이 있다. 검토는 이 47개를 하나씩 훑는 일이다.</p>
-<p>지적은 아무렇게나 적지 않는다. <strong>일곱 가지 태그</strong> 중 하나로 남긴다.</p>
+<p>무엇을 기준으로 볼까. 사무소가 만든 지침이다. 보고서 작성 AI지침 v1.1에는 47개 항목이 있다. 계량평가 지침에는 판정 기준과 점수가 있다. 47개를 하나씩 본다.</p>
+<p>고칠 것은 아무렇게나 적지 않는다. <strong>일곱 가지 이름표(태그)</strong> 가운데 하나를 붙인다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>태그</th><th>쓰는 자리</th></tr></thead><tbody><tr><td><code>[자료요청]</code></td><td>판정에 필요한 서류·도면이 없을 때</td></tr><tr><td><code>[추가촬영]</code></td><td>사진으로 판단이 안 될 때</td></tr><tr><td><code>[청문]</code></td><td>관리자에게 물어야만 확인되는 사실</td></tr><tr><td><code>[판단필요]</code></td><td>지침만으로 결론이 안 나, 사람이 정해야 할 때</td></tr><tr><td><code>[1차조사 누락·오류]</code></td><td>조사 단계에서 빠졌거나 잘못 적힌 것</td></tr><tr><td><code>[법령]</code></td><td>근거 조문을 달아야 할 때</td></tr><tr><td><code>[엑셀 정정]</code></td><td>검증 시트·집계표의 값이 틀렸을 때</td></tr></tbody></table></div>
-<p>태그가 왜 필요하냐면, 반려할 때 <strong>누가 무엇을 해야 하는지</strong>가 태그 하나로 정해지기 때문이다. <code>[청문]</code>은 관리자에게 전화하면 끝나고, <code>[법령]</code>은 내가 조문을 달면 끝나고, <code>[판단필요]</code>는 결정을 해야 하니 시간이 걸린다. 태그 없이 &quot;확인 바란다&quot;라고만 적으면 그 목록은 아무도 처리하지 않는다.</p>
+<p>왜 이름표를 붙일까. <strong>누가 무엇을 해야 하는지</strong> 바로 알 수 있기 때문이다. <code>[청문]</code>은 관리자에게 전화하면 끝난다. <code>[법령]</code>은 내가 조문을 찾아 붙이면 끝난다. <code>[판단필요]</code>는 정해야 하는 일이라 시간이 걸린다. &quot;확인 바란다&quot;라고만 적으면 아무도 하지 않는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-03.jpg" alt="슬라이드 3 — 검토의 뼈대: 47개 소항목" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 검토의 뼈대: 47개 소항목</figcaption></figure>
+<p>47개 항목이 나무처럼 가지를 치고 있다. 돋보기가 한 칸씩 옮겨 다닌다. 빠뜨리지 않으려고 모두 본다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-04.jpg" alt="슬라이드 4 — 지적은 일곱 가지 태그로 남긴다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 지적은 일곱 가지 태그로 남긴다</figcaption></figure>
+<p>이름표가 일곱 개다. 아래 주황 이름표 옆을 보자. 청문은 전화, 법령은 책, 판단필요는 생각하는 머리다. 이름표만 봐도 할 일을 안다.</p>
 <h2 id="sec3">3. 실측 — 사진 137장, 폴더 35개, 검증 51항목</h2>
-<p>이번 건에서 실제로 오간 숫자다.</p>
-<p>생애이력에 올렸던 점검 사진 <strong>137장</strong>을 업로드 기록 순서대로 항목별로 나눠 「정기점검보고서(사진)」 폴더에 정리했다. 결과는 <strong>폴더 35개, 실패 0건</strong>. 항목 배분은 이런 식이다.</p>
+<p>이번 일에서 나온 숫자다.</p>
+<p>점검 사진이 <strong>137장</strong> 있었다. 올린 기록 순서대로 항목별로 나눠 「정기점검보고서(사진)」 폴더에 넣었다. <strong>폴더 35개, 실패 0건</strong>이었다. 항목마다 이렇게 들어갔다.</p>
 <ul><li>건축 1-1 대지의조경 8장, 1-3 공개공지 7장, 1-8 대지안의공지 5장(도로 4 + 배치도 1)</li><li>설비 2-6 피뢰 2장, 2-7 방송수신 4장, 2-8 수배전·발전 5장, 2-9 승강기 6장</li><li>화재안전 5-1 실내피난 9장, 5-2 옥상광장 5장, 5-4 방화구획 10장, 5-7 마감재 6장, 5-10 지하층 7장</li></ul>
-<p>사진 파일명은 <code>항목번호_순번_설명.jpg</code> 규칙이다. 설명 부분이 그대로 시스템 캡션이 되기 때문에, 파일명을 잘못 지으면 캡션이 틀린 채로 제출된다. 그래서 사진을 옮기는 일은 폴더 정리가 아니라 <strong>캡션 작성</strong>이다.</p>
-<p>검증 시트는 <strong>51개 항목</strong>이다. 보고서·점검표·시스템 입력값을 specs 기록과 맞춰 대조하는 표이고, 이 표를 기준으로 판정이 바뀐 항목을 추적한다.</p>
+<p>사진 이름은 <code>항목번호_순번_설명.jpg</code>로 짓는다. 이름의 설명이 그대로 시스템의 사진 설명이 된다. 이름을 잘못 지으면 틀린 설명이 붙은 채로 나간다. 그러니 사진을 옮기는 일은 <strong>사진 설명을 쓰는 일</strong>이기도 하다.</p>
+<p>확인하는 표에는 <strong>51개 항목</strong>이 있다. 보고서, 점검표, 시스템에 넣은 값이 서로 같은지 맞춰 본다. 판정이 바뀐 항목도 여기서 따라간다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-05.jpg" alt="슬라이드 5 — 실측: 사진 137장이 35개 폴더로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 실측: 사진 137장이 35개 폴더로</figcaption></figure>
+<p>위에서 사진 137장이 쏟아진다. 깔때기를 지나 35개 폴더로 나뉜다. 오른쪽 주황 상자가 사진 이름을 짓는 방법이다.</p>
 <h2 id="sec4">4. 네 번의 PDF 비교, 다섯 건의 판정 변경</h2>
-<p>내가 넘긴 PDF는 세 판이었고, 그사이 비교를 네 차례 했다. 매번 이전 판과 비교해 무엇이 반영되었고 무엇이 그대로인지 표로 보고했다. 그 과정에서 <strong>판정이 다섯 건 바뀌었다.</strong></p>
+<p>PDF는 세 번 넘겼고 비교는 네 번 했다. 그때마다 지난번과 견주어 무엇이 바뀌었고 무엇이 그대로인지 표로 받았다. 그러는 동안 <strong>판정이 다섯 건 바뀌었다.</strong></p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>처음</th><th>끝</th><th>바뀐 이유</th></tr></thead><tbody><tr><td>3.5.1 실내피난</td><td>양호(비고: 자동폐쇄장치 미설치)</td><td>양호</td><td>판정은 맞았고 비고가 틀렸다</td></tr><tr><td>3.5.2 옥상광장</td><td>보통(&quot;피난용 광장이 협소&quot;)</td><td>보통/보통/양호 18점</td><td>면적을 계산하니 협소가 아니었다</td></tr><tr><td>3.5.4 방화구획</td><td>보통(셔터 적치물)</td><td>양호 34점</td><td>적치물을 치웠고, 층간 방화문은 0개였다</td></tr><tr><td>3.5.7 내화구조</td><td>위법 여부 질문</td><td>성능개선(노후 결함)</td><td>매뉴얼 기준상 기준 위반이 아니다</td></tr><tr><td>총괄표 화재확산</td><td>B</td><td>C(시스템)</td><td>점수 합계로 설명되지 않는다</td></tr></tbody></table></div>
-<p>표만 보면 담담한데, 한 줄씩은 전화 통화 한 번씩이었다.</p>
-<p><strong>3.5.2 옥상광장</strong>은 &quot;피난용 광장이 협소함&quot;이라는 문구가 남아 있었다. 옥상 면적을 계산해 보니 약 100㎡로, 협소하다고 쓸 근거가 없었다. 문구를 지우고 &quot;피난구역 바닥 표시와 안내표지&quot;를 제안하는 쪽으로 바꿨다. 지적을 지우는 게 아니라 <strong>할 수 있는 일로 바꾸는</strong> 방식이다.</p>
-<p><strong>3.5.4 방화구획</strong>은 셔터 앞 적치물이 지적사항으로 남아 있었다. 치운 뒤 다시 확인하니 위반 개수가 0이 되어 30점에서 34점으로 올라갔다. 여기서 한 가지를 더 봤다. 층간 방화문이 3~4개 열려 있다고 적혀 있었는데, 실제로는 0개였다. <strong>사진과 판정이 다른 판을 기준으로 섞여 있었던 것</strong>이다.</p>
+<p>표에는 한 줄이지만 줄마다 전화를 한 번씩 했다.</p>
+<p><strong>3.5.2 옥상광장</strong>에는 &quot;피난용 광장이 협소함&quot;이라고 적혀 있었다. 옥상 넓이를 계산하니 약 100㎡였다. 좁다고 할 근거가 없었다. 그 말을 지우고 &quot;피난구역 바닥 표시와 안내표지&quot;를 하자고 바꿨다. 지적만 하지 않고 <strong>할 수 있는 일로 바꿨다.</strong></p>
+<p><strong>3.5.4 방화구획</strong>에는 셔터 앞에 물건이 쌓여 있다고 적혀 있었다. 치운 뒤 다시 보니 어긴 것이 0개였다. 점수가 30점에서 34점으로 올랐다. 하나를 더 찾았다. 층 사이 방화문이 3~4개 열려 있다고 적혀 있었다. 실제로는 0개였다. <strong>사진은 새것이고 판정은 예전 것이라 서로 섞여 있었다.</strong></p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-06.jpg" alt="슬라이드 6 — PDF 네 판을 겹쳐 읽는다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — PDF 네 판을 겹쳐 읽는다</figcaption></figure>
+<p>보고서가 여러 장 겹쳐 있다. 위아래를 맞대면 달라진 곳이 보인다. 그림에는 네 판이라고 되어 있다. 실제로는 세 판을 받아 네 번 비교했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-07.jpg" alt="슬라이드 7 — 판정이 바뀐 다섯 건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 판정이 바뀐 다섯 건</figcaption></figure>
+<p>왼쪽이 처음 판정이고 가운데가 마지막 판정이다. 오른쪽에 왜 바뀌었는지 있다. 맨 아랫줄만 까닭을 모른다.</p>
 <h2 id="sec5">5. AI가 틀린 장면 — &quot;제가 비고 문장을 잘못 읽었습니다&quot;</h2>
-<p>이 글에서 가장 정직하게 남겨야 할 부분이다.</p>
-<p>3.5.1 실내피난 항목의 비고에 &quot;자동폐쇄장치 미설치&quot;라고 적혀 있었다. AI는 이 문장과 판정 &quot;양호&quot;가 모순이라고 봤다. 자동폐쇄장치가 없는데 어떻게 양호냐는 것이다. 그래서 판정을 낮추자고 제안했다.</p>
-<p>내가 바로 잡았다. &quot;도어체크는 있지, 자동폐쇄장치가 없다는 거지.&quot; 상시 닫힘 방화문에 도어체크가 달려 있으면 그 자체로 요건을 갖춘 것이고, 자동폐쇄장치(화재감지와 연동해 자동으로 닫는 장치)는 별개다. 판정은 양호가 맞았다.</p>
-<p>AI는 이렇게 답했다. <strong>&quot;제가 비고 문장을 잘못 읽었습니다.&quot;</strong> 그리고 원인을 함께 짚었다. 문장이 애매했다는 것이다. &quot;자동폐쇄장치 미설치&quot;만 적으면, 읽는 사람은 도어체크가 있는지 알 수 없다. 그래서 비고를 이렇게 다시 썼다. &quot;도어체크가 설치된 상시 닫힘 방화문이며, 자동폐쇄장치는 지하층에만 설치되어 있음.&quot;</p>
-<p>이 장면이 이 작업의 성격을 잘 보여 준다. AI가 틀린 게 아니라, <strong>사람이 읽어도 헷갈리는 문장을 AI가 다르게 읽은 것</strong>이다. 그래서 검토 지침에 규칙 하나를 넣었다. 비고는 &quot;무엇이 있고 무엇이 없는지&quot;를 한 문장 안에 같이 적는다. <strong>없다는 말만 적지 않는다.</strong></p>
+<p>이 글에서 가장 솔직하게 적어야 할 이야기다.</p>
+<p>3.5.1 실내피난의 비고에 &quot;자동폐쇄장치 미설치&quot;라고 적혀 있었다. 자동폐쇄장치는 불이 나면 문을 저절로 닫는 장치다. AI는 이상하다고 했다. 장치가 없는데 어떻게 양호냐는 것이다. 그래서 판정을 낮추자고 했다.</p>
+<p>내가 바로잡았다. &quot;도어체크는 있지, 자동폐쇄장치가 없다는 거지.&quot; 도어체크는 문 위에 달려 문을 천천히 닫아 주는 장치다. 늘 닫아 두는 방화문에 도어체크가 있으면 그것으로 요건을 갖춘 것이다. 불이 난 것을 알고 닫는 자동폐쇄장치는 다른 것이다. 양호가 맞았다.</p>
+<p>AI는 이렇게 답했다. <strong>&quot;제가 비고 문장을 잘못 읽었습니다.&quot;</strong> 그리고 왜 그랬는지도 말했다. 문장이 분명하지 않았다는 것이다. &quot;자동폐쇄장치 미설치&quot;만 읽으면 도어체크가 있는지 알 수 없다. 그래서 이렇게 고쳤다. &quot;도어체크가 설치된 상시 닫힘 방화문이며, 자동폐쇄장치는 지하층에만 설치되어 있음.&quot;</p>
+<p><strong>사람이 읽어도 헷갈리는 문장이었다.</strong> AI는 그것을 다르게 읽었다. 그래서 지침에 하나를 더 적었다. 비고에는 &quot;무엇이 있고 무엇이 없는지&quot;를 한 문장에 함께 쓴다. <strong>없다는 말만 쓰지 않는다.</strong></p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-08.jpg" alt="슬라이드 8 — &quot;제가 비고 문장을 잘못 읽었습니다&quot;" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — &quot;제가 비고 문장을 잘못 읽었습니다&quot;</figcaption></figure>
+<p>'자동폐쇄장치 미설치'라는 한 문장에서 길이 둘로 나뉜다. AI는 위쪽 빨간 길로 갔다. 맞는 길은 아래쪽이다. 도어체크가 있었다.</p>
 <h2 id="sec6">6. 총괄표가 말하지 않는 것 — 84/90에 C가 나올 수 없다</h2>
-<p>가장 조심한 부분이다. 시스템 총괄표에서 화재확산 등급이 B에서 C로 바뀌었다. 그런데 항목 점수를 더하면 3.5.4(34) + 3.5.5(10) + 3.5.6(40) = <strong>84/90</strong>이다. 84점에 C가 나올 산식은 없다.</p>
-<p>여기서 AI가 한 일은 &quot;아마 시스템 오류일 것이다&quot;라고 단정하는 게 아니었다. <strong>모른다고 말한 것</strong>이다. PDF만으로는 C 등급의 산정 근거를 찾을 수 없다고 명시하고, 시스템에서 다시 저장해 보시고 등급 산식을 확인해 보시라는 권고로 끝냈다.</p>
-<p>이게 검토에서 중요한 원칙이다. 추정으로 채운 문장은 나중에 <strong>누가 책임질지 모르는 문장</strong>이 된다. 비어 있는 칸은 비어 있다고 보고하는 편이 낫다. 이 건은 그 뒤로도 결론이 나지 않았고, 지금도 &quot;확인 필요&quot;로 남아 있다.</p>
+<p>가장 조심한 부분이다. 시스템의 전체 표에서 화재확산 등급이 B에서 C로 바뀌었다. 항목 점수를 더해 봤다. 3.5.4(34) + 3.5.5(10) + 3.5.6(40) = <strong>84/90</strong>이다. 90점 가운데 84점인데 왜 C일까. 맞는 계산이 없었다.</p>
+<p>AI는 &quot;아마 시스템 오류일 것이다&quot;라고 하지 않았다. <strong>모른다고 했다.</strong> PDF만 봐서는 C가 나온 까닭을 찾을 수 없다고 했다. 시스템에서 다시 저장해 보고 등급을 어떻게 계산하는지 확인해 보라고 했다.</p>
+<p>살펴보는 일에서는 이것이 중요하다. 짐작으로 쓴 문장은 나중에 <strong>누가 책임질지 알 수 없다.</strong> 모르면 모른다고 적는 쪽이 낫다. 이 일은 아직 답을 찾지 못했다. 지금도 &quot;확인 필요&quot;로 남아 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-09.jpg" alt="슬라이드 9 — 84/90에 C는 나오지 않는다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 84/90에 C는 나오지 않는다</figcaption></figure>
+<p>왼쪽은 더하기다. 34, 10, 40을 더하면 84다. 오른쪽은 C등급이다. 가운데가 이어지지 않는다. '확인 필요' 도장을 찍어 두었다.</p>
 <h2 id="sec7">7. 법령 근거는 허가일 기준으로 단다</h2>
-<p>판정 옆에는 조문을 단다. 이때 기준일이 중요하다. <strong>건축허가일 기준</strong>이다. 허가일 이후에 신설되거나 강화된 기준은 원칙적으로 &quot;해당없음&quot;이고, 현행 기준과 비교해 &quot;개선필요&quot; 의견으로 따로 남긴다.</p>
-<p>이번에 실제로 인용한 조문이다.</p>
+<p>판정 옆에는 법 조문을 적는다. 어느 때의 법을 볼까. <strong>건축허가일 기준</strong>이다. 허가받은 뒤에 새로 생기거나 더 엄해진 기준은 &quot;해당없음&quot;으로 본다. 지금 기준과 비교해 &quot;개선필요&quot; 의견을 따로 적는다.</p>
+<p>이번에 쓴 조문이다.</p>
 <ul><li>「건축물의 피난·방화구조 등의 기준에 관한 규칙」 제14조 — 방화구획의 방화문은 상시 닫힌 상태를 유지</li><li>같은 법 시행령 제41조제1항제6호 — 계단실 출입문은 언제나 닫힌 상태이거나 자동으로 닫히는 구조</li><li>「피난·방화규칙」 제3조 — 내화구조는 부재의 두께로 규정</li></ul>
-<p>마지막 조문이 3.5.7 판단의 근거였다. 내화 피복이 일부 탈락한 것은 <strong>기준 위반이 아니라 성능개선(노후 결함)</strong>으로 보는 것이 맞다. 위법으로 적으면 건축주에게 이행강제금 이야기가 되고, 그건 사실과 다르다.</p>
-<p>조례 조항 번호가 확실하지 않으면 번호를 빼고 내용만 쓴다. 틀린 번호를 다는 것보다 번호 없는 내용이 낫다.</p>
+<p>마지막 조문으로 3.5.7을 판단했다. 불을 막는 겉 재료가 조금 떨어져 있었다. <strong>기준을 어긴 것이 아니라 낡아서 고칠 것(노후 결함)</strong>으로 보는 것이 맞다. 위법이라고 적으면 건축주는 이행강제금부터 걱정한다. 이행강제금은 고칠 때까지 내라고 하는 돈이다. 그것은 사실과 다르다.</p>
+<p>조례의 몇 조인지 확실하지 않으면 번호를 빼고 내용만 쓴다. 틀린 번호보다 없는 것이 낫다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-10.jpg" alt="슬라이드 10 — 법령은 허가일 기준, 조문 번호와 함께" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 법령은 허가일 기준, 조문 번호와 함께</figcaption></figure>
+<p>가운데 주황 핀이 건축허가일이다. 왼쪽의 그때 법은 쓴다. 오른쪽의 나중 법에는 ×표가 있다. 그 법을 어겼다고 적지 않는다.</p>
 <h2 id="sec8">8. 문서 자체의 어긋남도 잡는다</h2>
-<p>지적사항은 실제 보고서 페이지와 적용 기준을 함께 적는다. AI의 잘못된 해석과 원문에 있는 오류를 구분해 보완 지시서를 작성한다.</p>
-<p>내용 검토만 하는 게 아니다. 이번 건에서 나온 것들이다.</p>
-<ul><li>요약 3쪽과 본문 의견란 <strong>두 군데</strong>에 같은 문장이 중복되어 있었다. 문안 통일본을 만들어 네 번째 항목까지 제시했다.</li><li>3.5.6과 3.5.7 사이에 <strong>빈 페이지</strong>가 하나 끼어 있었다. 내용이 지워진 게 아니라 서식 문제였다.</li><li>총괄표와 본문의 등급이 서로 달랐다(위의 C 건).</li></ul>
-<p>이런 것은 판정과 무관하지만, 제출본을 받는 사람에게는 &quot;이 보고서를 제대로 읽었나&quot;라는 인상을 준다. 검토 목록에 넣어 두면 반려 전에 정리된다.</p>
+<p>고칠 것에는 몇 쪽인지와 어떤 기준인지 함께 적는다. AI가 잘못 읽은 것과 원래 보고서가 틀린 것도 나눠 적는다.</p>
+<p>내용만 보지 않는다. 이런 것도 찾았다.</p>
+<ul><li>요약 3쪽과 본문 의견란 <strong>두 군데</strong>에 같은 문장이 있었다. 하나로 맞춘 글을 만들어 네 번째 항목까지 보여 주었다.</li><li>3.5.6과 3.5.7 사이에 <strong>빈 쪽</strong>이 하나 있었다. 내용이 지워진 것이 아니라 서식 문제였다.</li><li>전체 표와 본문의 등급이 달랐다(위의 C 이야기).</li></ul>
+<p>판정과는 관계없다. 하지만 받는 사람은 &quot;이 보고서를 제대로 읽었나&quot; 하고 생각한다. 목록에 넣어 두면 돌려보내기 전에 고칠 수 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-11.jpg" alt="슬라이드 11 — 문서 자체의 어긋남: 중복 문장, 빈 페이지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 문서 자체의 어긋남: 중복 문장, 빈 페이지</figcaption></figure>
+<p>종이가 세 장이다. 첫 장과 셋째 장에 같은 문장이 있다. 가운데는 비어 있다. 내용이 맞아도 이렇게 내면 믿음이 줄어든다.</p>
 <h2 id="sec9">9. 제출 버튼은 사람이 누른다</h2>
-<p>경계는 처음부터 정해 두었다.</p>
-<ul><li>로그인과 비밀번호 입력은 <strong>사람</strong>이 한다.</li><li>시스템 입력은 <strong>저장까지만</strong> 한다. 제출 버튼은 사람이 누른다.</li><li>종합의견과 점검결과 의견등록은 입력 전에 <strong>사람에게 확인</strong>을 받는다.</li><li>판정이 보류된 항목은 예비값(등급형 '보통', 건수형 '0건')으로 넣고, 비고 첫 줄에 <code>[예비 판정]</code>을 단다.</li><li>점수표·총괄표·집계표는 만들지 않는다. 시스템이 만드는 표를 사람이 고치는 쪽이 안전하다.</li></ul>
-<p>마지막 항목이 특히 중요하다. AI가 표를 따로 만들면, 시스템 표와 손으로 만든 표가 <strong>두 개</strong> 생긴다. 어느 쪽이 맞는지 매번 다시 확인해야 하고, 그게 바로 이 작업이 없애려던 일이다.</p>
+<p>누가 어디까지 할지는 처음부터 정했다.</p>
+<ul><li>로그인하고 비밀번호를 넣는 일은 <strong>사람</strong>이 한다.</li><li>시스템에는 <strong>저장까지만</strong> 한다. 제출 버튼은 사람이 누른다.</li><li>종합의견과 점검결과 의견은 넣기 전에 <strong>사람에게 확인</strong>을 받는다.</li><li>아직 정하지 못한 항목은 임시 값(등급형 '보통', 건수형 '0건')을 넣는다. 비고 첫 줄에 <code>[예비 판정]</code>이라고 쓴다.</li><li>점수표, 전체 표, 집계표는 AI가 만들지 않는다. 시스템이 만든 표를 사람이 본다.</li></ul>
+<p>마지막 줄이 특히 중요하다. AI가 표를 따로 만들면 표가 <strong>두 개</strong> 생긴다. 어느 것이 맞는지 또 맞춰 봐야 한다. 그 일을 없애려고 시작한 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-17-inspection-review/slide-12.jpg" alt="슬라이드 12 — 저장까지는 AI, 제출은 사람" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 저장까지는 AI, 제출은 사람</figcaption></figure>
+<p>왼쪽이 AI, 오른쪽이 사람이다. 가운데 줄에서 일이 넘어간다. 그림에는 로그인도 AI가 한다고 되어 있다. 실제로는 사람이 한다. 마지막 제출 버튼도 사람이 누른다.</p>
 <h2 id="sec10">10. 남은 숙제</h2>
 <p>세 가지가 남았다.</p>
-<ol><li><strong>총괄표 등급 산식</strong> — 84/90에 C가 나오는 이유를 아직 모른다. 시스템 담당자에게 확인해야 한다.</li><li><strong>비고 문장 규칙</strong> — 애매한 비고는 AI도 사람도 다르게 읽는다. 지침에 문장 규칙을 넣었지만, 기존 보고서에는 그 규칙 없이 쓰인 문장이 남아 있다.</li><li><strong>현장별 대화 하나</strong> — 양식을 복사해 쓰다 보면 다른 건물의 값이 남는다. 그래서 대화 하나에 현장 하나, 다른 현장 자료는 섞지 않는다는 규칙을 두었다.</li></ol>
-<p>이 작업의 성과는 보고서를 대신 쓴 것이 아니다. <strong>어긋난 곳을 빠뜨리지 않고 목록으로 남긴 것</strong>이다. 반려당하면 다시 며칠이 걸리는 일이고, 그 며칠이 건축주에게는 청구서로 간다. 목록 한 장이 그 며칠을 줄인다.</p>
+<ol><li><strong>전체 표의 등급 계산</strong>: 84/90에 C가 나오는 까닭을 아직 모른다. 시스템 담당자에게 물어봐야 한다.</li><li><strong>비고 쓰는 법</strong>: 분명하지 않은 비고는 AI도 사람도 다르게 읽는다. 지침에는 넣었다. 하지만 예전 보고서에는 그런 문장이 남아 있다.</li><li><strong>현장마다 대화 하나</strong>: 양식을 복사해 쓰면 다른 건물의 값이 남는다. 그래서 대화 하나에 현장 하나만 담는다.</li></ol>
+<p>보고서를 대신 쓴 것이 아니다. <strong>서로 다른 곳을 빠뜨리지 않고 목록으로 남겼다.</strong> 되돌아오면 다시 며칠이 걸린다. 그 값은 건축주에게 간다. 목록 한 장이 그 며칠을 줄여 준다.</p>
 <hr />
-<p><em>이 글은 2026년 12월 14일 사무소 클로드 프로젝트 「정기점검 보고서 검토 및 입력」의 실제 작업 1건(대화 32개 메시지, PDF 비교 4회)과 사무소 지침 v1.1(47개 소항목·계량평가·사진분류), 검증 시트 51개 항목을 근거로 썼다. 현장명·건물명·소재지는 ○○으로 가렸고, 수치(사진 137장, 폴더 35개, 84/90, 30→34점, 18점)는 작업 기록에 남은 값을 그대로 옮겼다. 총괄표 등급 산식은 확인되지 않은 채 남아 있으며, 이 글도 그 부분을 추정으로 채우지 않았다.</em></p>
+<p><em>이 글은 2026년 12월 14일 사무소 클로드 프로젝트 「정기점검 보고서 검토 및 입력」에서 실제로 한 일 1건(대화 32개 메시지, PDF 비교 4회)과 사무소 지침 v1.1(47개 소항목·계량평가·사진분류), 확인하는 표 51개 항목을 보고 썼다. 현장·건물 이름과 주소는 ○○으로 가렸다. 수치(사진 137장, 폴더 35개, 84/90, 30→34점, 18점)는 기록에 남은 그대로다. 등급이 C인 까닭은 확인하지 못했고 짐작으로 채우지 않았다.</em></p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/ai-practice-16-mijian-toolkit-miniapp/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[AI 실무 ⑯] 양성화 사전진단서부터 업무대가 계산기까지 — 휴대폰으로 바로 쓰는 '미지안 진단·대가 계산기' 미니앱</span></span></a>
