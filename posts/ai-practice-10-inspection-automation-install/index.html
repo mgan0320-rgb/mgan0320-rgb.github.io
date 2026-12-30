@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소</title>
-<meta name="description" content="자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하..." />
+<meta name="description" content="정기점검 자동화 프로그램을 내 컴퓨터에 까는 방법이다. 파일 다섯 개를 받는다. 압축을 푼다. 프로그램 두 개를 더 깐다. 어디에서 자주..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-10-inspection-automation-install/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소" />
-<meta property="og:description" content="자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하..." />
+<meta property="og:description" content="정기점검 자동화 프로그램을 내 컴퓨터에 까는 방법이다. 파일 다섯 개를 받는다. 압축을 푼다. 프로그램 두 개를 더 깐다. 어디에서 자주..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-10-inspection-automation-install/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하..." />
+<meta name="twitter:description" content="정기점검 자동화 프로그램을 내 컴퓨터에 까는 방법이다. 파일 다섯 개를 받는다. 압축을 푼다. 프로그램 두 개를 더 깐다. 어디에서 자주..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,75 +43,88 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-13">2026. 12. 13.</time></p>
       <h1 class="post-title">[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내</h1>
-      
+      <p class="post-summary">정기점검 자동화 프로그램을 내 컴퓨터에 까는 방법이다. 파일 다섯 개를 받는다. 압축을 푼다. 프로그램 두 개를 더 깐다. 어디에서 자주 막히는지도 적었다.</p>
       <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 다운로드 다섯 개</a></li><li><a href="#sec2">2. 압축을 풀면 생기는 것</a></li><li><a href="#sec3">3. 왜 폴더째 풀어야 하나</a></li><li><a href="#sec4">4. 추가 설치 ① — SeleniumBasic 2.0.9.0 (필수)</a></li><li><a href="#sec5">5. 추가 설치 ② — ChromeSetup (선택)</a></li><li><a href="#sec6">6. 설치 끝을 확인하는 방법</a></li><li><a href="#sec7">7. 매크로를 허용한다</a></li><li><a href="#sec8">8. 함정 ① — 검은 창이 켜졌다 꺼진다</a></li><li><a href="#sec9">9. 함정 ② — 폴더 안을 나눴을 때</a></li><li><a href="#sec10">10. 설치 점검표</a></li><li><a href="#sec11">11. 정리 — 설치에서 막히는 곳은 셋</a></li><li><a href="#sec12">내려받기</a></li></ol></nav>
       <div class="post-body">
-        <p>자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하는지 확인한다.</p>
+        <p>파일을 받았다. 압축을 푼다. 폴더 안에 파일이 280개나 있다. 어느 것을 눌러야 할까. 하나만 바탕화면으로 꺼내도 될까. 처음 까는 사람은 여기서 자주 막힌다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" alt="표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다" loading="lazy" decoding="async" /></button><figcaption>표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다</figcaption></figure>
+<p>위에 파일 다섯 개가 있다. 주황색 ①과 ⑤는 압축을 풀어야 한다. 아래 폴더가 ①을 푼 모습이다. 맨 아래에는 꼭 깔 것과 골라서 깔 것이 나뉘어 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-01.jpg" alt="슬라이드 1 — 표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다</figcaption></figure>
-<p>⑨편에서 프로그램이 무엇을 하는지 적었다. 이번 편은 그 프로그램을 <strong>내 컴퓨터에 놓는 일</strong>이다. 설치라고 하면 겁이 나지만, 실제로 하는 일은 세 가지뿐이다. <strong>다섯 개를 받고, 압축을 풀고, 두 개를 더 설치한다.</strong></p>
-<p>받는 곳은 세 군데다. 프로그램 본체(①)는 아래 Drive 링크에서, 추가 설치 프로그램(⑤)은 <a href="https://app.notion.com/p/1cebc680d736807687bec64d8ea2369e">설치 안내 페이지(Notion)</a>에서 받고, 엑셀 두 개(②③)와 보고서 양식(④)은 이 글에서 바로 내려받을 수 있다. 이 글은 <strong>무엇을 어떤 순서로 하는지</strong>만 적었다.</p>
+<p>왼쪽에서 파일 다섯 개가 폴더로 내려온다. 오른쪽 창에서 두 개를 더 깐다. 다 하면 이렇게 끝난다.</p>
+<p>⑨편에서 프로그램이 무엇을 하는지 적었다. 이번에는 그것을 <strong>내 컴퓨터에 까는 일</strong>이다. 어려워 보이지만 하는 일은 세 가지다. <strong>다섯 개를 받는다. 압축을 푼다. 두 개를 더 깐다.</strong></p>
+<p>받는 곳은 세 군데다. 프로그램 본체(①)는 아래 Drive 링크에서 받는다. 더 깔 프로그램(⑤)은 <a href="https://app.notion.com/p/1cebc680d736807687bec64d8ea2369e">설치 안내 페이지(Notion)</a>에서 받는다. 엑셀 두 개(②③)와 보고서 양식(④)은 이 글에서 바로 받는다. 여기에는 <strong>무엇을 어떤 순서로 하는지</strong>만 적었다.</p>
 <h2 id="sec1">1. 다운로드 다섯 개</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-02.jpg" alt="슬라이드 2 — 다운로드 다섯 개" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 다운로드 다섯 개</figcaption></figure>
+<p>카드 다섯 장이 주황 점선 안에 모여 있다. 한 폴더에 모아 두라는 뜻이다. 그림에는 다섯 개를 모두 안내 페이지에서 받는다고 되어 있다. 지금은 가운데 세 개를 이 글에서 바로 받을 수 있다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>순서</th><th>파일</th><th>무엇</th></tr></thead><tbody><tr><td>①</td><td><a href="https://drive.google.com/file/d/1k8NGJC4XVF-zdBTQYzSqnNgW--azAeJx/view?usp=sharing">자동화 프로그램(BLCM)</a></td><td>압축 파일(<code>260722-BLCM.zip</code>, 55MB). 프로그램 본체</td></tr><tr><td>②</td><td>생애이력 자동화 엑셀</td><td>매크로가 든 엑셀. 버튼을 누르면 프로그램이 실행된다</td></tr><tr><td>③</td><td>사진분류 자동화 엑셀</td><td>매크로가 든 엑셀. 사진을 47개 폴더로 나눈다</td></tr><tr><td>④</td><td>보고서 양식</td><td>항목 47개 × 3줄짜리 표</td></tr><tr><td>⑤</td><td>추가 설치 프로그램</td><td>압축 파일. 실행 파일 두 개가 들어 있다</td></tr></tbody></table></div>
-<p>다섯 개를 <strong>한 폴더에</strong> 받아 둔다. 나중에 ②의 엑셀이 ①의 실행 파일을 부르기 때문에, 어디에 무엇이 있는지 헷갈리지 않게 처음부터 자리를 정해 두는 편이 좋다.</p>
-<p>②③④는 아래에서 바로 받을 수 있다. ①은 55MB짜리 압축 파일이라 이 글에 붙이지 않고, Drive 링크로 걸었다.</p>
-<p><strong><a href="/assets/files/inspection-lifecycle-macro.xlsm">생애이력 자동화 엑셀 내려받기 (XLSM, 32KB)</a></strong> — 「자동입력 / 실행」 버튼이 든 엑셀이다. 아이디·비밀번호 칸(C14·C15)에는 배포용 공용 계정이 미리 들어 있다. 그대로 두고 쓰면 되고, 이 계정은 구글 시트의 허용 목록을 조회하고 사용 기록을 남기는 데 쓰인다.</p>
-<p><strong><a href="/assets/files/inspection-photoclass-macro.xlsm">사진분류 자동화 엑셀 내려받기 (XLSM, 33KB)</a></strong> — 「사진분류」 버튼이 든 엑셀이다. 이 파일도 아이디·비밀번호 칸(D1·D2)에 같은 공용 계정이 들어 있다.</p>
-<p><strong><a href="/assets/files/inspection-report-template.xlsx">보고서 양식 내려받기 (XLSX, 26KB)</a></strong> — 항목 47개 × 3줄, 142행짜리 표다.</p>
+<p>다섯 개를 <strong>한 폴더에</strong> 받는다. ②의 엑셀이 ①의 실행 파일을 부르기 때문이다. 처음부터 한곳에 두면 헷갈리지 않는다.</p>
+<p>②③④는 아래에서 바로 받는다. ①은 55MB라서 Drive 링크로 걸었다.</p>
+<p><strong><a href="/assets/files/inspection-lifecycle-macro.xlsm">생애이력 자동화 엑셀 내려받기 (XLSM, 32KB)</a></strong>: 「자동입력 / 실행」 버튼이 있는 엑셀이다. 아이디·비밀번호 칸(C14·C15)에는 함께 쓰는 계정이 미리 들어 있다. 그대로 두면 된다. 이 계정으로 구글 시트에서 쓸 수 있는 사람인지 확인하고 쓴 기록을 남긴다.</p>
+<p><strong><a href="/assets/files/inspection-photoclass-macro.xlsm">사진분류 자동화 엑셀 내려받기 (XLSM, 33KB)</a></strong>: 「사진분류」 버튼이 있는 엑셀이다. 아이디·비밀번호 칸(D1·D2)에 같은 계정이 들어 있다.</p>
+<p><strong><a href="/assets/files/inspection-report-template.xlsx">보고서 양식 내려받기 (XLSX, 26KB)</a></strong>: 항목 47개 × 3줄, 142행짜리 표다.</p>
 <h2 id="sec2">2. 압축을 풀면 생기는 것</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-03.jpg" alt="슬라이드 3 — 압축을 풀면 생기는 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 압축을 풀면 생기는 것</figcaption></figure>
-<p>①의 압축 파일은 <strong>55MB</strong>이다. 풀면 <strong>파일 280개, 132MB</strong>가 된다. 파일이 많다고 놀라지 않는다. 대부분은 프로그램이 쓰는 라이브러리다.</p>
-<p>풀면 <code>260707-BLCM</code>이라는 폴더가 하나 생기고, 그 안에 이런 것들이 들어 있다.</p>
+<p>왼쪽 압축 파일을 풀면 가운데 폴더가 된다. 55MB가 132MB로 커진다. 오른쪽이 폴더 안에 든 것이다. 맨 위의 <code>BLCM.exe</code>를 눌러서 시작한다.</p>
+<p>①의 압축 파일은 <strong>55MB</strong>다. 풀면 <strong>파일 280개, 132MB</strong>가 된다. 많다고 놀라지 않아도 된다. 거의 다 프로그램이 속에서 쓰는 파일이다.</p>
+<p><code>260707-BLCM</code>이라는 폴더가 생긴다. 안에는 이런 것이 있다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>이름</th><th>무엇</th></tr></thead><tbody><tr><td><code>BLCM.exe</code></td><td>실행 파일. 여기서부터 시작한다</td></tr><tr><td><code>config.json</code></td><td>무엇을 어디에 넣을지 적은 설정</td></tr><tr><td><code>scenario.json</code></td><td>47개 항목을 어떤 순서로, 어떤 값으로 누를지 적은 대본</td></tr><tr><td><code>logs</code> 폴더</td><td>실행할 때마다 기록이 쌓인다</td></tr><tr><td><code>_internal</code> 폴더</td><td>프로그램이 쓰는 파이썬과 라이브러리</td></tr></tbody></table></div>
-<p><code>scenario.json</code>은 이 프로그램에서 가장 중요한 파일이다. 47개 항목 각각에 대해 &quot;이 칸은 이 값으로&quot;라고 적혀 있는 대본이다. ⑫편에서 이 파일이 실제로 몇 개의 칸을 지시하는지 세어 보겠다.</p>
+<p>이 가운데 <code>scenario.json</code>이 가장 중요하다. 연극의 대본 같은 파일이다. 47개 항목마다 &quot;이 칸은 이 값으로&quot;라고 적혀 있다. 칸이 모두 몇 개인지는 ⑫편에서 세어 본다.</p>
 <h2 id="sec3">3. 왜 폴더째 풀어야 하나</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-04.jpg" alt="슬라이드 4 — 왜 폴더째 풀어야 하나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 왜 폴더째 풀어야 하나</figcaption></figure>
-<p>여기서 한 번 실수하는 분이 많다. 압축을 풀고 <strong><code>BLCM.exe</code>만 바탕화면으로 꺼내서</strong> 실행하는 경우다. 이러면 실행되지 않는다.</p>
-<p>이 프로그램은 실행 파일 하나로 끝나는 프로그램이 아니다. 실행 파일이 옆의 <code>_internal</code> 폴더에서 필요한 것들을 읽어 온다. 그래서 <strong>실행 파일과 <code>_internal</code> 폴더는 항상 함께 있어야</strong> 한다.</p>
-<p>폴더를 통째로 다른 곳으로 옮기는 것은 괜찮다. 하지만 폴더 안을 나누거나, 실행 파일만 따로 떼어 놓으면 안 된다.</p>
+<p>실행 파일과 <code>_internal</code> 폴더가 쇠사슬로 묶여 있다. 위에는 자물쇠가 있다. 둘을 떼어 놓지 말라는 뜻이다.</p>
+<p>여기서 실수하는 사람이 많다. 압축을 풀고 <strong><code>BLCM.exe</code>만 바탕화면으로 꺼내서</strong> 누른다. 그러면 돌아가지 않는다.</p>
+<p>실행 파일 하나로는 부족하다. 옆에 있는 <code>_internal</code> 폴더에서 필요한 것을 읽어 온다. <strong>실행 파일과 <code>_internal</code> 폴더는 늘 함께 있어야</strong> 한다.</p>
+<p>폴더를 통째로 옮기는 것은 괜찮다. 안에 든 것을 나누거나 실행 파일만 떼어 놓으면 안 된다.</p>
 <h2 id="sec4">4. 추가 설치 ① — SeleniumBasic 2.0.9.0 (필수)</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-05.jpg" alt="슬라이드 5 — 추가 설치 ①: SeleniumBasic 2.0.9.0 (필수)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 추가 설치 ①: SeleniumBasic 2.0.9.0 (필수)</figcaption></figure>
-<p>⑤의 압축을 풀면 실행 파일 두 개가 나온다. 그중 <strong><code>SeleniumBasic-2.0.9.0.exe</code>는 반드시 설치</strong>해야 한다.</p>
-<p>이것이 하는 일은 한 줄이다. <strong>엑셀 매크로가 크롬을 부를 수 있게</strong> 해 준다. ②의 엑셀에 있는 「자동입력 / 실행」 버튼은 매크로이고, 그 매크로가 크롬을 열고 프로그램을 띄운다. SeleniumBasic이 없으면 매크로가 그 줄에서 멈춘다.</p>
-<p>설치할 때 특별히 고를 것은 없다. 안내대로 다음을 누르면 된다.</p>
+<p>까는 창에 '필수' 도장이 찍혀 있다. 건너뛰면 안 된다. 아래의 Next를 누르면 된다.</p>
+<p>⑤의 압축을 풀면 실행 파일 두 개가 나온다. <strong><code>SeleniumBasic-2.0.9.0.exe</code>는 꼭 깔아야</strong> 한다.</p>
+<p>이것은 <strong>엑셀이 크롬을 부를 수 있게</strong> 해 준다. ②의 「자동입력 / 실행」 버튼을 누르면 매크로가 크롬을 열고 프로그램을 띄운다. 매크로는 엑셀이 정해진 일을 스스로 하게 만든 것이다. SeleniumBasic이 없으면 여기서 멈춘다.</p>
+<p>깔 때 고를 것은 없다. 나오는 대로 다음을 누른다.</p>
 <h2 id="sec5">5. 추가 설치 ② — ChromeSetup (선택)</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-06.jpg" alt="슬라이드 6 — 추가 설치 ②: ChromeSetup (선택)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 추가 설치 ②: ChromeSetup (선택)</figcaption></figure>
-<p>둘째는 <strong><code>ChromeSetup.exe</code></strong>이다. 크롬 설치 파일이다. 이미 크롬을 쓰고 있다면 <strong>건너뛰어도 된다.</strong></p>
-<p>이 파일이 들어 있는 이유는 7장의 함정과 이어진다. 크롬이 아예 없거나, 아주 오래된 버전이 깔려 있으면 프로그램이 크롬을 열지 못한다. 그때 이 파일로 새로 설치하면 해결된다.</p>
+<p>이번에는 '선택' 도장이다. 크롬을 이미 쓰고 있으면 넘어간다.</p>
+<p>다른 하나는 <strong><code>ChromeSetup.exe</code></strong> 다. 크롬을 까는 파일이다. 이미 크롬을 쓰고 있으면 <strong>넘어가도 된다.</strong></p>
+<p>왜 넣어 두었을까. 크롬이 없거나 아주 오래된 것이면 프로그램이 크롬을 열지 못한다. 그때 이 파일로 새로 깐다. 8장에서 다시 이야기한다.</p>
 <h2 id="sec6">6. 설치 끝을 확인하는 방법</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-07.jpg" alt="슬라이드 7 — 설치 끝을 확인하는 방법" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 설치 끝을 확인하는 방법</figcaption></figure>
-<p>설치가 끝났는지 확인하는 방법은 간단하다. <strong>② 생애이력 엑셀을 열고, 노란 버튼 「자동입력 / 실행」을 눌러 본다.</strong></p>
-<p>실행 파일·보고서 파일·사진 폴더를 고르는 창이 차례로 뜨면 설치가 끝난 것이다. 이 창에 무엇을 고르는지는 ⑫편에서 이어서 설명한다. 지금은 <strong>창이 뜨는 것</strong>까지만 확인하면 된다.</p>
+<p>왼쪽 노란 버튼을 누르면 창이 세 번 뜬다. 실행 파일, 보고서, 사진 폴더를 묻는다. 세 개가 다 뜨면 잘 깔린 것이다.</p>
+<p>다 깔렸는지는 어떻게 알까. <strong>② 생애이력 엑셀을 열고 노란 버튼 「자동입력 / 실행」을 누른다.</strong></p>
+<p>실행 파일, 보고서 파일, 사진 폴더를 고르는 창이 차례로 뜨면 다 된 것이다. 무엇을 고르는지는 ⑫편에서 이야기한다. 지금은 <strong>창이 뜨는지</strong>만 본다.</p>
 <h2 id="sec7">7. 매크로를 허용한다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-08.jpg" alt="슬라이드 8 — 매크로를 허용한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 매크로를 허용한다</figcaption></figure>
-<p>엑셀은 인터넷에서 받은 매크로 파일을 기본으로 막는다. 노란 경고 띠가 뜨고 버튼이 눌리지 않으면, 파일을 열 때 나오는 안내에서 <strong>매크로를 허용</strong>한다. 허용하지 않으면 아무 일도 일어나지 않는다.</p>
+<p>엑셀 위쪽에 주황 띠가 있다. 오른쪽 끝의 '매크로 사용'을 누른다. 이 띠를 그냥 지나치면 버튼이 눌리지 않는다.</p>
+<p>엑셀은 인터넷에서 받은 매크로 파일을 처음에 막는다. 노란 띠가 뜨고 버튼이 눌리지 않는다. 그러면 <strong>매크로를 허용</strong>한다. 허용하지 않으면 아무리 눌러도 아무 일이 없다.</p>
 <h2 id="sec8">8. 함정 ① — 검은 창이 켜졌다 꺼진다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-09.jpg" alt="슬라이드 9 — 함정 ①: 검은 창이 켜졌다 꺼진다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 함정 ①: 검은 창이 켜졌다 꺼진다</figcaption></figure>
-<p>설치를 다 했는데 실행하자마자 <strong>검은 창이 잠깐 떴다가 사라진다면</strong>, 원인은 대개 크롬이다. 구버전 크롬이 깔려 있을 때 이렇게 된다. ⑤의 <code>ChromeSetup.exe</code>로 크롬을 새로 설치하면 해결된다.</p>
-<p>이 증상이 헷갈리는 이유는 <strong>오류 메시지가 남지 않기</strong> 때문이다. 창이 사라지면 무엇이 잘못됐는지 알 수 없다. 그래서 프로그램 폴더의 <code>logs</code> 폴더를 열어 보는 습관이 좋다. 실행할 때마다 그 안에 기록이 남는다.</p>
+<p>왼쪽 검은 창이 켜졌다가 사라진다. 가운데 동그라미가 까닭이다. 크롬이 오래됐다. 오른쪽이 고치는 방법이다. 새 크롬을 깐다.</p>
+<p>다 깔았는데 <strong>검은 창이 잠깐 떴다가 사라진다.</strong> 거의 크롬 때문이다. 오래된 크롬이 깔려 있으면 이렇게 된다. ⑤의 <code>ChromeSetup.exe</code>로 크롬을 새로 깔면 풀린다.</p>
+<p>이때 헷갈리는 까닭이 있다. <strong>무엇이 잘못됐는지 알려 주는 말이 없다.</strong> 창이 그냥 사라진다. 그래서 프로그램 폴더의 <code>logs</code> 폴더를 열어 보면 좋다. 할 때마다 거기에 기록이 남는다.</p>
 <h2 id="sec9">9. 함정 ② — 폴더 안을 나눴을 때</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-10.jpg" alt="슬라이드 10 — 함정 ②: 폴더 안을 나눴을 때" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 함정 ②: 폴더 안을 나눴을 때</figcaption></figure>
-<p>3장에서 적은 것과 같은 이야기다. <code>_internal</code> 폴더를 다른 곳으로 옮기거나, 실행 파일만 다른 폴더로 복사하면 프로그램이 라이브러리를 찾지 못한다. <strong>압축을 풀 때도, 옮길 때도 폴더째</strong> 한다.</p>
+<p><code>_internal</code> 폴더만 울타리 밖으로 나가 있다. 화살표가 끊어졌다. 프로그램이 찾으러 가도 만나지 못한다.</p>
+<p>3장에서 한 이야기와 같다. <code>_internal</code> 폴더를 옮기거나 실행 파일만 복사하면 프로그램이 필요한 것을 찾지 못한다. <strong>풀 때도 옮길 때도 폴더째</strong> 한다.</p>
 <h2 id="sec10">10. 설치 점검표</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-11.jpg" alt="슬라이드 11 — 설치 점검표" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 설치 점검표</figcaption></figure>
-<p>다섯 줄로 정리했다. 이 다섯 줄이 모두 체크되면 설치가 끝난 것이다.</p>
-<ul><li>[ ] 다섯 파일을 한 폴더에 받았다</li><li>[ ] 프로그램 압축을 폴더에 그대로 풀었다 (<code>_internal</code> 폴더가 함께 있다)</li><li>[ ] <code>SeleniumBasic-2.0.9.0.exe</code>를 설치했다</li><li>[ ] 엑셀에서 매크로를 허용하고 노란 버튼을 눌러 봤다</li><li>[ ] 실행 파일·보고서·사진 폴더를 고르는 창이 떴다</li></ul>
+<p>다섯 줄에 체크가 있다. 위에서부터 하나씩 확인한다. 마지막 줄까지 체크하면 다음 편으로 간다.</p>
+<p>다섯 줄로 줄였다. 다 체크되면 끝난 것이다.</p>
+<ul><li>[ ] 다섯 파일을 한 폴더에 받았다</li><li>[ ] 압축을 폴더째 풀었다 (<code>_internal</code> 폴더가 함께 있다)</li><li>[ ] <code>SeleniumBasic-2.0.9.0.exe</code>를 깔았다</li><li>[ ] 엑셀에서 매크로를 허용하고 노란 버튼을 눌러 봤다</li><li>[ ] 실행 파일·보고서·사진 폴더를 고르는 창이 떴다</li></ul>
 <h2 id="sec11">11. 정리 — 설치에서 막히는 곳은 셋</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-12.jpg" alt="슬라이드 12 — 정리: 설치에서 막히는 곳은 셋" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 설치에서 막히는 곳은 셋</figcaption></figure>
-<p>설치 결과와 버전을 확인하고 작은 시험 자료로 실행해 본다. 오류가 난 지점은 설치 기록에 남겨 다음에 재현할 수 있게 한다.</p>
-<p>설치 안내를 만들면서, 막히는 지점이 세 곳으로 모인다는 것을 알았다.</p>
-<ol><li><strong>압축을 풀지 않고 실행 파일만 꺼냈다</strong> — <code>_internal</code>이 없어서 실행되지 않는다.</li><li><strong>SeleniumBasic을 건너뛰었다</strong> — 매크로가 크롬을 부르지 못한다.</li><li><strong>크롬이 구버전이다</strong> — 검은 창이 켜졌다 꺼진다.</li></ol>
-<p>이 셋만 넘기면 나머지는 어렵지 않는다. 다음 편은 <strong>엑셀 두 개</strong>이다. 사진분류 엑셀의 47행과 보고서 양식의 142행이 어떻게 짝을 이루는지, 그 표를 채우는 시간이 왜 곧 보고서의 품질인지 적었다.</p>
+<p>길에 울타리가 세 개 있다. 실행 파일만 꺼낸 것, SeleniumBasic을 빠뜨린 것, 크롬이 오래된 것이다. 셋을 돌아가면 오른쪽 끝에 닿는다.</p>
+<p>다 깔았으면 작은 연습 자료로 먼저 해 본다. 오류가 나면 어디서 났는지 적어 둔다.</p>
+<p>안내를 만들면서 알게 됐다. 막히는 곳은 늘 세 군데였다.</p>
+<ol><li><strong>실행 파일만 꺼냈다.</strong> <code>_internal</code>이 없어서 돌아가지 않는다.</li><li><strong>SeleniumBasic을 깔지 않았다.</strong> 엑셀이 크롬을 부르지 못한다.</li><li><strong>크롬이 오래됐다.</strong> 검은 창이 켜졌다 꺼진다.</li></ol>
+<p>이 셋만 넘기면 나머지는 어렵지 않다. 다음 편은 <strong>엑셀 두 개</strong> 이야기다. 사진분류 엑셀의 47행과 보고서 양식의 142행이 어떻게 짝을 이루는지 본다.</p>
 <h2 id="sec12">내려받기</h2>
-<p>이 글에서 말한 다섯 개다. 어디에 두어도 되지만, 압축을 푼 프로그램 폴더 옆에 두면 찾기 쉽다.</p>
-<ul><li><strong><a href="https://drive.google.com/file/d/1k8NGJC4XVF-zdBTQYzSqnNgW--azAeJx/view?usp=sharing">자동화 프로그램(BLCM) 압축 파일 — 260722-BLCM.zip (Drive, 55MB)</a></strong> — 풀면 <code>260707-BLCM</code> 폴더가 생긴다.</li><li><strong><a href="/assets/files/inspection-lifecycle-macro.xlsm">생애이력 자동화 엑셀 (XLSM, 32KB)</a></strong> — 아이디·비밀번호 칸(C14·C15)에 공용 계정이 들어 있다.</li><li><strong><a href="/assets/files/inspection-photoclass-macro.xlsm">사진분류 자동화 엑셀 (XLSM, 33KB)</a></strong> — 아이디·비밀번호 칸(D1·D2)에 공용 계정이 들어 있다.</li><li><strong><a href="/assets/files/inspection-report-template.xlsx">보고서 양식 (XLSX, 26KB)</a></strong> — 항목 47개 × 3줄, 142행.</li><li><strong><a href="https://app.notion.com/p/1cebc680d736807687bec64d8ea2369e">추가 설치 프로그램 (SeleniumBasic·ChromeSetup) — 설치 안내 페이지</a></strong> — Notion 페이지에서 받는다.</li></ul>
+<p>이 글에서 말한 다섯 개다. 어디에 두어도 된다. 압축을 푼 프로그램 폴더 옆에 두면 찾기 쉽다.</p>
+<ul><li><strong><a href="https://drive.google.com/file/d/1k8NGJC4XVF-zdBTQYzSqnNgW--azAeJx/view?usp=sharing">자동화 프로그램(BLCM) 압축 파일 — 260722-BLCM.zip (Drive, 55MB)</a></strong>: 풀면 <code>260707-BLCM</code> 폴더가 생긴다.</li><li><strong><a href="/assets/files/inspection-lifecycle-macro.xlsm">생애이력 자동화 엑셀 (XLSM, 32KB)</a></strong>: 아이디·비밀번호 칸(C14·C15)에 함께 쓰는 계정이 들어 있다.</li><li><strong><a href="/assets/files/inspection-photoclass-macro.xlsm">사진분류 자동화 엑셀 (XLSM, 33KB)</a></strong>: 아이디·비밀번호 칸(D1·D2)에 함께 쓰는 계정이 들어 있다.</li><li><strong><a href="/assets/files/inspection-report-template.xlsx">보고서 양식 (XLSX, 26KB)</a></strong>: 항목 47개 × 3줄, 142행.</li><li><strong><a href="https://app.notion.com/p/1cebc680d736807687bec64d8ea2369e">추가 설치 프로그램 (SeleniumBasic·ChromeSetup) — 설치 안내 페이지</a></strong>: Notion 페이지에서 받는다.</li></ul>
 <hr />
-<p><em>이 글은 내려받은 압축 파일과 엑셀 두 개, 보고서 양식, 프로그램 폴더의 <code>config.json</code>·<code>scenario.json</code>·<code>NOTICE.txt</code>, 그리고 설치 안내 페이지의 순서를 직접 열어 확인하고 적었다. 파일 280개·132MB·55MB와 <code>SeleniumBasic-2.0.9.0</code>의 이름은 압축 파일에서, 매크로 이름과 버튼은 엑셀 파일 안에서 확인했다. 프로그램 압축 파일(①)은 Drive 주소를, 추가 설치 프로그램(⑤)은 Notion 설치 안내 페이지 주소를 걸었고, 엑셀 두 개와 보고서 양식은 이 사이트에서 내려받을 수 있게 붙였다. 엑셀의 아이디·비밀번호 칸은 원본에 들어 있던 공용 계정 그대로 두었다. 원문에 없는 수치·날짜는 만들지 않았다.</em></p>
+<p><em>이 글은 압축 파일, 엑셀 두 개, 보고서 양식, 프로그램 폴더의 <code>config.json</code>·<code>scenario.json</code>·<code>NOTICE.txt</code>, 설치 안내 페이지를 직접 열어 보고 적었다. 파일 280개·132MB·55MB와 <code>SeleniumBasic-2.0.9.0</code>이라는 이름은 압축 파일에서 봤다. 매크로와 버튼 이름은 엑셀 안에서 봤다. ①은 Drive 주소를, ⑤는 Notion 페이지 주소를 걸었다. 엑셀 두 개와 보고서 양식은 이 사이트에 붙였다. 아이디·비밀번호 칸은 원본에 있던 공용 계정 그대로다. 원문에 없는 수치·날짜는 만들지 않았다.</em></p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/ai-practice-09-inspection-automation-origin/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[AI 실무 ⑨] 일주일 걸리던 점검보고서 입력이 36분이 되었다 — 정기점검 자동화 프로그램, 왜 만들었나</span></span></a>
