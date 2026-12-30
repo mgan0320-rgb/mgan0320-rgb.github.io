@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI | 미지안 건축사사무소</title>
-<meta name="description" content="법규와 매뉴얼을 찾을 때는 답변의 출처를 다시 열어 보는 일이 중요했다. 이어 에이전트 AI가 작업을 먼저 진행하는 상황에서 확인할 일이..." />
+<meta name="description" content="AI에게 법 조항을 물었다. 없는 조항을 지어냈다. 그래서 어디서 본 말인지 링크를 달아 주는 퍼플렉시티를 썼다. 지금은 돈을 내지 않는다..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/llm-series-04-perplexity-to-agents/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI | 미지안 건축사사무소" />
-<meta property="og:description" content="법규와 매뉴얼을 찾을 때는 답변의 출처를 다시 열어 보는 일이 중요했다. 이어 에이전트 AI가 작업을 먼저 진행하는 상황에서 확인할 일이..." />
+<meta property="og:description" content="AI에게 법 조항을 물었다. 없는 조항을 지어냈다. 그래서 어디서 본 말인지 링크를 달아 주는 퍼플렉시티를 썼다. 지금은 돈을 내지 않는다..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/llm-series-04-perplexity-to-agents/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/llm-series-04-perplexity-to-agents/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI | 미지안 건축사사무소" />
-<meta name="twitter:description" content="법규와 매뉴얼을 찾을 때는 답변의 출처를 다시 열어 보는 일이 중요했다. 이어 에이전트 AI가 작업을 먼저 진행하는 상황에서 확인할 일이..." />
+<meta name="twitter:description" content="AI에게 법 조항을 물었다. 없는 조항을 지어냈다. 그래서 어디서 본 말인지 링크를 달아 주는 퍼플렉시티를 썼다. 지금은 돈을 내지 않는다..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/llm-series-04-perplexity-to-agents/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,57 +43,70 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-11">2026. 12. 11.</time></p>
       <h1 class="post-title">[LLM ④] 퍼플렉시티(Perplexity)에서 에이전트 시대로 — 근거 찾기의 끝과 먼저 일하는 AI</h1>
-      
-      <p class="post-meta"><span>약 5분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">AI에게 법 조항을 물었다. 없는 조항을 지어냈다. 그래서 어디서 본 말인지 링크를 달아 주는 퍼플렉시티를 썼다. 지금은 돈을 내지 않는다. 그 사이에 무엇이 달라졌는지, 먼저 일하는 AI 비서는 무엇인지 적었다.</p>
+      <p class="post-meta"><span>약 6분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 할루시네이션의 시대, '근거 링크'를 찾아주던 퍼플렉시티</a></li><li><a href="#sec2">2. 왜 유료에서 무료로 내려놓았을까</a></li><li><a href="#sec3">3. 묻는 AI에서 '먼저 움직이는 AI'로 — 에이전트 3파전</a></li><li><a href="#sec4">4. 한국어 맥락과 호흡을 알아듣는다는 것</a></li><li><a href="#sec5">마무리 — 검색에서 위임으로</a></li></ol></nav>
       <div class="post-body">
-        <p>법규와 매뉴얼을 찾을 때는 답변의 출처를 다시 열어 보는 일이 중요했다. 이어 에이전트 AI가 작업을 먼저 진행하는 상황에서 확인할 일이 어떻게 달라지는지 살폈다.</p>
-<p>생성형 AI 시리즈 ① 챗GPT, ② 제미나이, ③ 클로드에 이어 네 번째 글이다. 지난 ③편 말미에서 다음 주제로 <strong>에이전트(Agentic AI)</strong> 를 예고했는데, 그 이야기를 꺼내려면 먼저 짚고 넘어가야 할 도구가 하나 있다. 바로 <strong>퍼플렉시티(Perplexity)</strong> 이다.</p>
-<p>불과 1~2년 전만 해도 우리는 AI의 <strong>할루시네이션(환각)</strong> 과 싸우고 있었다. 그 시절에 퍼플렉시티가 왜 그렇게 고마운 도구였는지, 그런데 왜 지금은 유료에서 무료로 내려놓게 되었는지, 그리고 오늘 메일함에 날아든 <strong>클로드 듀엣(Claude Duet)</strong> 소식까지 이어지는 <strong>'먼저 일하는 AI 비서' 경쟁</strong> 이야기를 정리해 본다.</p>
+        <p>AI에게 법 조항을 묻는다. 답이 술술 나온다. 찾아보니 그런 조항이 없다. 1~2년 전에는 이런 일이 많았다. 답이 어디서 나왔는지 함께 보여 주는 AI는 없을까.</p>
+<p>생성형 AI 시리즈 ① 챗GPT, ② 제미나이, ③ 클로드에 이은 네 번째 글이다. 지난 ③편 끝에서 <strong>에이전트(Agentic AI)</strong> 를 이야기하겠다고 했다. 맡긴 일을 스스로 해 나가는 AI다. 그 전에 볼 도구가 하나 있다. <strong>퍼플렉시티(Perplexity)</strong> 다.</p>
+<p>1~2년 전만 해도 AI는 자꾸 <strong>없는 것을 지어냈다.</strong> 이것을 할루시네이션, 우리말로 환각이라고 한다. 그때는 퍼플렉시티가 참 고마웠다. 그런데 왜 지금은 돈을 내지 않게 되었을까. 오늘은 메일함에 <strong>클로드 듀엣(Claude Duet)</strong> 소식이 왔다. <strong>먼저 일하는 AI 비서</strong>들의 이야기까지 이어서 적는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/cover.jpg" alt="표지 — 퍼플렉시티에서 에이전트 시대로, 근거 찾기의 끝과 먼저 일하는 AI" loading="lazy" decoding="async" /></button><figcaption>표지 — 퍼플렉시티에서 에이전트 시대로, 근거 찾기의 끝과 먼저 일하는 AI</figcaption></figure>
+<p>오른쪽에 작은 그림이 있다. 찾는 칸에서 화살표가 나와 체크 표시로 간다. 찾기에서 일하기로 넘어간다는 뜻이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-01.jpg" alt="슬라이드 1 — 표지: 검색창이 화살표를 지나 비서 아이콘으로 바뀌는 선화" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지: 검색창이 화살표를 지나 비서 아이콘으로 바뀌는 선화</figcaption></figure>
+<p>같은 뜻을 크게 그렸다. 왼쪽 돋보기 칸에는 내가 낱말을 넣는다. 오른쪽 말풍선은 다 했다고 알려 준다. 굵은 주황 화살표가 이 글의 길이다.</p>
 <h2 id="sec1">1. 할루시네이션의 시대, '근거 링크'를 찾아주던 퍼플렉시티</h2>
-<p>조사한 근거와 실제로 수행한 일을 승인 단계에서 각각 확인한다. 여러 AI의 역할을 나눌 때 누가 마지막에 결과를 검토할지도 정한다.</p>
-<p>1~2년 전 LLM을 실무에 막 쓰기 시작했을 때 가장 무서운 것은 그럴듯한 거짓말이었다. 법령 조항을 물으면 없는 조항을 지어내고, 기준을 물으면 몇 년 전 폐지된 수치를 태연하게 말하던 때다.</p>
+<p>이 글에서 볼 것은 두 가지다. AI가 찾은 근거가 맞는지, AI가 한 일이 맞는지다. 여러 AI에게 일을 나누어 줄 때는 마지막에 누가 볼지도 정한다.</p>
+<p>1~2년 전 AI를 일에 쓰기 시작할 때 가장 무서운 것은 그럴듯한 거짓말이었다. 법 조항을 물으면 없는 조항을 지어냈다. 기준을 물으면 몇 년 전에 없어진 숫자를 태연하게 말했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-02.jpg" alt="슬라이드 2 — 환각: AI가 없는 법령 문서를 그럴듯하게 내미는 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 환각: AI가 없는 법령 문서를 그럴듯하게 내미는 그림</figcaption></figure>
-<p>그때 빛을 발한 것이 <strong>퍼플렉시티(Perplexity)</strong> 였다. 퍼플렉시티는 대화형 AI라기보다 <strong>'AI 기반 실시간 검색·인용 엔진'</strong>에 가깝다.</p>
-<ul><li><strong>문장마다 붙는 번호와 출처 링크</strong>: 답을 내놓을 때 근거가 된 웹 페이지 번호를 바로 붙이고, 클릭하면 원문 페이지로 곧장 들어갈 수 있다.</li><li><strong>실시간 웹 검색과 포커스(Focus) 모드</strong>: 일반 웹뿐만 아니라 학술 자료(Academic) 등으로 범위를 좁혀, 검증 가능한 출처를 빠르게 추려 준다.</li><li><strong>이어지는 후속 질문(Thread)</strong>: 검색 결과를 한 번 읽고 끝나는 것이 아니라, 그 출처 문맥을 안고 꼬리에 꼬리를 무는 질문이 된다.</li></ul>
+<p>로봇이 종이를 내민다. 종이는 진짜 같다. 그런데 물음표와 느낌표가 붙어 있다. 세상에 없는 문서다.</p>
+<p>그때 도움이 된 것이 <strong>퍼플렉시티(Perplexity)</strong> 다. 말을 주고받는 AI라기보다 <strong>지금 인터넷을 찾아보고 어디서 봤는지 적어 주는 검색 도구</strong>에 가깝다.</p>
+<ul><li><strong>문장마다 번호와 링크</strong>: 답을 줄 때 어느 웹 페이지를 봤는지 번호를 붙인다. 누르면 원문으로 간다.</li><li><strong>지금 찾는 검색과 포커스(Focus) 모드</strong>: 보통 웹도 보고, 논문 같은 학술 자료(Academic)로 좁혀서도 본다. 확인할 수 있는 곳을 빨리 추려 준다.</li><li><strong>이어서 묻기(Thread)</strong>: 한 번 읽고 끝나지 않는다. 찾은 것을 기억한 채로 다음 물음에 답한다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-03.jpg" alt="슬라이드 3 — 출처: 문장마다 붙는 번호 배지에서 원문 페이지로 선이 뻗는 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 출처: 문장마다 붙는 번호 배지에서 원문 페이지로 선이 뻗는 그림</figcaption></figure>
-<p>건축 실무에서 내가 퍼플렉시티를 가장 자주 연 곳은 <strong>건축물 정기점검</strong>과 <strong>해체공사</strong> 업무였다.</p>
-<p>현장 점검을 나가거나 해체계획서를 검토할 때는 <strong>매뉴얼, 관련 법령, 지자체 서식</strong>을 정확히 찾아야 한다. 검색창에 키워드를 여러 번 바꿔 넣으며 블로그 광고 글을 걸러내는 대신, 퍼플렉시티에 물으면 <strong>&quot;이 기준은 어느 지침 몇 쪽에 있고, 원문 링크는 여기&quot;</strong>라고 바로 띄워 주니 클릭 한 번으로 원문 페이지에 들어가 확인할 수 있었다. 근거를 찾는 도구로서는 당시 그만한 대안이 없었다.</p>
+<p>왼쪽이 답이고 오른쪽이 원문이다. 글줄 끝의 번호에서 선이 나온다. 주황 선 하나를 따라가 본다. 그 말이 나온 페이지에 닿는다.</p>
+<p>내가 퍼플렉시티를 가장 자주 연 일은 <strong>건축물 정기점검</strong>과 <strong>해체공사</strong>였다. 해체는 건물을 헐어 내는 일이다.</p>
+<p>점검을 나가거나 해체계획서를 볼 때는 <strong>매뉴얼, 법, 지자체 서식</strong>을 바르게 찾아야 한다. 검색창에서는 낱말을 여러 번 바꿔 넣고 광고 글을 걸러야 했다. 퍼플렉시티에 물으면 <strong>&quot;이 기준은 어느 지침 몇 쪽에 있고, 원문 링크는 여기&quot;</strong>라고 바로 띄워 주었다. 한 번 눌러 원문을 확인했다. 근거를 찾는 데는 그때 그만한 것이 없었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-04.jpg" alt="슬라이드 4 — 세 갈래: 매뉴얼·법령·서식이 돋보기 아래 한 점으로 모이는 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 세 갈래: 매뉴얼·법령·서식이 돋보기 아래 한 점으로 모이는 그림</figcaption></figure>
+<p>책은 매뉴얼, 저울은 법, 종이는 서식이다. 셋이 돋보기를 지나 주황 점 하나로 모인다. 점검할 때 찾던 것이 이 셋이다.</p>
 <h2 id="sec2">2. 왜 유료에서 무료로 내려놓았을까</h2>
-<p>그런데 시간이 지나면서 판이 바뀌었다.</p>
-<p>나는 그록(Grok)이나 코파일럿(Copilot)을 주력으로 쓰지는 않지만, 매일 쓰는 <strong>챗GPT와 클로드 같은 기존 LLM 모델 자체가 너무 빠르게 성장</strong>했다. 실시간 웹 검색, 문서 읽기, 문장 끝마다 출처 링크를 달아주는 기능까지 기본 체급 안으로 들어와 버린 것이다.</p>
+<p>그런데 시간이 지나면서 달라졌다.</p>
+<p>나는 그록(Grok)이나 코파일럿(Copilot)은 많이 쓰지 않는다. 날마다 쓰는 것은 <strong>챗GPT와 클로드</strong>다. 이 둘이 너무 빨리 자랐다. 인터넷을 찾아본다. 문서를 읽는다. 문장 끝에 링크도 달아 준다. 퍼플렉시티가 하던 일을 다 하게 된 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-05.jpg" alt="슬라이드 5 — 흡수: 큰 검색창이 작아지고 챗GPT·클로드·제미나이 세 타일이 그 자리를 채우는 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 흡수: 큰 검색창이 작아지고 챗GPT·클로드·제미나이 세 타일이 그 자리를 채우는 그림</figcaption></figure>
-<p>원래 글을 쓰고 정리하고 판단하는 것은 챗GPT·클로드·제미나이에서 하고, '근거 링크 찾기' 하나 때문에 퍼플렉시티를 따로 켜던 구조였는데, 그 기능마저 기존 LLM들이 다 해내니 굳이 퍼플렉시티 유료 플랜을 유지할 이유가 없어졌다. 그렇게 자연스럽게 무료 플랜으로 전환했다. 손이 가는 빈도도 확연히 줄어들었다.</p>
-<p>물론 퍼플렉시티도 가만히 있지는 않았다. AI 브라우저 <strong>코멧(Comet)</strong>을 내놓으며 웹 페이지를 읽고 비교하는 에이전트 쪽으로 진화를 꾀하고 있다.</p>
+<p>뒤에 점선으로 남은 것이 검색 칸이다. 앞에 파란 상자 셋이 놓였다. 다른 AI들이 그 일까지 하게 되어 검색 칸이 흐려졌다.</p>
+<p>전에는 쓰고 정리하고 정하는 일을 챗GPT·클로드·제미나이에서 했다. 링크를 찾을 때만 퍼플렉시티를 따로 켰다. 그 일마저 다른 AI가 해 준다. 돈을 계속 낼 까닭이 없어졌다. 그래서 무료로 바꿨다. 여는 일도 많이 줄었다.</p>
+<p>퍼플렉시티도 가만히 있지는 않았다. AI가 든 인터넷 창 <strong>코멧(Comet)</strong>을 내놓았다. 웹 페이지를 읽고 서로 견주어 준다. 스스로 일하는 쪽으로 가려는 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-06.jpg" alt="슬라이드 6 — 코멧: 브라우저 창 두 개를 나란히 읽고 비교하는 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 코멧: 브라우저 창 두 개를 나란히 읽고 비교하는 그림</figcaption></figure>
-<p>하지만 검색의 시대가 저물고 다음 무대가 열렸다는 사실은 분명하다.</p>
+<p>창 두 개가 나란하다. 가운데 화살표가 양쪽을 오간다. 두 페이지를 사람 대신 읽고 견주어 준다.</p>
+<p>그래도 찾아 주는 것만으로는 모자란 때가 왔다. 다음 이야기는 먼저 일하는 AI다.</p>
 <h2 id="sec3">3. 묻는 AI에서 '먼저 움직이는 AI'로 — 에이전트 3파전</h2>
-<p>이제 AI 경쟁의 중심은 &quot;누가 답을 잘하나&quot;에서 <strong>&quot;누가 먼저 찾아와 일을 처리하나&quot;</strong>로 완전히 넘어왔다.</p>
+<p>이제 AI 회사들은 누가 답을 잘하는지만 겨루지 않는다. <strong>누가 먼저 찾아와 일을 하는지</strong>를 겨룬다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-07.jpg" alt="슬라이드 7 — 먼저: 질문을 기다리는 로봇에서 서류를 들고 다가오는 로봇으로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 먼저: 질문을 기다리는 로봇에서 서류를 들고 다가오는 로봇으로</figcaption></figure>
-<p>2026년 하반기부터 빅테크들이 일제히 꺼내 든 카드가 바로 <strong>프로액티브 에이전트(Proactive Agent)</strong> 이다.</p>
-<ul><li><strong>오픈AI 다츠(OpenAI dots, 2026년 9월 말 발표)</strong>: 클라우드 컴퓨터와 브라우저를 갖추고, 연결된 앱을 바탕으로 24시간 목표를 향해 움직이는 상시 에이전트다.</li><li><strong>메타 뮤즈(Meta Muse, 2026년 9월 발표)</strong>: 메일·캘린더·파일을 넘나들며 장기 과제를 수행하는 개인 비서 에이전트로 발표됐다(아직 한국에는 정식 출시되지 않았다).</li><li><strong>앤트로픽 클로드 듀엣(Claude Duet, 2026년 10월 프리뷰 → 12월 10일 정식 출시)</strong>: 오늘 아침 메일함에도 공지가 도착했다. 메일과 캘린더, 슬랙을 먼저 살피고 아침 브리핑을 보내며, 사용자가 자리를 비운 사이 초안과 후속 작업을 진행한 뒤 결정이 필요한 순간만 묻는 비서다.</li><li>여기에 구글의 <strong>제미나이 스파크(Gemini Spark)·데일리 브리프(Daily Brief)</strong> 까지 더해, 빅테크가 한꺼번에 같은 지점을 향해 달리고 있다.</li></ul>
+<p>왼쪽 로봇은 앉아서 기다린다. 오른쪽 로봇은 서류를 들고 걸어온다. 물어야 답하던 AI가 먼저 찾아오는 AI가 되었다.</p>
+<p>2026년 하반기부터 큰 회사들이 한꺼번에 내놓은 것이 <strong>프로액티브 에이전트(Proactive Agent)</strong> 다. 시키기 전에 먼저 움직이는 비서라는 뜻이다.</p>
+<ul><li><strong>오픈AI 다츠(OpenAI dots, 2026년 9월 말 발표)</strong>: 인터넷 저편에 자기 컴퓨터와 인터넷 창을 가지고 있다. 이어 둔 앱을 보며 24시간 일한다.</li><li><strong>메타 뮤즈(Meta Muse, 2026년 9월 발표)</strong>: 메일·캘린더·파일을 오가며 오래 걸리는 일을 한다. 개인 비서라고 알렸다(아직 한국에는 정식으로 나오지 않았다).</li><li><strong>앤트로픽 클로드 듀엣(Claude Duet, 2026년 10월 프리뷰 → 12월 10일 정식 출시)</strong>: 오늘 아침 내 메일함에도 소식이 왔다. 메일과 캘린더, 슬랙을 먼저 보고 아침에 줄여서 알려 준다. 자리를 비운 사이 첫 글과 다음 일을 해 둔다. 사람이 정해야 할 때만 묻는다.</li><li>구글도 <strong>제미나이 스파크(Gemini Spark)·데일리 브리프(Daily Brief)</strong> 를 내놓았다. 큰 회사들이 한꺼번에 같은 곳으로 달리고 있다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-08.jpg" alt="슬라이드 8 — 3파전: 다츠·뮤즈·듀엣 세 칸 타일" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 3파전: 다츠·뮤즈·듀엣 세 칸 타일</figcaption></figure>
-<p>흥미로운 것은 내가 지난 10월부터 써 온 <strong>피클(Pickle)</strong> 이다. 10월에 피클을 만나 메일·노션·캘린더·드라이브를 연결해 일을 시키기 시작했는데, 뒤이어 오픈AI·메타·앤트로픽까지 똑같이 '먼저 움직이는 비서' 경쟁에 뛰어든 모양새다.</p>
+<p>세 칸이 세 회사의 비서다. 다츠에는 구름, 뮤즈에는 편지와 달력, 듀엣에는 종이와 펜이 있다. 구글의 것은 이 그림에 없다.</p>
+<p>나는 지난 10월부터 <strong>피클(Pickle)</strong> 을 써 왔다. 늘 켜져 있는 AI 비서다. 메일·노션·캘린더·드라이브를 이어 두고 일을 시켰다. 그 뒤로 오픈AI·메타·앤트로픽도 먼저 움직이는 비서를 내놓았다. 내가 먼저 써 본 셈이 되었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-09.jpg" alt="슬라이드 9 — 10월: 10월 달력 한 칸에서 메일·노션·캘린더·드라이브 네 갈래로 연결되는 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 10월: 10월 달력 한 칸에서 메일·노션·캘린더·드라이브 네 갈래로 연결되는 그림</figcaption></figure>
+<p>가운데가 10월 달력이다. 거기서 선이 나가 메일, 노션, 캘린더, 드라이브에 닿는다. 내가 피클에 처음 이어 준 네 가지다.</p>
 <h2 id="sec4">4. 한국어 맥락과 호흡을 알아듣는다는 것</h2>
-<p>여러 에이전트가 같은 방향을 바라보고 있지만, 피클을 실무에 붙여 쓰면서 느낀 가장 큰 강점은 <strong>'한국 사람이 만들어서인지 한국어의 맥락과 뉘앙스를 이해한다'</strong>는 점이다.</p>
-<p>한국어는 단어만 적어 놓으면 뜻이 반대로도, 다르게도 읽히는 언어다.</p>
+<p>비서는 여럿이다. 피클을 일에 써 보며 가장 좋았던 점은 따로 있다. <strong>한국 사람이 만들어서인지 한국말의 앞뒤와 느낌을 알아듣는다.</strong></p>
+<p>한국말은 글자만 적으면 뜻이 거꾸로 읽히기도 한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-10.jpg" alt="슬라이드 10 — 말귀: 같은 &quot;괜찮아&quot;가 묻기·수긍·거절로 갈라지는 말풍선" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 말귀: 같은 &quot;괜찮아&quot;가 묻기·수긍·거절로 갈라지는 말풍선</figcaption></figure>
-<ul><li><strong>&quot;괜찮아?&quot; / &quot;괜찮아.&quot; / &quot;괜찮아…&quot;</strong> — 같은 세 글자인데 묻는 말인지, 수긍인지, 아니면 &quot;그만하자&quot;는 거절인지 상황과 말투에 따라 뜻이 완전히 달라진다.</li><li><strong>&quot;아니야&quot;</strong> — 단순한 부정인지, &quot;굳이 그렇게까지 안 해도 된다&quot;는 만류인지 앞뒤 맥락을 읽어야 한다.</li><li><strong>&quot;1시 1분&quot;</strong> — 같은 숫자 <code>1</code>이 나란히 써 있는데, 우리 머릿속에서는 앞의 <code>1</code>은 <strong>'한' 시</strong>, 뒤의 <code>1</code>은 <strong>'일' 분</strong>으로 읽힌다.</li></ul>
+<p>말은 하나인데 풍선이 셋이다. 물음표는 묻는 말이다. 주황 동그라미는 좋다는 말이다. 점 세 개는 그만하자는 말이다.</p>
+<ul><li><strong>&quot;괜찮아?&quot; / &quot;괜찮아.&quot; / &quot;괜찮아…&quot;</strong>: 같은 세 글자다. 묻는 말일 수도, 좋다는 말일 수도, &quot;그만하자&quot;는 말일 수도 있다. 말투와 때에 따라 다르다.</li><li><strong>&quot;아니야&quot;</strong>: 아니라는 말인지, &quot;굳이 그렇게까지 안 해도 된다&quot;고 말리는 말인지 앞뒤를 봐야 안다.</li><li><strong>&quot;1시 1분&quot;</strong>: 같은 숫자 <code>1</code>이 두 번 나온다. 우리는 앞의 <code>1</code>을 <strong>'한' 시</strong>, 뒤의 <code>1</code>을 <strong>'일' 분</strong>으로 읽는다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-11.jpg" alt="슬라이드 11 — 1시 1분: 숫자 1 두 개, 앞은 한 시 뒤는 일 분" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 1시 1분: 숫자 1 두 개, 앞은 한 시 뒤는 일 분</figcaption></figure>
-<p>건축 현장과 사무소 일은 이런 말귀와 맥락 위에서 돌아간다. 긴 지시서를 영어로 번역하듯 딱딱하게 써 주지 않아도, 통화하듯 툭 던진 말의 의도와 쉼표를 알아듣고 다음 행동으로 옮기는 힘. 그것이 한국어 기반 비서가 가진 실무상의 차이다.</p>
+<p>두 숫자가 똑같이 1이다. 화살표 밑을 읽으면 앞은 한, 뒤는 일이다. 왼쪽 시계의 바늘은 1시 1분을 가리키지 않는다. 숫자만 보면 된다.</p>
+<p>건축 현장과 사무소의 일은 이런 말로 돌아간다. 긴 글로 딱딱하게 적어 주지 않아도 된다. 통화하듯 툭 던진 말을 알아듣고 다음 일을 한다. 써 보니 이것이 달랐다.</p>
 <h2 id="sec5">마무리 — 검색에서 위임으로</h2>
-<p>돌아보면 짧은 1~2년 사이에 AI를 쓰는 방식이 세 번 바뀌었다.</p>
-<ol><li><strong>초기 LLM</strong>: 답은 빠르지만 할루시네이션을 조심해야 했던 시기</li><li><strong>퍼플렉시티</strong>: 근거 링크를 달아 주어 법령·매뉴얼·서식을 믿고 찾던 시기</li><li><strong>에이전트 AI</strong>: 이제는 검색을 넘어 내 메일함·캘린더·드라이브를 연결해, 먼저 상황을 읽고 초안과 정리를 가져오는 시기</li></ol>
+<p>1~2년 사이에 AI를 쓰는 방법이 세 번 바뀌었다.</p>
+<ol><li><strong>처음의 AI</strong>: 답은 빨랐다. 지어낸 말인지 조심해야 했다</li><li><strong>퍼플렉시티</strong>: 링크를 달아 주었다. 법·매뉴얼·서식을 믿고 찾았다</li><li><strong>에이전트 AI</strong>: 찾는 데서 멈추지 않는다. 내 메일함·캘린더·드라이브를 이어 두면 먼저 읽고 첫 글과 정리를 가져온다</li></ol>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/llm-series-04-perplexity-to-agents/slide-12.jpg" alt="슬라이드 12 — 위임: 검색 → 근거 → 위임 세 칸 타임라인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 위임: 검색 → 근거 → 위임 세 칸 타임라인</figcaption></figure>
-<p>도구가 검색을 대신하던 시대에서, 이제는 <strong>내 업무의 문맥을 이해하는 비서에게 일의 흐름을 통째로 맡기는 시대</strong>로 넘어왔다. 기술이 같아 보여도 결국 오래 손발을 맞추게 되는 쪽은 내 말귀를 가장 잘 알아듣는 쪽일 것이다.</p>
-<p>건축주 입장에서 궁금한 점은 <a href="https://naver.me/GVVmRnxT">무료 진단 신청</a>이나 이메일(mabc0320@gmail.com)로 언제든 문의하면 된다.</p>
+<p>세 칸이 계단처럼 올라간다. 돋보기는 찾기, 고리는 근거, 악수는 맡기기다. 맨 위 주황 칸이 지금이다.</p>
+<p>처음에는 없는 조항을 지어내는 AI에게 놀랐다. 이제는 <strong>내 일을 아는 비서에게 일을 통째로 맡긴다.</strong> 재주는 비슷해 보인다. 그래도 오래 함께 일할 쪽은 내 말을 가장 잘 알아듣는 쪽일 것이다.</p>
+<p>건물 주인이 궁금한 것은 <a href="https://naver.me/GVVmRnxT">무료 진단 신청</a>이나 이메일(mabc0320@gmail.com)로 물으면 된다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/pickle-multi-ai-cross-check/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">⑫ AI끼리 빈틈을 메우는 법 — 다른 AI가 짚은 소식을 바로 내 시스템에 반영하기</span></span></a>
