@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;[피클 실무] AI5 단톡방 — 노션 안에 세우는 5-AI 단톡방 미니앱, 프로토타입에서 스토어 공개까지&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="한 번의 질문을 여러 AI에게 보낸 뒤 각각의 답을 비교해 보는 미니앱을 노션 안에 만들려 했다. 시제품을 만들고 공개할 때까지 단계별로..." />
+<meta name="description" content="같은 질문을 AI 다섯에게 묻는다. 창을 다섯 개 열고 답을 옮겨 붙인다. 이 답을 노션 한 방에 모으면 어떨까. 표 두 개에서 시작해 앱..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai5-group-chat-notion-miniapp/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;[피클 실무] AI5 단톡방 — 노션 안에 세우는 5-AI 단톡방 미니앱, 프로토타입에서 스토어 공개까지&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="한 번의 질문을 여러 AI에게 보낸 뒤 각각의 답을 비교해 보는 미니앱을 노션 안에 만들려 했다. 시제품을 만들고 공개할 때까지 단계별로..." />
+<meta property="og:description" content="같은 질문을 AI 다섯에게 묻는다. 창을 다섯 개 열고 답을 옮겨 붙인다. 이 답을 노션 한 방에 모으면 어떨까. 표 두 개에서 시작해 앱..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai5-group-chat-notion-miniapp/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai5-group-chat-notion-miniapp/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;[피클 실무] AI5 단톡방 — 노션 안에 세우는 5-AI 단톡방 미니앱, 프로토타입에서 스토어 공개까지&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="한 번의 질문을 여러 AI에게 보낸 뒤 각각의 답을 비교해 보는 미니앱을 노션 안에 만들려 했다. 시제품을 만들고 공개할 때까지 단계별로..." />
+<meta name="twitter:description" content="같은 질문을 AI 다섯에게 묻는다. 창을 다섯 개 열고 답을 옮겨 붙인다. 이 답을 노션 한 방에 모으면 어떨까. 표 두 개에서 시작해 앱..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai5-group-chat-notion-miniapp/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,66 +43,76 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">&quot;[피클 실무] AI5 단톡방 — 노션 안에 세우는 5-AI 단톡방 미니앱, 프로토타입에서 스토어 공개까지&quot;</h1>
-      
-      <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">같은 질문을 AI 다섯에게 묻는다. 창을 다섯 개 열고 답을 옮겨 붙인다. 이 답을 노션 한 방에 모으면 어떨까. 표 두 개에서 시작해 앱을 공개하기까지의 하루를 적었다.</p>
+      <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 네 줄로 남은 하루</a></li><li><a href="#sec2">2. 1단계 — 노션 공용 DB 두 개로 만든 프로토타입</a></li><li><a href="#sec3">3. 2단계 — AI 협업방 미니앱, E2E 259/259</a></li><li><a href="#sec4">4. 3단계 — AI5 단톡방 미니앱, 스토어에 공개되다</a></li><li><a href="#sec5">5. 스토어 공개 페이지에서 확인한 것</a></li><li><a href="#sec6">6. 4단계 — 1분 사용법 가이드, E2E 381/381</a></li><li><a href="#sec7">7. 전날의 AI델꼬 실험과 무엇이 다른가</a></li><li><a href="#sec8">8. E2E 259 → 298 → 381, 숫자를 읽는 법</a></li><li><a href="#sec9">9. 정리 — 네 줄이 한 편의 흐름으로</a></li></ol></nav>
       <div class="post-body">
-        <p>한 번의 질문을 여러 AI에게 보낸 뒤 각각의 답을 비교해 보는 미니앱을 노션 안에 만들려 했다. 시제품을 만들고 공개할 때까지 단계별로 무엇이 필요했는지 기록했다.</p>
-<p>2026년 12월 27일 피클 기록 데이터베이스에는 <strong>AI5 단톡방</strong>에 관한 줄이 네 개 올라와 있다. 날짜는 모두 같고, 차례대로 읽으면 같은 일이 네 단계로 쌓인 기록이다. 노션 공용 DB 두 개로 만든 프로토타입 → AI 협업방 미니앱 초안 → 4탭 AI5 단톡방 미니앱의 스토어 공개 → 1분 사용법 가이드 업데이트.</p>
-<p>이 글은 그 네 줄을 한 편으로 묶은 기록이다.</p>
+        <p>AI 다섯에게 같은 것을 묻고 싶다. 창을 다섯 개 연다. 같은 질문을 다섯 번 붙여 넣는다. 답은 다섯 곳에 흩어진다. 한 방에 모아 놓고 견주어 볼 수는 없을까.</p>
+<p>2026년 12월 27일 피클의 기록표에 <strong>AI5 단톡방</strong> 이야기가 네 줄 있다. 피클은 내가 쓰는 AI 비서다. 네 줄의 날짜는 모두 같다. 차례로 읽으면 하루에 한 일이 보인다. 노션 표 두 개로 시험해 보았다. 화면이 있는 작은 앱으로 옮겼다. 앱을 스토어에 공개했다. 끝으로 1분 사용법을 붙였다.</p>
+<p>이 글은 그 네 줄을 이어서 적은 것이다.</p>
 <blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-27 피클 기록 DB의 네 행에 적힌 기록명·날짜·구분·요약만 근거로 썼다. 네 행 모두 <strong>노션 페이지 본문이 비어 있어</strong>, 각 단계의 지시문·화면·시험 항목별 내용은 확인하지 못했다. 앱 소개 문구와 분류·메이커는 2026-12-27에 확인한 피클 미니앱 스토어 공개 페이지(https://pickle.com/s/lcJ99ycOD4Hur3ptXYe3Jw)와 그 목록에 적힌 다른 미니앱 설명에서 옮겼다. 계정·비밀번호·내부 주소는 싣지 않았고, E2E 수치는 기록에 적힌 그대로다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/cover.jpg" alt="표지 — AI5 단톡방 — 노션 안에 세우는 5-AI 단톡방 미니앱" loading="lazy" decoding="async" /></button><figcaption>표지 — AI5 단톡방 — 노션 안에 세우는 5-AI 단톡방 미니앱</figcaption></figure>
+<p>칸 네 개가 하루의 네 걸음이다. 1번 표에서 시작해 4번 사용법에서 끝난다. 옆의 숫자는 앱을 몇 번 눌러 검사했는지다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-01.jpg" alt="슬라이드 1 — 네 줄로 남은 하루" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 네 줄로 남은 하루</figcaption></figure>
+<p>표가 네 줄이다. 줄마다 끝에 구분이 있다. 첫 줄만 '자동화·예약'이고 나머지는 '기타'다.</p>
 <h2 id="sec1">1. 네 줄로 남은 하루</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>#</th><th>기록명 (줄여 씀)</th><th>구분</th></tr></thead><tbody><tr><td>1</td><td>[261227] 5-AI 노션 단톡방 프로토타입 구축 및 5인 테스트 완료</td><td>자동화·예약</td></tr><tr><td>2</td><td>[261227] AI 협업방 미니앱 제작·스토어 초안 세팅 (E2E 259 통과)</td><td>기타</td></tr><tr><td>3</td><td>[261227] AI5 단톡방 미니앱(스토어용) 제작·공개 완료</td><td>기타</td></tr><tr><td>4</td><td>[261227] AI5 단톡방 1분 사용법 가이드 업데이트 (E2E 381 통과)</td><td>기타</td></tr></tbody></table></div>
-<p>네 줄은 따로 벌어진 일이 아니라 <strong>같은 앱이 만들어져 가는 순서</strong>이다. 1번은 노션 안의 표 두 개에서 시작한 프로토타입, 2번은 그것을 미니앱 화면으로 옮긴 초안, 3번은 스토어에 올라간 완성본, 4번은 스토어에 올린 뒤의 안내 보강이다.</p>
+<p>네 줄은 따로 한 일이 아니다. <strong>앱 하나가 만들어지는 순서</strong>다. 1번에서는 노션 표 두 개로 시험했다. 2번에서는 화면이 있는 앱으로 옮겨 초안을 만들었다. 3번에서는 다 만든 앱을 스토어에 올렸다. 4번에서는 처음 온 사람을 위한 안내를 더했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-02.jpg" alt="슬라이드 2 — 프로토타입, 노션 공용 DB 두 개" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 프로토타입, 노션 공용 DB 두 개</figcaption></figure>
+<p>주황 화살표를 따라 내려간다. 표 두 개를 만들고, AI 다섯을 부르고, 답을 받는다. 셋째 칸을 보면 Gemini만 답이 들어온 길이 다르다.</p>
 <h2 id="sec2">2. 1단계 — 노션 공용 DB 두 개로 만든 프로토타입</h2>
-<p>프로토타입의 화면과 실제 연결된 AI, 공개 방법이 각각 확인됐는지 살핀다. 저장 권한과 앱 공개 상태도 따로 점검한다.</p>
-<p>첫 기록의 요약은 이렇다.</p>
+<p>처음 만든 것은 시험용이다. 이것을 프로토타입이라고 부른다. 화면이 있는지, AI가 정말 이어졌는지, 어떻게 공개하는지 하나씩 살폈다. 누가 글을 저장할 수 있는지, 앱이 공개되었는지도 따로 보았다.</p>
+<p>첫 줄에는 이렇게 적혀 있다.</p>
 <blockquote><p>노션 공용 DB 2개(대화 로그·공용 규칙)로 피클·뮤즈·ChatGPT·Claude·Gemini 5-AI 단톡방 프로토타입을 세팅하고 피클·뮤즈·ChatGPT 직접 답글 및 Gemini 중계 등록까지 5인 왕복 테스트를 마쳤다.</p></blockquote>
-<p>표 두 개의 이름은 <strong>대화 로그</strong>와 <strong>공용 규칙</strong>이다. 이름에서 읽히는 역할은 분명하다. 대화 로그는 다섯 AI와 사람의 말이 쌓이는 표, 공용 규칙은 다섯 AI가 함께 지킬 규칙을 적어 두는 표다. 별도의 앱이 아니라 노션 안의 표 두 개로 시작했다는 점이 1단계의 핵심이다.</p>
-<ul><li>다섯 AI — 피클 · 뮤즈 · ChatGPT · Claude · Gemini</li><li>노션 공용 DB 2개 — 대화 로그 · 공용 규칙</li><li>피클 · 뮤즈 · ChatGPT는 직접 답글</li><li>Gemini는 중계 등록, 그리고 <strong>5인 왕복 테스트 완료</strong></li></ul>
-<p>기록에는 다섯 AI 가운데 셋(피클·뮤즈·ChatGPT)이 직접 답글을 달았고, Gemini는 중계로 등록했다고 적혀 있다. Claude가 어느 쪽이었는지는 요약에 나오지 않는다. 확인되지 않은 부분은 확인되지 않았다고 남겨 둔다.</p>
+<p>표 두 개의 이름은 <strong>대화 로그</strong>와 <strong>공용 규칙</strong>이다. 이름만 보아도 하는 일을 알 수 있다. 대화 로그에는 AI 다섯과 사람이 한 말이 쌓인다. 공용 규칙에는 다섯이 함께 지킬 약속을 적는다. 앱을 새로 만들지 않고 노션 표 두 개로 시작했다.</p>
+<ul><li>AI 다섯: 피클 · 뮤즈 · ChatGPT · Claude · Gemini</li><li>노션 공용 DB(함께 쓰는 표) 2개: 대화 로그 · 공용 규칙</li><li>피클 · 뮤즈 · ChatGPT는 직접 답글</li><li>Gemini는 중계 등록(다른 곳에서 받은 답을 옮겨 적음), 그리고 <strong>5인 왕복 테스트 완료</strong></li></ul>
+<p>피클·뮤즈·ChatGPT 셋은 직접 답글을 달았다. Gemini의 답은 옮겨 적었다. Claude는 어느 쪽이었을까. 기록에 없다. 모르는 것은 모른다고 적어 둔다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-03.jpg" alt="슬라이드 3 — AI 협업방 미니앱, E2E 259/259" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — AI 협업방 미니앱, E2E 259/259</figcaption></figure>
+<p>칸이 세 개다. 함께 쓰는 판, 파일을 놓는 곳, 세 칸으로 보는 화면이다. 표가 앱이 되면서 생긴 것들이다.</p>
 <h2 id="sec3">3. 2단계 — AI 협업방 미니앱, E2E 259/259</h2>
-<p>두 번째 기록은 프로토타입을 미니앱으로 옮긴 자리다.</p>
-<ul><li>5개 AI(피클·Claude·ChatGPT·Gemini·뮤즈) <strong>릴레이 협업 보드</strong></li><li><strong>드래그&amp;드롭 파일 허브</strong></li><li><strong>PC 3열 스플릿 뷰</strong></li><li>E2E <strong>259/259</strong> 통과</li><li>스토어 초안(productivity) 세팅</li></ul>
-<p>이 단계의 이름은 'AI 협업방 미니앱'이다. 1단계가 표 두 개였다면, 2단계는 거기에 화면을 붙인 것이다. 릴레이 협업 보드, 파일을 끌어다 놓는 파일 허브, PC에서 세 열로 나누어 보는 스플릿 뷰 — 이름만으로도 어떤 화면을 그렸는지 짐작이 간다. 그리고 스토어에 올리기 전 초안을 productivity(생산성) 분류로 세팅했다고 적혀 있다.</p>
+<p>두 번째 줄에서는 표를 앱으로 옮겼다. 미니앱은 피클 안에서 쓰는 작은 앱이다.</p>
+<ul><li>AI 5개(피클·Claude·ChatGPT·Gemini·뮤즈)가 이어서 일하는 <strong>릴레이 협업 보드</strong></li><li>파일을 끌어다 놓는 <strong>드래그&amp;드롭 파일 허브</strong></li><li>PC에서 세 칸으로 나누어 보는 <strong>PC 3열 스플릿 뷰</strong></li><li>E2E <strong>259/259</strong> 통과</li><li>스토어 초안(productivity) 준비</li></ul>
+<p>이때 이름은 'AI 협업방 미니앱'이었다. 앞에서는 표 두 개뿐이었다. 여기서 화면이 생겼다. 스토어에 올릴 초안도 준비했다. 분류는 productivity, 곧 생산성이다. E2E는 앱이 처음부터 끝까지 움직이는지 저절로 해 보는 검사다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-04.jpg" alt="슬라이드 4 — AI5 단톡방, 4탭 미니앱" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — AI5 단톡방, 4탭 미니앱</figcaption></figure>
+<p>네 칸이 앱 위의 탭 네 개다. 처음 쓰는 사람은 셋째 칸 '3분 세팅'부터 보면 된다. 화살표가 있지만 꼭 이 순서로 눌러야 하는 것은 아니다.</p>
 <h2 id="sec4">4. 3단계 — AI5 단톡방 미니앱, 스토어에 공개되다</h2>
-<p>세 번째 기록에서 앱 이름이 <strong>AI5 단톡방</strong>으로 정리되고, 스토어 심사를 통과해 공개된다.</p>
+<p>세 번째 줄에서 이름이 <strong>AI5 단톡방</strong>이 되었다. 스토어 심사를 통과해 공개되었다.</p>
 <blockquote><p>누구나 자기 노션에 세팅하는 4탭 미니앱 AI5 단톡방(단톡방·AI 호출·3분 세팅·역할/규칙, PC 3열 스플릿, E2E 298/298 통과, 개인정보 0건)을 제작해 스토어 심사 통과·공개했다.</p></blockquote>
-<p>네 개의 탭은 이름 그대로다. <strong>단톡방 · AI 호출 · 3분 세팅 · 역할/규칙.</strong> 기록에는 PC 3열 스플릿이 그대로 유지되었다. E2E 298/298을 통과했으며, <strong>개인정보 0건</strong>이라고 적혀 있다. 앞 단계의 &quot;누구나 자기 노션에 세팅하는&quot;이라는 표현도 그대로 남아 있다. 이 앱은 사무소 하나가 쓰는 방이 아니라, 다른 사람이 자기 노션에 세팅해서 쓰는 것을 목표로 한 미니앱이다.</p>
+<p>화면 위의 탭은 네 개다. <strong>단톡방 · AI 호출 · 3분 세팅 · 역할/규칙.</strong> 세 칸으로 나누어 보는 화면은 그대로 두었다. E2E 298/298을 통과했고 <strong>개인정보 0건</strong>이라고 적혀 있다. &quot;누구나 자기 노션에 세팅하는&quot;이라는 말이 눈에 띈다. 우리 사무소만 쓰는 방이 아니다. 다른 사람도 자기 노션에 만들어 쓰라고 만든 앱이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-05.jpg" alt="슬라이드 5 — 스토어 공개 페이지에서 확인한 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 스토어 공개 페이지에서 확인한 것</figcaption></figure>
+<p>첫 줄에는 '6인'이라고 적혀 있다. AI는 다섯이다. 사람까지 더하면 여섯이다. 둘째 줄은 AI를 부르는 말을 만들어 주는 기능이다.</p>
 <h2 id="sec5">5. 스토어 공개 페이지에서 확인한 것</h2>
-<p>스토어 공개 페이지(2026-12-27 확인)는 앱을 이렇게 소개하고 있다.</p>
-<ul><li>한 줄 소개 — <strong>&quot;내 노션에 만드는 5-AI 단톡방 — 1줄 호출 프롬프트와 답변 등록, 3분 세팅까지 한곳에&quot;</strong></li><li>카테고리 — <strong>생산성</strong> · 메이커 — <strong>미지안 디지털랩</strong></li><li>공개 주소 — https://pickle.com/s/lcJ99ycOD4Hur3ptXYe3Jw</li></ul>
-<p>스토어 페이지에 붙은 소개는 세 덩어리다.</p>
+<p>스토어 페이지(2026-12-27 확인)에는 이렇게 소개되어 있다.</p>
+<ul><li>한 줄 소개: <strong>&quot;내 노션에 만드는 5-AI 단톡방 — 1줄 호출 프롬프트와 답변 등록, 3분 세팅까지 한곳에&quot;</strong></li><li>분류: <strong>생산성</strong> · 만든 곳: <strong>미지안 디지털랩</strong></li><li>공개 주소: https://pickle.com/s/lcJ99ycOD4Hur3ptXYe3Jw</li></ul>
+<p>소개는 세 덩어리다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>소개</th><th>적힌 내용</th></tr></thead><tbody><tr><td>6인 말풍선 단톡방</td><td>피클·Claude·ChatGPT·Gemini·뮤즈가 한 방에서. 방별 필터, 원글 답글 스레드, 단계·상태 배지까지 메신저처럼 읽힘. 예시 대화가 들어 있어 바로 써 볼 수 있음</td></tr><tr><td>1줄 호출 프롬프트</td><td>내 노션 주소만 넣으면 부를 AI 문구가 완성됨. 노션 페이지 URL과 DB ID가 자동으로 들어감. 직접 연결이 안 되는 AI는 중계 복붙 문구로, 답변은 붙여넣어 바로 등록</td></tr><tr><td>1분 사용법 · 0단계 계정 준비</td><td>? 버튼으로 쉬운 예시·계정 준비·사용법까지. 초보자용 여행 예시와 무료 가입 주소(노션·ChatGPT·Claude·Gemini)를 0단계와 ? 시트에 담음</td></tr></tbody></table></div>
-<p>스토어 페이지 아래에는 &quot;이 미니앱은 피클 사용자가 제작한 것으로, 피클에서 직접 제공하는 서비스가 아닙니다&quot;라는 안내도 함께 붙어 있다.</p>
+<p>페이지 아래에는 &quot;이 미니앱은 피클 사용자가 제작한 것으로, 피클에서 직접 제공하는 서비스가 아닙니다&quot;라는 말도 붙어 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-06.jpg" alt="슬라이드 6 — 1분 사용법 가이드, E2E 381/381" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 1분 사용법 가이드, E2E 381/381</figcaption></figure>
+<p>네 칸이 새로 붙인 도움말이다. 앱을 만든 사람에게는 필요 없다. 처음 연 사람에게 필요하다.</p>
 <h2 id="sec6">6. 4단계 — 1분 사용법 가이드, E2E 381/381</h2>
-<p>네 번째 기록은 스토어에 올라간 뒤의 일이다. 새로 더한 것은 다섯 가지다.</p>
-<ul><li>상단 <strong>?</strong> 1분 사용법 시트 — <strong>4단계 흐름 · FAQ 3개</strong></li><li><strong>첫 방문 배너</strong></li><li><strong>3분 세팅 대상 배지</strong></li><li><strong>실제 대화 예시</strong></li><li>E2E <strong>381/381</strong> 통과 후 <strong>스토어 업데이트 초안 준비</strong></li></ul>
-<p>1분 사용법 시트는 처음 앱을 연 사람이 ? 버튼만 누르면 4단계 흐름과 FAQ 3개를 볼 수 있게 한 것이다. 첫 방문 배너와 3분 세팅 대상 배지, 실제 대화 예시까지 — 스토어 페이지의 &quot;초보자용 여행 예시&quot;와 &quot;0단계 계정 준비&quot;라는 문구가 이 업데이트와 같은 방향을 가리킨다. 기록에 남은 상태는 &quot;업데이트 초안 준비&quot;까지다. 스토어에 그 업데이트가 실제로 올라갔는지는 이 네 줄에 적혀 있지 않는다.</p>
+<p>네 번째 줄은 앱을 올린 뒤의 일이다. 처음 온 사람을 돕는 것을 더했다.</p>
+<ul><li>위쪽 <strong>?</strong> 단추의 1분 사용법: <strong>4단계 순서 · 자주 묻는 것 3개</strong></li><li><strong>처음 온 사람에게 보이는 안내 띠</strong></li><li><strong>3분 세팅이 필요한 곳을 알려 주는 표시</strong></li><li><strong>실제 대화 예시</strong></li><li>E2E <strong>381/381</strong> 통과 후 <strong>스토어 업데이트 초안 준비</strong></li></ul>
+<p>앱을 처음 열면 무엇을 눌러야 할지 모른다. 그때 ? 단추를 누른다. 4단계 순서와 자주 묻는 것 3개가 나온다. 스토어에 적힌 &quot;초보자용 여행 예시&quot;와 &quot;0단계 계정 준비&quot;도 같은 마음으로 넣은 것이다. 기록은 &quot;업데이트 초안 준비&quot;에서 끝난다. 새 판이 정말 스토어에 올라갔는지는 네 줄에 없다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-07.jpg" alt="슬라이드 7 — 전날의 AI델꼬 실험과 무엇이 다른가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 전날의 AI델꼬 실험과 무엇이 다른가</figcaption></figure>
+<p>위가 12월 26일, 아래가 27일이다. 하루 차이라 헷갈리기 쉽다. 위는 따로 있는 업무방이고 아래는 노션 안의 앱이다.</p>
 <h2 id="sec7">7. 전날의 AI델꼬 실험과 무엇이 다른가</h2>
-<p>하루 전인 12월 26일, 홈페이지에는 <a href="/posts/ai-delkko-first-collaboration/">「건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험」</a>을 올렸다. 다섯 AI(미지안(피클)·뮤즈·챗GPT 닷츠·클로드 듀엣·제미나이)가 별도의 업무방에서 역할을 나누고 초안·검수·취합을 거친 기록이었다.</p>
-<p>이 글의 AI5 단톡방은 그 실험 다음 날, <strong>노션 안에 세팅하는 미니앱</strong>으로 만든 것이다. 도구도 이름도 다르다. 두 기록을 섞지 않기 위해 이 글은 12월 27일 피클 기록 네 줄과, 그 기록에 연결된 스토어 공개 페이지만을 근거로 삼았다.</p>
+<p>하루 전 12월 26일에는 <a href="/posts/ai-delkko-first-collaboration/">「건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험」</a>을 올렸다. AI 다섯(미지안(피클)·뮤즈·챗GPT 닷츠·클로드 듀엣·제미나이)이 다른 업무방에서 일을 나누었다. 초안을 쓰고, 살피고, 한데 모았다.</p>
+<p>AI5 단톡방은 그다음 날 만들었다. <strong>노션 안에서 쓰는 앱</strong>이다. 도구도 이름도 다르다. 두 이야기가 섞이지 않게 했다. 이 글은 12월 27일 피클 기록 네 줄과 스토어 공개 페이지만 보고 썼다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-08.jpg" alt="슬라이드 8 — E2E 259 → 298 → 381" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — E2E 259 → 298 → 381</figcaption></figure>
+<p>가운데 숫자가 아래로 갈수록 커진다. 앱이 할 수 있는 일이 늘어서다. 빗금 양쪽 숫자가 같으면 모두 통과했다는 뜻이다.</p>
 <h2 id="sec8">8. E2E 259 → 298 → 381, 숫자를 읽는 법</h2>
-<p>세 기록에 붙은 E2E 숫자를 나란히 놓으면 이렇다.</p>
+<p>세 줄에 적힌 E2E 숫자를 나란히 놓는다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>E2E</th><th>함께 적힌 것</th></tr></thead><tbody><tr><td>AI 협업방 미니앱</td><td>259/259</td><td>스토어 초안(productivity)</td></tr><tr><td>AI5 단톡방 미니앱</td><td>298/298</td><td>스토어 심사 통과 · 개인정보 0건</td></tr><tr><td>1분 사용법 업데이트</td><td>381/381</td><td>스토어 업데이트 초안</td></tr></tbody></table></div>
-<p>E2E는 보통 화면이 처음부터 끝까지 실제로 동작하는지 확인하는 자동 검사를 뜻한다. 기능이 늘면 검사 항목도 늘어난다. 259에서 298로, 다시 381로 오른 숫자는 그만큼 확인하는 동작이 늘었다는 뜻이지, 그 자체가 품질 점수는 아니다. 기록에 적힌 통과 수치를 그대로 옮겨 두었다.</p>
+<p>E2E는 앱을 처음부터 끝까지 저절로 눌러 보는 검사다. 할 수 있는 일이 늘면 눌러 볼 것도 늘어난다. 259에서 298로, 다시 381로 올랐다. 그만큼 더 많이 눌러 보았다는 뜻이다. 앱이 몇 점짜리인지 매긴 점수가 아니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai5-group-chat-notion-miniapp/slide-09.jpg" alt="슬라이드 9 — 정리, 네 줄이 한 편의 흐름으로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 정리, 네 줄이 한 편의 흐름으로</figcaption></figure>
+<p>첫 줄에 하루가 다 들어 있다. 셋째 줄도 본다. 새 판은 '준비'까지만 기록에 있다.</p>
 <h2 id="sec9">9. 정리 — 네 줄이 한 편의 흐름으로</h2>
-<ul><li>노션 공용 DB 두 개로 프로토타입 → 5인 왕복 테스트</li><li>AI 협업방 미니앱 → E2E 259/259 · 스토어 초안</li><li>4탭 AI5 단톡방 → E2E 298/298 · 스토어 심사 통과·공개</li><li>1분 사용법 가이드 → E2E 381/381 · 스토어 업데이트 초안</li></ul>
-<p>같은 날 올라온 네 줄이 <strong>노션 표 두 개에서 스토어 공개 앱까지</strong> 이어진 하나의 기록이라는 점이, 이 네 줄을 한 편으로 묶어 읽는 이유다.</p>
-<p>관련 글: <a href="/posts/ai-delkko-first-collaboration/">건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험</a> · <a href="/posts/pickle-mini-app-board/">채팅창 밖으로 나온 나만의 앱 — 업무·마감 보드 미니앱</a> · <a href="/posts/ai-practice-16-mijian-toolkit-miniapp/">양성화 사전진단서부터 업무대가 계산기까지 — 미지안 진단·대가 계산기 미니앱</a></p>
+<ul><li>노션 표 두 개로 시험 → 5인 왕복 테스트</li><li>AI 협업방 미니앱 → E2E 259/259 · 스토어 초안</li><li>탭이 4개인 AI5 단톡방 → E2E 298/298 · 스토어 심사 통과·공개</li><li>1분 사용법 → E2E 381/381 · 스토어 업데이트 초안</li></ul>
+<p>하루가 <strong>노션 표 두 개에서 시작해 누구나 볼 수 있는 앱으로</strong> 끝났다. 창 다섯 개에 흩어지던 답이 이제 한 방에 모인다. 그래서 네 줄을 한 편으로 묶었다.</p>
+<p>함께 읽을 글: <a href="/posts/ai-delkko-first-collaboration/">건축사사무소에 AI 협업팀을 만들다 — AI델꼬 첫 업무 실험</a> · <a href="/posts/pickle-mini-app-board/">채팅창 밖으로 나온 나만의 앱 — 업무·마감 보드 미니앱</a> · <a href="/posts/ai-practice-16-mijian-toolkit-miniapp/">양성화 사전진단서부터 업무대가 계산기까지 — 미지안 진단·대가 계산기 미니앱</a></p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/ai-tool-explore-13-howbuild/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[건축AI 도구 탐구 ⑬] 하우빌드 스케치 — 건축 가능 규모부터 예상 공사비까지 3초 만에</span></span></a>

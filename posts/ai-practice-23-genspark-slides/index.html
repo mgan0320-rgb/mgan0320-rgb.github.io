@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ㉓] 젠스파크에 17번 시켜서 얻은 강의 슬라이드 노하우 — 가독성 라운드 A~H와 본문 최소 폰트 규칙 | 미지안 건축사사무소</title>
-<meta name="description" content="슬라이드를 멀리서 읽을 수 있어야 강의에 쓸 수 있다. 젠스파크에 17번 요청하는 동안 글자 크기와 표 배치가 어떻게 달라졌는지 살펴봤다." />
+<meta name="description" content="맨 뒷자리에서 글자가 안 보인다. 그러면 좋은 내용도 소용없다. 젠스파크에 17번 시키며 글자 크기와 표를 고쳤다. AI에게 말하는 법과..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-23-genspark-slides/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ㉓] 젠스파크에 17번 시켜서 얻은 강의 슬라이드 노하우 — 가독성 라운드 A~H와 본문 최소 폰트 규칙 | 미지안 건축사사무소" />
-<meta property="og:description" content="슬라이드를 멀리서 읽을 수 있어야 강의에 쓸 수 있다. 젠스파크에 17번 요청하는 동안 글자 크기와 표 배치가 어떻게 달라졌는지 살펴봤다." />
+<meta property="og:description" content="맨 뒷자리에서 글자가 안 보인다. 그러면 좋은 내용도 소용없다. 젠스파크에 17번 시키며 글자 크기와 표를 고쳤다. AI에게 말하는 법과..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-23-genspark-slides/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-23-genspark-slides/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ㉓] 젠스파크에 17번 시켜서 얻은 강의 슬라이드 노하우 — 가독성 라운드 A~H와 본문 최소 폰트 규칙 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="슬라이드를 멀리서 읽을 수 있어야 강의에 쓸 수 있다. 젠스파크에 17번 요청하는 동안 글자 크기와 표 배치가 어떻게 달라졌는지 살펴봤다." />
+<meta name="twitter:description" content="맨 뒷자리에서 글자가 안 보인다. 그러면 좋은 내용도 소용없다. 젠스파크에 17번 시키며 글자 크기와 표를 고쳤다. AI에게 말하는 법과..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-23-genspark-slides/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,81 +43,93 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-14">2026. 12. 14.</time></p>
       <h1 class="post-title">[AI 실무 ㉓] 젠스파크에 17번 시켜서 얻은 강의 슬라이드 노하우 — 가독성 라운드 A~H와 본문 최소 폰트 규칙</h1>
-      
-      <p class="post-meta"><span>약 10분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-summary">맨 뒷자리에서 글자가 안 보인다. 그러면 좋은 내용도 소용없다. 젠스파크에 17번 시키며 글자 크기와 표를 고쳤다. AI에게 말하는 법과 다시 보는 법을 적었다.</p>
+      <p class="post-meta"><span>약 11분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 21건 중 17건이 슬라이드였다</a></li><li><a href="#sec2">2. 덱마다 다른 것은 장수와 캔버스다</a></li><li><a href="#sec3">3. 지시문은 네 문장으로 나뉜다</a></li><li><a href="#sec4">4. 첫 문장 — 원본을 지정한다</a></li><li><a href="#sec5">5. 둘째 문장 — 바꾸지 말 것을 먼저 적는다</a></li><li><a href="#sec6">6. 셋째 문장 — 기준을 숫자로 준다</a></li><li><a href="#sec7">7. 넷째 문장 — 보이는 것을 규칙으로 정한다</a></li><li><a href="#sec8">8. 도구가 물어볼 때 답하는 법</a></li><li><a href="#sec9">9. 라운드 A~H — 39장을 여덟 번 고친 기록</a></li><li><a href="#sec10">10. 돌아온 피드백 세 줄, 그리고 자동 검증을 믿지 않는 이유</a></li><li><a href="#sec11">11. 17번의 공통점 — 지시문이 곧 검수 기준이다</a></li></ol></nav>
       <div class="post-body">
-        <p>슬라이드를 멀리서 읽을 수 있어야 강의에 쓸 수 있다. 젠스파크에 17번 요청하는 동안 글자 크기와 표 배치가 어떻게 달라졌는지 살펴봤다.</p>
-<p><a href="/posts/ai-practice-15-lecture-ppt-workflow/">⑮편</a>은 클로드가 구성안을 쓰고 젠스파크가 그림을 고치는 <strong>왕복</strong>을 다뤘다. 이번 ㉓편은 그 왕복을 열일곱 번 하면서 남은 <strong>지시문과 검수 규칙</strong>이다. 도구를 소개하는 글이 아니라, 같은 도구에 계속 일을 시키려면 무엇을 어떻게 적어야 하는지의 기록이다.</p>
+        <p>슬라이드를 화면에 띄우고 맨 뒷자리에 선다. 글자가 보일까. 표의 마지막 칸이 읽힐까. 젠스파크에 17번 일을 시키며 이것을 고쳤다. 무엇이라고 말해야 다시 시키지 않아도 될까.</p>
+<p><a href="/posts/ai-practice-15-lecture-ppt-workflow/">⑮편</a>에서는 클로드가 순서를 짜고 젠스파크가 그림을 고쳤다. 일이 둘 사이를 <strong>오갔다.</strong> 이번에는 열일곱 번 오가며 남은 <strong>시키는 말과 다시 보는 규칙</strong>을 적는다. 젠스파크를 소개하는 글이 아니다. 계속 일을 시키려면 무엇을 어떻게 적어야 하는지 남긴 기록이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/cover.jpg" alt="표지 — 17번의 슬라이드 작업에서 남은 규칙" loading="lazy" decoding="async" /></button><figcaption>표지 — 17번의 슬라이드 작업에서 남은 규칙</figcaption></figure>
+<p>제목에 두 가지가 있다. 하나는 시키는 말, 하나는 다시 보는 규칙이다. 둘은 한 쌍이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-01.jpg" alt="슬라이드 1 — 표지: 지시문과 검수 규칙" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지: 지시문과 검수 규칙</figcaption></figure>
+<p>바탕에 가는 줄이 그어져 있다. 줄이 있으면 글자와 표를 어디에 놓을지 알기 쉽다. 시키는 말도 이런 줄 노릇을 한다.</p>
 <h2 id="sec1">1. 21건 중 17건이 슬라이드였다</h2>
-<p>2026년 10월 19일부터 12월 10일까지 젠스파크에 남긴 작업은 21건이다. 그중 17건이 PPT·슬라이드·시각화다. 나머지는 로고 시안, 웹사이트 시안, 여권사진 규정처럼 슬라이드가 아닌 것들이다.</p>
+<p>2026년 10월 19일부터 12월 10일까지 젠스파크에 21가지 일을 시켰다. 그중 17건이 PPT·슬라이드·그림으로 보여 주는 자료다. 나머지는 로고와 웹사이트 시안, 여권사진 규정처럼 슬라이드가 아닌 일이다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>시기</th><th>작업</th><th>성격</th></tr></thead><tbody><tr><td>10.19</td><td>경진대회 발표자료 2건, 시안 3장</td><td>발표·디자인</td></tr><tr><td>11.5~11.6</td><td>공무원교육 PT 비주얼 2건, 업무일지 대시보드</td><td>강의·화면</td></tr><tr><td>11.15</td><td>건축안전실무 PPT 정리 + 개정표 시각화, 통합 시각화</td><td>강의자료 재구성</td></tr><tr><td>12.2</td><td>보고서 작성요령 PPT, 사고사례 PPT 가독성</td><td>강의자료 정리</td></tr><tr><td>12.3</td><td>2027 AI 정기점검 발표자료, 점검결과 PPT 보강·비주얼 개선, 해체계획서 실습자료 보강</td><td>발표자료 제작</td></tr><tr><td>12.7</td><td>점검결과평가 슬라이드 제작, 템플릿 변경</td><td>디자인 교체</td></tr><tr><td>12.9</td><td>사례집 덱 스타일 개선</td><td>톤 맞추기</td></tr><tr><td>12.10</td><td>로고 4안, 웹사이트 시안</td><td>슬라이드 아님</td></tr></tbody></table></div>
-<p>한 도구에 이만큼 몰아 쓴 이유는 하나다. <strong>강의자료는 만들 때마다 처음부터 만들지 않기</strong> 때문이다. 작년 덱이 있고, 그 위에 올해 바뀐 것을 얹는다. 그 일은 사람이 구조를 잡고 도구가 그림을 고치는 쪽이 빠르다.</p>
+<p>왜 이렇게 몰아서 썼을까. <strong>강의 자료는 처음부터 다시 만들지 않기</strong> 때문이다. 작년 자료가 있고 그 위에 올해 바뀐 것을 얹는다. 사람이 순서를 잡고 젠스파크가 그림을 고치면 빠르다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-02.jpg" alt="슬라이드 2 — 21건 중 17건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 21건 중 17건</figcaption></figure>
+<p>왼쪽은 뼈대만 있는 상자다. 사람이 만든다. 오른쪽은 속이 찬 붉은 상자다. AI가 보기 좋게 채운다.</p>
 <h2 id="sec2">2. 덱마다 다른 것은 장수와 캔버스다</h2>
-<p>결과물의 크기를 나란히 놓으면 이렇다. 같은 도구인데 장수가 23장에서 90장까지 벌어진다. 벌어지는 이유는 도구가 아니라 <strong>용도</strong>이다.</p>
+<p>만든 것을 나란히 놓아 본다. 같은 젠스파크인데 23장도 있고 90장도 있다. <strong>어디에 쓰느냐</strong>가 달라서다. 표에 나오는 '덱'은 슬라이드 묶음, '캔버스'는 슬라이드 한 장의 크기다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>덱</th><th>장수</th><th>캔버스</th><th>용도</th></tr></thead><tbody><tr><td>경진대회 발표</td><td>23장</td><td>16:9</td><td>심사 앞 20분 발표</td></tr><tr><td>사고 사례 강의자료</td><td>39장</td><td>1920×1080</td><td>2시간 강의</td></tr><tr><td>AI 정기점검 발표자료</td><td>44장 (원본 175장)</td><td>1920×1080</td><td>타 기관 교육·배포용 handout</td></tr><tr><td>건축안전실무</td><td>54장</td><td>—</td><td>강의</td></tr><tr><td>점검결과 보강</td><td>60장 아웃라인</td><td>—</td><td>사례 중심 강의</td></tr><tr><td>보고서 작성요령</td><td>61장 5챕터</td><td>16:9</td><td>강의</td></tr><tr><td>건축안전 실무·해체감리 통합</td><td>90장</td><td>—</td><td>두 과목 통합 교재</td></tr></tbody></table></div>
-<p>여기서 배운 첫 번째 규칙이다. <strong>장수는 도구가 정하지 않는다.</strong> &quot;알아서 만들어 줘&quot;라고 하면 도구는 자료에 있는 만큼 담는다. 175장 원본을 주면 175장이 나온다. 그래서 지시문에 장수를 반드시 쓴다.</p>
+<p>첫 번째로 배운 것이다. <strong>몇 장으로 할지는 AI가 정하지 않는다.</strong> &quot;알아서 만들어 줘&quot;라고 하면 자료에 있는 만큼 다 담는다. 175장을 주면 175장이 나온다. 그래서 시킬 때 장수를 꼭 쓴다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-03.jpg" alt="슬라이드 3 — 장수는 용도가 정한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 장수는 용도가 정한다</figcaption></figure>
+<p>왼쪽 23장은 얇고 오른쪽 90장은 높다. 같은 도구로 만들었다. 심사 자리와 책은 필요한 두께가 다르다.</p>
 <h2 id="sec3">3. 지시문은 네 문장으로 나뉜다</h2>
-<p>열일곱 번의 지시문을 되돌아보면 문장이 네 덩어리로 나뉜다. 이 네 덩어리가 다 있으면 결과가 쓸 만하고, 하나가 빠지면 그 자리에서 다시 시켜야 한다.</p>
-<ol><li><strong>원본을 지정한다</strong> — 어떤 파일의 무엇을 기준으로 하는가.</li><li><strong>바꾸지 말 것을 먼저 적는다</strong> — 내용·수치·순서 중 손대면 안 되는 것.</li><li><strong>기준을 숫자로 준다</strong> — 청중, 시간, 장수, 글자 크기.</li><li><strong>보이는 것을 규칙으로 정한다</strong> — 표 열 폭, 정렬, 겹침, 페이지 나눔.</li></ol>
-<p>순서가 중요하다. 2번을 뒤에 쓰면 도구는 이미 내용을 고친 뒤다. &quot;내용은 그대로&quot;를 첫 문장에 두는 이유다.</p>
+<p>열일곱 번 시킨 말을 다시 읽었다. 네 덩어리로 나뉜다. 다 있으면 쓸 만한 것이 나온다. 하나가 빠지면 그 자리를 다시 시켜야 한다.</p>
+<ol><li><strong>원본을 말한다</strong>: 어떤 파일의 무엇을 보고 하는가.</li><li><strong>바꾸지 말 것을 먼저 적는다</strong>: 내용·숫자·순서 가운데 손대면 안 되는 것.</li><li><strong>기준을 숫자로 준다</strong>: 듣는 사람, 시간, 장수, 글자 크기.</li><li><strong>보이는 것을 규칙으로 정한다</strong>: 표의 칸 너비, 줄 맞춤, 겹침, 장 나누기.</li></ol>
+<p>순서가 중요하다. 2번을 뒤에 쓰면 AI는 이미 내용을 고친 뒤다. 그래서 &quot;내용은 그대로&quot;를 맨 앞에 둔다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-04.jpg" alt="슬라이드 4 — 지시문의 네 덩어리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 지시문의 네 덩어리</figcaption></figure>
+<p>조각 네 개가 맞물려 있다. 붉은 조각 하나를 빼면 바닥이 빈다. 네 덩어리 가운데 하나만 빠져도 다시 시켜야 한다.</p>
 <h2 id="sec4">4. 첫 문장 — 원본을 지정한다</h2>
-<p>수정을 요청할 때 읽히지 않는 글자와 잘린 표의 위치를 지정한다. 결과에서 실제 크기를 확인한 뒤 다음 장으로 넘어간다.</p>
-<p>원본을 지정할 때는 <strong>파일 이름과 성격, 그리고 캔버스 비율</strong>을 함께 적는다. 12월 3일 작업에서는 이렇게 들어갔다.</p>
-<ul><li>작업본: <code>2027_AI로일하는정기점검_발표용_v1.pptx</code> — <strong>175장, 1121×793(4:3에 가까운 캔버스)</strong>, 76.57MB</li><li>참고 1: 2023년 발표자료 (32장, 4:3)</li><li>참고 2: 2025년 발표자료 (29장, 4:3)</li><li>참고 3: 2026년 보고서 효율화 (37장, 16:9)</li><li>참고 4: 2026년 가이드라인 (<strong>482장</strong> — 참고용)</li></ul>
-<p>여기서 도구가 먼저 짚은 것이 캔버스였다. 4:3 작업본을 16:9로 바꾸면 배치가 전부 다시 잡힌다. 그 사실을 먼저 알려 주지 않으면, 결과물을 받고 나서야 안다. 파일 크기도 마찬가지다. 100MB를 넘는 PDF가 있으면 먼저 말해 두는 편이 낫다. 실제로 102MB 파일이 걸렸을 때 도구는 &quot;일단 저장했지만 import 단계에서 문제가 되면 다시 알리겠다&quot;고 먼저 보고했다.</p>
+<p>고쳐 달라고 할 때는 안 읽히는 글자와 잘린 표가 어디인지 짚어 준다. 받은 것을 실제 크기로 띄워 본다. 괜찮으면 다음 장으로 간다.</p>
+<p>원본을 말할 때는 <strong>파일 이름, 어떤 자료인지, 화면의 가로세로 비율</strong>을 함께 적는다. 12월 3일에는 이렇게 넣었다.</p>
+<ul><li>고칠 파일: <code>2027_AI로일하는정기점검_발표용_v1.pptx</code>: <strong>175장, 1121×793(4:3에 가까운 화면)</strong>, 76.57MB</li><li>참고 1: 2023년 발표자료 (32장, 4:3)</li><li>참고 2: 2025년 발표자료 (29장, 4:3)</li><li>참고 3: 2026년 보고서 빨리 쓰기 (37장, 16:9)</li><li>참고 4: 2026년 가이드라인 (<strong>482장</strong>, 참고용)</li></ul>
+<p>젠스파크가 먼저 짚은 것은 화면 비율이었다. 4:3은 네모에 가깝고 16:9는 옆으로 길다. 바꾸면 모든 자리가 다시 잡힌다. 미리 말하지 않으면 받고 나서야 안다. 파일 크기도 그렇다. 100MB가 넘는 PDF가 있으면 먼저 말하는 편이 낫다. 102MB 파일이 있었을 때 젠스파크는 &quot;일단 저장했지만 import 단계에서 문제가 되면 다시 알리겠다&quot;고 먼저 알려 주었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-05.jpg" alt="슬라이드 5 — 원본은 이름·장수·캔버스까지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 원본은 이름·장수·캔버스까지</figcaption></figure>
+<p>바깥 네모가 16:9 화면이다. 안의 붉은 그물이 옆으로 늘어나 일그러졌다. 비율을 미리 말하지 않으면 이렇게 된다.</p>
 <h2 id="sec5">5. 둘째 문장 — 바꾸지 말 것을 먼저 적는다</h2>
-<p>가독성 작업의 지시문은 이 문장으로 시작했다. <strong>&quot;내용은 바꾸지 말고 보이는 것만 고쳐.&quot;</strong> 이 한 줄이 없으면 도구는 문장을 다듬고, 문장을 다듬으면 법령 조문과 수치가 흔들린다.</p>
-<p>그래서 지시문에는 손대면 안 되는 것을 구체적으로 적는다.</p>
-<ul><li>조문 번호·시행일·수치는 원문 그대로</li><li>사례의 피해 규모·일자·장소는 그대로</li><li>출처 표기와 클릭 안내 라벨은 남긴다</li><li>지울 라벨은 '강의'·'발표'·'원 강의 자료' 같은 내부 표기뿐</li></ul>
-<p>마지막 두 줄이 의외로 중요하다. 도구는 &quot;깔끔하게&quot; 만들려고 출처를 지운다. 출처가 지워진 강의자료는 나중에 <strong>어디서 온 숫자인지</strong> 답할 수 없다. 그래서 남길 라벨과 지울 라벨을 나눠서 적는다.</p>
+<p>읽기 쉽게 고치는 일은 이 말로 시작했다. <strong>&quot;내용은 바꾸지 말고 보이는 것만 고쳐.&quot;</strong> 이 한 줄이 없으면 AI가 글을 다듬는다. 글을 다듬으면 법 조문과 숫자가 바뀔 수 있다.</p>
+<p>그래서 손대면 안 되는 것을 하나씩 적는다.</p>
+<ul><li>조문 번호·시행일·숫자는 원문 그대로</li><li>사례의 피해 크기·날짜·장소는 그대로</li><li>출처와 클릭 안내는 남긴다</li><li>지울 것은 '강의'·'발표'·'원 강의 자료' 같은 우리끼리 쓰는 표시뿐</li></ul>
+<p>마지막 두 줄이 중요하다. AI는 &quot;깔끔하게&quot; 만들려고 출처를 지운다. 출처가 없으면 나중에 <strong>어디서 온 숫자인지</strong> 답할 수 없다. 그래서 남길 것과 지울 것을 나누어 적는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-06.jpg" alt="슬라이드 6 — 지울 것과 남길 것을 나눈다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 지울 것과 남길 것을 나눈다</figcaption></figure>
+<p>상자에 붉은 자물쇠가 걸려 있다. 안에 든 것이 내용이다. 오른쪽 한마디가 이 자물쇠다.</p>
 <h2 id="sec6">6. 셋째 문장 — 기준을 숫자로 준다</h2>
-<p>&quot;보기 좋게&quot;는 기준이 아니다. 숫자로 주면 기준이 된다. 175장 발표자료를 44장으로 줄일 때 정한 값이다.</p>
-<ul><li><strong>청중</strong>: 타 점검기관의 점검책임자·점검자 교육용</li><li><strong>전달 방식</strong>: 라이브 강의 + USB·이메일로 보내는 handout 둘 다</li><li><strong>장수</strong>: 35~45장 (결과 44장)</li><li><strong>항목 처리</strong>: 47개 소항목 중 <strong>20개만 깊게</strong>, 나머지 27개는 <strong>요약표 1장</strong></li><li><strong>연자 노트</strong>: 작성하지 않음</li></ul>
-<p>장수를 정할 때 기준이 두 개 있었다. 하나는 <strong>시간</strong>이고 하나는 <strong>청중</strong>이다. 4시간 15분 강의는 150장을 썼고, 이번 44장은 시간이 아니라 <strong>배포 방식</strong>이 기준이었다. USB로도 돌아가고 메일로도 보낼 수 있어야 하니, 받은 사람이 설명 없이 읽을 수 있는 밀도가 필요했다.</p>
-<p>47개를 20개로 줄이는 결정도 숫자로 적는다. &quot;중요한 것만&quot;이라고 하면 도구가 고르고, 그 선택은 나중에 설명할 수 없다. <strong>20개 + 요약 1장</strong>이라고 적으면, 빠진 27개가 어디에 있는지가 문서에 남는다.</p>
+<p>&quot;보기 좋게&quot;는 사람마다 다르다. 숫자로 주면 같아진다. 175장을 44장으로 줄일 때 정한 것이다.</p>
+<ul><li><strong>듣는 사람</strong>: 다른 점검기관의 점검책임자·점검자를 가르치는 자료</li><li><strong>어떻게 쓰나</strong>: 직접 강의하고, USB·이메일로도 보낸다</li><li><strong>장수</strong>: 35~45장 (만들고 나니 44장)</li><li><strong>항목</strong>: 작은 항목 47개 중 <strong>20개만 자세히</strong>, 나머지 27개는 <strong>표 1장</strong></li><li><strong>말할 내용을 적는 메모(연자 노트)</strong>: 쓰지 않음</li></ul>
+<p>장수를 정하는 것은 <strong>시간</strong>일 때도 있고 <strong>듣는 사람</strong>일 때도 있다. 4시간 15분 강의에는 150장을 썼다. 이번 44장은 <strong>보내는 방법</strong>에 맞췄다. USB로 돌려 보고 메일로도 받는다. 옆에서 설명해 줄 사람이 없다. 그래서 혼자 읽어도 알 만큼 담았다.</p>
+<p>47개를 20개로 줄인 것도 숫자로 적는다. &quot;중요한 것만&quot;이라고 하면 AI가 고른다. 왜 골랐는지 나중에 말할 수 없다. <strong>20개 + 요약 1장</strong>이라고 적으면 빠진 27개가 어디 있는지 알 수 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-07.jpg" alt="슬라이드 7 — 기준은 숫자로 준다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 기준은 숫자로 준다</figcaption></figure>
+<p>위에서 점이 많이 쏟아진다. 깔때기를 지나 붉은 점 20개만 남는다. 몇 개를 남길지 사람이 먼저 정했다.</p>
 <h2 id="sec7">7. 넷째 문장 — 보이는 것을 규칙으로 정한다</h2>
-<p>이 부분이 17번의 작업에서 가장 많이 쌓인 노하우다. 1920×1080 기준이다.</p>
+<p>17번 하며 가장 많이 배운 부분이다. 화면 크기는 1920×1080이다. 표의 px는 화면의 점 하나다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>규칙</th><th>값</th><th>왜</th></tr></thead><tbody><tr><td>본문 최소 폰트</td><td>handout 24px, 강의 32~36px(도입 34px)</td><td>그 아래로 내려가면 뒷자리에서 안 읽힘</td></tr><tr><td>보조 표기</td><td>12px 이상</td><td>출처·페이지 번호가 사라지지 않게</td></tr><tr><td>표 열 폭</td><td>일자 200 / 장소 240 / 준공 160 / 피해 280</td><td>자동 너비는 반드시 넘침</td></tr><tr><td>셀 내용</td><td>두 줄 안</td><td>세 줄이 되면 행이 무너짐</td></tr><tr><td>글자 겹침</td><td>0</td><td>겹치면 그 장은 처음부터 다시</td></tr><tr><td>색</td><td>5색 이내 + 의미 고정</td><td>장마다 색이 바뀌면 위계가 사라짐</td></tr><tr><td>한 장의 사례</td><td>최대 3~4건, 6건이면 두 장으로</td><td>빽빽한 장은 아무것도 안 남음</td></tr></tbody></table></div>
-<p>44장 덱에서 실제로 쓴 값이다. 바탕 <code>#F4EFE7</code>(오프화이트), 잉크 <code>#1F1A17</code>, 보조 <code>#8A7355</code>, 포인트 <code>#B04730</code>·<code>#C9745C</code>·<code>#8A3B26</code>. 색을 여섯 개 나열한 것이 아니라 <strong>단계별 의미</strong>를 정해 두고 그 안에서만 썼다. 수집은 테라코타, 정리는 라이트 테라코타, 검증은 잉크, 축적은 어스. 이렇게 정해 두면 도구가 새 색을 만들지 않는다.</p>
-<p>글꼴도 지정했다. 제목은 세리프(Noto Serif KR), 본문은 산세리프. 세리프 제목에 산세리프 본문이면 강의자료가 논문처럼 보이지 않고 저널처럼 보인다.</p>
+<p>44장에 실제로 쓴 색이다. 바탕 <code>#F4EFE7</code>(누런빛이 도는 흰색), 글자 <code>#1F1A17</code>, 보조 <code>#8A7355</code>, 눈에 띄는 색 <code>#B04730</code>·<code>#C9745C</code>·<code>#8A3B26</code>. 샵(#) 뒤의 글자는 색의 번호다. 여섯 가지를 늘어놓기만 한 것이 아니다. <strong>색마다 뜻을 정했다.</strong> 모으기는 붉은 흙색, 정리는 옅은 흙색, 확인은 먹색, 쌓기는 갈색이다. 이렇게 정하면 AI가 새 색을 만들지 않는다.</p>
+<p>글꼴도 정했다. 제목은 획 끝에 삐침이 있는 글꼴(Noto Serif KR), 본문은 삐침이 없는 글꼴이다. 이렇게 섞으면 논문보다 잡지처럼 보인다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-08.jpg" alt="슬라이드 8 — 보이는 것은 규칙으로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 보이는 것은 규칙으로</figcaption></figure>
+<p>표의 왼쪽이 규칙, 오른쪽이 까닭이다. 글자가 겹치면 무조건 다시 한다. 까닭을 알면 규칙을 잊지 않는다.</p>
 <h2 id="sec8">8. 도구가 물어볼 때 답하는 법</h2>
-<p>요즘 젠스파크의 슬라이드 작업은 단계별로 물어본다. 전략(청중·분량·색·톤) → 근거(자료·메시지) → 구조(목차·배분) → 디자인(캔버스·글꼴·색) → 제작. 단계가 많으면 귀찮지만, <strong>여기서 답한 것이 결과물의 절반</strong>이다.</p>
-<p>12월 3일 작업에서 실제로 고른 것들이다.</p>
-<ul><li>청중: 타 점검기관 실무 교육용 / 분량: 35~45장 / 색: 오프화이트+점토 테라코타+잉크 블랙</li><li>핵심 메시지 후보 네 개 중: &quot;점검자가 바뀌어도 품질이 남는 법&quot;</li><li>프레임: 문제 → 방법 → 항목별 → 마무리 (Why-How-Then)</li><li>구조: 표지 1 + 도입 3 + 4단계 방법론 10 + 항목별 22 + 구조강화 4 + 마무리 4 = <strong>44장</strong></li><li>디자인: 1920×1080, 본문 24px 이상, 5색 이내, 연자 노트 없음</li></ul>
-<p>이 답을 한 번에 하지 않고 단계마다 확인한 것이 중요하다. 구조 단계에서 &quot;22장&quot;이 21장으로 계산된 것을 발견하고 바로 고쳤다. 마지막에 받았으면 44장 전체를 다시 손봐야 했다.</p>
+<p>요즘 젠스파크는 슬라이드를 만들며 차례로 물어본다. 누구에게 얼마나 보여 줄지(듣는 사람·분량·색·분위기) → 무엇을 보고 만들지(자료·할 말) → 어떤 순서로 할지(차례·나누기) → 어떻게 보일지(화면·글꼴·색) → 만들기. 귀찮다. 하지만 <strong>여기서 한 답이 결과의 절반</strong>이다.</p>
+<p>12월 3일에 고른 답이다.</p>
+<ul><li>듣는 사람: 다른 점검기관에서 일하는 사람 / 분량: 35~45장 / 색: 누런 흰색+붉은 흙색+먹색</li><li>가장 하고 싶은 말, 네 개 중에서: &quot;점검자가 바뀌어도 품질이 남는 법&quot;</li><li>이야기 순서: 문제 → 방법 → 항목별 → 마무리 (Why-How-Then)</li><li>나누기: 표지 1 + 도입 3 + 4단계 방법 10 + 항목별 22 + 순서를 단단히 하는 장 4 + 마무리 4 = <strong>44장</strong></li><li>보이기: 1920×1080, 본문 24px 이상, 5색 이내, 메모 없음</li></ul>
+<p>한 번에 답하지 않고 하나씩 확인했다. 그래서 순서를 짤 때 &quot;22장&quot;이 21장으로 셈된 것을 찾아 바로 고쳤다. 마지막에 알았다면 44장을 다 다시 손봐야 했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-09.jpg" alt="슬라이드 9 — 물어볼 때 답이 결과의 절반" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 물어볼 때 답이 결과의 절반</figcaption></figure>
+<p>계단을 내려가며 붉은 체크가 하나씩 생긴다. 마지막 칸은 아직 비어 있다. 앞의 세 칸을 확인해야 여기로 온다.</p>
 <h2 id="sec9">9. 라운드 A~H — 39장을 여덟 번 고친 기록</h2>
-<p>12월 2일 사고사례 강의자료는 이미 있는 PPT를 <strong>가독성만</strong> 고치는 작업이었다. 도구는 이것을 여덟 라운드로 나눠 했다.</p>
+<p>12월 2일에는 있던 사고 이야기 PPT를 <strong>읽기 쉽게만</strong> 고쳤다. 젠스파크는 이 일을 여덟 번에 나누어 했다. 한 번을 '라운드'라고 불렀다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>라운드</th><th>대상</th><th>한 일</th></tr></thead><tbody><tr><td>A</td><td>표지·안건·도입</td><td>'강의/발표' 라벨 삭제, 안건 5행 균등 표(110px), 본문 34px</td></tr><tr><td>B</td><td>사례 4장</td><td>콜아웃 정리, 본문 32~36px, 피해 규모 강조</td></tr><tr><td>C</td><td>표·타임라인</td><td>열 폭 확장, 셀 두 줄로 축약</td></tr><tr><td>D</td><td>제도 5장</td><td>글자 확대, 간격 추가, 이미지 원형 처리</td></tr><tr><td>E</td><td>과거 사례 10장</td><td>내부 라벨 제거, 출처 정리, 사진 교체</td></tr><tr><td>F</td><td>해외 사례</td><td>한 장에 6건 → <strong>두 장으로 분리</strong></td></tr><tr><td>G</td><td>마무리</td><td>라벨 삭제, 이름만 남김</td></tr><tr><td>H</td><td>전 장</td><td>캡처 4회(1~10·11~20·21~30·31~39) + 표지·안건 확대 재확인</td></tr></tbody></table></div>
-<p>여덟 라운드로 나눈 것 자체가 노하우다. &quot;전체를 한 번에 고쳐&quot;라고 하면 어디를 봤는지 알 수 없다. 라운드마다 파일을 다시 쓰고, 라운드 이름을 슬라이드 이름으로 붙이면(<code>cover</code>, <code>agenda</code>, <code>case-…</code>, <code>amendment-bills</code>) 나중에 &quot;그 장&quot;을 정확히 부를 수 있다.</p>
+<p>나누어 한 것이 좋았다. &quot;전체를 한 번에 고쳐&quot;라고 하면 어디를 보았는지 알 수 없다. 한 번 할 때마다 파일을 다시 쓴다. 슬라이드에도 이름을 붙인다(<code>cover</code>, <code>agenda</code>, <code>case-…</code>, <code>amendment-bills</code>). 그러면 나중에 &quot;그 장&quot;을 정확히 부를 수 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-10.jpg" alt="슬라이드 10 — 여덟 라운드로 나눈다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 여덟 라운드로 나눈다</figcaption></figure>
+<p>종이 묶음 사이에서 붉은 한 장만 빠져나와 있다. 라운드 D를 콕 집어 고치는 모습이다. 나머지는 건드리지 않는다.</p>
 <h2 id="sec10">10. 돌아온 피드백 세 줄, 그리고 자동 검증을 믿지 않는 이유</h2>
-<p>첫 결과물을 받고 돌려준 피드백은 세 줄이었다.</p>
+<p>처음 받은 것을 보고 세 가지를 말했다.</p>
 <blockquote><p>&quot;11페이지 표, 글자 중첩됨 정리할것. 2페이지 1·2·3·4·5 챕터로 표로 균등하게 만들것. 17페이지 표, 글자 중첩됨 정리할것.&quot;</p></blockquote>
-<p>겹침 두 곳과 균등 한 곳. 도구는 &quot;글자 겹침 없음&quot;이라고 보고했지만, 실제 화면에서는 비고 칸의 긴 문장이 두 줄로 내려가며 위 줄과 붙어 있었다. 그 세션에서 레이아웃 검사 도구는 계속 <code>render_unavailable</code>을 돌려주었고, 도구도 &quot;시각 검증은 사용자 측에서 부탁한다&quot;고 적었다.</p>
-<p>그래서 검수 순서를 정했다. <strong>전 장을 캡처해 눈으로 보고, 표·이미지 영역은 확대해 다시 본다.</strong> 사람이 볼 때 어디를 볼지도 정해 둔다. 표의 마지막 열, 안건의 행 높이, 사례 장의 캡션 위치. 이 세 곳만 봐도 대부분의 겹침이 걸린다.</p>
-<p>또 하나, <strong>사진 안에 박힌 글자는 지울 수 없다.</strong> 신문 캡처에 새겨진 매체 이름이나 워터마크는 픽셀이라 편집으로 사라지지 않는다. 그런 사진은 캡션으로 출처를 밝히고 원본을 쓰거나, 다른 자산으로 바꾼다. 이건 도구의 한계가 아니라 자산의 문제다.</p>
+<p>겹친 글자 두 곳과 고르지 않은 표 한 곳이다. 젠스파크는 &quot;글자 겹침 없음&quot;이라고 했다. 그런데 화면을 보니 비고 칸의 긴 글이 두 줄로 내려와 윗줄과 붙어 있었다. 그날 검사 도구는 계속 <code>render_unavailable</code>을 보냈다. 화면을 볼 수 없다는 뜻이다. 젠스파크도 &quot;시각 검증은 사용자 측에서 부탁한다&quot;고 적었다.</p>
+<p>그래서 보는 순서를 정했다. <strong>모든 장을 찍어 눈으로 본다. 표와 그림은 크게 해서 다시 본다.</strong> 볼 곳도 정했다. 표의 마지막 칸, 안건의 줄 높이, 사진 아래 설명 자리다. 이 세 곳만 보아도 겹친 곳이 거의 다 나온다.</p>
+<p>하나 더 있다. <strong>사진 속의 글자는 지울 수 없다.</strong> 신문 사진에 찍힌 이름이나 표시는 그림의 일부다. 이런 사진은 아래에 출처를 적고 그대로 쓴다. 아니면 다른 사진으로 바꾼다. 젠스파크가 못해서가 아니라 사진이 그런 것이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-23-genspark-slides/slide-11.jpg" alt="슬라이드 11 — 겹침은 사람이 본다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 겹침은 사람이 본다</figcaption></figure>
+<p>돋보기 안에서 글자와 선이 겹쳐 있다. 작은 화면으로는 보이지 않던 곳이다. 그래서 크게 해서 본다. 그림의 장 번호는 꾸밈이다.</p>
 <h2 id="sec11">11. 17번의 공통점 — 지시문이 곧 검수 기준이다</h2>
-<p>열일곱 번을 하고 나서 남은 결론은 하나다. <strong>잘 나오게 하는 것은 지시문이 아니라, 지시문을 그대로 검수 기준으로 쓰는 것</strong>이다.</p>
-<p>&quot;본문 24px 아래로 내리지 마&quot;라고 썼으면, 받은 뒤에 24px인지 확인한다. &quot;표 열 폭을 지정해&quot;라고 썼으면, 열 폭이 지정됐는지 본다. &quot;6건이면 두 장으로 나눠&quot;라고 썼으면, 장수가 늘었는지 센다. 지시문에 쓴 문장이 그대로 체크리스트가 된다. 그래서 지시문을 쓸 때 <strong>나중에 확인할 수 있는 말로</strong> 써야 한다.</p>
-<p>이 방식의 값어치는 시간이다. 첫 결과물이 70%만 맞아도, 남은 30%가 어디인지 지시문으로 바로 짚을 수 있다. 반대로 &quot;잘 만들어 줘&quot;라고 하면, 받은 뒤에 무엇이 잘못됐는지 말로 설명해야 하고, 그 설명은 매번 달라진다.</p>
-<p>강의자료는 해마다 다시 만든다. 그때마다 이 네 문장을 다시 쓴다. 원본, 바꾸지 말 것, 숫자 기준, 보이는 규칙. 도구는 바뀌어도 이 네 줄은 남는다.</p>
+<p>열일곱 번을 하고 하나를 알았다. <strong>시킨 말로 다시 검사한다.</strong> 잘 시키는 것에서 끝나지 않는다.</p>
+<p>&quot;본문 24px 아래로 내리지 마&quot;라고 썼으면 받은 뒤에 24px인지 본다. &quot;표 열 폭을 지정해&quot;라고 썼으면 너비가 정해졌는지 본다. &quot;6건이면 두 장으로 나눠&quot;라고 썼으면 장수가 늘었는지 센다. 시킨 말이 그대로 확인 목록이 된다. 그러니 처음부터 <strong>나중에 확인할 수 있는 말로</strong> 쓴다.</p>
+<p>이렇게 하면 시간이 준다. 처음 받은 것이 70%만 맞아도 나머지 30%가 어디인지 바로 짚는다. &quot;잘 만들어 줘&quot;라고 했다면 무엇이 잘못됐는지부터 설명해야 한다. 그 설명은 매번 달라진다.</p>
+<p>강의 자료는 해마다 다시 만든다. 그때마다 네 가지를 적는다. 원본, 바꾸지 말 것, 숫자, 보이는 규칙이다. 그리고 화면을 띄우고 맨 뒷자리로 가서 읽어 본다.</p>
 <hr />
-<p><em>이 글은 2026년 10월 19일부터 12월 10일까지 젠스파크에 남긴 작업 21건의 목록과, 그중 12월 2일 사고사례 가독성 작업의 라운드 A~H 기록, 12월 3일 2027 AI 정기점검 발표자료 작업의 단계별 답변·구조 배분·디자인 값(1920×1080, 본문 24px, 색 여섯 값, 글꼴), 11월 15일 건축안전실무 작업의 '한눈에 보는 개정표' 장 구성을 근거로 썼다. 장수·캔버스·폰트·열 폭·색 값은 각 작업 화면과 기록에 적힌 값 그대로이고, 기관·학교·현장 이름은 ○○으로 가렸다. 21건 중 17건이라는 분류는 2026-12-14 수집 목록 기준이다.</em></p>
+<p><em>이 글은 2026년 10월 19일부터 12월 10일까지 젠스파크에 시킨 21건의 목록을 보고 썼다. 12월 2일 사고 이야기 자료의 라운드 A~H 기록, 12월 3일 2027 AI 정기점검 발표자료의 단계별 답과 장수 나누기, 화면 값(1920×1080, 본문 24px, 색 여섯 값, 글꼴), 11월 15일 건축안전실무 작업의 '한눈에 보는 개정표' 장도 함께 보았다. 장수·화면 크기·글자 크기·칸 너비·색은 기록에 적힌 값 그대로다. 기관·학교·현장 이름은 ○○으로 가렸다. 21건 중 17건은 2026-12-14에 모은 목록으로 센 것이다.</em></p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/ai-practice-22-committee-docs/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">[AI 실무 ㉒] 심사위원·평가위원 위촉 서류, AI로 초안 잡기 — 자격요건 대조부터 서약서·이력서 정리까지</span></span></a>
