@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>건축사의 노션 ⑦ — 관계형(Relation)과 롤업 | 미지안 건축사사무소</title>
-<meta name="description" content="두 DB를 잇는 연결선 관계형(Relation)과 그 선을 타고 값이 따라오는 롤업(Rollup)을 「두 도면을 잇는 그리드(축선)」로 풀..." />
+<title>건축사의 노션 ⑦ — 방문일을 옮겨도 계약 마감일은 그대로다 | 미지안 건축사사무소</title>
+<meta name="description" content="한 아파트의 점검 일정을 펼친다. 현장에 나가는 날이 있고 보고서를 보내는 날이 있다. 계약서에 적힌 마감일은 두 일에 똑같이 걸린다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/notion-07-relations-rollups/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
 <meta name="theme-color" content="#0f2a4a" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
-<meta property="og:title" content="건축사의 노션 ⑦ — 관계형(Relation)과 롤업 | 미지안 건축사사무소" />
-<meta property="og:description" content="두 DB를 잇는 연결선 관계형(Relation)과 그 선을 타고 값이 따라오는 롤업(Rollup)을 「두 도면을 잇는 그리드(축선)」로 풀..." />
+<meta property="og:title" content="건축사의 노션 ⑦ — 방문일을 옮겨도 계약 마감일은 그대로다 | 미지안 건축사사무소" />
+<meta property="og:description" content="한 아파트의 점검 일정을 펼친다. 현장에 나가는 날이 있고 보고서를 보내는 날이 있다. 계약서에 적힌 마감일은 두 일에 똑같이 걸린다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/notion-07-relations-rollups/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/notion-07-relations-rollups/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="건축사의 노션 ⑦ — 관계형(Relation)과 롤업 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="두 DB를 잇는 연결선 관계형(Relation)과 그 선을 타고 값이 따라오는 롤업(Rollup)을 「두 도면을 잇는 그리드(축선)」로 풀..." />
+<meta name="twitter:title" content="건축사의 노션 ⑦ — 방문일을 옮겨도 계약 마감일은 그대로다 | 미지안 건축사사무소" />
+<meta name="twitter:description" content="한 아파트의 점검 일정을 펼친다. 현장에 나가는 날이 있고 보고서를 보내는 날이 있다. 계약서에 적힌 마감일은 두 일에 똑같이 걸린다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/notion-07-relations-rollups/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -42,16 +42,23 @@
     <header class="post-head"><div class="shell">
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-29">2026. 12. 29.</time></p>
-      <h1 class="post-title">건축사의 노션 ⑦ — 관계형(Relation)과 롤업</h1>
-      <p class="post-summary">두 DB를 잇는 연결선 관계형(Relation)과 그 선을 타고 값이 따라오는 롤업(Rollup)을 「두 도면을 잇는 그리드(축선)」로 풀고, 관계형·롤업 만드는 법과 계산 종류, 양방향 관계, 미지안 일정관리의 Project 관계형과 카테고리·프로젝트 마감일 롤업 해부, 회의록 DB 복사용 템플릿, 자주 하는 실수 3가지, 연결 점검 6단계, 프로젝트 허브, 5줄 체크리스트를 정리했습니다. 건축사의 노션 20편 중 7편입니다.</p>
-      <p class="post-meta"><span>약 12분</span><span>미지안 건축사사무소</span></p>
+      <h1 class="post-title">건축사의 노션 ⑦ — 방문일을 옮겨도 계약 마감일은 그대로다</h1>
+
+      <p class="post-meta"><span>약 2분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
-      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">⑥편에 이어 — 관계형과 롤업</a></li><li><a href="#sec2">① 건축사 상황 — 두 도면을 잇는 그리드(축선)</a></li><li><a href="#sec3">② 핵심 기능 — 관계형·롤업과 실무 사례 5가지</a></li><li><a href="#sec4">③ 미지안 노션 화면으로 따라하기 — 일정관리 ↔ 프로젝트 연결 점검</a></li><li><a href="#sec5">④ 복사용 템플릿 — 내 DB 두 개 잇는 5줄 체크리스트</a></li><li><a href="#sec6">⑤ 체크리스트 — 스스로 확인</a></li><li><a href="#sec7">정리 — 다음 편 ⑧ 예고</a></li></ol></nav>
+
       <div class="post-body">
-        <p>안녕하세요, 미지안 건축사사무소입니다.</p>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-07-relations-rollups/cover.jpg" alt="표지 — 건축사의 노션 ⑦ 관계형(Relation)과 롤업" loading="lazy" decoding="async" /></button><figcaption>표지 — 건축사의 노션 ⑦ 관계형(Relation)과 롤업</figcaption></figure>
+        <p>한 아파트의 점검 일정을 펼친다. 현장에 나가는 날이 있고 보고서를 보내는 날이 있다. 계약서에 적힌 마감일은 두 일에 똑같이 걸린다.</p>
+<h2>마감일이 바뀌면 몇 줄을 고쳐야 할까.</h2>
+<p>일정마다 계약 날짜를 일일이 적어 두면 어느 줄까지 고쳤는지 다시 살펴야 한다. 미지안의 ‘일정관리’에는 ‘Project’라는 칸이 있다. 이 칸을 누르면 그 일을 맡은 프로젝트를 고를 수 있다.</p>
+<p>예를 들어 ‘○○ 현장 1차점검’에서 ‘○○ 아파트 정기점검’을 고른다. 이 일과 그 아파트를 이렇게 짝지어 놓는 기능을 노션은 <strong>관계형</strong>이라고 부른다.</p>
+<p>그 아파트를 고르면 옆 칸에 ‘정기점검’과 ‘2026-12-04’가 보이도록 할 수 있다. 프로젝트에 적어 둔 종류와 마감일을 가져온 것이다. 연결한 표에 있는 값을 이렇게 가져다 보여 주는 기능이 <strong>롤업</strong>이다.</p>
+<h2>두 날짜를 구별해야 하는 이유가 있다.</h2>
+<p>비가 와서 현장에 나가는 날을 옮긴다고 계약서에 쓴 날짜까지 저절로 미뤄지지는 않는다. 현장 방문일은 일정표에서 고친다. 계약 마감일은 프로젝트에서 확인한다.</p>
+<ul><li>연습용 프로젝트를 하나 만든다. 그 아래서 할 일을 두 줄 적고 각각 같은 프로젝트를 고른다.</li><li>두 줄에 프로젝트 마감일을 불러온다. 연습용 프로젝트에서만 마감일을 바꿔 본다.</li><li>두 줄의 마감일은 같이 바뀌고 방문일은 그대로인지 확인한다.</li></ul>
+<p>한 칸이 비었을 때는 날짜를 바로 써 넣기 전에 프로젝트 이름부터 본다. 어느 건물인지 고르지 않았으면 가져올 날짜도 없다.</p><hr /><details class="post-supplement"><summary style="cursor:pointer;padding:.8em 0;font-weight:700">슬라이드 12장과 실습 자료 · 관계형(Relation)과 롤업</summary><nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">⑥편에 이어 — 관계형과 롤업</a></li><li><a href="#sec2">① 건축사 상황 — 두 도면을 잇는 그리드(축선)</a></li><li><a href="#sec3">② 핵심 기능 — 관계형·롤업과 실무 사례 5가지</a></li><li><a href="#sec4">③ 미지안 노션 화면으로 따라하기 — 일정관리 ↔ 프로젝트 연결 점검</a></li><li><a href="#sec5">④ 복사용 템플릿 — 내 DB 두 개 잇는 5줄 체크리스트</a></li><li><a href="#sec6">⑤ 체크리스트 — 스스로 확인</a></li><li><a href="#sec7">정리 — 다음 편 ⑧ 예고</a></li></ol></nav><figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-07-relations-rollups/cover.jpg" alt="표지 — 건축사의 노션 ⑦ 관계형(Relation)과 롤업" loading="lazy" decoding="async" /></button><figcaption>표지 — 건축사의 노션 ⑦ 관계형(Relation)과 롤업</figcaption></figure>
 <h2 id="sec1">⑥편에 이어 — 관계형과 롤업</h2>
 <p><a href="/posts/notion-01-first-setup/">1편</a>에서 계정과 워크스페이스를 나누고, <a href="/posts/notion-02-pages-blocks-tables/">2편</a>에서 페이지를 블록으로 쌓고 표를 골랐고, <a href="/posts/notion-03-templates-and-style/">3편</a>에서 템플릿으로 홈 화면을 꾸미고, <a href="/posts/notion-04-shortcuts-search-history/">4편</a>에서 단축키 20개를 익혔고, <a href="/posts/notion-05-database-basics/">5편</a>에서 첫 업무 DB(행·열·보기)의 뼈대를 세웠고, <a href="/posts/notion-06-views-filters-sorts/">6편</a>에서 보기·필터·정렬을 세웠다면 — 이번 ⑦편은 <strong>DB 두 개를 관계형(Relation)으로 잇고, 롤업(Rollup)으로 프로젝트의 값을 일정 줄에 자동으로 따라오게</strong> 하는 편입니다. <strong>중급 07 / 20</strong>, 2부 중급의 세 번째 편입니다.</p>
 <p><strong>한 편의 공통 순서</strong> — ① 건축사 상황 → ② 핵심 기능 → ③ 미지안 노션 화면으로 따라하기 → ④ 복사용 템플릿 → ⑤ 체크리스트.</p>
@@ -109,10 +116,10 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/notion-07-relations-rollups/slide-12.jpg" alt="슬라이드 12 — 정리 및 다음 편 ⑧ 예고" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리 및 다음 편 ⑧ 예고</figcaption></figure>
 <p>다음 편(⑧)은 <strong>수식·버튼·DB 템플릿 — D-day·날짜 차이·개수 세기, 버튼, 반복 입력 템플릿</strong>입니다.</p>
 <hr />
-<p><em>슬라이드: 미지안건축사사무소 노션 워크스페이스 기준, 제미나이 노트북 제작. Notion은 Notion Labs, Inc.의 상표입니다.</em></p>
+<p><em>슬라이드: 미지안건축사사무소 노션 워크스페이스 기준, 제미나이 노트북 제작. Notion은 Notion Labs, Inc.의 상표입니다.</em></p></details>
       </div>
       <div class="post-tags"><span class="tag">#건축사의 노션</span><span class="tag">#노션</span><span class="tag">#Notion</span><span class="tag">#관계형</span><span class="tag">#Relation</span><span class="tag">#롤업</span><span class="tag">#Rollup</span><span class="tag">#양방향 관계</span><span class="tag">#일정관리</span><span class="tag">#프로젝트</span><span class="tag">#회의록</span><span class="tag">#건축사 사무소</span><span class="tag">#교육 시리즈</span></div>
-      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="notion-07-relations-rollups" data-title="건축사의 노션 ⑦ — 관계형(Relation)과 롤업">
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="notion-07-relations-rollups" data-title="건축사의 노션 ⑦ — 방문일을 옮겨도 계약 마감일은 그대로다">
   <div class="post-react-inner">
     <span class="post-react-views" aria-live="polite">
       <span class="post-react-ico" aria-hidden="true">&#128065;</span>
@@ -126,7 +133,7 @@
     </button>
   </div>
 </section>
-      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="notion-07-relations-rollups" data-title="건축사의 노션 ⑦ — 관계형(Relation)과 롤업">
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="notion-07-relations-rollups" data-title="건축사의 노션 ⑦ — 방문일을 옮겨도 계약 마감일은 그대로다">
   <div class="post-comments-head">
     <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
     <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
@@ -152,8 +159,8 @@
         이 글은 2026. 12. 29. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
       </p>
       <nav class="post-nav" aria-label="다른 글">
-        <a class="postnav-item" href="/posts/notion-06-views-filters-sorts/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 건축사의 노션 ⑥ — 보기·필터·정렬</span></a>
-        <a class="postnav-item" href="/posts/notion-08-formulas-buttons-templates/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; 건축사의 노션 ⑧ — 수식·버튼·DB 템플릿</span></a>
+        <a class="postnav-item" href="/posts/notion-06-views-filters-sorts/"><span class="postnav-label">이전 글</span><span class="postnav-title">&larr; 건축사의 노션 ⑥ — 이번 주 목록에서 사라진 점검 일정</span></a>
+        <a class="postnav-item" href="/posts/notion-08-formulas-buttons-templates/"><span class="postnav-label">다음 글</span><span class="postnav-title">&rarr; 건축사의 노션 ⑧ — ‘12일 남음’은 내일 누가 고칠까</span></a>
       </nav>
       <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
   <div class="ebook-card">

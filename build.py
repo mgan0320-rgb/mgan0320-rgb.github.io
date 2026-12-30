@@ -654,6 +654,7 @@ def parse_post(path):
     # 세부분류: front matter 의 sub_category 값을 쓴다(빌드 때 누락·오타 검사).
     sub_category = meta.get("sub_category", "").strip()
     summary = meta.get("summary", "")
+    story, _, supplement = body.partition("\n<!-- supplement -->\n")
     # 요약문이 본문 첫머리와 같은 말이면(수집 원문 그대로인 경우) 상세 화면에서는 한 번만 보여 준다.
     show_summary = bool(summary) and plain(summary)[:50] not in plain(body)[:800]
 
@@ -689,8 +690,11 @@ def parse_post(path):
         "cover_alt": meta.get("cover_alt", title),
         "featured": meta.get("featured", "").lower() in ("true", "yes", "1"),
         "body": body.strip(),
-        "html": render_markdown(body.strip(), title),
-        "read_time": read_time(body),
+        "html": render_markdown(story.strip(), title),
+        "supplement": render_markdown(supplement.strip(), title),
+        "thumb_alt": meta.get("thumb_alt"),
+        "supplement_title": meta.get("supplement_title", "참고 자료"),
+        "read_time": read_time(story),
         "url": f"{SITE['url']}/posts/{slug}/",
         "path": f"posts/{slug}/index.html",
         "href": f"/posts/{slug}/",
@@ -961,7 +965,7 @@ def thumb_for(post):
 def thumb_html(post, alt=None):
     src = thumb_for(post)
     if src:
-        return f'<img src="{src}" alt="{esc(alt or post["title"])}" loading="lazy" decoding="async">'
+        return f'<img src="{src}" alt="{esc(post.get("thumb_alt") or alt or post["title"])}" loading="lazy" decoding="async">'
     return (
         '<div class="thumb-fallback" aria-hidden="true">'
         f'<span>{esc(post["category"])}</span>'
@@ -1582,7 +1586,19 @@ def page_posts(posts):
                     f'<span class="postnav-title">{arrow} {esc(p["title"])}</span></a>')
 
         tags = "".join(f'<span class="tag">#{esc(t)}</span>' for t in post["tags"])
-        body_html, headings = with_toc(post["html"])
+        if post["supplement"]:
+            # 본문과 자료를 나누되, 종전 목차 주소(#sec1 등)는 자료의 같은 항목을 가리킨다.
+            notes, sections = with_toc(post["supplement"])
+            headings = []
+            body_html = (
+                post["html"]
+                + '<hr /><details class="post-supplement">'
+                + '<summary style="cursor:pointer;padding:.8em 0;font-weight:700">'
+                + esc(post["supplement_title"]) + '</summary>'
+                + toc_html(sections) + notes + '</details>'
+            )
+        else:
+            body_html, headings = with_toc(post["html"])
 
         body = f"""
 <main class="post-main">
@@ -1618,6 +1634,8 @@ def page_posts(posts):
 <script src="/assets/js/site.js?v={JS_VER}" defer></script>
 """
 
+        if post["supplement"]:
+            body = body.replace("\n      \n", "\n\n")
         target = ROOT / "posts" / post["slug"] / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(
