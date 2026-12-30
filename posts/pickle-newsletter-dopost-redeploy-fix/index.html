@@ -44,76 +44,89 @@
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
       <h1 class="post-title">&quot;[피클 실무] 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증 — no-cors의 거짓 성공을 뚫기까지&quot;</h1>
       <p class="post-summary">2026년 12월 24일, 홈페이지 구독 폼은 &quot;확인 메일을 보냈습니다&quot;라고 떴지만 시트에는 행이 없고 메일도 오지 않았습니다. no-cors fetch는 응답을 읽지 못해 실패해도 성공 문구를 띄웁니다. 응답 본문에서 getSheetByName 오류를 찾아내고, 편집기에서 고친 코드가 웹앱 배포에 반영되지 않았다는 원인을 확인한 뒤 새 버전으로 재배포해 시트 기록·확인 메일까지 검증한 기록입니다.</p>
-      <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-meta"><span>약 9분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 증상 — 화면은 성공, 실제는 0건</a></li><li><a href="#sec2">2. 왜 화면은 성공처럼 보이나</a></li><li><a href="#sec3">3. 진짜 오류 잡기 — 응답 본문</a></li><li><a href="#sec4">4. 원인 — 구버전이 응답하고 있었다</a></li><li><a href="#sec5">5. 왜 getActiveSpreadsheet가 null인가</a></li><li><a href="#sec6">6. 해결 — 새 버전 배포 (3클릭)</a></li><li><a href="#sec7">7. 재테스트 — POST가 302로 바뀌었다</a></li><li><a href="#sec8">8. 시트에 행 하나가 생겼다</a></li><li><a href="#sec9">9. 확인 메일 도착 — 16:46:02</a></li><li><a href="#sec10">10. 확인 링크를 누르면 — 구독중</a></li><li><a href="#sec11">11. 숫자로 보면</a></li><li><a href="#sec12">12. 남은 것 — 자동 발송과 저장소 동기화</a></li></ol></nav>
       <div class="post-body">
-        <p>이메일을 넣는다. 동의를 체크한다. 구독 버튼을 누른다. 화면은 밝게 답한다. 확인 메일을 보냈다고. 시트를 열면, 아무 일도 없었다. 그러면 성공은 어디에 적혀 있었던 것인가.</p>
-<p>2026년 12월 24일, 홈페이지에 새 글 알림 뉴스레터 구독란을 붙이고 <strong>직접 구독 신청을 해 봤다</strong>. 화면에는 &quot;확인 메일을 보냈습니다&quot;가 떴다. 그런데 시트에는 행이 하나도 없었고, 메일함에도 아무것도 오지 않았다. 이 글은 그 <strong>보이지 않던 오류를 찾아 고치기까지</strong>의 기록이다.</p>
+        <p>이메일을 넣는다. 동의하는 칸에 표시한다. 구독 단추를 누른다. 화면에 확인 메일을 보냈다는 말이 뜬다. 메일함을 연다. 아무것도 없다. 신청한 사람을 적는 표도 열어 본다. 비어 있다. 화면은 왜 보냈다고 했을까?</p>
+<p>2026년 12월 24일, 홈페이지에 새 글 알림을 받는 칸을 붙였다. 새 글이 나오면 메일로 알려 주는 소식지다. <strong>내가 직접 신청해 보았다.</strong> 화면에는 &quot;확인 메일을 보냈습니다&quot;가 떴다. 그런데 표에는 한 줄도 없었고 메일함에도 아무것도 오지 않았다. 이 글은 <strong>보이지 않던 오류를 찾아 고친</strong> 기록이다.</p>
 <blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-24 뉴스레터 구독 테스트·재테스트 기록(<code>work/monetization-test-20261224/</code>, <code>work/newsletter-retest-20261224/result.md</code>)을 근거로 썼다. 웹앱 주소의 토큰, 시트 ID, 확인 토큰, 신청한 이메일 주소는 <code>○○</code>로 가리거나 빼고 적지 않았다. 시각은 한국시간(KST)이다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/cover.jpg" alt="표지 — 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증" loading="lazy" decoding="async" /></button><figcaption>표지 — 정적 홈페이지 뉴스레터 doPost 오류 진단과 재배포 검증</figcaption></figure>
+<p>제목 끝의 오류 진단만 주황색이다. doPost는 신청을 받는 부분의 이름이다. 신청은 되었다는데 아무것도 오지 않은 까닭을 찾는 글이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-01.jpg" alt="슬라이드 1 — 정적 홈페이지 뉴스레터 doPost 오류 진단" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 정적 홈페이지 뉴스레터 doPost 오류 진단</figcaption></figure>
+<p>제목 아래 작은 글씨를 보자. 거짓 성공에서 다시 해 본 성공까지라고 적혀 있다. 처음에는 화면만 성공이었고, 끝에는 메일이 정말 왔다. 오른쪽 아래가 그날의 날짜다.</p>
 <h2 id="sec1">1. 증상 — 화면은 성공, 실제는 0건</h2>
-<p>그날 오후, 구독란에 이메일을 넣고 개인정보 동의를 체크한 뒤 「구독하기」를 눌렀다. 화면은 이렇게 답했다.</p>
+<p>그날 오후, 이메일을 넣고 개인정보 동의에 표시한 뒤 「구독하기」를 눌렀다. 화면은 이렇게 답했다.</p>
 <blockquote><p>&quot;확인 메일을 보냈습니다. 메일의 [구독 확인] 버튼을 누르면 구독이 완료됩니다. (스팸함도 확인해 주세요)&quot;</p></blockquote>
-<p>그런데 세 곳을 확인해 보니 아무 일도 일어나지 않았다.</p>
+<p>그런데 세 곳을 열어 보니 아무 일도 없었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>확인한 곳</th><th>결과</th></tr></thead><tbody><tr><td>시트 <code>구독자</code> 탭</td><td>머리줄 1행뿐 — 0명</td></tr><tr><td>받은편지함</td><td>확인 메일 0통</td></tr><tr><td>스팸함</td><td>0통</td></tr></tbody></table></div>
-<p><strong>화면의 성공 문구는 성공의 근거가 아니었다.</strong></p>
+<p><strong>화면에 성공했다고 떠도 정말 성공한 것은 아니었다.</strong></p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-02.jpg" alt="슬라이드 2 — 증상: 화면은 성공, 실제는 0건" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 증상: 화면은 성공, 실제는 0건</figcaption></figure>
+<p>첫 줄의 주황 칸에는 메일을 보냈다고 되어 있다. 그 아래 두 줄은 다르다. 표는 비어 있고 메일은 0통이다. 한 화면 안에서 말이 서로 맞지 않는다.</p>
 <h2 id="sec2">2. 왜 화면은 성공처럼 보이나</h2>
-<p>원인은 구독 스크립트가 서버로 요청을 보내는 방식에 있었다. 브라우저에서 Apps Script 웹앱으로 요청을 보낼 때는 <strong><code>fetch(api, { method: 'POST', mode: 'no-cors' })</code></strong> 를 쓴다. 교차 출처라서 응답을 읽을 수 없기 때문이다.</p>
-<ul><li><code>no-cors</code>에서 브라우저는 <strong>응답 본문을 읽지 못한다</strong></li><li>그런데도 <code>fetch</code>는 <strong>성공·실패와 무관하게 <code>then()</code>으로</strong> 넘어간다</li><li><code>catch()</code>는 <strong>네트워크 자체가 끊겼을 때만</strong> 불린다</li></ul>
-<p>그래서 서버가 오류를 내도 화면에는 <code>then()</code> 안의 문구가 뜬다. &quot;확인 메일을 보냈습니다&quot;는 <strong>보냈다는 뜻이 아니라, 요청을 보내 봤다는 뜻</strong>이었다.</p>
+<p>왜 이런 말이 떴을까? 홈페이지는 신청을 받으면 구글의 Apps Script라는 프로그램에 보낸다. 표에 적고 메일을 보내는 일은 그 프로그램이 한다. 보낼 때 <strong><code>fetch(api, { method: 'POST', mode: 'no-cors' })</code></strong> 를 쓴다. 홈페이지와 프로그램의 주소가 서로 달라서, 돌아온 답을 읽을 수 없기 때문이다.</p>
+<ul><li><code>no-cors</code>로 보내면 브라우저는 <strong>돌아온 답을 읽지 못한다</strong></li><li>그런데도 <code>fetch</code>는 <strong>성공했든 실패했든 <code>then()</code>으로</strong> 넘어간다. <code>then()</code>은 다음에 할 일을 적은 곳이다</li><li>실패했을 때 할 일을 적은 <code>catch()</code>는 <strong>인터넷이 끊겼을 때만</strong> 불린다</li></ul>
+<p>그래서 저쪽에서 오류가 나도 화면에는 <code>then()</code> 안에 적어 둔 말이 뜬다. &quot;확인 메일을 보냈습니다&quot;는 <strong>메일을 보냈다는 뜻이 아니었다. 신청을 보내 보았다는 뜻</strong>이었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-03.jpg" alt="슬라이드 3 — 왜 화면은 성공처럼 보이나" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 왜 화면은 성공처럼 보이나</figcaption></figure>
+<p>왼쪽부터 세 상자를 따라간다. 답을 읽지 못한 채 보내고, 무조건 다음으로 넘어가고, 보냈다는 말을 띄운다. 끝의 주황 상자가 내가 본 거짓 성공이다.</p>
 <h2 id="sec3">3. 진짜 오류 잡기 — 응답 본문</h2>
-<p>화면 문구로는 알 수 없으니, 서버의 <strong>응답 본문을 직접</strong> 읽었다. 구독 처리에는 같은 주소로 10분에 한 번만 접수하는 캐시(<code>sub:이메일</code>, 600초)가 있어서, 첫 신청이 캐시에 걸린 뒤 <strong>16:03:53에 다시 보낸 POST</strong>에서 응답 본문을 받았다.</p>
-<p>응답은 이랬다.</p>
+<p>화면만 보아서는 알 수 없었다. 그래서 <strong>돌아온 답을 직접</strong> 읽었다. 이 프로그램은 같은 주소를 10분에 한 번만 받는다. 방금 온 주소를 600초 동안 <code>sub:이메일</code>이라는 이름으로 기억해 두기 때문이다. 첫 신청이 여기에 걸렸다. 그래서 <strong>16:03:53에 다시 보내고(POST)</strong> 답을 받았다.</p>
+<p>답은 이랬다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>HTTP 상태</td><td>200</td></tr><tr><td>페이지 제목</td><td>Error</td></tr><tr><td>오류</td><td><code>TypeError: Cannot read properties of null (reading 'getSheetByName') (line 219)</code></td></tr></tbody></table></div>
-<p>오류는 홈페이지가 아니라 <strong>Apps Script 서버 쪽</strong>에서 나고 있었다. <code>HTTP 200</code>이라는 숫자에 속으면 안 된다. Apps Script는 오류 페이지도 200으로 돌려준다.</p>
+<p>오류는 홈페이지가 아니라 <strong>구글의 Apps Script 쪽</strong>에서 나고 있었다. <code>HTTP 200</code>은 보통 잘되었다는 숫자다. 하지만 이 숫자에 속으면 안 된다. Apps Script는 오류 화면도 200으로 돌려준다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-04.jpg" alt="슬라이드 4 — 진짜 오류 잡기: 응답 본문" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 진짜 오류 잡기: 응답 본문</figcaption></figure>
+<p>검은 상자가 돌아온 답이다. 위쪽 주황 표시에는 200과 Error가 함께 있다. 아래의 null은 표를 찾지 못했다는 뜻이다. 표가 없으니 탭도 열 수 없었다.</p>
 <h2 id="sec4">4. 원인 — 구버전이 응답하고 있었다</h2>
-<p>코드를 보면 이유가 분명했다.</p>
-<ul><li><strong>12-21</strong> 편집기에서 시트를 직접 여는 방식(<code>SHEET_ID</code> 상수 + <code>SpreadsheetApp.openById(SHEET_ID)</code>)으로 고쳤다</li><li>그 상태에서 편집기에서 돌린 <code>setup</code>·<code>testSendToMe</code>는 <strong>성공</strong>했다</li><li>그러나 <strong>웹앱 배포(<code>/exec</code>)는 12-18 버전 그대로</strong>였다 — 신청자 POST는 구버전 코드(컨테이너 시트를 여는 <code>getActiveSpreadsheet()</code>)를 타고 있었다</li></ul>
-<p><strong>편집기 저장과 웹앱 배포는 다른 단계다.</strong> 편집기에서 고친 코드는 편집기에서 실행하면 새 코드로, 방문자의 요청은 <strong>배포된 버전</strong>으로 실행된다.</p>
+<p>코드는 컴퓨터에게 시키는 말이다. 코드를 보니 까닭을 알 수 있었다.</p>
+<ul><li><strong>12-21</strong>에 편집기에서 코드를 고쳤다. 표를 직접 여는 방법(<code>SHEET_ID</code> 상수 + <code>SpreadsheetApp.openById(SHEET_ID)</code>)으로 바꾸었다</li><li>편집기에서 <code>setup</code>과 <code>testSendToMe</code>를 돌려 보니 <strong>성공</strong>했다</li><li>그런데 <strong>사람들이 쓰는 주소(<code>/exec</code>)에는 12-18에 단 옛 코드가 그대로</strong> 있었다. 신청은 옛 코드(표를 여는 <code>getActiveSpreadsheet()</code>)로 갔다</li></ul>
+<p><strong>저장하는 것과 바꿔 다는 것은 다른 일이다.</strong> 편집기에서 돌리면 고친 코드가 돈다. 하지만 홈페이지에 온 사람의 신청은 <strong>밖에 달아 둔 코드</strong>가 받는다. 이렇게 밖에 다는 일을 배포라고 한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-05.jpg" alt="슬라이드 5 — 원인: 구버전이 응답하고 있었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 원인: 구버전이 응답하고 있었다</figcaption></figure>
+<p>가운데 칸은 12-21에 고친 편집기이고 오른쪽 주황 칸은 12-18에 단 옛 코드다. 편집기는 성공인데 신청은 오류다. 고친 것이 밖으로 나가지 않았기 때문이다.</p>
 <h2 id="sec5">5. 왜 getActiveSpreadsheet가 null인가</h2>
-<p><code>SpreadsheetApp.getActiveSpreadsheet()</code>는 <strong>시트에 붙어 있는(컨테이너 결합) 스크립트</strong>에서만 시트를 돌려준다. 시트 바깥에서 만든 독립 스크립트에는 붙어 있는 시트가 없으므로 <strong><code>null</code></strong>이 된다. 그 위에서 <code>getSheetByName</code>을 부르면, 그제야 오류가 나는 것이다.</p>
-<ul><li>독립 스크립트 → <code>getActiveSpreadsheet()</code> → <code>null</code></li><li><code>openById(SHEET_ID)</code> → 시트 ID로 <strong>직접 연다</strong></li><li>구독자 명단 시트 ID는 편집기 코드에는 들어 있었지만, <strong>배포 버전에는 없었다</strong></li></ul>
-<p>그래서 코드만 고쳐서는 부족했고, <strong>배포 버전을 새로 만들어야</strong> 했다.</p>
+<p>옛 코드는 왜 표를 열지 못했을까? <code>SpreadsheetApp.getActiveSpreadsheet()</code>는 <strong>내가 붙어 있는 표를 열라</strong>는 말이다. 표에 붙여 만든 프로그램만 쓸 수 있다. 우리 프로그램은 표 바깥에 따로 만들었다. 붙어 있는 표가 없으니 <strong><code>null</code></strong>, 곧 '없음'이 나온다. 없는 것에서 <code>getSheetByName</code>으로 탭을 찾으라고 하니 오류가 났다.</p>
+<ul><li>따로 만든 프로그램 → <code>getActiveSpreadsheet()</code> → <code>null</code></li><li><code>openById(SHEET_ID)</code> → 표의 번호로 <strong>직접 연다</strong></li><li>신청한 사람을 적는 표의 번호는 편집기 코드에는 있었다. <strong>밖에 단 코드에는 없었다</strong></li></ul>
+<p>그래서 코드만 고쳐서는 모자랐다. <strong>고친 코드를 새로 달아야</strong> 했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-06.jpg" alt="슬라이드 6 — 왜 getActiveSpreadsheet가 null인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 왜 getActiveSpreadsheet가 null인가</figcaption></figure>
+<p>왼쪽에서는 프로그램과 표를 잇는 선이 끊겨 있다. 오른쪽에서는 표의 번호를 보고 선이 이어진다. 번호를 알려 주면 떨어져 있는 표도 열 수 있다.</p>
 <h2 id="sec6">6. 해결 — 새 버전 배포 (3클릭)</h2>
-<p>고치는 방법은 편집기가 아니라 <strong>배포 관리</strong>에서 이뤄졌다.</p>
+<p>고칠 곳은 편집기가 아니라 <strong>배포 관리</strong>였다.</p>
 <ol><li>Apps Script 프로젝트를 연다</li><li><strong>배포 → 배포 관리 → 연필(수정) 아이콘</strong></li><li><strong>버전: 새 버전</strong> 선택 → <strong>배포</strong></li></ol>
-<p>이때 <strong>기존 <code>/exec</code> 주소는 그대로 유지</strong>된다. 홈페이지에 박아 둔 주소를 바꿀 필요가 없다. 코드는 이미 새 코드였으니, 버전만 올려 주면 끝이다.</p>
+<p>이렇게 하면 <strong>전에 쓰던 <code>/exec</code> 주소가 그대로 남는다.</strong> 홈페이지에 적어 둔 주소를 바꾸지 않아도 된다. 코드는 이미 고쳐 두었으니 새 버전으로 올리기만 하면 된다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-07.jpg" alt="슬라이드 7 — 해결: 새 버전 배포 (3클릭)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 해결: 새 버전 배포 (3클릭)</figcaption></figure>
+<p>큰 숫자 1, 2, 3을 차례로 누른다. 배포 관리를 열고, 연필을 누르고, 새 버전을 고른다. 셋째 주황 상자가 빠뜨렸던 일이다.</p>
 <h2 id="sec7">7. 재테스트 — POST가 302로 바뀌었다</h2>
-<p>새 버전 배포 뒤, <strong>16:46:00</strong>에 구독 요청을 다시 보냈다. 이번에는 응답 모양이 완전히 달랐다.</p>
+<p>새 버전을 단 뒤 <strong>16:46:00</strong>에 다시 신청했다. 이번에는 답이 달랐다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>이전</th><th>이후</th></tr></thead><tbody><tr><td>요청</td><td><code>action=subscribe</code>, <code>email</code>, <code>website</code>, <code>page</code> (form-urlencoded)</td><td>같음</td></tr><tr><td>응답</td><td>HTTP 200 · Error 페이지</td><td><strong>HTTP 302</strong> → <code>script.googleusercontent.com/macros/echo…</code></td></tr></tbody></table></div>
-<p>정상 실행되면 Apps Script가 ContentService 출력을 돌려주기 위해 리다이렉트를 보낸다. <strong>302는 정상 실행의 신호</strong>였고, <code>getSheetByName</code> 오류는 다시 나오지 않았다. 웹앱의 GET 상태 확인(<strong>16:47:11</strong>)도 HTTP 200, &quot;미지안 건축사사무소 새 글 알림 웹앱이 동작 중입니다.&quot;였다.</p>
+<p>302는 다른 주소로 가 보라는 숫자다. Apps Script는 일을 잘 마치면 결과를 다른 주소에 두고 그리로 보낸다. 그래서 <strong>302는 잘 돌았다는 신호</strong>였다. <code>getSheetByName</code> 오류는 다시 나오지 않았다. 프로그램 주소를 그냥 열어 보기도 했다(GET, <strong>16:47:11</strong>). HTTP 200과 함께 &quot;미지안 건축사사무소 새 글 알림 웹앱이 동작 중입니다.&quot;가 나왔다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-08.jpg" alt="슬라이드 8 — 재테스트: POST가 302로 바뀌었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 재테스트: POST가 302로 바뀌었다</figcaption></figure>
+<p>맨 아랫줄의 주황 글씨가 302다. 보낸 내용은 위 두 줄처럼 전과 같다. 답만 바뀌었다. 밖에 단 코드가 새것이 되었기 때문이다.</p>
 <h2 id="sec8">8. 시트에 행 하나가 생겼다</h2>
-<p>가장 중요한 확인은 시트였다. <code>구독자</code> 탭을 다시 읽으니 <strong>머리줄 아래에 행 하나</strong>가 새로 생겼다.</p>
+<p>가장 중요한 것은 표였다. <code>구독자</code> 탭을 다시 열었다. <strong>제목 줄 아래에 한 줄</strong>이 새로 생겨 있었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>열</th><th>값</th></tr></thead><tbody><tr><td>이메일</td><td>○○ (테스트로 신청한 주소)</td></tr><tr><td>상태</td><td><strong>확인 대기</strong></td></tr><tr><td>신청일</td><td>2026. 12. 24 오후 4:46:03</td></tr><tr><td>확인일</td><td>(비어 있음)</td></tr><tr><td>토큰</td><td>○○</td></tr><tr><td>신청 페이지</td><td><code>/</code></td></tr></tbody></table></div>
-<p>열 구성은 <code>이메일 · 상태 · 신청일 · 확인일 · 토큰 · 신청 페이지</code> 여섯 개다. 토큰은 확인 링크에 쓰이는 값이라 이 글에는 싣지 않았다.</p>
+<p>표의 칸은 <code>이메일 · 상태 · 신청일 · 확인일 · 토큰 · 신청 페이지</code> 여섯 개다. 토큰은 확인 메일의 링크에 붙는 비밀 글자다. 그래서 이 글에는 적지 않았다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-09.jpg" alt="슬라이드 9 — 시트에 행 하나가 생겼다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 시트에 행 하나가 생겼다</figcaption></figure>
+<p>표의 2번 줄에 글자가 생겼다. 상태는 주황색으로 확인 대기다. 토큰은 ○○로 가렸다. 그림에는 칸이 네 개만 있지만 실제 표는 여섯 칸이다.</p>
 <h2 id="sec9">9. 확인 메일 도착 — 16:46:02</h2>
-<p>시트 기록과 <strong>같은 초</strong>에 확인 메일이 도착했다.</p>
+<p>확인 메일도 <strong>거의 같은 때</strong>에 왔다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>제목</td><td>[미지안 건축사사무소] 새 글 알림 구독 확인</td></tr><tr><td>발신</td><td>&quot;미지안 건축사사무소&quot;</td></tr><tr><td>시각</td><td>2026-12-24 16:46:02 KST</td></tr><tr><td>위치</td><td>받은편지함 (스팸 아님)</td></tr><tr><td>본문</td><td>&quot;새 글 알림 구독을 확인해 주세요&quot; + [구독 확인] 버튼</td></tr><tr><td>링크</td><td>같은 웹앱 주소 <code>?action=confirm&amp;token=○○</code></td></tr></tbody></table></div>
-<p>메일에는 수신 거부 링크가 없다. 수신 거부는 매일 요약 메일 하단에만 붙는 설계다. 확인 메일에는 <strong>구독 확인 버튼 하나</strong>만 둔다.</p>
+<p>이 메일에는 그만 받겠다는 링크가 없다. 그 링크는 매일 보내는 소식 메일의 맨 아래에만 붙인다. 확인 메일에는 <strong>구독 확인 단추 하나</strong>만 두었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-10.jpg" alt="슬라이드 10 — 확인 메일 도착: 16:46:02" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 확인 메일 도착: 16:46:02</figcaption></figure>
+<p>도착한 메일의 모습이다. 가운데 주황 단추가 구독 확인이다. 오른쪽에는 단추를 누르면 가는 주소가 있고, 비밀 글자는 ○○로 가려져 있다.</p>
 <h2 id="sec10">10. 확인 링크를 누르면 — 구독중</h2>
-<p>메일의 [구독 확인] 버튼을 누르자 시트의 상태가 바뀌었다.</p>
+<p>메일의 [구독 확인] 단추를 눌렀다. 표에 적힌 상태가 바뀌었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>상태</th><th>확인일</th></tr></thead><tbody><tr><td>확인 대기 → <strong>구독중</strong></td><td>2026. 12. 24</td></tr></tbody></table></div>
-<p>이 구조는 <strong>이중 확인</strong>이다. 신청만으로는 구독이 되지 않고, 메일의 확인 링크를 눌러야 <code>구독중</code>이 된다. 남의 이메일 주소로 함부로 구독시킬 수 없게 하는 장치다. 같은 주소로 다시 신청하면 <strong>10분 캐시</strong>에 걸려 한 번만 처리된다.</p>
+<p>왜 두 번 확인할까? 남의 이메일 주소를 함부로 넣는 것을 막으려는 것이다. 신청만 해서는 받을 수 없다. 메일을 받은 사람이 링크를 눌러야 <code>구독중</code>이 된다. 같은 주소로 다시 신청해도 <strong>10분 안에는</strong> 한 번만 받는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-11.jpg" alt="슬라이드 11 — 확인 링크를 누르면: 구독중" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 확인 링크를 누르면: 구독중</figcaption></figure>
+<p>위의 확인 대기에서 화살표가 내려와 주황색 구독중이 된다. 메일의 링크를 눌렀을 때 바뀌는 것이다. 맨 아래에서는 상태와 확인일 두 칸만 주황색이다.</p>
 <h2 id="sec11">11. 숫자로 보면</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>오류 응답을 잡은 시각</td><td>16:03:53</td></tr><tr><td>재테스트 POST</td><td>16:46:00 (HTTP 302)</td></tr><tr><td>시트 기록</td><td>16:46:03 (확인 대기)</td></tr><tr><td>확인 메일</td><td>16:46:02</td></tr><tr><td>구독중 전환</td><td>2026-12-24</td></tr><tr><td>같은 주소 재신청 캐시</td><td>10분 (600초)</td></tr></tbody></table></div>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-12.jpg" alt="슬라이드 12 — 남은 것: 자동 발송과 저장소 동기화" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 남은 것: 자동 발송과 저장소 동기화</figcaption></figure>
 <h2 id="sec12">12. 남은 것 — 자동 발송과 저장소 동기화</h2>
-<ul><li><strong>매일 09:00 자동 발송 트리거</strong> — <code>checkNewPosts</code>가 등록됐는지는 아직 확인하지 못했다. 첫 자동 메일이 오는지 지켜본다.</li><li><strong>저장소 동기화</strong> — 저장소의 <code>tools/newsletter/Code.gs</code>가 12-18 구버전(<code>getActiveSpreadsheet</code>)이었다. 12-24에 <code>SHEET_ID</code>·<code>openById</code> 전환만 반영하고, &quot;웹앱 재배포 검증 완료 · 실제 배포본 전체와 추후 대조 권장&quot;이라는 주석을 남겼다. 실제 배포본 전체와는 추후 한 번 더 대조할 예정이다.</li><li><strong>no-cors 문구는 성공의 근거로 쓰지 않는다</strong> — 이번에 얻은 가장 큰 교훈이다. 화면 문구 대신 <strong>시트 행·메일 도착·리다이렉트</strong>로 확인한다.</li></ul>
-<p>정적 홈페이지에서 폼 하나가 동작하는지는 <strong>화면이 아니라 뒤쪽 기록</strong>으로 확인해야 한다. 그 차이를 확인하는 데 걸린 시간은 한 시간 남짓이었다. 고친 것은 코드 한 줄과 <strong>배포 버전 하나</strong>였다.</p>
+<ul><li><strong>매일 09:00에 저절로 보내는 일</strong>: <code>checkNewPosts</code>가 정한 시간에 돌도록 걸려 있는지는 아직 확인하지 못했다. 첫 메일이 오는지 지켜본다.</li><li><strong>저장소의 코드 맞추기</strong>: 코드를 모아 둔 저장소의 <code>tools/newsletter/Code.gs</code>는 12-18에 쓰던 옛 코드(<code>getActiveSpreadsheet</code>)였다. 12-24에 <code>SHEET_ID</code>·<code>openById</code>로 바꾼 부분만 옮겨 적었다. &quot;웹앱 재배포 검증 완료 · 실제 배포본 전체와 추후 대조 권장&quot;이라는 말도 적어 두었다. 밖에 단 코드 전체와는 나중에 한 번 더 견준다.</li><li><strong>no-cors로 보냈을 때 뜨는 말은 믿지 않는다</strong>: 이번에 배운 가장 큰 것이다. 화면의 말 대신 <strong>표에 생긴 줄, 도착한 메일, 302라는 답</strong>을 본다.</li></ul>
+<p>신청 칸 하나가 잘 되는지는 <strong>화면이 아니라 표와 메일함</strong>을 열어 보아야 안다. 찾아서 고치는 데 한 시간 남짓 걸렸다. 고친 것은 코드 한 줄과 <strong>새로 단 버전 하나</strong>였다. 이제 단추를 누르면 메일이 정말 온다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-newsletter-dopost-redeploy-fix/slide-12.jpg" alt="슬라이드 12 — 남은 것: 자동 발송과 저장소 동기화" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 남은 것: 자동 발송과 저장소 동기화</figcaption></figure>
+<p>큰 숫자 세 개를 보자. 0은 화면의 말을 믿지 않겠다는 뜻이다. 3은 새 버전을 다는 데 누른 수다. 09:00은 저절로 메일을 보낼 시각인데 아직 확인하지 못했다.</p>
       </div>
       <nav class="post-nav" aria-label="다른 글">
         <a class="postnav-item is-prev" href="/posts/pickle-ai-side-hustle-factcheck/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">&quot;[피클 실무] '하루 5분·월 수천만 원 AI 부업' 팩트체크 — 영상 속 세 가지 착시와 진짜 자동화 전략&quot;</span></span></a>
