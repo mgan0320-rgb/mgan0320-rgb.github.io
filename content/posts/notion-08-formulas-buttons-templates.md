@@ -2,6 +2,7 @@
 title: 건축사의 노션 ⑧ — ‘12일 남음’은 내일 누가 고칠까
 thumb_alt: 건축사의 노션 ⑧ — 수식·버튼·DB 템플릿
 supplement_title: 슬라이드 12장과 실습 자료 · 수식·버튼·DB 템플릿
+supplement_open: 1
 date: 2026-12-29
 category: AI·자동화
 sub_category: 노션 20편
@@ -13,6 +14,8 @@ slug: notion-08-formulas-buttons-templates
 ---
 
 마감까지 12일 남았다. 일정표에 ‘12일 남음’이라고 적는다. 내일 아침에 다시 연다. 여전히 12일이라고 쓰여 있다. 하루가 지났는데 글자는 그대로다.
+
+![표지 — 건축사의 노션 ⑧ 수식·버튼·DB 템플릿](assets/posts/notion-08-formulas-buttons-templates/cover.jpg)
 
 ## 매일 바뀌는 숫자를 누가 고칠까.
 
@@ -36,8 +39,6 @@ slug: notion-08-formulas-buttons-templates
 
 <!-- supplement -->
 
-![표지 — 건축사의 노션 ⑧ 수식·버튼·DB 템플릿](assets/posts/notion-08-formulas-buttons-templates/cover.jpg)
-
 ## ⑦편에 이어 — 수식·버튼·DB 템플릿
 
 [1편](/posts/notion-01-first-setup/)에서 방을 나눴다. [2편](/posts/notion-02-pages-blocks-tables/)에서 블록을 쌓고 표를 골랐다. [3편](/posts/notion-03-templates-and-style/)에서 홈 화면을 꾸몄다. [4편](/posts/notion-04-shortcuts-search-history/)에서 단축키 20개를 익혔다. [5편](/posts/notion-05-database-basics/)에서 첫 업무 DB를 만들었다. [6편](/posts/notion-06-views-filters-sorts/)에서 여러 모양으로 보았다. [7편](/posts/notion-07-relations-rollups/)에서 두 DB를 이었다. ⑧편에서는 **수식(Formula)에게 계산을 맡긴다. 버튼(Button)과 DB 템플릿(Database template)으로 되풀이해 적는 일을 줄인다**. **중급 08 / 20**, 2부 중급의 네 번째이자 마지막 편이다.
@@ -54,6 +55,8 @@ slug: notion-08-formulas-buttons-templates
 
 ![슬라이드 2 — 자동 치수선 · 결재 도장 · 표준 양식: 수식은 계산, 버튼은 동작, 템플릿은 틀](assets/posts/notion-08-formulas-buttons-templates/slide-02.jpg)
 
+도구 세 개가 나란히 있다. 왼쪽은 자다. 길이가 바뀌면 숫자도 저절로 바뀐다. 이것이 수식이다. 가운데는 결재 도장이다. 한 번 찍으면 다음 일이 이어진다. 버튼이다. 오른쪽은 빈칸만 채우면 되는 도면 용지다. 템플릿이다.
+
 - **도면에 견주면 이렇다.** 치수를 글자로 적으면 도면을 고칠 때마다 지우고 다시 쓴다. 치수선(Dimension)으로 넣으면 벽을 옮길 때 숫자가 저절로 바뀐다.
 - **수식(Formula)은 저절로 바뀌는 치수선이다.** `날짜`를 고치면 D-day 숫자를 다시 계산한다. 사람은 날짜만 적는다.
 - **버튼(Button)은 결재 도장이다.** 한 번 찍으면 상태와 날짜와 다음 단계가 한꺼번에 바뀐다.
@@ -68,6 +71,8 @@ slug: notion-08-formulas-buttons-templates
 ### 사례 1 — 수식(Formula) 한눈에: DB 안에 계산기를 심는다
 
 ![슬라이드 3 — 사례 1: 수식(Formula) 한눈에 — DB 안에 계산기를 심는다](assets/posts/notion-08-formulas-buttons-templates/slide-03.jpg)
+
+표 한가운데에 계산기가 들어 있다. 왼쪽 ‘날짜’ 칸의 값이 화살표를 따라 계산기로 들어간다. 오른쪽으로 답이 나온다. 답이 적힌 칸은 손으로 고칠 수 없다. 답을 바꾸려면 왼쪽 날짜를 고친다.
 
 - **수식(Formula)**은 다른 칸의 값으로 계산해서 보여 주는 칸이다. 날짜 칸을 보고 남은 날을 센다. 관계형 칸을 보고 몇 개인지 센다.
 - **만드는 법** — 표 위쪽 슬라이더 아이콘 → `속성 편집(Edit properties)` → `새 속성(New property)` → `수식(Formula)` → 이름을 쓴다 → `수식 편집(Edit formula)`.
@@ -84,6 +89,8 @@ slug: notion-08-formulas-buttons-templates
 
 ![슬라이드 4 — 사례 2: 날짜 수식 4함수 — dateBetween · dateAdd · formatDate · if](assets/posts/notion-08-formulas-buttons-templates/slide-04.jpg)
 
+네 칸에 함수가 하나씩 있다. 줄자는 두 날짜 사이를 잰다. 달력은 10일에서 7일을 더해 17일로 간다. 도장은 긴 날짜를 보기 좋은 모양으로 바꾼다. 두 갈래로 나뉜 관은 맞으면 위로, 아니면 아래로 보낸다.
+
 - **`dateBetween(앞 날짜, 뒤 날짜, "days")`**는 두 날짜가 얼마나 떨어졌는지 센다. 단위는 `years`·`quarters`·`months`·`weeks`·`days`·`hours`·`minutes`다. 공식 예 `dateBetween(now(), parseDate("2022-09-07"), "days")` = 357.
 - **어느 날짜를 앞에 쓰느냐에 따라 +와 -가 바뀐다.** `dateBetween(prop("날짜"), today(), "days")`처럼 마감 날짜를 앞에 쓴다. 아직 남았으면 양수, 지났으면 음수가 나온다.
 - **`today()`**는 오늘 날짜만 본다. **`now()`**는 지금 시각까지 본다. 며칠인지 셀 때는 `today()`를 쓴다. 그래야 하루가 밀리지 않는다.
@@ -99,6 +106,8 @@ slug: notion-08-formulas-buttons-templates
 
 ![슬라이드 5 — 사례 3: D-day 수식 — 마감까지 며칠 남았나](assets/posts/notion-08-formulas-buttons-templates/slide-05.jpg)
 
+신호등에 불이 네 개 있다. 완료, 지남, 임박, 여유다. 아래 긴 선의 깃발이 마감일이다. 오늘과 마감일 사이가 7일 안으로 들어오면 ‘임박’에 불이 켜진다. 오른쪽 상자는 이 신호등을 만드는 식이다.
+
 - **가장 많이 쓰는 한 줄** — `if(empty(prop("날짜")), "", dateBetween(prop("날짜"), today(), "days"))` → 결과 `-3` · `0` · `12`.
 - **‘D-12’처럼 보이게** — `if(empty(prop("날짜")), "", "D-" + format(dateBetween(prop("날짜"), today(), "days")))` → `D-12`. 지난 날은 `D--3`으로 나온다. 그래서 아래 신호등과 함께 쓴다.
 - **신호등 만들기(D-7)** — `ifs(empty(prop("날짜")), "", prop("진행상태") == "완료", "완료", dateBetween(prop("날짜"), today(), "days") < 0, "지남", dateBetween(prop("날짜"), today(), "days") <= 7, "임박", "여유")` → `완료` · `지남` · `임박` · `여유` 네 가지로 나온다.
@@ -111,6 +120,8 @@ slug: notion-08-formulas-buttons-templates
 ### 사례 4 — 개수 세기 수식: length · filter · empty
 
 ![슬라이드 6 — 사례 4: 개수 세기 수식 — length · filter · empty](assets/posts/notion-08-formulas-buttons-templates/slide-06.jpg)
+
+6층 건물이다. 한 층이 할 일 하나다. 3층과 4층은 끝난 일이라 어둡게 칠했다. 모든 층을 세면 6이다. 끝난 층을 빼고 세면 4다. 맨 아래 돋보기는 빈칸이 있는지 살펴보는 함수다.
 
 - **`length()`**는 글자 수나 목록의 개수를 센다. 공식 예 `Tasks.length()` = 연결된 과제 수, `length(Upvoted by)` = 투표 수.
 - **몇 사람인지 센다.** `prop("작업자").length()` → `일정관리` 한 줄에 적힌 작업자 수.
@@ -125,6 +136,8 @@ slug: notion-08-formulas-buttons-templates
 ### 사례 5 — 버튼(Button): 한 번 누르면 여러 칸이 한꺼번에 바뀐다
 
 ![슬라이드 7 — 사례 5: 버튼(Button) — 한 번 누르면 여러 칸이 한꺼번에 바뀐다](assets/posts/notion-08-formulas-buttons-templates/slide-07.jpg)
+
+큰 도장을 한 번 찍는다. 화살표가 세 개 뻗어 나온다. 진행상태는 ‘완료’가 된다. 날짜는 오늘이 된다. 일정 분류는 ‘현장’이 된다. 세 칸을 하나씩 고치던 일을 한 번에 끝낸다.
 
 - **버튼은 두 가지다.** 페이지에 놓는 버튼이 있다(`/` → `Button`). DB의 줄마다 붙는 버튼이 있다(표 위쪽 슬라이더 → `속성 편집` → `새 속성` → `Button`).
 - **DB 버튼 만드는 법** — 속성 추가 → `Button` → 버튼 이름을 쓴다(예 `완료 처리`) → `Edit automation` → `New action` → 할 일을 고른다 → `Save`.
@@ -141,6 +154,8 @@ slug: notion-08-formulas-buttons-templates
 
 ![슬라이드 8 — 사례 6: DB 템플릿(Database template) — 반복 입력을 없앤다](assets/posts/notion-08-formulas-buttons-templates/slide-08.jpg)
 
+구멍 뚫린 모양자를 종이 위에 댄다. 제목 자리, 참석자 자리, 할 일 자리가 한꺼번에 찍힌다. 점선 동그라미는 비워 둔 자리다. 어느 프로젝트인지는 회의마다 다르다. 그래서 사람이 그때 고른다.
+
 - **DB 템플릿**은 새 페이지를 열 때 꺼내 쓰는 빈 양식이다. 회의록·점검 기록·주간 보고처럼 늘 같은 순서로 쓰는 글에 쓴다.
 - **만드는 법** — DB 오른쪽 위 `New` 옆 화살표 → `+ New template` → 제목과 본문을 쓰고 칸에 미리 넣을 값을 정한다.
 - **쓰는 법** — `New` 오른쪽 화살표에서 템플릿을 고른다 → 제목만 바꿔 쓴다. 새 페이지의 회색 메뉴에서도 고를 수 있다.
@@ -156,6 +171,8 @@ slug: notion-08-formulas-buttons-templates
 
 ![슬라이드 9 — 수식·버튼·템플릿 만들 때 자주 하는 실수 3가지](assets/posts/notion-08-formulas-buttons-templates/slide-09.jpg)
 
+집 바닥 그림에 보라색으로 세 곳을 표시했다. 왼쪽은 칸 이름을 틀리게 적은 곳이다. 아래쪽 벽은 빈칸을 생각하지 않아 금이 갔다. 오른쪽 모서리에는 도면이 한 프로젝트에만 잔뜩 묶여 있다. 틀에 프로젝트를 미리 적어 두면 이렇게 된다.
+
 - **실수 ① 칸 이름을 틀리게 쓴다.** 수식의 `prop("날짜")`는 실제 칸 이름과 글자까지 같아야 한다. `prop("이름")`처럼 다르게 쓰면 안 된다. 칸 이름을 바꿨으면 수식에서 다시 고른다.
 - **실수 ② 빈칸을 생각하지 않는다.** 날짜가 비어 있으면 `dateBetween`이 빈 값이나 이상한 값을 낸다. `empty(prop("날짜"))`부터 본다.
 - **실수 ③ 양식에 프로젝트를 채워 둔다.** `Project`를 미리 넣으면 모든 회의록이 같은 프로젝트에 붙는다. 비워 둔다.
@@ -168,11 +185,13 @@ slug: notion-08-formulas-buttons-templates
 
 ## ③ 미지안 노션 화면으로 따라하기 — 일정관리·Project에 수식 네 칸·버튼·템플릿
 
+![슬라이드 10 — 미지안 노션 화면으로 따라하기: 일정관리·Project에 수식 네 칸·버튼·템플릿](assets/posts/notion-08-formulas-buttons-templates/slide-10.jpg)
+
+왼쪽 방은 일정관리, 오른쪽 방은 프로젝트다. 방 안에 우리가 실제로 쓰는 칸 이름이 적혀 있다. 보라색 번호표 다섯 개가 새로 넣을 자리다. ①은 날짜 옆, ②는 진행상태 옆이다. 번호를 따라 하나씩 넣는다.
+
 먼저 두 DB에 어떤 칸이 있는지 본다(2026-12-29 기준). `일정관리` = 제목 `To-do list` · `날짜`(날짜) · `진행상태`(상태: 시작 전·진행 중·완료) · `일정 분류`(선택) · `작업자`(다중선택) · `Project`(관계형) · `카테고리`(롤업) · `프로젝트 마감일`(롤업, 프로젝트 `진행기간(계약기간)`의 최근 날짜) / `Project` = `Project`(제목) · `진행기간(계약기간)`(날짜) · `상태`(상태) · `단계`(선택) · `To-do list`(관계형, 일정관리와 짝).
 
 **미지안의 두 DB에는 아직 수식도 버튼도 템플릿도 없다. 슬라이드 10장의 수식 네 칸·버튼·템플릿은 지금 있는 칸 이름으로 새로 짜 본 예다.** 지금 있는 것은 ⑦편에서 본 관계형 `Project`와 롤업 `카테고리`·`프로젝트 마감일`이다.
-
-![슬라이드 10 — 미지안 노션 화면으로 따라하기: 일정관리·Project에 수식 네 칸·버튼·템플릿](assets/posts/notion-08-formulas-buttons-templates/slide-10.jpg)
 
 | 칸 | 어디에 | 수식·설정 | 재료가 되는 실제 속성 |
 | --- | --- | --- | --- |
@@ -194,6 +213,10 @@ slug: notion-08-formulas-buttons-templates
 
 ## ④ 복사용 템플릿 — 내 DB에 D-day·버튼·템플릿 다는 5줄 체크리스트
 
+![슬라이드 11 — 복사용 템플릿: 내 DB에 D-day·버튼·템플릿 다는 5줄 체크리스트](assets/posts/notion-08-formulas-buttons-templates/slide-11.jpg)
+
+위 상자는 할 일 다섯 줄이다. 표를 열고, 수식 두 개를 넣고, 버튼을 만들고, 틀을 만든다. 아래 상자는 다 하면 남는 것 세 가지다. 남은 날짜를 세는 칸, 완료 단추, 현장 점검 틀이다.
+
 아래 다섯 줄을 복사한다. 내 `일정관리` DB에 D-day 수식과 버튼과 템플릿을 단다.
 
 - [ ] 1. 날짜 속성(`날짜`)과 상태 속성(`진행상태`)이 있는 DB를 연다 — 예 `일정관리`
@@ -201,8 +224,6 @@ slug: notion-08-formulas-buttons-templates
 - [ ] 3. 수식 하나 더 → 이름 `마감 신호등` → `ifs(...)`로 완료 · 지남 · 임박(D-7) · 여유를 가른다
 - [ ] 4. 속성 추가 → `Button` → 라벨 `완료 처리` → `Edit automation` → `Edit property` → `진행상태` = `완료` (+ `Show confirmation`)
 - [ ] 5. `New` 옆 드롭다운 → `+ New template` → 이름 `현장 점검` → 속성 기본값(`일정 분류` = `현장`, `진행상태` = `시작 전`)과 본문 체크리스트 저장
-
-![슬라이드 11 — 복사용 템플릿: 내 DB에 D-day·버튼·템플릿 다는 5줄 체크리스트](assets/posts/notion-08-formulas-buttons-templates/slide-11.jpg)
 
 다 하면 마감 D-day 수식, `완료 처리` 버튼, `현장 점검` 템플릿 1개가 생긴다. 남은 날을 세지 않아도 된다. 같은 질문을 다시 쓰지 않아도 된다.
 
@@ -221,13 +242,15 @@ slug: notion-08-formulas-buttons-templates
 
 ## 정리 — 다음 편 ⑨ 예고
 
+![슬라이드 12 — 정리 및 다음 편 ⑨ 예고](assets/posts/notion-08-formulas-buttons-templates/slide-12.jpg)
+
+책상 위에 계산기, 도장, 모양자가 있다. 오늘 쓴 도구 세 개다. 앞에 놓인 종이가 다음 편이다. 이 도구들을 가지고 내 일정관리 표를 제대로 만든다.
+
 - 수식(Formula)은 다른 칸의 값으로 계산한다. 날짜에는 함수 4개를 쓴다. `dateBetween` · `dateAdd` · `formatDate` · `if`.
 - D-day는 `dateBetween(prop("날짜"), today(), "days")`에 `empty()`와 `ifs()` 신호등을 더한다 / 개수는 `length()` · `filter()`로 센다.
 - 버튼은 여러 칸을 한 번에 바꾼다(DB 버튼 `Edit property`) / DB 템플릿은 빈 양식이다(관계형은 비워 둔다).
 - 수식·템플릿·버튼은 무료로도 쓴다. 메일·웹훅·Slack으로 보내기와, 저절로 움직이는 DB 자동화는 유료다.
 - 실수는 3가지다. 칸 이름을 틀리게 쓰기 · 빈칸을 생각하지 않기 · 양식에 관계형 채워 두기. 이 편을 마치면 템플릿 1개와 D-day가 남는다.
-
-![슬라이드 12 — 정리 및 다음 편 ⑨ 예고](assets/posts/notion-08-formulas-buttons-templates/slide-12.jpg)
 
 다음 ⑨편에서는 **내 일정관리**를 통째로 연다. 일정명·날짜·Project·일정 분류·작업자 칸을 보고, 캘린더 여러 개로 나누는 방법을 본다.
 
