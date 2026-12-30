@@ -223,7 +223,7 @@ Urban Planner 페이지 가운데에 **「Change the Rules, Watch the Buildings 
 
 「Sign In」을 누르면 **app.testfit.io**에서 **auth.testfit.io/u/login/identifier**의 로그인 화면(이메일 입력)으로 간다. 아래에 Sign up(계정 만들기)이 있다.
 
-> **어디까지 열어 봤나.** 저는 2026-12-27 01:35~01:45(KST) 무렵 로그인·결제 없이 브라우저로 **홈페이지 첫 화면, 제품 소개(Site Solver·Parking Solver·Urban Planner), 요금 페이지, 회사 소개, Urban Planner 공개 데모(슬라이더 조작), 무료 계산기 페이지, 로그인 화면**까지만 열어 보았다. 계정을 만들지 않았으므로 **앱 안의 대지 그리기·생성 설계 실행·물량 산출·Revit/CAD 내보내기는 하지 못했다.** 그 아래 8절의 3~5단계는 제품 소개와 공개 데모를 기준으로 정리한 것이다.
+> **어디까지 열어 봤나.** 나는 2026-12-27 01:35~01:45(KST) 무렵 로그인·결제 없이 브라우저로 **홈페이지 첫 화면, 제품 소개(Site Solver·Parking Solver·Urban Planner), 요금 페이지, 회사 소개, Urban Planner 공개 데모(슬라이더 조작), 무료 계산기 페이지, 로그인 화면**까지만 열어 보았다. 계정을 만들지 않았으므로 **앱 안의 대지 그리기·생성 설계 실행·물량 산출·Revit/CAD 내보내기는 하지 못했다.** 그 아래 8절의 3~5단계는 제품 소개와 공개 데모를 기준으로 정리한 것이다.
 
 ![슬라이드 10 — 로그인과 확인 범위](assets/posts/ai-tool-explore-03-testfit/slide-10.jpg)
 
