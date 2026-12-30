@@ -1607,11 +1607,23 @@ def page_posts(posts):
         else:
             body_html, headings = with_toc(post["html"])
 
+        # 노션 연재 글은 위아래에서 33편 차례(/notion/)로 돌아간다.
+        in_notion = notion_no(post)
+        back_link = (
+            f'<a class="back-link" href="{NOTION_URL}"><span aria-hidden="true">&larr;</span> 노션 33편 차례</a>'
+            if in_notion else
+            '<a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>'
+        )
+        series_link = (
+            f'      <p><a class="ghost" href="{NOTION_URL}">노션 33편 차례 보기 <span aria-hidden="true">&rarr;</span></a></p>\n'
+            if in_notion else ""
+        )
+
         body = f"""
 <main class="post-main">
   <article class="post-article">
     <header class="post-head"><div class="shell">
-      <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+      {back_link}
       <p class="rubric"><span class="dot"></span>{esc(post['category'])}<span class="slash">/</span><time datetime="{post['date']}">{esc(post['display_date'])}</time></p>
       <h1 class="post-title">{esc(post['title'])}</h1>
       {f'<p class="post-summary">{esc(post["summary"])}</p>' if post['show_summary'] else ''}
@@ -1623,7 +1635,7 @@ def page_posts(posts):
       <div class="post-body">
         {body_html}
       </div>
-      <nav class="post-nav" aria-label="다른 글">
+{series_link}      <nav class="post-nav" aria-label="다른 글">
         {nav_item(prev_post, '이전 글', '&larr;')}
         {nav_item(next_post, '다음 글', '&rarr;')}
       </nav>
@@ -1655,6 +1667,94 @@ def page_posts(posts):
             ) + field_layout(body, "/", "blog"),
             encoding="utf-8",
         )
+
+
+# ---------------------------------------------------------------- 노션 33편 차례 (/notion/)
+
+NOTION_URL = "/notion/"
+NOTION_SLUG = re.compile(r"^notion-(plus-)?(\d\d)-")
+# (앵커, 이름, 첫 편, 끝 편, 한 줄 소개)
+NOTION_PARTS = [
+    ("part-1", "초급", 1, 4, "노션을 처음 켜고 페이지를 만든다"),
+    ("part-2", "중급", 5, 8, "일정과 기록을 표에 적는다"),
+    ("part-3", "고급", 9, 11, "매일 열어 볼 화면을 만든다"),
+    ("part-4", "활용", 12, 14, "AI와 달력을 노션에 잇는다"),
+    ("part-5", "심화", 15, 17, "프로젝트와 회의, 견적을 적는다"),
+    ("part-6", "응용", 18, 20, "양식을 복사하고 남에게 보여 준다"),
+]
+
+
+def notion_no(post):
+    """연재 글이면 (플러스인가, 편 번호), 아니면 None."""
+    m = NOTION_SLUG.match(post["slug"])
+    return (bool(m[1]), int(m[2])) if m else None
+
+
+def page_notion(posts):
+    """본편 20편과 플러스 13편을 편 번호 순서로 모은 차례. 제목과 그림은 글에서 가져온다."""
+    series = {notion_no(p): p for p in posts if notion_no(p)}
+    main_nos = sorted(n for plus, n in series if not plus)
+    plus_nos = sorted(n for plus, n in series if plus)
+    covered = [n for _, _, a, b, _ in NOTION_PARTS for n in range(a, b + 1)]
+    if main_nos != covered:
+        raise SystemExit(f"노션 차례: 본편 번호가 6부와 맞지 않습니다. {main_nos}")
+
+    def row(plus, n):
+        p = series[(plus, n)]
+        title = p["title"].split(" — ", 1)[-1]
+        topic = re.sub(r"^건축사의 노션( 플러스)? [①-⑳]( —)? ", "", p.get("thumb_alt") or "")
+        small = f"assets/notion-hub/{p['slug']}.webp"
+        src = "/" + small if (ROOT / small).exists() else thumb_for(p)
+        return (
+            f'<li><a href="{p["href"]}"><span class="nh-no">{n}</span>'
+            f'<img src="{src}" alt="" width="400" height="250" loading="lazy" decoding="async">'
+            f'<span><strong>{esc(title)}</strong><span class="nh-topic">{esc(topic)}</span></span></a></li>'
+        )
+
+    def part(anchor, name, note, plus, nos):
+        return (
+            f'<section class="nh-part" id="{anchor}"><div class="nh-part-head"><h2>{name}</h2><p>{note}</p></div>'
+            f'<ol class="nh-list">{"".join(row(plus, n) for n in nos)}</ol></section>'
+        )
+
+    total = len(main_nos) + len(plus_nos)
+    plus_note = "내가 노션을 쓰며 남긴 기록을 하나씩 열어 본다"
+    maps = "".join(
+        f'<li><a href="#{k}"><strong>{name}</strong><span>{a}~{b}편. {note}</span></a></li>'
+        for k, name, a, b, note in NOTION_PARTS
+    ) + f'<li><a href="#plus"><strong>플러스</strong><span>1~{plus_nos[-1]}편. {plus_note}</span></a></li>'
+    sections = "".join(
+        part(k, name, note, False, range(a, b + 1)) for k, name, a, b, note in NOTION_PARTS
+    ) + part("plus", "플러스", plus_note, True, plus_nos)
+    body = f"""
+<main class="post-main">
+  <header class="nh-hero"><div class="shell">
+    <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
+    <h1>건축사의 노션 {total}편</h1>
+    <p class="nh-lead">건축사사무소에서 노션을 쓰는 법을 차례로 적었다. 본편이 {len(main_nos)}편이고 플러스가 {len(plus_nos)}편이다. 처음이라면 1편부터 읽는다. 찾는 것이 있으면 아래에서 고른다.</p>
+    <div class="nh-actions">
+      <a class="primary" href="{series[(False, 1)]['href']}">1편부터 읽기 <i aria-hidden="true">&rarr;</i></a>
+      <a class="ghost" href="#plus">플러스 {len(plus_nos)}편 보기</a>
+    </div>
+  </div></header>
+  <nav class="nh-map" aria-labelledby="nh-map-title"><div class="shell">
+    <h2 id="nh-map-title">무엇부터 볼까</h2>
+    <ul>{maps}</ul>
+  </div></nav>
+  <div class="shell">{sections}</div>
+</main>
+"""
+    css = f'<link rel="stylesheet" href="/assets/css/notion.css?v={asset_version(ROOT / "assets/css/notion.css")}" />\n</head>'
+    intro = head(
+        f"건축사의 노션 {total}편 차례 | {SITE['name']}",
+        f"건축사사무소에서 노션을 쓰는 법 {total}편을 1편부터 차례로 모았다. 본편 {len(main_nos)}편과 플러스 {len(plus_nos)}편이다.",
+        SITE["url"] + NOTION_URL,
+        f"{SITE['url']}/{series[(False, 1)]['cover']}",
+        stylesheet="home.css",
+    ).replace("</head>", css, 1)
+    target = ROOT / "notion/index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(intro + field_layout(body, "/", "blog"), encoding="utf-8")
 
 
 # ---------------------------------------------------------------- 기타 파일
@@ -1711,6 +1811,7 @@ def page_misc(posts):
         (f"{SITE['url']}/about/", last, "0.7"),
         (f"{SITE['url']}/contact/", last, "0.7"),
         (f"{SITE['url']}{HANMUNJE_URL}", last, "0.7"),
+        (f"{SITE['url']}{NOTION_URL}", last, "0.7"),
     ]
     body_urls = "".join(
         f"  <url><loc>{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>\n"
@@ -1777,6 +1878,7 @@ def main():
     page_about(posts)
     page_contact(posts)
     page_posts(posts)
+    page_notion(posts)
     page_misc(posts)
     page_admin()
 

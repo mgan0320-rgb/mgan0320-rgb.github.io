@@ -1,0 +1,30 @@
+/* /notion/ 노션 33편 차례 페이지에서만 쓴다. 색과 글자는 home.css 를 따른다. */
+.nh-hero { padding-block: clamp(26px, 3.4vw, 46px) clamp(30px, 4vw, 52px); border-bottom: 1px solid var(--rule); }
+.nh-hero h1 { margin: 14px 0 16px; font-size: clamp(31px, 4.4vw, 56px); line-height: 1.25; letter-spacing: -.045em; }
+.nh-lead { max-width: 34em; margin: 0; color: var(--muted); font-size: clamp(17px, 1.5vw, 19px); line-height: 1.8; }
+.nh-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.nh-actions .primary, .nh-actions .ghost { margin-top: 0; }
+.nh-map { padding-block: clamp(30px, 4vw, 52px); border-bottom: 1px solid var(--rule); }
+.nh-map h2, .nh-part h2 { margin: 0; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.35; letter-spacing: -.04em; }
+.nh-map ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 32px; margin: 18px 0 0; padding: 0; list-style: none; }
+.nh-map a { display: grid; grid-template-columns: 5.2em 1fr; align-items: baseline; gap: 12px; min-height: 48px; padding: 13px 0; border-bottom: 1px solid var(--rule); font-size: 17px; }
+.nh-map strong { font-size: 18px; }
+.nh-map span { color: var(--muted); }
+.nh-part { padding-top: clamp(38px, 5vw, 64px); scroll-margin-top: 12px; }
+.nh-part-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
+.nh-part-head p { margin: 0; color: var(--muted); font-size: 17px; }
+.nh-list { margin: 0; padding: 0; list-style: none; }
+.nh-list a { display: grid; grid-template-columns: 2.2em 168px 1fr; align-items: center; gap: 22px; padding: 18px 0; border-bottom: 1px solid var(--rule); color: var(--ink); }
+.nh-list a:hover, .nh-map a:hover { text-decoration: none; }
+.nh-list a:hover strong, .nh-map a:hover strong { color: var(--accent); }
+.nh-list a:focus-visible, .nh-map a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.nh-no { font-size: 24px; font-weight: 760; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.nh-list img { display: block; width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; border: 1px solid var(--rule); border-radius: 2px; background: #fff; }
+.nh-list strong { display: block; font-size: clamp(18px, 1.7vw, 21px); line-height: 1.45; letter-spacing: -.02em; }
+.nh-topic { display: block; margin-top: 5px; color: var(--muted); font-size: 16px; line-height: 1.55; }
+@media (max-width: 640px) {
+  .nh-actions a { width: 100%; justify-content: space-between; }
+  .nh-list a { grid-template-columns: 1.7em 1fr 92px; gap: 12px; padding: 16px 0; }
+  .nh-list img { grid-column: 3; grid-row: 1; }
+  .nh-no { font-size: 20px; }
+}
