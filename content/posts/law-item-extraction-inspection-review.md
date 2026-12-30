@@ -21,6 +21,8 @@ Claude 개인 대화 목록에 이런 일이 세 건 남아 있다. 「○○동
 
 ![표지 — 도면에서 법규 항목을 캐내는 세 작업](assets/posts/law-item-extraction-inspection-review/cover.jpg)
 
+제목에 세 가지 일이 적혀 있다. 법규 항목을 뽑는 일, 정기점검을 묻는 일, 심의 의견을 살피는 일이다. 왼쪽 선에 점이 세 개 찍혀 있다. 하나가 일 하나다.
+
 ![슬라이드 1 — 도면에서 법규 항목을 캐내는 세 작업](assets/posts/law-item-extraction-inspection-review/slide-01.jpg)
 
 왼쪽에 날짜가 셋 있다. 8월에 한 번, 12월에 두 번이다. 오른쪽에는 큰 법을 작은 항목으로 나눈다는 이 글의 줄거리가 있다.

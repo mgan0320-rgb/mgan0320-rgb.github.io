@@ -19,6 +19,8 @@ slug: inspection-ai-10steps
 
 ![표지 — 폴더 정리에서 발송까지](assets/posts/inspection-ai-10steps/cover.jpg)
 
+아래 긴 줄에 작은 그림이 열 개 놓여 있다. 폴더, 문서, 자동차, 사진 순서로 간다. 점검 한 건이 이 줄을 왼쪽에서 오른쪽으로 지나간다.
+
 ![슬라이드 1 — 표지: 폴더 정리에서 발송까지](assets/posts/inspection-ai-10steps/slide-01.jpg)
 
 왼쪽 끝 폴더에서 시작해 오른쪽 끝 봉투에서 끝난다. 가운데 자동차는 현장에 가는 날이다. 그림의 번호는 1부터지만 본문은 0단계부터 센다.

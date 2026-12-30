@@ -21,6 +21,8 @@ slug: next-inspection-notice-safety-diagnosis-agency
 
 ![표지 — 다음 정기점검 안내와 안전진단전문기관 지정 요청 권고](assets/posts/next-inspection-notice-safety-diagnosis-agency/cover.jpg)
 
+큰 네모 안에 안내문의 이름이 적혀 있다. 오른쪽 아래 작은 표에는 언제 썼는지가 있다. 2026년 12월 8일에 대화를 시작해 12월 10일에 문서를 마쳤다.
+
 ## 1. 기록으로 확인된 두 줄
 
 안내문을 쓸 때는 그 건물이 어떤 점검을 받는지부터 맞춰 본다. 꼭 해야 하는 일과 해 보라고 권하는 일도 나눠 적는다. 그래야 건축주가 헷갈리지 않는다.

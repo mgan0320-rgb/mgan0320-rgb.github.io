@@ -21,6 +21,8 @@ slug: jiphap-building-common-part-dispute
 
 ![표지 — 우수관은 누구의 것인가](assets/posts/jiphap-building-common-part-dispute/cover.jpg)
 
+제목이 물음이다. 우수관은 빗물이 내려가는 관이다. 여러 집이 함께 쓰는 건물에서 이 관이 고장 나면 누가 고쳐야 할까. 셋째 줄에 이 물음을 다섯 차례로 따져 본다고 적혀 있다.
+
 ## 1. 기록으로 확인된 세 줄
 
 | 시기 | 출처 | 제목 |

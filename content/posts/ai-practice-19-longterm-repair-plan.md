@@ -17,6 +17,8 @@ slug: ai-practice-19-longterm-repair-plan
 
 ![표지 — 장기수선계획서 작성, 함정 3가지와 별표1 개정](assets/posts/ai-practice-19-longterm-repair-plan/cover.jpg)
 
+위에 장기수선계획 문서가 한 장 있다. 거기서 점선이 세 갈래로 내려간다. 끝마다 주황색 구덩이와 느낌표가 있다. AI에게 맡길 때 빠지기 쉬운 곳이 세 군데라는 뜻이다.
+
 ![슬라이드 1 — 표지: 4장 하나에 규칙 한 장](assets/posts/ai-practice-19-longterm-repair-plan/slide-01.jpg)
 
 문서 아래에 구덩이가 세 개 있다. 이 글의 3장부터 5장까지가 이 구덩이 이야기다.
