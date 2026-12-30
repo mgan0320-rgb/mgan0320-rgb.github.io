@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>탑다운 해체공사 게임 분석 — 무너지지 않게 부수는 5층 해체 시뮬레이터 | 미지안 건축사사무소</title>
-<meta name="description" content="2026-12-22 개인 Claude에서 만든 HTML 아티팩트 「탑다운 해체공사」를 코드 원문과 해체 기준에 대조해 분석했습니다. 5층×..." />
+<meta name="description" content="12월 22일, 개인 Claude에서 만든 작은 게임을 열었다. 크레인이 굴착기를 5층 건물의 옥상으로 올렸다. 기둥과 보, 슬래브를 순서..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/topdown-demolition-game-analysis/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="탑다운 해체공사 게임 분석 — 무너지지 않게 부수는 5층 해체 시뮬레이터 | 미지안 건축사사무소" />
-<meta property="og:description" content="2026-12-22 개인 Claude에서 만든 HTML 아티팩트 「탑다운 해체공사」를 코드 원문과 해체 기준에 대조해 분석했습니다. 5층×..." />
+<meta property="og:description" content="12월 22일, 개인 Claude에서 만든 작은 게임을 열었다. 크레인이 굴착기를 5층 건물의 옥상으로 올렸다. 기둥과 보, 슬래브를 순서..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/topdown-demolition-game-analysis/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/topdown-demolition-game-analysis/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="탑다운 해체공사 게임 분석 — 무너지지 않게 부수는 5층 해체 시뮬레이터 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="2026-12-22 개인 Claude에서 만든 HTML 아티팩트 「탑다운 해체공사」를 코드 원문과 해체 기준에 대조해 분석했습니다. 5층×..." />
+<meta name="twitter:description" content="12월 22일, 개인 Claude에서 만든 작은 게임을 열었다. 크레인이 굴착기를 5층 건물의 옥상으로 올렸다. 기둥과 보, 슬래브를 순서..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/topdown-demolition-game-analysis/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>해체·석면<span class="slash">/</span><time datetime="2026-12-22">2026. 12. 22.</time></p>
       <h1 class="post-title">탑다운 해체공사 게임 분석 — 무너지지 않게 부수는 5층 해체 시뮬레이터</h1>
-      <p class="post-summary">2026-12-22 개인 Claude에서 만든 HTML 아티팩트 「탑다운 해체공사」를 코드 원문과 해체 기준에 대조해 분석했습니다. 5층×3칸·50부재, 하중 한도 10·굴착기 7·잭서포트 +4·잔재 3/2/1 같은 규칙 수치, 실패 4종과 아차사고 2종, 감리 조언만 따라가면 83스텝·79시간·아차사고 0으로 완승하는 자동 검증 실측, 「건축물 해체계획서의 작성 및 감리업무 등에 관한 기준」 제9조·제11조①·제13조②·제14조·제28조5호와 시행규칙 제12조 대응표, 잘 만든 점 6가지와 공학·법규 관점의 보완점, ‘감리 모드’ 확장 아이디어까지 정리했습니다. 게임 링크와 실제 화면 스크린샷 포함.</p>
-      <p class="post-meta"><span>약 19분</span><span>미지안 건축사사무소</span></p>
+      
+      <p class="post-meta"><span>약 20분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 게임 한눈에 보기 — 5층×3칸, 부재 50개, 목표는 &quot;무너뜨리지 않고 끝까지&quot;</a></li><li><a href="#sec2">2. 규칙과 수치 — 코드 원문에서 읽은 게임의 뼈대</a></li><li><a href="#sec3">3. 한 판의 진행 — 인양부터 지상까지</a></li><li><a href="#sec4">4. 무너지는 네 가지 방법, 아차사고 두 가지</a></li><li><a href="#sec5">5. 자동 검증 실측 — 감리 조언만 따라가면 83스텝·79시간·아차사고 0</a></li><li><a href="#sec6">6. 해체 기준과의 대응표 — 제9조·제11조①·제13조②·제14조·제28조5호</a></li><li><a href="#sec7">7. 잘 만든 점 6가지</a></li><li><a href="#sec8">8. 공학·법규 관점에서 보완할 점</a></li><li><a href="#sec9">9. 면책 — 이 게임은 실제 구조 검토 도구가 아닙니다</a></li><li><a href="#sec10">10. 향후 확장 아이디어 — &quot;해체계획서와 다른 점을 찾는 감리 모드&quot;</a></li><li><a href="#sec11">11. 정리 — 한 판 해 보고 계획서와 대조한다면</a></li></ol></nav>
       <div class="post-body">
-        <p>한 층을 부순다. 잔재가 쌓이고, 무게가 한도를 넘는 순간 건물이 내려앉는다. 다섯 층을 위에서부터 차례로 부수되, 한 번도 무너뜨리지 않는 것이 규칙이다. 게임 한 판을 건축사의 눈으로 다시 뜯어본다.</p>
+        <p>12월 22일, 개인 Claude에서 만든 작은 게임을 열었다. 크레인이 굴착기를 5층 건물의 옥상으로 올렸다. 기둥과 보, 슬래브를 순서대로 부수면 아래층에 내려갈 수 있었다. 건축사인 나는 점수를 내는 게임에 실제 해체공사의 어떤 원칙이 담겼는지 궁금했다. 코드와 해체 기준을 나란히 놓고 비교했다.</p>
 <p>2026년 12월 22일, 개인 Claude에서 작은 게임 하나가 나왔다. 5층 건물에 크레인으로 <strong>굴착기를 옥상에 올리고</strong>, <strong>무너뜨리지 않게</strong> 슬래브·보·기둥을 차례로 부수어 끝까지 해체하는 <strong>「탑다운 해체공사」</strong>이다. 휴대폰 터치로 하는 한 판짜리 HTML 아티팩트이고, 링크 하나만 있으면 브라우저에서 바로 열린다.</p>
 <p>이 글은 게임을 만든 이야기가 아니라, <strong>만들어진 게임을 건축사 눈으로 뜯어본 분석</strong>이다. 게임 소스(30.8KB 단일 HTML)의 규칙 상수와 실패 조건을 직접 읽고, 「감리 조언」을 따라가는 자동 플레이로 83스텝·79시간·아차사고 0 승리를 재현했고, 「건축물 해체계획서의 작성 및 감리업무 등에 관한 기준」(국토교통부고시 제2022-446호)의 조문과 하나씩 대조했다.</p>
 <blockquote><p><strong>🎮 탑다운 해체공사 직접 해보기 — <a href="https://claude.ai/artifact/21BtnfyG8nhh2hiwXp2w7k">게임 열기 (claude.ai 아티팩트)</a></strong><br />휴대폰이나 PC 브라우저에서 링크를 누르면 바로 시작한다. 게임은 Claude 아티팩트 페이지 안에서 실행되므로 <strong>새 탭에서 여는 것</strong>을 권한다(PC는 Ctrl+클릭, 휴대폰은 링크를 길게 눌러 새 탭에서 열기). 이 사이트 본문 안에 <code>&lt;iframe&gt;</code>으로 넣을 수는 없다 — Claude 아티팩트의 CSP(<code>frame-ancestors</code>)가 외부 사이트 삽입을 막고 있다.</p></blockquote>
@@ -67,6 +67,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-02.jpg" alt="슬라이드 2 — 게임 한눈에 보기" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 게임 한눈에 보기</figcaption></figure>
 <blockquote><p><strong>게임 링크.</strong> <a href="https://claude.ai/artifact/21BtnfyG8nhh2hiwXp2w7k">탑다운 해체공사 열기 (새 탭 권장)</a></p></blockquote>
 <h2 id="sec2">2. 규칙과 수치 — 코드 원문에서 읽은 게임의 뼈대</h2>
+<p>시뮬레이터에서 하중과 부재 숫자가 어디에 정해져 있는지 먼저 봤다. 화면에서 일어난 일이 어떤 계산과 판단 규칙에서 나온 것인지 확인하려는 것이다.</p>
 <p>게임 규칙은 HTML 안 <code>&lt;script id=&quot;logic&quot;&gt;</code>에 화면 코드와 분리돼 들어 있다. 숫자는 전부 상수 하나로 모여 있어, 난이도를 바꾸려면 이 값만 고치면 된다. 원문 코드에서 읽은 값은 다음과 같다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>상수</th><th>값</th><th>뜻</th></tr></thead><tbody><tr><td><code>N</code></td><td>3</td><td>칸(베이) 수</td></tr><tr><td><code>F</code></td><td>5</td><td>층수</td></tr><tr><td><code>CAP</code></td><td>10</td><td>슬래브 한도</td></tr><tr><td><code>EX</code></td><td>7</td><td>굴착기 무게</td></tr><tr><td><code>JACK</code></td><td>4</td><td>잭서포트 1개가 올려 주는 한도</td></tr><tr><td><code>JACKS</code></td><td>6</td><td>잭서포트 개수</td></tr><tr><td><code>HAUL</code></td><td>3</td><td>잔재 반출 1회</td></tr><tr><td><code>RAMP</code></td><td>3</td><td>경사로로 내려갈 수 있는 잔재 기준</td></tr><tr><td><code>GOAL</code></td><td>80</td><td>목표 작업시간</td></tr><tr><td><code>WT</code></td><td>슬래브 3 · 보 2 · 기둥 1</td><td>부수면 생기는 잔재</td></tr></tbody></table></div>
 <p>핵심 계산은 한 줄이다. <strong>하중 = 그 칸의 잔재 + (굴착기가 그 칸에 있으면 7)</strong>, <strong>한도 = 10 + 4 × 잭서포트</strong>. 하중이 한도를 넘으면 그 칸이 무너지고(<code>load &gt; cap</code>), 게임이 끝난다. 5층 건물 50부재 전체가 이 계산 하나로 돌아간다.</p>
@@ -81,11 +82,13 @@
 <ul><li><strong>붕괴 없이 완료</strong></li><li><strong>아차사고·되돌리기 없음</strong></li><li><strong>80시간 이내</strong></li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-03.jpg" alt="슬라이드 3 — 규칙과 수치" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — 규칙과 수치</figcaption></figure>
 <h2 id="sec3">3. 한 판의 진행 — 인양부터 지상까지</h2>
+<p>옥상에 굴착기를 올리는 장면부터 바닥까지 부재를 없애는 순서를 따라갔다. 단계마다 무엇을 확인하도록 되어 있는지가 다음 내용이다.</p>
 <p>한 판의 흐름은 실제 탑다운 해체의 순서를 그대로 따라간다. 크레인으로 굴착기를 옥상에 내리고, 위층의 슬래브 → 보 → 기둥 순으로 부수고, 잔재가 한도에 가까워지면 반출하거나 잭서포트를 세우고, 옆 칸을 뚫어 경사로를 만든 뒤 한 층씩 내려온다. 아래는 인양을 마친 직후 화면이다. 아직 아무것도 부수지 않았는데 이미 왼쪽 칸에 <code>7/10</code> 배지가 떠 있다 — 굴착기 무게 7이 한도 10을 차지하고 있어서, 잔재가 조금만 더 쌓여도 위험하다는 뜻이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/game-hoist.jpg" alt="인양 직후 — 굴착기가 5층 옥상에 내려와 7/10 하중이 표시된 상태" loading="lazy" decoding="async" /></button><figcaption>인양 직후 — 굴착기가 5층 옥상에 내려와 7/10 하중이 표시된 상태</figcaption></figure>
 <p>이 구조 덕분에 플레이어는 자연스럽게 세 가지를 체험하게 된다. 첫째, <strong>굴착기 자체가 가장 무거운 하중</strong>이라는 점. 둘째, <strong>부수는 순서를 틀리면 즉시 무너진다</strong>는 점. 셋째, <strong>잔재를 그냥 버려 두면 무게가 그대로 남는다</strong>는 점이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-04.jpg" alt="슬라이드 4 — 하는 방법" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 하는 방법</figcaption></figure>
 <h2 id="sec4">4. 무너지는 네 가지 방법, 아차사고 두 가지</h2>
+<p>게임에서 실패하는 조건을 알아야 실제로 어떤 장면을 교육할 수 있을지 생각할 수 있다. 무너짐과 아차사고에 대한 규칙을 코드에서 확인했다.</p>
 <p>실패 조건은 <code>FAIL</code> 객체에 네 종류로 정의돼 있다. 각각 원인과 해결책을 문장으로 알려 주고, <strong>직전으로 되돌리기</strong>(1단계 undo)와 <strong>처음부터 다시</strong>를 고를 수 있다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>유형</th><th>조건</th><th>게임이 알려 주는 말</th></tr></thead><tbody><tr><td><code>load</code> 하중 초과</td><td>잔재 + 굴착기 7 &gt; 한도 10 (+잭서포트 4)</td><td>&quot;바닥 하중 초과&quot; — 먼저 잔재를 반출하거나 아래에 잭서포트를 받치세요</td></tr><tr><td><code>col</code> 기둥 선절단</td><td>보가 걸려 있는 기둥을 먼저 부수면</td><td>&quot;기둥을 먼저 잘랐습니다&quot; — 슬래브와 보를 모두 해체한 다음 기둥을 부수세요</td></tr><tr><td><code>upper</code> 위층 남김</td><td>위층 부재가 남은 채 아래층을 부수면</td><td>&quot;위층이 남아 있었습니다&quot; — 위층의 슬래브·보·기둥을 모두 끝낸 뒤 아래층으로</td></tr><tr><td><code>drop</code> 슬래브째 낙하</td><td>슬래브보다 보를 먼저 부수고, 아래 바닥이 충격을 못 견디면</td><td>&quot;슬래브째 떨어졌습니다&quot; — 보 위의 슬래브부터 부수세요</td></tr></tbody></table></div>
 <p>여기에 <strong>아차사고(near-miss)</strong> 두 가지가 따로 있다. 실패로 끝나지 않고 <code>아차사고</code> 카운터만 1 올라가며 게임이 이어진다.</p>
@@ -94,6 +97,7 @@
 <blockquote><p><strong>게임 링크.</strong> <a href="https://claude.ai/artifact/21BtnfyG8nhh2hiwXp2w7k">탑다운 해체공사 열기 (새 탭 권장)</a></p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-05.jpg" alt="슬라이드 5 — 실패 4종과 아차사고 2종" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 실패 4종과 아차사고 2종</figcaption></figure>
 <h2 id="sec5">5. 자동 검증 실측 — 감리 조언만 따라가면 83스텝·79시간·아차사고 0</h2>
+<p>감리 조언을 그대로 따라가면 한 판에서 어떤 결과가 나오는지 자동으로 시험했다. 아래 시간은 게임에 설정된 시간이며 실제 공사기간으로 해석할 수는 없다.</p>
 <p>이 게임에는 <strong>「감리 조언」</strong> 버튼이 있다. 누르면 현재 상태에서 <strong>안전한 다음 한 수</strong>를 계산해 청록색으로 표시하고, &quot;5층 슬래브를 부수세요. 순서상 지금이 안전합니다.&quot; 같은 문장을 띄운다. 규칙 함수 <code>advise(S)</code>가 ① 위층에 남은 부재 → ② 굴착기 이동 → ③ 같은 층 부수기 → ④ 내려갈 경사로 순으로 고른다.</p>
 <p>우리는 이 조언을 <strong>한 글자도 고치지 않고 그대로 따라가는 자동 플레이</strong>를 돌렸다. 결과는 다음과 같다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>실측값</th></tr></thead><tbody><tr><td>스텝 수</td><td><strong>83스텝</strong></td></tr><tr><td>최종 작업시간</td><td><strong>79시간</strong> (목표 80시간)</td></tr><tr><td>아차사고</td><td><strong>0</strong></td></tr><tr><td>되돌리기</td><td><strong>0</strong></td></tr><tr><td>남은 부재</td><td>0 (50부재 전부 해체)</td></tr><tr><td>결과</td><td><strong>승리</strong> — 3개 항목 모두 달성</td></tr></tbody></table></div>
@@ -102,6 +106,7 @@
 <p>Claude가 대화에서 &quot;조언대로만 하면 끝까지 깰 수 있는 것은 자동 실행으로 확인했습니다&quot;라고 말한 것이 <strong>실제로 사실</strong>이었음을 규칙 함수 수준과 UI 조작 수준 두 번으로 확인한 셈이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-06.jpg" alt="슬라이드 6 — 자동 검증 실측" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 자동 검증 실측</figcaption></figure>
 <h2 id="sec6">6. 해체 기준과의 대응표 — 제9조·제11조①·제13조②·제14조·제28조5호</h2>
+<p>게임 규칙을 확인한 뒤 실제 해체 기준의 조문을 펼쳤다. 현실의 기준이 요구하는 검토를 단순한 게임 규칙으로 모두 구현할 수 있는 것은 아니므로 대응 내용을 구별했다.</p>
 <p>이제 게임을 건축사 눈으로 본다. 비교 대상은 <strong>「건축물 해체계획서의 작성 및 감리업무 등에 관한 기준」</strong>(국토교통부고시 제2022-446호, 시행 2022-08-04)과 <strong>「건축물관리법 시행규칙」 제12조</strong>(시행 2025-06-02)이다. 조문 원문은 2026-12-22 국가법령정보센터에서 확인했다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>기준·조문</th><th>원문 요지</th><th>게임에서의 구현</th><th>대응 정도</th></tr></thead><tbody><tr><td>시행규칙 제12조①3호</td><td>해체계획서에 해체공사의 작업순서, 해체공법 및 이에 따른 구조안전계획을 포함</td><td>게임 전체의 뼈대(순서 규칙 + 하중 계산)</td><td><strong>뼈대만 대응</strong></td></tr><tr><td>제9조 장비이동 계획</td><td>장비 제원, 장비 인양 방법, 인양에 따른 반경·하중·전도 검토, 장비 이동 동선</td><td>크레인 인양(진자 흔들림·착지 충격), 경사로 하강, 칸 이동</td><td>인양·동선은 대응, 전도 검토 없음</td></tr><tr><td>제11조① 작업 순서</td><td>작업순서는 마감재, 비내력 벽체, 슬래브, 작은 보, 큰 보, 기둥의 순</td><td>슬래브 → 보 → 기둥 3부재 축약. 위층 선행, 기둥 선절단 금지, 보 선절단 낙하</td><td><strong>구조체만 대응</strong></td></tr><tr><td>제13조② 구조안전계획</td><td>건축물에 장비를 올려서 해체하면 구조안전성 검토보고서 첨부. 작용하중(고정하중, 장비하중, 잔재하중 등) 고려</td><td>잔재 1~3 + 굴착기 7 vs 한도 10, p/c 배지와 균열 표시</td><td><strong>하중 조합 개념만 수치화</strong></td></tr><tr><td>제14조 구조보강계획</td><td>허용하중 초과 시 보강 방법, 장비동선, <strong>잭서포트 등의 인양 및 회수 등에 대한 운용 계획</strong></td><td>잭서포트 6개 한도, 슬래브 한도 +4, 설치·회수 +1시간</td><td>개념은 대응, 위층 슬래브만 +4</td></tr><tr><td>제28조5호 시공확인</td><td>감리자는 주요 공종별·단계별로 <strong>슬래브 위 해체잔재 처리상태</strong>를 해체계획서와 대조해 확인</td><td>잔재 더미, 반출 3, 한도 초과 시 붕괴</td><td>시공확인 7개 중 하나만 대응</td></tr></tbody></table></div>
 <p>이 표에서 가장 정확한 대응은 <strong>제14조의 잭서포트 운용 계획</strong>이다. 기준이 &quot;잭서포트 등의 인양 및 회수 등에 대한 운용 계획&quot;을 요구하는데, 게임은 설치·회수와 한도 증가, 개수 6개 제한, 설치/회수마다 +1시간을 규칙으로 만들어 두었다. 다만 실제 잭서포트는 하부 지지층까지 연속으로 세워 하중을 아래층으로 전달하지만, 게임은 <strong>바로 위 슬래브 한도만 +4</strong>로 단순화했다.</p>
@@ -117,6 +122,7 @@
 <p><strong>⑥ 감리 조언 자체가 해법이고, 면책과 접근성까지 챙겼다.</strong> <code>advise()</code>가 79시간·아차사고 0으로 끝까지 가는 수를 실제로 계산한다. 게임 안에 &quot;게임용으로 단순화한 숫자, 실제 구조 검토에 쓸 수 없다&quot;는 면책을 명시했고, 48px 터치 타깃·키보드 조작·<code>aria-label</code>·<code>aria-pressed</code>·<code>prefers-reduced-motion</code>·사운드 토글·DPR 스케일링·ResizeObserver까지 들어 있다. 외부 파일 0개로 30.8KB.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-09.jpg" alt="슬라이드 9 — 잘 만든 점 6가지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 잘 만든 점 6가지</figcaption></figure>
 <h2 id="sec8">8. 공학·법규 관점에서 보완할 점</h2>
+<p>실제 공사에서는 대상 건물의 구조와 장비의 하중, 가시설 검토가 모두 필요하다. 게임에서 그 부분을 어디까지 단순화했는지 살피면 교육용으로 활용할 수 있는 범위가 보인다.</p>
 <p>좋은 교육용 모델이지만, 건축사가 그대로 강의 자료로 쓰기 전에 짚어야 할 점도 분명하다.</p>
 <ul><li><strong>공법 이름이 없다.</strong> 제목의 '탑다운' 외에 압쇄·전도·절단·대파괴·발파 같은 실제 해체공법 분류가 나오지 않는다. '부수기 = 압쇄(브레이커·집게)', '경사로 = 장비 하강로'처럼 이름을 붙이면 교육 효과가 커진다. 또 '탑다운'은 신축 건물의 역타 공법 용어와도 겹쳐, 검색·설명할 때 혼동할 소지가 있다.</li><li><strong>하중 모델이 칸당 집중하중 하나다.</strong> 실제 부재 검토에 필요한 휨·전단·<strong>펀칭 전단</strong>·좌굴, 접지압, 충격·동하중, 연속판의 재분배가 빠졌다. 게임이 면책 문구로 분명히 밝히고는 있지만, &quot;왜 한도가 10인가&quot;를 화면에서 한 줄이라도 설명하면 좋다.</li><li><strong>잭서포트가 위층 슬래브 한도만 +4이다.</strong> 실제 잭서포트는 하부 지지층까지 연속(연층)으로 설치해 하중을 아래층으로 전달하므로 하부 부재도 검토 대상인데, 게임에는 하부로의 하중 전달이 없다.</li><li><strong>낙하물·전도·인접 영향이 없다.</strong> 낙하물 방지망·방호선반·출입통제(제15조), 인접건축물(제16조), 보행자·교통(제17조), 전도 및 붕괴방지 대책(제13조①다), 가시설물(KDS 21 60 00, 제10조)이 모두 빠졌다. 부재가 건물 밖으로 떨어지는 연출도 없다.</li><li><strong>벽체·마감재·비내력벽·계단·코어·지하층이 없다.</strong> 기준 제11조①의 순서 중 구조체 3부재만 남겼고, '보'도 작은 보와 큰 보를 구분하지 않은 단일 부재다. 2D 단면(3×5칸)이라 3차원 편심이나 면외 거동도 없다.</li><li><strong>작업시간의 근거가 없다.</strong> 이동 0시간, 부수기·반출·잭 +1시간, 경사로 +1시간, 크레인 +5시간. 83스텝을 79시간으로 끝내는 수치가 목표 80시간에 딱 맞아, 처음 하는 사람은 80시간 안에 들어오기 어렵다(난이도 표시나 여유 산정이 필요하다). 실제 예정공정표(제11조③)와도 무관하다.</li><li><strong>아차사고의 심각성이 과소평가될 수 있다.</strong> 보를 먼저 부수어 슬래브가 통째로 내려앉는 것은 실제 현장에서는 중대재해·붕괴로 이어질 수 있는 상황이다. 게임은 이를 실패가 아닌 아차사고(<code>miss +1</code>)로 처리하므로, 안내에 &quot;현장에서는 아차사고로 끝나지 않는다&quot;는 한 줄을 보강할 필요가 있다.</li><li><strong>감리·확인 절차가 없다.</strong> 기준 제13조③④의 필수확인점(지붕 해체 전 잭서포트 설치 상태, 잔재물 반출계획 등)과 감리 승인 게이트가 없다. 게임의 '되돌리기'는 어디까지나 게임용이다.</li><li><strong>석면·유해물질·환경이 없다.</strong> 제7조 기관석면조사, 제18조 소음·진동·비산먼지(살수)는 해체 전 꼭 거쳐야 하는 절차인데 게임에 없다.</li><li><strong>자잘한 규칙·코드 흠.</strong> 반출(<code>haul</code>)과 잭서포트(<code>prop</code>)는 굴착기 위치나 팔 도달 거리를 검사하지 않아 화면 어느 칸이든 원격 클릭이 된다(부수기에만 &quot;팔이 닿습니다&quot; 제한). 기둥 잔재의 낙하 방향이 가운데 칸을 선호하는 경향이 있고, 위험 단계를 색(빨강/주황/청록)으로 구분해 색맹 대비가 아쉽다(숫자 <code>p/c</code> 배지를 함께 둬 완화). 캔버스 게임이라 스크린리더 접근은 <code>aria-label</code> 한 줄뿐이고, <code>claude.hot</code> 스냅샷은 아티팩트 밖에서 열면 동작하지 않는다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-10.jpg" alt="슬라이드 10 — 보완할 점" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 보완할 점</figcaption></figure>
@@ -127,6 +133,7 @@
 <p>따라서 이 게임은 <strong>교육·체험용 단순화 모델</strong>로만 써야 한다. 실제 해체계획서의 작성·검토에는 기준 원문과 대상 건축물의 구조 검토가 필요하다. 게임을 해체계획서 검토 도구나 구조 검토 근거로 인용해서는 안 된다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-11.jpg" alt="슬라이드 11 — 면책" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 면책</figcaption></figure>
 <h2 id="sec10">10. 향후 확장 아이디어 — &quot;해체계획서와 다른 점을 찾는 감리 모드&quot;</h2>
+<p>실제 계획서의 비식별 자료와 게임에서 보이는 상황을 나란히 볼 수 있다면 감리 교육에서 무엇이 달라지는지 물어볼 수 있다. 아래 내용은 이어서 만들어 볼 아이디어다.</p>
 <p>게임을 만든 Claude가 대화에서 직접 던진 다음 확장 아이디어가 있다. <strong>&quot;해체계획서와 다른 점을 찾아내는 감리 모드&quot;</strong> 이다. 실제 계획서(비식별)와 게임의 판정을 나란히 놓고, 계획서에 적힌 순서·수치·조치가 게임 규칙과 어디서 어긋나는지 찾아내는 모드다.</p>
 <ul><li><strong>감리 모드</strong> — 계획서에 &quot;보를 먼저 해체한 후 슬래브를 해체한다&quot;고 적혀 있으면, 게임에서는 <code>drop</code>(슬래브째 낙하) 또는 아차사고로 표시된다. 계획서 문장과 게임 판정을 한 줄씩 대조해 차이를 지적하게 한다.</li><li><strong>필수확인점 게이트</strong> — 기준 제13조④2호(&quot;지붕 해체공정 착수 전: 잭서포트 설치 상태, 잔재물 반출계획, 작업자 안전관리 등&quot;)처럼, 주요 공정 전에 확인을 통과해야 넘어가는 관문을 넣는다.</li><li><strong>공법명 붙이기</strong> — 부수기 = 압쇄(브레이커·집게), 경사로 = 장비 하강로. 기준 제12조(해체공법)와 연결해 공법 이름을 먼저 고르게 한다.</li><li><strong>아차사고 안내 보강</strong> — &quot;현장에서는 아차사고로 끝나지 않는다&quot;는 한 줄을 아차사고 카드에 넣는다.</li><li><strong>강의 활용</strong> — 링크 하나와 QR코드만 있으면 수강생이 휴대폰으로 바로 체험할 수 있다. 체험 뒤에 &quot;이 게임과 실제 해체계획서의 다른 점 다섯 가지를 찾아보세요&quot;라는 과제로 바로 이어진다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/topdown-demolition-game-analysis/slide-12.jpg" alt="슬라이드 12 — 향후 확장 아이디어" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 향후 확장 아이디어</figcaption></figure>

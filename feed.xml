@@ -328,7 +328,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-delkko-deep-dive-pros-cons/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>AI델꼬(aidelkko.com)를 2026-12-26과 12-28 두 번 실무에 써 보고, 공개 안내서와 실제 API 응답으로 작동 구조(페어링 코드→토큰→poll→reply, 커서 이어붙이기, 협업 방식 4종)를 확인했습니다. 12월 28일 한문제 운전면허 미니앱을 다섯 AI가 6분 만에 역할 분담해 착수한 실전 기록, 그리고 연결 난이도·실행 권한·맥락 누락·역할 중복·비용 같은 한계까지 정리했습니다.</description>
+    <description>12월 26일, 다섯 AI를 업무방 하나에 모아 글을 만들었다. 한 AI가 쓴 내용을 다른 AI가 검수했다. 검수가 끝나자 근거가 부족한 숫자가 빠졌다. 이틀 뒤에는 그 방에서 운전면허 필기 미니앱을 만들기 시작했다. 이번에는 서로 다른 AI가 실제로 어떤 일을 할 수 있는지 확인하고 싶었다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-delkko-deep-dive-pros-cons/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
