@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ⑤] 아키박스(ARCHBOX) — 지자체 조례까지 대조하는 건축 실무 포털 | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑤편. 아키박스는 지자체 도시계획 조례까지 대조해 법규 검토·사업성과 규모 산정·건축..." />
+<meta name="description" content="건축법에서 정한 한도와 지자체 조례의 실제 수치가 다를 수 있다. 아키박스를 열어 내가 보고 싶었던 것은 주소와 규모를 넣었을 때 어떤 근..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-05-archbox/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ⑤] 아키박스(ARCHBOX) — 지자체 조례까지 대조하는 건축 실무 포털 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑤편. 아키박스는 지자체 도시계획 조례까지 대조해 법규 검토·사업성과 규모 산정·건축..." />
+<meta property="og:description" content="건축법에서 정한 한도와 지자체 조례의 실제 수치가 다를 수 있다. 아키박스를 열어 내가 보고 싶었던 것은 주소와 규모를 넣었을 때 어떤 근..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-05-archbox/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-05-archbox/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ⑤] 아키박스(ARCHBOX) — 지자체 조례까지 대조하는 건축 실무 포털 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑤편. 아키박스는 지자체 도시계획 조례까지 대조해 법규 검토·사업성과 규모 산정·건축..." />
+<meta name="twitter:description" content="건축법에서 정한 한도와 지자체 조례의 실제 수치가 다를 수 있다. 아키박스를 열어 내가 보고 싶었던 것은 주소와 규모를 넣었을 때 어떤 근..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-05-archbox/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ⑤] 아키박스(ARCHBOX) — 지자체 조례까지 대조하는 건축 실무 포털</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑤편. 아키박스는 지자체 도시계획 조례까지 대조해 법규 검토·사업성과 규모 산정·건축계획·렌더링·적산·작업일보를 한 프로젝트 안에서 처리하는 국내 건축 실무 포털입니다. 비로그인으로 직접 눌러 본 사업성·규모 검토 체험(롯데월드타워·시흥 한돌건축사사무소)과 법규 물어보기 예시 화면 등 실사 캡처 4장, 유료·무료 구분(월 9,900원~299,000원·가입 무료 체험), 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 18분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 아키박스</a></li><li><a href="#sec2">2. 아키박스는 무엇인가 — 건축사가 만든 건축 실무 포털</a></li><li><a href="#sec3">3. 아키박스의 세 가지 원칙 — 조례·근거·실현치</a></li><li><a href="#sec4">4. 핵심 기능 — 한눈에 보기</a></li><li><a href="#sec5">5. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec6">6. 유료인가요, 무료인가요?</a></li><li><a href="#sec7">7. 로그인과 확인 범위 — 어디까지 열어 봤나</a></li><li><a href="#sec8">8. 한국 건축사사무소에서 어떻게 쓰나</a></li><li><a href="#sec9">9. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec10">10. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec11">11. 어떤 분께 먼저 추천하나</a></li><li><a href="#sec12">12. 정리 — 지자체 조례까지 대조하는 아키박스</a></li></ol></nav>
       <div class="post-body">
-        <p>법규를 묻는다. 조례를 연다. 상위법의 숫자와 그 도시의 숫자가 다르다. 같은 질문에 다르게 답하는 도구 앞에서, 화면을 직접 열어 보았다.</p>
+        <p>건축법에서 정한 한도와 지자체 조례의 실제 수치가 다를 수 있다. 아키박스를 열어 내가 보고 싶었던 것은 주소와 규모를 넣었을 때 어떤 근거로 검토 결과를 내놓는지였다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑤편은 <strong>아키박스(ARCHBOX)</strong>이다.</p>
 <p>아키박스 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;건축 실무, 하나의 창에서&quot;</strong><br /><strong>&quot;지자체 조례까지 아는 법규 검토 · 주소만으로 끝나는 사업규모 산출 · 렌더링 · 건축 영상. 하나의 로그인, 하나의 프로젝트 안에서 이어진다.&quot;</strong></p></blockquote>
@@ -94,13 +94,14 @@
 <h3>⑤ 기록·문서 — 작업일보·현장사진 · 회의록 · 문서 작성</h3>
 <ul><li><strong>작업일보·현장사진</strong> — 사진과 선택만으로 작업일보 PDF, 월간 요약까지.</li><li><strong>회의록</strong> — 녹음하거나 파일을 올리면 전사부터 담당자별 실행 과제(기한 포함)까지 표준 회의록으로.</li><li><strong>문서 작성</strong> — 공문·견적서·계약서·보고서를 지시문으로 새로 쓰고, 워드·엑셀·PDF를 말로 고치고, 사진·스캔 양식을 편집 가능한 문서로 되살린다.</li></ul>
 <h2 id="sec5">5. 실사 캡처로 화면 짚어보기</h2>
+<p>공개 화면에서 확인한 기능은 아래 자료로 남긴다. 실제 허가 검토에 가져갈 값은 해당 지자체 조례 원문과 다시 대조한다.</p>
 <p>글로만 읽으면 아직 감이 안 올 수 있어, 2026년 12월 27일 새벽에 브라우저로 아키박스 공식 홈페이지와 <strong>비로그인 체험 페이지(사업성·규모 검토)</strong>를 직접 열어 캡처했다. 회원가입과 결제는 하지 않았다.</p>
 <h3>캡처 ① 메인 화면 — &quot;건축 실무, 하나의 창에서&quot;</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-05-archbox/capture-home.jpg" alt="캡처 1 — 아키박스 공식 홈페이지 첫 화면. 상단에 기능·요금제·로그인·회원가입 메뉴, 왼쪽에 「검토 · 법규 물어보기, 조례를 안다, 근거 없이 답하지 않는다, 상한이 아니라 현실을 보여준다」 절과 3,247건 용도지역별 조례 기준·160곳 확보 지자체·17개 시·도·9가지 무제한 기능, 오른쪽에 아키박스 목업 화면(광명 복합시설 신축예시, 광명시 일반상업지역, 건폐율 70%·용적률 800%·최대 연면적 341,712㎡·법정 주차 2,550대, 인근 실현 용적률 중앙값 286.2%)" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 아키박스 공식 홈페이지 첫 화면. 상단에 기능·요금제·로그인·회원가입 메뉴, 왼쪽에 「검토 · 법규 물어보기, 조례를 안다, 근거 없이 답하지 않는다, 상한이 아니라 현실을 보여준다」 절과 3,247건 용도지역별 조례 기준·160곳 확보 지자체·17개 시·도·9가지 무제한 기능, 오른쪽에 아키박스 목업 화면(광명 복합시설 신축예시, 광명시 일반상업지역, 건폐율 70%·용적률 800%·최대 연면적 341,712㎡·법정 주차 2,550대, 인근 실현 용적률 중앙값 286.2%)</figcaption></figure>
 <p>첫 화면은 <strong>&quot;건축 실무, 하나의 창에서&quot;</strong>라는 큰 문장과 함께, 왼쪽에 세 원칙(조례를 안다 · 근거 없이 답하지 않는다 · 상한이 아니라 현실을 보여준다)과 숫자(3,247건 · 160곳 · 17개 시·도 · 9가지), 오른쪽에 <strong>광명 복합시설 신축예시</strong> 화면을 띄운다. 그 예시 카드에는 광명시 일반상업지역 기준 건폐율 70%·용적률 800%·최대 연면적 341,712㎡(대지 42,714㎡)·법정 주차 2,550대와 <strong>인근 실현 용적률 중앙값 286.2%</strong>가 나란히 놓여 있다. 첫 줄에는 &quot;가입(이메일 인증 또는 약관 동의)을 마치면 무제한 기능과 메뉴마다 체험 1회(1년 안에 사용) · 카드 등록 없이 시작&quot;이라는 안내와 <strong>「로그인 없이 체험하기」</strong> 버튼이 있었다.</p>
 <h3>캡처 ② 사업성·규모 검토 체험 — 예시 대지를 직접 눌러 봤습니다</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-05-archbox/capture-feasibility.jpg" alt="캡처 2 — 아키박스 사업성·규모 검토 체험 페이지에서 경기 시흥 한돌건축사사무소 예시를 눌렀을 때. 상단 예시 대지 카드 4곳(롯데월드타워·부산 영화의전당·광명 유앤미스튜디오·시흥 한돌건축사사무소) 중 시흥이 선택돼 있고, 용도지역 준주거지역·대지면적 1,087.27㎡·공시지가 3,407,000원/㎡·현재 주용도 제1종근린생활시설, 시흥시 도시계획 조례 시행 2026-08-20, 건폐율 70%·용적률 500%·최대 건축면적 761.09㎡(230.2평)·용적률 산정용 연면적 상한 5,436.35㎡(1,644.5평)·예상 층수 8층·법정 주차대수 54대가 보인다" loading="lazy" decoding="async" /></button><figcaption>캡처 2 — 아키박스 사업성·규모 검토 체험 페이지에서 경기 시흥 한돌건축사사무소 예시를 눌렀을 때. 상단 예시 대지 카드 4곳(롯데월드타워·부산 영화의전당·광명 유앤미스튜디오·시흥 한돌건축사사무소) 중 시흥이 선택돼 있고, 용도지역 준주거지역·대지면적 1,087.27㎡·공시지가 3,407,000원/㎡·현재 주용도 제1종근린생활시설, 시흥시 도시계획 조례 시행 2026-08-20, 건폐율 70%·용적률 500%·최대 건축면적 761.09㎡(230.2평)·용적률 산정용 연면적 상한 5,436.35㎡(1,644.5평)·예상 층수 8층·법정 주차대수 54대가 보인다</figcaption></figure>
-<p>「로그인 없이 체험하기」를 누르면 <strong>사업성·규모 검토 체험 페이지</strong>로 간다. 여기엔 실제 공공데이터와 조례로 조회한 예시 대지 네 곳(서울 잠실 롯데월드타워 · 부산 센텀 영화의전당 · 경기 광명 유앤미스튜디오 · 경기 시흥 한돌건축사사무소)이 있고, <strong>저는 그중 시흥 한돌건축사사무소 예시를 직접 눌러 봤다.</strong> 화면이 다음과 같이 바뀌었다.</p>
+<p>「로그인 없이 체험하기」를 누르면 <strong>사업성·규모 검토 체험 페이지</strong>로 간다. 여기엔 실제 공공데이터와 조례로 조회한 예시 대지 네 곳(서울 잠실 롯데월드타워 · 부산 센텀 영화의전당 · 경기 광명 유앤미스튜디오 · 경기 시흥 한돌건축사사무소)이 있고, <strong>나는 그중 시흥 한돌건축사사무소 예시를 직접 눌러 봤다.</strong> 화면이 다음과 같이 바뀌었다.</p>
 <ul><li>용도지역 <strong>준주거지역</strong>, 대지면적 <strong>1,087.27㎡</strong>, 공시지가 <strong>3,407,000원/㎡</strong>, 현재 주용도 제1종근린생활시설</li><li>적용 조례: <strong>시흥시 도시계획 조례</strong> (시행 2026-08-20)</li><li><strong>건폐율 70% · 용적률 500%</strong> → 최대 건축면적 <strong>761.09㎡(230.2평)</strong>, 용적률 산정용 연면적 상한 <strong>5,436.35㎡(1,644.5평)</strong></li><li><strong>예상 층수 8층</strong>, <strong>법정 주차대수 54대</strong> (업무시설 가정 · 5,436.35㎡ ÷ 100㎡ = 54.36대 → 54대)</li></ul>
 <p>기본 화면이었던 <strong>롯데월드타워</strong> 예시에서는 일반상업지역 · 대지 84,464.76㎡ · 공시지가 52,520,000원/㎡ 기준으로 건폐율 60%·용적률 800%, 최대 건축면적 50,678.86㎡(15,330.4평), 용적률 산정용 연면적 상한 675,718.08㎡(204,404.7평), 예상 층수 14층, 법정 주차대수 6,757대가 나왔다. <strong>상한과 현실(Limit vs reality)</strong> 절에는 롯데월드타워 기준 건폐율 50%/상한 60%(상한의 83%), 용적률 795.2%/상한 800%(상한의 99%)처럼 같은 법정동·용도지역 최근 10년 인허가 중앙값이 함께 표시됐다.</p>
 <blockquote><p><strong>주의.</strong> 체험 페이지는 예시 대지에 <strong>업무시설을 가정</strong>해 법정 주차대수를 계산하고, &quot;예시 용도다. 가입하면 계획 용도를 골라 허용 여부와 주차대수를 다시 계산한다&quot;라고 밝힌다. 결과 화면에도 &quot;본 답변은 참고자료이며 법적 효력이 없다. 최종 검토와 판단은 해당 프로젝트 설계 책임자에게 있다&quot;라는 안내가 붙어 있다.</p></blockquote>

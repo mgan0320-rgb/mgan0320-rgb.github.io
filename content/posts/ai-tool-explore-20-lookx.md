@@ -5,13 +5,13 @@ order: 111
 category: AI·자동화
 sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, LookX, 룩스, LookXAI, AI렌더링, 렌더링, SketchUp, Rhino, AI시각화, LoRA, 모델학습, X-credit
-summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑳편. LookX는 2023년 LA에서 시작한 LookX AI, Inc의 건축 전용 AI 플랫폼으로, RealTime 렌더·영상 생성·전용 모델 학습(Train Custom Models)·SketchUp·Rhino 플러그인·Style Adapter·업스케일을 제공합니다. 요금은 Basic 무료(100 X-points), Monthly $20/월, Annual $199/년(17% 절약), Team $269/월(5 seats·3,000 X-points 공유)이며 유료 플랜은 7일 무료 체험, 구독자는 이미지 무제한 생성에 580 X-points/월입니다. 비로그인으로 앱 화면(/pc/home)과 로그인 모달까지 직접 캡처한 4장과 기본 사용법 5단계를 정리했습니다.
+summary: 건축 이미지를 여러 번 만드는 일에서 어떤 기능이 표현 속도를 줄여 줄까. LookX의 실시간 렌더와 영상, 학습 기능을 각각 살펴봤다.
 cover: assets/posts/ai-tool-explore-20-lookx/cover.jpg
 cover_alt: 건축AI 도구 탐구 ⑳ LookX — Next generation AI platform for architects & designers 표지
 slug: ai-tool-explore-20-lookx
 ---
 
-브라우저 창이 열린다. 보라와 분홍의 화면 위에 한 줄이 걸려 있다. 건축가를 위한 차세대 AI 플랫폼이라고 적혀 있다. 버튼 하나가 아래에 놓여 있다. 누르면 로그인 창이 앞을 막는다. 렌더 한 장을 보는 데 몇 겹의 문을 지나야 하는가.
+건축 이미지를 여러 번 만드는 일에서 어떤 기능이 표현 속도를 줄여 줄까. LookX의 실시간 렌더와 영상, 학습 기능을 각각 살펴봤다.
 
 건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 "자세히, 천천히, 쉽게" 풀어 보는 연재 **「건축AI 도구 탐구」**의 ⑳편은 **LookX** 이다. 이번 편으로 **4부(렌더링)** 편을 마친다.
 
@@ -152,6 +152,8 @@ Help Center(Notion)의 Image Rendering 안내다.
 ![슬라이드 9 — Image Rendering 사용 절차 (Help Center)](assets/posts/ai-tool-explore-20-lookx/slide-09.jpg)
 
 ## 9. 실사 캡처로 화면 짚어보기
+
+작품의 참고 이미지와 실제 설계도면을 구분해 관리한다. AI가 바꾼 표현을 설계 변경으로 반영하려면 판단을 다시 해야 한다.
 
 2026년 12월 27일 오전에 브라우저로 **LookX 공식 페이지를 직접 열어** 캡처했다. 로그인·회원가입·결제는 하지 않았다.
 

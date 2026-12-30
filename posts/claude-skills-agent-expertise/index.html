@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[클로드랑 친해지기 ⑯] 스킬(Skill): 에이전트에게 전문성 부여하기 — 3가지 유형·SKILL.md·클로드로 스킬 만들기 | 미지안 건축사사무소</title>
-<meta name="description" content="⑪~⑮편의 커넥터로 에이전트에게 손과 발을 달아 줬다면, ⑯편은 스킬(Skill)로 전문성을 심는 편입니다. 커넥터가 있어도 며칠 지나면..." />
+<meta name="description" content="같은 업무를 맡길 때마다 질문과 기준을 다시 입력하는 일이 있었다. 스킬 파일에 반복해서 지켜야 하는 기준을 넣는 이유다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-skills-agent-expertise/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[클로드랑 친해지기 ⑯] 스킬(Skill): 에이전트에게 전문성 부여하기 — 3가지 유형·SKILL.md·클로드로 스킬 만들기 | 미지안 건축사사무소" />
-<meta property="og:description" content="⑪~⑮편의 커넥터로 에이전트에게 손과 발을 달아 줬다면, ⑯편은 스킬(Skill)로 전문성을 심는 편입니다. 커넥터가 있어도 며칠 지나면..." />
+<meta property="og:description" content="같은 업무를 맡길 때마다 질문과 기준을 다시 입력하는 일이 있었다. 스킬 파일에 반복해서 지켜야 하는 기준을 넣는 이유다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-skills-agent-expertise/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-skills-agent-expertise/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[클로드랑 친해지기 ⑯] 스킬(Skill): 에이전트에게 전문성 부여하기 — 3가지 유형·SKILL.md·클로드로 스킬 만들기 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="⑪~⑮편의 커넥터로 에이전트에게 손과 발을 달아 줬다면, ⑯편은 스킬(Skill)로 전문성을 심는 편입니다. 커넥터가 있어도 며칠 지나면..." />
+<meta name="twitter:description" content="같은 업무를 맡길 때마다 질문과 기준을 다시 입력하는 일이 있었다. 스킬 파일에 반복해서 지켜야 하는 기준을 넣는 이유다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-skills-agent-expertise/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,19 +43,20 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-23">2026. 12. 23.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ⑯] 스킬(Skill): 에이전트에게 전문성 부여하기 — 3가지 유형·SKILL.md·클로드로 스킬 만들기</h1>
-      <p class="post-summary">⑪~⑮편의 커넥터로 에이전트에게 손과 발을 달아 줬다면, ⑯편은 스킬(Skill)로 전문성을 심는 편입니다. 커넥터가 있어도 며칠 지나면 같은 지시를 반복하게 되는 이유, 앤트로픽 기본 제공 빌트인 스킬과 내가 만드는 커스텀 스킬, 서비스사가 만든 파트너 스킬의 3가지 유형, 커넥터 vs 스킬 구분, SKILL.md의 YAML 프런트매터와 description이 가장 중요한 이유, scripts·references·assets 폴더 구조와 코드 실행·플랜별 기본 활성화, 그리고 IT 전문가가 아니어도 되는 실전 방법 — &quot;클로드에게 스킬 만들어 달라고 하기(skill-creator)&quot; 4단계를 정리했습니다. 건축사사무소 경비·영수증 정산표 스킬 샘플을 실제 다운로드(ZIP)할 수 있고, 과업지시서 분석·매일 브리핑 → Notion 아이디어와 여러 스킬 조합 시나리오까지 담았습니다. 다음 ⑰편은 스킬 실전 사례편입니다.</p>
+      
       <p class="post-meta"><span>약 31분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 왜 스킬이 필요한가 — &quot;신입 직원을 6개월 차 경력직으로&quot;</a></li><li><a href="#sec2">2. 스킬의 3가지 유형 — 빌트인 · 커스텀 · 파트너</a></li><li><a href="#sec3">3. 커넥터 vs 스킬 — 한눈에 구분</a></li><li><a href="#sec4">4. SKILL.md 구조 — 프런트매터 + 마크다운 본문</a></li><li><a href="#sec5">5. 폴더 구조와 선택 파일 — scripts · references · assets</a></li><li><a href="#sec6">6. 실습 ① — 수동으로 만드는 방법 (구조 이해용, 짧게)</a></li><li><a href="#sec7">7. 실습 ② — 가장 쉬운 방법: 클로드에게 &quot;스킬 만들어 줘&quot; (Skill Creator)</a></li><li><a href="#sec8">8. 샘플 스킬 — 경비·영수증 정산 스킬 (세무사 제출용)</a></li><li><a href="#sec9">9. 그 밖의 스킬 아이디어 — 과업지시서 분석, 매일 브리핑 → Notion</a></li><li><a href="#sec10">10. 여러 스킬 조합 — 시나리오 설계와 복잡한 작업</a></li><li><a href="#sec11">11. 체크리스트 · 트러블슈팅 · 보안</a></li><li><a href="#sec12">12. 다음 장 예고 — ⑰편 스킬 실전 사례편</a></li><li><a href="#sec13">13. 체크리스트 &amp; 주의사항</a></li><li><a href="#sec14">14. 마무리</a></li><li><a href="#sec15">15. 참고 출처</a></li></ol></nav>
       <div class="post-body">
-        <p>같은 말을 또 한다. &quot;이 순서대로 해.&quot; 며칠 뒤에 또 같은 말을 한다. 능력은 있는데, 일하는 방식은 남아 있지 않다. 그러면 그 방식을 어디에 적어 두어야 하는가. 한 번 가르쳐 두면, 다음부터는 알아서 꺼내 쓰는 매뉴얼. 그것이 스킬이다.</p>
+        <p>같은 업무를 맡길 때마다 질문과 기준을 다시 입력하는 일이 있었다. 스킬 파일에 반복해서 지켜야 하는 기준을 넣는 이유다.</p>
 <p><a href="/posts/claude-desktop-5min-setup/">①편</a>에서 클로드 데스크톱 앱을 세팅했고, <a href="/posts/claude-workflow-handover-rules/">②편</a>에서 폴더·이름 규칙을 정했고, <a href="/posts/claude-inspection-flow-and-folders/">③편</a>에서 정기점검 13단계와 표준 폴더 트리를 만들었고, <a href="/posts/claude-cowork-folder-cleanup/">④편</a>에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, <a href="/posts/claude-cowork-brief-summary/">⑤편</a>에서 100쪽 공고서를 원페이퍼로 요약했고, <a href="/posts/claude-cowork-rename-convert/">⑥편</a>에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, <a href="/posts/claude-cowork-receipts-to-excel/">⑦편</a>에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, <a href="/posts/claude-cowork-research-to-deck/">⑧편</a>에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, <a href="/posts/claude-morning-brief-40days/">⑨편</a>에서 평일 7:54 모닝 브리프를 40일 돌렸고, <a href="/posts/claude-cowork-excel-merge-analysis/">⑩편</a>에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, <a href="/posts/claude-connectors-mcp-intro/">⑪편</a>에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했고, <a href="/posts/claude-gmail-email-assistant/">⑫편</a>에서 Gmail 커넥터를 이메일 비서 에이전트로 부려 봤고, <a href="/posts/claude-canva-design-agent/">⑬편</a>에서 Canva 커넥터로 디자인 초안을 뽑았고, <a href="/posts/claude-notion-knowledge-agent/">⑭편</a>에서 Notion 커넥터로 회의록·프로젝트 DB·리서치를 기록하는 에이전트를 만들었고, <a href="/posts/claude-fireflies-connector-wrapup/">⑮편</a>에서 Fireflies로 회의록 전담 에이전트를 만들고 커넥터 4종을 정리했다.</p>
 <p>이번 <strong>⑯편</strong>은 <strong>스킬(Skill) — 에이전트에게 전문성 부여하기</strong>이다. 커넥터로 손과 발을 달아 줬다면, 이제 <strong>한 번만 가르치면 같은 규칙으로 알아서 꺼내 쓰는 업무 매뉴얼</strong>을 심어 줄 차례다. 스킬의 3가지 유형(빌트인·커스텀·파트너), <code>SKILL.md</code>의 구조, 그리고 <strong>&quot;클로드에게 스킬 만들어 달라고 하기&quot;</strong>를 중심으로 정리했다.</p>
 <blockquote><p><strong>확인 기준 안내.</strong> 이 글은 Anthropic Claude Docs(Agent Skills), Claude Help Center(스킬 관련 문서), Agent Skills 공개 표준(<code>agentskills.io</code>), <code>anthropics/skills</code> GitHub 저장소를 <strong>2026년 12월 23일</strong> 기준으로 확인해 정리했다. 기능·화면·플랜 조건은 바뀔 수 있으니 설정 전에 공식 문서를 한 번 더 확인해야 한다. 개인 이름·이메일 주소·사업명·지번은 쓰지 않았고, 예시는 모두 비식별(○○)이다. 설명용 도해 2장과 노트북 발표자 슬라이드 12장, 그리고 내려받아 쓸 수 있는 스킬 샘플(ZIP)로 구성했다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-skills-agent-expertise/slide-01.jpg" alt="슬라이드 1 — 클로드랑 친해지기 ⑯ 스킬(Skill)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 클로드랑 친해지기 ⑯ 스킬(Skill)</figcaption></figure>
 <h2 id="sec1">1. 왜 스킬이 필요한가 — &quot;신입 직원을 6개월 차 경력직으로&quot;</h2>
+<p>실제 자료 한 건으로 스킬을 시험하면서 지시가 어느 부분에서 적용됐는지 확인한다. 결과가 달라졌다면 사용한 기준을 다시 읽고 수정한다.</p>
 <p>⑪~⑮편에서 커넥터로 에이전트의 <strong>손과 발</strong>을 달아 줬다. 이메일을 읽고, 노션에 적고, 캔바로 디자인하고, 회의를 녹음했다. 그런데 며칠만 지나면 이런 말이 나온다.</p>
 <ul><li>&quot;이 순서대로 해.&quot;</li><li>&quot;이메일은 이 양식대로 써.&quot;</li><li>&quot;양식 다시 줘… 아, 퇴사했으니 또 달라졌네.&quot;</li><li>&quot;하지 말라니까 왜 해?&quot;</li></ul>
 <p>능력은 생겼는데, <strong>매번 같은 지시를 반복</strong>해야 한다. 직원에게 온보딩 매뉴얼을 주듯, <strong>클로드에게 우리 사무소의 업무 매뉴얼을 심어 두는 것</strong> — 그것이 <strong>스킬(Skill)</strong>이다. 한 번만 가르치면 다음부터는 같은 규칙으로 알아서 꺼내 쓴다. 맥락(컨텍스트)이 그대로 쌓인다.</p>

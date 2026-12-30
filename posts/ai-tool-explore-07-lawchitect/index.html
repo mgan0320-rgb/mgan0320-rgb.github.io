@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ⑦] 로키텍트(LAWCHITECT) — 내 프로젝트에 적용되는 건축 법규를 선별하는 AI | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑦편. 로키텍트는 주소와 설계조건을 입력하면 내 프로젝트에 적용되는 건축법·주차장법·..." />
+<meta name="description" content="건물 주소와 설계조건을 넣으면 볼 법령 목록이 달라질 수 있다. 로키텍트에서 내 프로젝트와 관련된 조항을 어떤 기준으로 골라 주는지 살피고..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-07-lawchitect/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ⑦] 로키텍트(LAWCHITECT) — 내 프로젝트에 적용되는 건축 법규를 선별하는 AI | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑦편. 로키텍트는 주소와 설계조건을 입력하면 내 프로젝트에 적용되는 건축법·주차장법·..." />
+<meta property="og:description" content="건물 주소와 설계조건을 넣으면 볼 법령 목록이 달라질 수 있다. 로키텍트에서 내 프로젝트와 관련된 조항을 어떤 기준으로 골라 주는지 살피고..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-07-lawchitect/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-07-lawchitect/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ⑦] 로키텍트(LAWCHITECT) — 내 프로젝트에 적용되는 건축 법규를 선별하는 AI | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑦편. 로키텍트는 주소와 설계조건을 입력하면 내 프로젝트에 적용되는 건축법·주차장법·..." />
+<meta name="twitter:description" content="건물 주소와 설계조건을 넣으면 볼 법령 목록이 달라질 수 있다. 로키텍트에서 내 프로젝트와 관련된 조항을 어떤 기준으로 골라 주는지 살피고..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-07-lawchitect/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ⑦] 로키텍트(LAWCHITECT) — 내 프로젝트에 적용되는 건축 법규를 선별하는 AI</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑦편. 로키텍트는 주소와 설계조건을 입력하면 내 프로젝트에 적용되는 건축법·주차장법·지자체 조례·질의회신을 선별해 근거와 함께 보여 주는 국내 건축 법규 검토 AI입니다. 비로그인으로 직접 열어 본 홈페이지·앱 게스트 화면·체크리스트 소개 등 실사 캡처 4장과 함께, 무료 체험·로그인 경계, 유료 요금제 미공개, 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 14분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 로키텍트</a></li><li><a href="#sec2">2. 로키텍트는 무엇인가 — 내 프로젝트에 뭐가 적용되지?</a></li><li><a href="#sec3">3. 기존 법령 검색과 무엇이 다른가 — &quot;관련 법령이 뭐지?&quot; vs &quot;내 프로젝트에 뭐가 적용되지?&quot;</a></li><li><a href="#sec4">4. 핵심 기능 — 서비스 3단계와 기술 3가지</a></li><li><a href="#sec5">5. 예시 질문 — 이렇게 묻습니다</a></li><li><a href="#sec6">6. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec7">7. 무료인가요, 유료인가요?</a></li><li><a href="#sec8">8. 로그인과 확인 범위 — 어디까지 열어 봤나</a></li><li><a href="#sec9">9. 사용 현황·소식</a></li><li><a href="#sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec11">11. 좋은 점과 주의할 점·한계 + 추천 대상</a></li><li><a href="#sec12">12. 정리 — 내 프로젝트에 적용되는 건축 법규를 선별하는 로키텍트</a></li></ol></nav>
       <div class="post-body">
-        <p>주소를 넣는다. 용도를 적는다. 규모를 적는다. 그러면 그 땅과 그 건물에 걸리는 법이 한 줄로 따라온다. 법령을 찾는 일은 오래 검색의 일이었다. 이제는 묻는 일이 된다. 다만 답은 참고자료일 뿐, 마지막 한 줄은 원문과 허가권자의 몫이다.</p>
+        <p>건물 주소와 설계조건을 넣으면 볼 법령 목록이 달라질 수 있다. 로키텍트에서 내 프로젝트와 관련된 조항을 어떤 기준으로 골라 주는지 살피고 싶었다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑦편은 <strong>로키텍트(LAWCHITECT)</strong>이다.</p>
 <p>로키텍트 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;건축 법규 검토, 로키텍트로 빠르게&quot;</strong><br /><strong>&quot;주소와 설계조건을 입력하면, 내 프로젝트에 적용되는 법규와 근거를 한 번에&quot;</strong></p></blockquote>
@@ -89,6 +89,7 @@
 <p>핵심은 <strong>주소(지번) + 용도 + 규모</strong>를 함께 적는 것이다. FAQ에 따르면 &quot;주소만 입력하면 필지 정보를 바탕으로 해당 프로젝트에 적용될 수 있는 법적 제한과 검토 항목(용도지역 적합성, 건폐율·용적률, 높이·접도, 주차 기준 등)을 확인&quot;할 수 있다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-07-lawchitect/slide-07.jpg" alt="슬라이드 7 — 예시 질문" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 예시 질문</figcaption></figure>
 <h2 id="sec6">6. 실사 캡처로 화면 짚어보기</h2>
+<p>관련 조항을 모은 목록을 시작점으로 삼아 도면의 수치와 하나씩 맞춰 본다. 게스트 화면에서 열지 못한 기능은 실제 사용 결과와 구별한다.</p>
 <p>2026년 12월 27일 새벽에 브라우저로 로키텍트 공식 홈페이지(lawchitect.com)와 앱(app.lawchitect.com)을 직접 열어 캡처했다. 계정은 만들지 않았다.</p>
 <h3>캡처 ① 첫 화면 — 질문 입력칸과 「무료로 검토하기」</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-07-lawchitect/capture-home.jpg" alt="캡처 1 — 로키텍트 공식 홈페이지 첫 화면. 상단 메뉴 서비스 소개·체크리스트·자주 묻는 질문·문의하기·무료로 시작하기, 가운데 제목 「건축 법규 검토, 로키텍트로 빠르게」, 예시 질문 3개(서울시 다세대주택의 건축물 높이 제한은? 대지면적 820㎡의 주차대수는? 근린생활시설 용도변경 시 확인할 법규는?), 입력칸에 서울시 마포구 합정동 123-45 대지면적 820㎡ 다세대주택 질문, 「무료로 검토하기」 버튼" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 로키텍트 공식 홈페이지 첫 화면. 상단 메뉴 서비스 소개·체크리스트·자주 묻는 질문·문의하기·무료로 시작하기, 가운데 제목 「건축 법규 검토, 로키텍트로 빠르게」, 예시 질문 3개(서울시 다세대주택의 건축물 높이 제한은? 대지면적 820㎡의 주차대수는? 근린생활시설 용도변경 시 확인할 법규는?), 입력칸에 서울시 마포구 합정동 123-45 대지면적 820㎡ 다세대주택 질문, 「무료로 검토하기」 버튼</figcaption></figure>
@@ -100,7 +101,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-07-lawchitect/capture-app.jpg" alt="캡처 3 — 로키텍트 앱(app.lawchitect.com)의 비로그인 첫 화면. 왼쪽 사이드바에 새 채팅·새소식·커뮤니티·오픈채팅과 「로그인하고 기록을 저장하세요」 안내, 오른쪽 위 「로그인」「무료 회원 가입」 버튼, 가운데 「빠르게 건축 법규를 검토해보세요 — 지번 주소나 건축 용도를 입력하면 국가법령정보센터·토지이음·지자체 조례를 실시간으로 대조해 근거 조문과 함께 정리합니다」, 예시 질문 카드 4개(관광호텔 사업성 프리체크·주소 기반 주차 리스크 확인·용도변경·증축 리스크 점검·대형 업무시설 설계 체크리스트), 입력칸에 역삼동 648-24 관광호텔 질문이 채워진 모습" loading="lazy" decoding="async" /></button><figcaption>캡처 3 — 로키텍트 앱(app.lawchitect.com)의 비로그인 첫 화면. 왼쪽 사이드바에 새 채팅·새소식·커뮤니티·오픈채팅과 「로그인하고 기록을 저장하세요」 안내, 오른쪽 위 「로그인」「무료 회원 가입」 버튼, 가운데 「빠르게 건축 법규를 검토해보세요 — 지번 주소나 건축 용도를 입력하면 국가법령정보센터·토지이음·지자체 조례를 실시간으로 대조해 근거 조문과 함께 정리합니다」, 예시 질문 카드 4개(관광호텔 사업성 프리체크·주소 기반 주차 리스크 확인·용도변경·증축 리스크 점검·대형 업무시설 설계 체크리스트), 입력칸에 역삼동 648-24 관광호텔 질문이 채워진 모습</figcaption></figure>
 <p>「무료로 검토하기」를 누르면 <strong>앱(app.lawchitect.com)</strong> 이 새 창으로 열린다. 로그인하지 않아도 화면은 열리고, 가운데 제목은 <strong>&quot;빠르게 건축 법규를 검토해보세요.&quot;</strong>, 설명은 &quot;지번 주소나 건축 용도를 입력하면 <strong>국가법령정보센터·토지이음·지자체 조례를 실시간으로 대조</strong>해 근거 조문과 함께 정리합니다&quot;이다. 예시 질문 카드 네 개가 눈에 띈다.</p>
 <ul><li><strong>관광호텔 사업성 프리체크</strong> — 역삼동 648-24 부지에 관광호텔 개발을 검토 중인데, 용도지역 적합성, 건폐율·용적률, 높이, 접도, 주차 기준을 단계별로 정리해줘</li><li><strong>주소 기반 주차 리스크 확인</strong> — 송파구 삼전동 65-21에 다세대주택을 설계 중인데, 기계식 주차장 설치 가능성과 도로·접도·조례 확인 순서를 정리해줘</li><li><strong>용도변경·증축 리스크 점검</strong> — 기존 업무시설 건물을 숙박시설로 용도변경하거나 증축하려고 할 때, 건축물대장, 인허가 이력, 건폐율·용적률, 피난·주차 리스크를 어떤 순서로 확인해야 하는지 정리해줘</li><li><strong>대형 업무시설 설계 체크리스트</strong> — 연면적 1만㎡ 규모 업무시설 설계를 가정할 때, ZEB 의무화, 공개공지, 장애인주차, 대지 안 공지까지 초기 설계 단계에서 놓치면 안 되는 항목을 체크리스트로 정리해줘</li></ul>
-<p>저는 <strong>첫 번째(관광호텔 사업성 프리체크) 카드를 눌러</strong> 입력칸에 질문이 채워지는 것까지 확인하고, 「전송」을 눌러 보았다. 그러자 <strong>&quot;로그인 — Lawchitect 계정으로 계속합니다&quot;</strong> 창이 열리며 <strong>Google 계정으로 계속하기</strong> 또는 <strong>이메일·비밀번호</strong> 로그인, <strong>무료로 회원 가입</strong> 버튼이 나왔다. 즉 <strong>예시 질문을 골라 입력칸까지 채우는 것은 비로그인, 실제 질문을 보내는 것은 로그인 이후</strong>이다.</p>
+<p>나는 <strong>첫 번째(관광호텔 사업성 프리체크) 카드를 눌러</strong> 입력칸에 질문이 채워지는 것까지 확인하고, 「전송」을 눌러 보았다. 그러자 <strong>&quot;로그인 — Lawchitect 계정으로 계속합니다&quot;</strong> 창이 열리며 <strong>Google 계정으로 계속하기</strong> 또는 <strong>이메일·비밀번호</strong> 로그인, <strong>무료로 회원 가입</strong> 버튼이 나왔다. 즉 <strong>예시 질문을 골라 입력칸까지 채우는 것은 비로그인, 실제 질문을 보내는 것은 로그인 이후</strong>이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-07-lawchitect/slide-08.jpg" alt="슬라이드 8 — 앱 첫 화면: 비로그인으로 보이는 예시 질문 4개" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 앱 첫 화면: 비로그인으로 보이는 예시 질문 4개</figcaption></figure>
 <h3>캡처 4 체크리스트 — 한국건축규정 실무 체크리스트 408개</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-07-lawchitect/capture-checklist.jpg" alt="캡처 4 — 로키텍트 홈페이지의 서비스 소개 절에 실린 「Lawchitect Checklist」 화면 예시. 체크리스트 408개 항목, 왼쪽 목록의 개발제한구역 관련 항목들, 오른쪽에 「개발제한구역의 지정 및 관리에 관한 특별조치법 제12조 · 개발제한구역에서의 행위제한」의 판단 질문과 근거 조문 표시" loading="lazy" decoding="async" /></button><figcaption>캡처 4 — 로키텍트 홈페이지의 서비스 소개 절에 실린 「Lawchitect Checklist」 화면 예시. 체크리스트 408개 항목, 왼쪽 목록의 개발제한구역 관련 항목들, 오른쪽에 「개발제한구역의 지정 및 관리에 관한 특별조치법 제12조 · 개발제한구역에서의 행위제한」의 판단 질문과 근거 조문 표시</figcaption></figure>

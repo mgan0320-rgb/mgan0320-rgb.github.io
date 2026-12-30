@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>설치가 안 될 때 쓰는 대체 설치본 — 해체안심ON_Rev1을 뜯어보았다 | 미지안 건축사사무소</title>
-<meta name="description" content="531MB짜리 압축을 열어 보니 설치본 404MB와 데이터 폴더 130MB로 나뉘어 있었습니다. 프로그램이 쓰는 데이터베이스에는 장비 15..." />
+<meta name="description" content="해체안심ON 설치가 되지 않을 때 사용할 대체 설치본을 열어 봤다. 어떤 파일이 들어 있고 원래 배포본과 어떤 차이가 있는지 살폈다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/haeche-20260826-224390738557/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="설치가 안 될 때 쓰는 대체 설치본 — 해체안심ON_Rev1을 뜯어보았다 | 미지안 건축사사무소" />
-<meta property="og:description" content="531MB짜리 압축을 열어 보니 설치본 404MB와 데이터 폴더 130MB로 나뉘어 있었습니다. 프로그램이 쓰는 데이터베이스에는 장비 15..." />
+<meta property="og:description" content="해체안심ON 설치가 되지 않을 때 사용할 대체 설치본을 열어 봤다. 어떤 파일이 들어 있고 원래 배포본과 어떤 차이가 있는지 살폈다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/haeche-20260826-224390738557/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/haeche-20260826-224390738557/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="설치가 안 될 때 쓰는 대체 설치본 — 해체안심ON_Rev1을 뜯어보았다 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="531MB짜리 압축을 열어 보니 설치본 404MB와 데이터 폴더 130MB로 나뉘어 있었습니다. 프로그램이 쓰는 데이터베이스에는 장비 15..." />
+<meta name="twitter:description" content="해체안심ON 설치가 되지 않을 때 사용할 대체 설치본을 열어 봤다. 어떤 파일이 들어 있고 원래 배포본과 어떤 차이가 있는지 살폈다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/haeche-20260826-224390738557/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>해체·석면<span class="slash">/</span><time datetime="2026-12-14">2026. 12. 14.</time></p>
       <h1 class="post-title">설치가 안 될 때 쓰는 대체 설치본 — 해체안심ON_Rev1을 뜯어보았다</h1>
-      <p class="post-summary">531MB짜리 압축을 열어 보니 설치본 404MB와 데이터 폴더 130MB로 나뉘어 있었습니다. 프로그램이 쓰는 데이터베이스에는 장비 158종, 굴착기 제원 100대, 해체순서도 60장이 들어 있고, 가시설물 검토와 장비 적정성 검토가 이 표 위에서 계산됩니다.</p>
+      
       <p class="post-meta"><span>약 10분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 해체안심ON이 무엇을 하는 프로그램인가</a></li><li><a href="#sec2">2. 압축을 열면 두 덩어리입니다</a></li><li><a href="#sec3">3. Data 폴더가 이 프로그램의 실체입니다</a></li><li><a href="#sec4">4. 데이터베이스 안에 든 표 열한 개</a></li><li><a href="#sec5">5. 지반 조건 일곱 가지가 계산의 출발점입니다</a></li><li><a href="#sec6">6. 해체순서도는 구조와 층수로 찾습니다</a></li><li><a href="#sec7">7. 그래서 Rev1은 무엇을 고친 것인가</a></li><li><a href="#sec8">8. 설치 순서</a></li><li><a href="#sec9">9. 설치가 안 될 때 확인할 것</a></li><li><a href="#sec10">10. 정리 — 이 프로그램은 표 위에서 돌아갑니다</a></li><li><a href="#sec11">내려받기</a></li></ol></nav>
       <div class="post-body">
-        <p>큰 압축 파일 하나가 서 있다. 받아 두고도 안이 무엇인지 모른 채, 설치가 막힐 때에만 꺼내는 파일이다. 뚜껑을 열면 그 안은 화면이 아니라 표다. 장비의 제원, 해체순서도, 지반의 지지력이 줄지어 앉아 있다.</p>
+        <p>해체안심ON 설치가 되지 않을 때 사용할 대체 설치본을 열어 봤다. 어떤 파일이 들어 있고 원래 배포본과 어떤 차이가 있는지 살폈다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260826-224390738557/cover.jpg" alt="표지 — 설치가 안 될 때 쓰는 대체 설치본" loading="lazy" decoding="async" /></button><figcaption>표지 — 설치가 안 될 때 쓰는 대체 설치본</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260826-224390738557/slide-01.jpg" alt="슬라이드 1 — 표지 — 해체안심ON_Rev1 내부 해부" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 해체안심ON_Rev1 내부 해부</figcaption></figure>
 <p>원래 이 자리에는 &quot;국토안전관리원에서 받은 해체안심ON이 에러가 나면 이 파일을 쓰세요&quot;라는 한 줄과 링크만 있었다. 531MB짜리 파일을 그렇게 두는 것은 설명이 아니라고 생각해서, 이번에 압축을 열어 안을 확인하고 다시 적었다.</p>
@@ -76,6 +76,7 @@
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>표</th><th>행 수</th><th>무엇이 들어 있나</th></tr></thead><tbody><tr><td><code>EquipmentCatalog</code></td><td>158</td><td>장비 목록 — 굴착기 101 · 고소작업차 31 · 고소작업대 26</td></tr><tr><td><code>Excavators</code></td><td>100</td><td>굴착기 제원 — 제조사·모델·주행방식·전장·전폭·전고·붐·암·최대굴착깊이·최대굴착반경</td></tr><tr><td><code>DemolitionSequences</code></td><td>60</td><td>구조·층수·면적별 해체순서도</td></tr><tr><td><code>SelectionOptions</code></td><td>83</td><td>선택지 목록 — 용도 31 · 구조 8 · 장비용도 6 · 장비종류 5 등 14갈래</td></tr><tr><td><code>GroundConditions</code></td><td>7</td><td>지반 조건과 지지력</td></tr><tr><td><code>MapIcons</code></td><td>16</td><td>배치도 아이콘</td></tr><tr><td><code>Illustrations</code></td><td>8</td><td>위험요인·소음진동 도해</td></tr><tr><td><code>DemolitionSequences_old_v010</code></td><td>73</td><td>구버전 순서도 표</td></tr><tr><td><code>DemolitionSequences_old_v011</code></td><td>60</td><td>구버전 순서도 표</td></tr><tr><td><code>ApiKeys</code></td><td>2</td><td>지도·주소 조회용 인증키를 담는 칸</td></tr><tr><td><code>_schema_version</code></td><td>12</td><td>데이터베이스 개정 이력</td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260826-224390738557/slide-06.jpg" alt="슬라이드 6 — 장비 158종, 굴착기 제원 100대" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 장비 158종, 굴착기 제원 100대</figcaption></figure>
 <h2 id="sec5">5. 지반 조건 일곱 가지가 계산의 출발점입니다</h2>
+<p>설치본의 버전과 배포처를 확인하고 사본 환경에서 실행한다. 생성한 해체계획서의 수량과 입력 조건은 원래 자료와 다시 대조한다.</p>
 <p>가시설물 검토에서 &quot;이 땅이 버틸 수 있는가&quot;를 따질 때 쓰는 값이 <code>GroundConditions</code> 표에 들어 있다. 일곱 줄이다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>지반</th><th>지지력(kN/㎡)</th></tr></thead><tbody><tr><td>경암반</td><td>6,000</td></tr><tr><td>연암반(판암, 편암 등 수성암)</td><td>3,000</td></tr><tr><td>연암반(혈암, 토단반 등)</td><td>1,500</td></tr><tr><td>자갈</td><td>450</td></tr><tr><td>자갈+모래</td><td>300</td></tr><tr><td>모래+점토 또는 롬토</td><td>225</td></tr><tr><td>모래 또는 롬토</td><td>150</td></tr></tbody></table></div>
 <p>가장 단단한 지반과 가장 무른 지반의 차이가 <strong>40배</strong>이다. 같은 장비, 같은 건물이라도 지반을 무엇으로 고르느냐에 따라 검토 결과가 달라진다는 뜻이다. 이 표를 프로그램이 임의로 정하지 않고 사용자가 고르게 되어 있으니, <strong>지반 조건은 현장에서 확인한 값으로 넣는다.</strong></p>

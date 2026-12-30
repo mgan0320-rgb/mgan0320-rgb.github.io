@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ③] TestFit — 대지에 건물을 자동으로 앉혀 규모·주차·수익을 분 단위로 비교 | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ③편. TestFit은 대지에 건물을 자동으로 앉혀 용적률·세대수·주차대수·수익을 분..." />
+<meta name="description" content="한 대지에 건물을 다르게 배치할 때마다 세대수와 주차대수를 다시 계산한다. TestFit의 데모에서 배치안을 움직이는 일이 이 계산과 어떻..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-03-testfit/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ③] TestFit — 대지에 건물을 자동으로 앉혀 규모·주차·수익을 분 단위로 비교 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ③편. TestFit은 대지에 건물을 자동으로 앉혀 용적률·세대수·주차대수·수익을 분..." />
+<meta property="og:description" content="한 대지에 건물을 다르게 배치할 때마다 세대수와 주차대수를 다시 계산한다. TestFit의 데모에서 배치안을 움직이는 일이 이 계산과 어떻..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-03-testfit/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-03-testfit/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ③] TestFit — 대지에 건물을 자동으로 앉혀 규모·주차·수익을 분 단위로 비교 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ③편. TestFit은 대지에 건물을 자동으로 앉혀 용적률·세대수·주차대수·수익을 분..." />
+<meta name="twitter:description" content="한 대지에 건물을 다르게 배치할 때마다 세대수와 주차대수를 다시 계산한다. TestFit의 데모에서 배치안을 움직이는 일이 이 계산과 어떻..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-03-testfit/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ③] TestFit — 대지에 건물을 자동으로 앉혀 규모·주차·수익을 분 단위로 비교</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ③편. TestFit은 대지에 건물을 자동으로 앉혀 용적률·세대수·주차대수·수익을 분 단위로 비교하는 미국 댈러스의 부동산 사업성 플랫폼입니다. 비로그인으로 홈페이지의 Urban Planner 인터랙티브 데모를 직접 움직여 본 실사 캡처 4장과 함께, 유료·무료 구분(무료 체험 없음, Urban Planner $75/월부터)과 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 20분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 TestFit</a></li><li><a href="#sec2">2. TestFit은 무엇인가 — 대지 위에 건물을 앉혀 보는 계산기</a></li><li><a href="#sec3">3. 핵심 기능 다섯 가지 — 쉽게 풀어보기</a></li><li><a href="#sec4">4. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec5">5. 홈페이지에서 직접 눌러 본 순서</a></li><li><a href="#sec6">6. 유료인가요, 무료인가요?</a></li><li><a href="#sec7">7. 로그인과 확인 범위 — 어디까지 열어 봤나</a></li><li><a href="#sec8">8. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec9">9. 실무에서는 이 순서로 씁니다 — 5단계 흐름</a></li><li><a href="#sec10">10. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec11">11. 어떤 분께 먼저 추천하나</a></li><li><a href="#sec12">12. 정리 — 대지에 앉힌 숫자로 사업성을 읽는다</a></li></ol></nav>
       <div class="post-body">
-        <p>대지를 하나 그린다. 층수를 올려 본다. 주차면을 세어 본다. 숫자 하나가 틀리면 처음부터 다시 센다. 그 계산을 몇 초로 줄여 주는 도구가 있다고 하니, 직접 열어 본다.</p>
+        <p>한 대지에 건물을 다르게 배치할 때마다 세대수와 주차대수를 다시 계산한다. TestFit의 데모에서 배치안을 움직이는 일이 이 계산과 어떻게 이어지는지 살폈다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ③편은 <strong>TestFit(테스트핏)</strong>이다.</p>
 <p>TestFit 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;Automate Site Plans. Accelerate Decisions.&quot;</strong><br /><strong>&quot;대지 계획을 자동으로, 결정을 빠르게.&quot;</strong></p></blockquote>
@@ -67,7 +67,7 @@
 <p>쉽게 말하면 <strong>대지에 건물을 자동으로 앉혀 놓고 &quot;이 대지에서 가장 많이 지을 수 있는 방법&quot;을 여러 안으로 뽑아 주는 도구</strong>이다.</p>
 <p>보통은 대지 경계를 그리고, 층수와 건물 깊이를 잡아 보고, 주차면을 하나하나 세어 보며, 그래도 요구 주차대수를 채우는지 계산기를 두드린다. TestFit은 이 과정을 자동으로 한다. 대지에 경계·층수·용도 같은 조건을 넣으면 건물 배치와 주차장을 만들어 주고, 조건을 바꾸면 세대수·연면적·주차대수·수익 같은 숫자가 실시간으로 따라 바뀐다. 홈페이지는 이 도구를 이렇게 소개한다.</p>
 <blockquote><p>&quot;어떤 대지든 시험해 보고, 제약 조건을 이해하고, 마지막 주차면 하나까지 편집할 수 있는 AI가 만든 계획에서부터 사업 이야기를 시작하세요. … 대지 하나에 대한 하나의 계획을, 수익·비용·토공량이 담긴 채로 거래 팀 모두가 함께 본다.&quot;</p></blockquote>
-<p>회사는 설립자들의 이야기도 공개한다. 공동창업자 <strong>Clifton Harness</strong>(CEO)는 개발회사에서 일하며 아파트 세대 구성과 주차면을 세는 일에 지쳤고, 예전 룸메이트였던 개발자 <strong>Ryan Griege</strong>(CTO)에게 &quot;더 빨리 할 수 있게 해 달라&quot;고 부탁해 프로그램을 만들기 시작했다고 한다. 회사 소개에 따르면 Ryan Griege는 <strong>2016년 초</strong>에 합류했고, 첫 버전은 사용자 화면조차 없는 간단한 명령줄 도구였다고 한다. 지금은 개발업자, 건축가, 도시계획가, 토목기사, 시공사까지 쓰는 플랫폼으로 커졌다.</p>
+<p>회사는 설립자들의 이야기도 공개한다. 공동창업자 <strong>Clifton Harness</strong>(CEO)는 개발회사에서 일하며 아파트 세대 구성과 주차면을 세는 일에 지쳤고, 예전 룸메이트였던 개발자 <strong>Ryan Griege</strong>(CTO)에게 &quot;더 빨리 할 수 있게 해 달라&quot;고 부탁해 프로그램을 만들기 시작했다고 한다. 회사 소개에 따르면 Ryan Griege는 <strong>2016년 초</strong>에 합류했다. 첫 버전은 사용자 화면조차 없는 간단한 명령줄 도구였다고 한다. 지금은 개발업자, 건축가, 도시계획가, 토목기사, 시공사까지 쓰는 플랫폼으로 커졌다.</p>
 <p>홈페이지에는 &quot;6,200+ 사용자가 TestFit으로 거래를 수주한다&quot;, 소개 페이지에는 &quot;6,600+ 사용자가 신뢰한다&quot;, &quot;주 1,500+ 건의 거래를 평가한다&quot;고 적혀 있다(요금 페이지에는 &quot;주 650+ 건&quot;으로 적혀 있어 페이지마다 표기가 다르다 — 모두 사이트에 적힌 그대로다).</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-03-testfit/slide-03.jpg" alt="슬라이드 3 — TestFit은 무엇인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — TestFit은 무엇인가</figcaption></figure>
 <h2 id="sec3">3. 핵심 기능 다섯 가지 — 쉽게 풀어보기</h2>
@@ -106,7 +106,7 @@
 <p>「Pricing」 메뉴를 누르면 이 네 칸이 먼저 나온다. 각 칸의 자세한 내용은 아래 6절 표에 그대로 옮겼다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-03-testfit/slide-08.jpg" alt="슬라이드 8 — 누가 쓰나: 역할별 효과 (2026 ROI 보고서)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 누가 쓰나: 역할별 효과 (2026 ROI 보고서)</figcaption></figure>
 <h2 id="sec5">5. 홈페이지에서 직접 눌러 본 순서</h2>
-<p>TestFit 홈페이지에서 비로그인으로 할 수 있는 일은 <strong>제품·요금 읽기</strong>와 <strong>Urban Planner 공개 데모 움직이기</strong>까지다. 제가 직접 해 본 차례대로 적었다.</p>
+<p>TestFit 홈페이지에서 비로그인으로 할 수 있는 일은 <strong>제품·요금 읽기</strong>와 <strong>Urban Planner 공개 데모 움직이기</strong>까지다. 내가 직접 해 본 차례대로 적었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>화면</th><th>보이는 것</th></tr></thead><tbody><tr><td>1</td><td>첫 화면</td><td>&quot;Automate Site Plans. Accelerate Decisions.&quot;, Watch a Demo, Units·Beds·Stalls Required 숫자 카드</td></tr><tr><td>2</td><td>TestFit Products</td><td>Site Solver · Parking Solver · Urban Planner 세 제품 카드</td></tr><tr><td>3</td><td>Urban Planner 페이지</td><td>지구·블록 매싱 소개, 6단계 설명, 공개 데모</td></tr><tr><td>4</td><td>공개 데모</td><td>Street(Avenue), Floors 7 → GFA 2,409,800 sf · FAR 4.48 · Coverage 64% · Height 84 ft</td></tr><tr><td>5</td><td>Pricing</td><td>Urban Planner $75/월, Parking Solver $195/월, Site Solver 연 $15,000부터, Portfolio 연 $20,000부터</td></tr><tr><td>6</td><td>Sign In</td><td>app.testfit.io → auth.testfit.io 이메일 로그인 화면 (여기서 멈춤)</td></tr></tbody></table></div>
 <h2 id="sec6">6. 유료인가요, 무료인가요?</h2>
 <p>결론부터 말하면 <strong>무료 체험이 없는 유료 도구</strong>이다. 요금 페이지 FAQ에 &quot;Is there a free trial? — There is no free trial. Urban Planner and Parking Solver are billed monthly, so you can try one for a month and cancel anytime.&quot;이라고 적혀 있다. 2026년 12월 27일 공식 요금 페이지(testfit.io/pricing) 기준이다.</p>
@@ -142,6 +142,7 @@
 <ul><li><strong>개발사업 예비검토 담당자</strong> — 대지에 몇 세대·몇 대 주차가 나오는지 빠르게 여러 안으로 비교하고 싶은 분</li><li><strong>해외 프로젝트를 하는 건축사사무소</strong> — 미국·캐나다 등에서 개념 매싱·주차 계획을 자동화하고 싶을 때</li><li><strong>시공사·토목기사·도시계획가</strong> — 초기 물량 산출과 절토·성토 검토가 필요한 분</li><li><strong>건축 AI 도구를 공부하는 건축사</strong> — &quot;생성 설계 + 사업성 숫자&quot; 화면 구성을 참고하고 싶은 분</li></ul>
 <p>반대로, 국내 소규모 대지의 인허가 검토용으로 바로 쓰기는 어렵다. 그 자리는 여전히 국내 법규와 건축사의 검토다.</p>
 <h2 id="sec12">12. 정리 — 대지에 앉힌 숫자로 사업성을 읽는다</h2>
+<p>설계안을 비교할 때에는 규모만 보지 않고 출입 동선과 주차, 계산에 쓴 가정을 함께 본다. 빠르게 나온 배치안도 대상지 기준을 대조해야 한다.</p>
 <ul><li>TestFit은 <strong>대지에 건물을 자동으로 앉혀 규모·주차·수익을 여러 안으로 비교하는</strong> 미국 댈러스의 부동산 사업성 플랫폼이다</li><li>핵심은 <strong>&quot;대지 → 조건 → 생성 설계 → 숫자 비교 → Revit·CAD&quot;</strong> 흐름이다</li><li><strong>무료 체험 없음</strong> — Urban Planner $75/월/사용자, Parking Solver $195/월/사용자, Site Solver 연 $15,000/조직부터, Site Solver Portfolio 연 $20,000/조직부터 (달러)</li><li><strong>영어만 지원, 미국 데이터 중심</strong> — 글로벌 사용은 되지만 일부 데이터 레이어는 국가별로 없을 수 있다</li><li><strong>공개 데모는 비로그인</strong> — Urban Planner 페이지에서 Street·Floors를 움직여 GFA·FAR이 바뀌는 것을 직접 확인했다</li></ul>
 <p>앞서 다룬 랜드북(규칙)과 밸류맵(실거래·가격)에 TestFit(배치·규모·수익)을 나란히 두면, <strong>&quot;규칙 → 가격 → 설계안&quot;</strong> 세 단계가 모두 채워진다. 다만 TestFit의 마지막 단계는 미국 기준이므로, 국내에서는 조례 값으로 바꿔 넣는 수고가 필요하다.</p>
 <p>다음 ④편에서는 호주 시드니의 Archistar를 같은 형식(쉬운 설명 → 실사 캡처 → 제미나이 슬라이드)으로 열어 보겠다.</p>

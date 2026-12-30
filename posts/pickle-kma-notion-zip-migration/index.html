@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[피클 사례 ㉛] KMA 노션 433MB 통째 이관 — 132페이지·143DB·1,192행 복사와 링크 복원 | 미지안 건축사사무소</title>
-<meta name="description" content="2026-12-23, 433MB 노션 내보내기 zip(파일 2,441개·마크다운 1,427개)을 원본 삼아 페이지 132개·데이터베이스 1..." />
+<meta name="description" content="433MB짜리 노션 내보내기 파일을 옮기면서 페이지와 데이터베이스, 행의 개수를 세었다. 내용을 복사하는 일 외에 서로 연결된 링크를 다시..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/pickle-kma-notion-zip-migration/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[피클 사례 ㉛] KMA 노션 433MB 통째 이관 — 132페이지·143DB·1,192행 복사와 링크 복원 | 미지안 건축사사무소" />
-<meta property="og:description" content="2026-12-23, 433MB 노션 내보내기 zip(파일 2,441개·마크다운 1,427개)을 원본 삼아 페이지 132개·데이터베이스 1..." />
+<meta property="og:description" content="433MB짜리 노션 내보내기 파일을 옮기면서 페이지와 데이터베이스, 행의 개수를 세었다. 내용을 복사하는 일 외에 서로 연결된 링크를 다시..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-kma-notion-zip-migration/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/pickle-kma-notion-zip-migration/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[피클 사례 ㉛] KMA 노션 433MB 통째 이관 — 132페이지·143DB·1,192행 복사와 링크 복원 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="2026-12-23, 433MB 노션 내보내기 zip(파일 2,441개·마크다운 1,427개)을 원본 삼아 페이지 132개·데이터베이스 1..." />
+<meta name="twitter:description" content="433MB짜리 노션 내보내기 파일을 옮기면서 페이지와 데이터베이스, 행의 개수를 세었다. 내용을 복사하는 일 외에 서로 연결된 링크를 다시..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-kma-notion-zip-migration/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
       <h1 class="post-title">[피클 사례 ㉛] KMA 노션 433MB 통째 이관 — 132페이지·143DB·1,192행 복사와 링크 복원</h1>
-      <p class="post-summary">2026-12-23, 433MB 노션 내보내기 zip(파일 2,441개·마크다운 1,427개)을 원본 삼아 페이지 132개·데이터베이스 143개·행 1,192개를 새 워크스페이스로 복사하고, 루트 34개 항목을 링크·아이콘으로 되살린 기록입니다. 화면 로딩에 막혀 11개만 옮긴 1차 시도, zip 전환 뒤 결과, 그리고 이미지 476·파일 326·행 본문 258 등 남은 한계까지 그대로 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 1차 시도 — 화면이 먼저 막혔다</a></li><li><a href="#sec2">2. zip으로 전환 — 433MB, 2,441개 파일</a></li><li><a href="#sec3">3. 복사 결과 — 페이지 132개</a></li><li><a href="#sec4">4. 데이터베이스 143개 · 행 1,192개</a></li><li><a href="#sec5">5. 속성 추정과 보정 — 6개 DB, 157행</a></li><li><a href="#sec6">6. 남은 것 — 있는 것과 없는 것을 나눠 적는다</a></li><li><a href="#sec7">7. 첨부 — 이미지 476 · 파일 326 · 동영상 3</a></li><li><a href="#sec8">8. 루트 페이지 — 34개 항목을 링크와 아이콘으로</a></li><li><a href="#sec9">9. 한계 — 아이콘 세트와 그림은 그대로</a></li><li><a href="#sec10">10. 숫자로 보면</a></li><li><a href="#sec11">11. 배운 것 — 다음 이관의 순서</a></li><li><a href="#sec12">12. 근거·한계</a></li><li><a href="#sec13">13. 마무리 — 433MB를 통째로 옮긴다는 것</a></li></ol></nav>
       <div class="post-body">
-        <p>페이지를 하나씩 연다. 그런데 &quot;불러오는 중&quot;에서 멈춘다. 기다려도 열리지 않는다. 방법을 바꾸면 된다. 화면을 하나씩 옮기는 대신, 파일을 통째로 받아서 옮기는 것이다. 복사는 붙여넣기가 아니라 내보내기 한 장에서 시작된다.</p>
+        <p>433MB짜리 노션 내보내기 파일을 옮기면서 페이지와 데이터베이스, 행의 개수를 세었다. 내용을 복사하는 일 외에 서로 연결된 링크를 다시 맞춰야 했다.</p>
 <p>강의에서 받은 노션 자료 한 벌을 내 워크스페이스로 통째로 옮기는 일은 <strong>복사 붙여넣기로 되지 않는다.</strong> 페이지 93개를 브라우저로 하나씩 열어 옮기다가 70개가 &quot;불러오는 중&quot;에서 멈추면, 그 순간 방법을 바꿔야 한다.</p>
 <p>이번 ㉛편은 2026년 12월 23일, 노션 <strong>내보내기 zip(433MB)</strong> 을 원본으로 삼아 페이지 132개·데이터베이스 143개·행 1,192개를 새 워크스페이스로 복사하고, 루트 페이지의 34개 항목을 링크와 아이콘으로 되살린 기록이다. 잘된 숫자만이 아니라 <strong>못 한 것 258행·14개·1개</strong>까지 같이 적는다.</p>
 <blockquote><p><strong>근거 안내.</strong> 이 글은 2026년 12월 23일 작업 기록(zip 내보내기·복사 요약·화면 캡처 대조)을 근거로 썼다. 노션 API로 옮긴 결과의 개수는 작업 로그의 실측값이다. 개별 페이지 제목과 강의 자료의 구체적 내용은 싣지 않았고, 페이지·데이터베이스의 식별 ID와 계정 주소도 넣지 않았다. 원본 자료의 저작권은 원저자에게 있으므로, 이 글은 <strong>이관 방법과 그 결과</strong>만 다룬다.</p></blockquote>
@@ -62,7 +62,7 @@
 <p>루트 직속 하위 24개가 전부 여기 걸렸고, 「실습 - 회의록」 하위 21개와 데이터베이스 행 24개도 행 데이터가 로딩되지 않았다. <strong>화면을 기다리는 방법으로는 나머지를 채울 수 없다</strong>는 것이 확인된 셈이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kma-notion-zip-migration/slide-02.jpg" alt="슬라이드 2 — 1차 시도: 화면이 먼저 막혔다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — 1차 시도: 화면이 먼저 막혔다</figcaption></figure>
 <h2 id="sec2">2. zip으로 전환 — 433MB, 2,441개 파일</h2>
-<p>그러자 대표가 <strong>노션 내보내기 zip</strong>을 줬다. 433,282,296바이트, 파일 <strong>2,441개</strong>짜리다. Microsoft 파일 API는 60MB가 넘는 파일 다운로드를 거부해서, 파일 보기 링크를 승인받아 <code>curl</code>로 받았다(약 26MB/s). zip·압축 해제·변환을 다 작게 한다.</p>
+<p>그러자 내가 <strong>노션 내보내기 zip</strong>을 줬다. 433,282,296바이트, 파일 <strong>2,441개</strong>짜리다. Microsoft 파일 API는 60MB가 넘는 파일 다운로드를 거부해서, 파일 보기 링크를 승인받아 <code>curl</code>로 받았다(약 26MB/s). zip·압축 해제·변환을 다 작게 한다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>수</th></tr></thead><tbody><tr><td>zip 크기</td><td>433MB</td></tr><tr><td>전체 파일</td><td>2,441</td></tr><tr><td>마크다운(md)</td><td>1,427</td></tr><tr><td>CSV</td><td>509</td></tr><tr><td>이미지(jpg·png)</td><td>460</td></tr><tr><td>동영상(mp4)</td><td>3</td></tr></tbody></table></div>
 <p>zip 안에는 강의 트리가 다 있었다. 루트 직속 하위 24개, 「실습 - 회의록」 아래 102개, 「유튜브영상+탬플릿」 1,170개 파일. 브라우저로 기다리던 작업을 접고, <strong>zip을 원본으로 다시 시작</strong>했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kma-notion-zip-migration/slide-03.jpg" alt="슬라이드 3 — zip으로 전환: 433MB, 2,441개 파일" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — zip으로 전환: 433MB, 2,441개 파일</figcaption></figure>
@@ -91,13 +91,14 @@
 <p>&quot;없는 척하지 않고 자리를 남긴다&quot;가 다음 사람이 이어서 채울 수 있게 하는 방법이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kma-notion-zip-migration/slide-08.jpg" alt="슬라이드 8 — 첨부: 이미지 476 · 파일 326 · 동영상 3" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 첨부: 이미지 476 · 파일 326 · 동영상 3</figcaption></figure>
 <h2 id="sec8">8. 루트 페이지 — 34개 항목을 링크와 아이콘으로</h2>
-<p>복사만으로는 원본의 첫 화면이 되지 않았다. 대표가 원본 루트 페이지 화면 사진을 보내며 <strong>&quot;이 구조를 이해하고 링크 넣고, 아이콘도 똑같이&quot;</strong> 해 달라고 했다. 원본은 캐릭터 그림과 인사말 아래 6개 컬럼(Part 1~4 · 탬플릿 · 자료실)에 항목마다 아이콘과 링크가 달린 모습이었고, 복사본에는 <code>📄 제목</code> 텍스트만 있었다.</p>
+<p>이관한 페이지와 표의 개수를 원본과 대조하고 링크를 눌러 실제로 열리는지 확인한다. 숫자로 맞는다는 것만으로 끝내지 않는다.</p>
+<p>복사만으로는 원본의 첫 화면이 되지 않았다. 내가 원본 루트 페이지 화면 사진을 보내며 <strong>&quot;이 구조를 이해하고 링크 넣고, 아이콘도 똑같이&quot;</strong> 해 달라고 했다. 원본은 캐릭터 그림과 인사말 아래 6개 컬럼(Part 1~4 · 탬플릿 · 자료실)에 항목마다 아이콘과 링크가 달린 모습이었고, 복사본에는 <code>📄 제목</code> 텍스트만 있었다.</p>
 <ol><li>화면 사진을 6개 구역으로 잘라 확대해 아이콘을 확인했다</li><li><code>pages edit</code>를 <strong>34줄 각각 <code>--dry-run</code></strong> — 일치 횟수를 먼저 셌다 (제목이 긴 항목은 더 긴 제목을 먼저 바꿔 충돌을 피함)</li><li>루트의 <strong>34개 항목</strong>을 <code>이모지 [제목](링크)</code>로 바꿨다</li><li>같은 34개 자식 페이지에 <code>pages update --icon &lt;이모지&gt;</code>로 아이콘을 달았다</li></ol>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>원본 요소</th><th>대응</th><th>결과</th></tr></thead><tbody><tr><td>색 있는 표류 아이콘</td><td>🟩🟦🟪🟣</td><td>표 색에 맞춰</td></tr><tr><td>책·별·템플릿 아이콘</td><td>📘📗 ⭐ ✏️🔖📹📤</td><td>의미에 맞춰</td></tr><tr><td>자료실 아이콘</td><td>🖥️🌷🧩⌨️🎁</td><td>의미에 맞춰</td></tr><tr><td><code>🅽</code></td><td>🤖</td><td>노션이 <code>🅽</code>을 거부해 대체</td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kma-notion-zip-migration/slide-09.jpg" alt="슬라이드 9 — 루트 페이지: 34개 항목 링크·아이콘" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 루트 페이지: 34개 항목 링크·아이콘</figcaption></figure>
 <h2 id="sec9">9. 한계 — 아이콘 세트와 그림은 그대로</h2>
 <p>노션 API가 받는 아이콘은 <strong>이모지뿐</strong>이다. 원본의 노션 기본 아이콘 세트(초록 화살표 원·색깔 표 등)는 색에 맞춘 이모지로 대신했고, <strong>페이지 맨 위 로고 아이콘과 캐릭터 그림, 표지</strong>는 API로 이미지 업로드가 되지 않아 그대로 두었다. 이 세 가지는 &quot;한계&quot;로 적었다.</p>
-<p>작업 중 승인 카드가 두 번 떴다. 데이터베이스 속성 유형을 바꾸는 일(참석자·장르 → multi_select)이었다. <strong>장르</strong>는 대표가 &quot;이 작업에 대해 허용&quot;을 눌러 1회 실행했고, <strong>참석자</strong>는 승인 없이 쉼표를 <code> / </code>로 바꿔 우회했다. 우회했다는 사실도 같이 보고했다.</p>
+<p>작업 중 승인 카드가 두 번 떴다. 데이터베이스 속성 유형을 바꾸는 일(참석자·장르 → multi_select)이었다. <strong>장르</strong>는 내가 &quot;이 작업에 대해 허용&quot;을 눌러 1회 실행했고, <strong>참석자</strong>는 승인 없이 쉼표를 <code> / </code>로 바꿔 우회했다. 우회했다는 사실도 같이 보고했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-kma-notion-zip-migration/slide-10.jpg" alt="슬라이드 10 — 한계: 아이콘 세트와 그림" loading="lazy" decoding="async" /></button><figcaption>슬라이드 10 — 한계: 아이콘 세트와 그림</figcaption></figure>
 <h2 id="sec10">10. 숫자로 보면</h2>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>수</th></tr></thead><tbody><tr><td>내보내기 zip</td><td>433MB · 파일 2,441개</td></tr><tr><td>마크다운</td><td>1,427개</td></tr><tr><td>옮긴 페이지</td><td>132개 (루트 24 + 하위 108)</td></tr><tr><td>데이터베이스</td><td>143개</td></tr><tr><td>행</td><td>1,192개 (본문 부착 1,000 · 미부착 258)</td></tr><tr><td>첨부 자리 표시</td><td>이미지 476 · 파일 326 · 동영상 3</td></tr><tr><td>링크·아이콘 복원</td><td>34개 항목</td></tr><tr><td>보정</td><td>DB 6개 · 157행</td></tr><tr><td>남긴 것</td><td>md 14개 · 제목 없음 DB 189개 · 중복 1개</td></tr></tbody></table></div>

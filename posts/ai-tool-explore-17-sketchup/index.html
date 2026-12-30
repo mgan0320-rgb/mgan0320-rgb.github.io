@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ⑰] SketchUp(Trimble) — 3D 모델링 소프트웨어와 Claude용 MCP 커넥터 | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑰편. Trimble SketchUp은 600여 개 확장 프로그램과 3D Wareho..." />
+<meta name="description" content="건축 모델을 만드는 일은 말로 설명하는 것뿐 아니라 실제 면과 선을 수정하는 일이기도 하다. SketchUp을 살필 때 프로그램 자체와 A..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-17-sketchup/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ⑰] SketchUp(Trimble) — 3D 모델링 소프트웨어와 Claude용 MCP 커넥터 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑰편. Trimble SketchUp은 600여 개 확장 프로그램과 3D Wareho..." />
+<meta property="og:description" content="건축 모델을 만드는 일은 말로 설명하는 것뿐 아니라 실제 면과 선을 수정하는 일이기도 하다. SketchUp을 살필 때 프로그램 자체와 A..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-17-sketchup/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-17-sketchup/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ⑰] SketchUp(Trimble) — 3D 모델링 소프트웨어와 Claude용 MCP 커넥터 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑰편. Trimble SketchUp은 600여 개 확장 프로그램과 3D Wareho..." />
+<meta name="twitter:description" content="건축 모델을 만드는 일은 말로 설명하는 것뿐 아니라 실제 면과 선을 수정하는 일이기도 하다. SketchUp을 살필 때 프로그램 자체와 A..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-17-sketchup/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ⑰] SketchUp(Trimble) — 3D 모델링 소프트웨어와 Claude용 MCP 커넥터</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑰편. Trimble SketchUp은 600여 개 확장 프로그램과 3D Warehouse를 갖춘 3D 모델링 소프트웨어로, SketchUp Free(무료·비상업용)부터 Go(월 $10.75)·Pro(월 $33.25)·Studio(월 $71.58) 구독까지 있습니다. 2026년 4월 발표된 Claude용 SketchUp Connector(MCP)는 대화로 .skp 파일을 만들어 주지만 v1은 새 파일 생성만 가능하고 무료 이용권은 30개 모델까지입니다. 비로그인으로 직접 본 공식 페이지 캡처 4장과 요금표, 기본 사용법 5단계를 정리했습니다.</p>
-      <p class="post-meta"><span>약 14분</span><span>미지안 건축사사무소</span></p>
+      
+      <p class="post-meta"><span>약 15분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 SketchUp</a></li><li><a href="#sec2">2. SketchUp 생태계</a></li><li><a href="#sec3">3. 산업별 활용과 Pro 구성</a></li><li><a href="#sec4">4. 요금 — SketchUp 플랜 (USD, 세금·부가세 별도)</a></li><li><a href="#sec5">5. 무료인가요? — SketchUp Free와 유료 구독의 차이</a></li><li><a href="#sec6">6. AI — SketchUp Connector for Claude (MCP)</a></li><li><a href="#sec7">7. Claude Connector 사용법과 조건</a></li><li><a href="#sec8">8. Connector의 한계 (v1)</a></li><li><a href="#sec9">9. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec10">10. 비로그인 직접 해 본 것</a></li><li><a href="#sec11">11. 한국 실무에 쓸 수 있나</a></li><li><a href="#sec12">12. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec13">13. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec14">14. 정리 — 숫자로 보는 SketchUp</a></li></ol></nav>
       <div class="post-body">
-        <p>모델링 창을 여는 순간 면 하나가 떠오른다. 선을 밀어 올리면 벽이 되고, 다시 밀면 방이 된다. 그 손놀림을 이제는 대화로 대신하려는 도구가 왔다. 다만 문 앞에는 로그인 벽이 서 있다.</p>
+        <p>건축 모델을 만드는 일은 말로 설명하는 것뿐 아니라 실제 면과 선을 수정하는 일이기도 하다. SketchUp을 살필 때 프로그램 자체와 AI 연결 도구가 각각 무엇을 하는지 나눠 봤다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑰편은 <strong>SketchUp(Trimble)</strong> 이다.</p>
 <p>SketchUp 공식 홈페이지 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;Bring your vision to life.&quot;</strong><br /><strong>&quot;Effortlessly turn creative ideas into buildable 3D models with Trimble SketchUp—intuitive, professional-grade 3D modeling software trusted by architects, builders and designers worldwide.&quot;</strong></p></blockquote>
@@ -117,6 +117,7 @@
 <p><strong>5단계 — AI로 만들기 (Claude Connector).</strong> Claude의 Connectors에서 SketchUp을 연결 → 대화로 모델을 요청 → <strong>.skp 내려받아 SketchUp에서 편집</strong>한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-17-sketchup/slide-11.jpg" alt="슬라이드 11 — 기본 사용법 5단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 기본 사용법 5단계</figcaption></figure>
 <h2 id="sec13">13. 좋은 점과 주의할 점·한계</h2>
+<p>작성한 3D 파일을 보관하고 수정 전후의 치수를 대조한다. 모델을 만드는 작업과 허가·실시설계 판단을 각각 확인해야 한다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>좋은 점</th><th>주의할 점·한계</th></tr></thead><tbody><tr><td><strong>배우기 쉬운 3D 모델링</strong> — Web · iPad · Desktop</td><td><strong>SketchUp Free는 비상업용</strong> · 지원 없음 · 내보내기 제한</td></tr><tr><td><strong>600+ 확장 · 4M+ 모델</strong> — 생태계가 넓음</td><td><strong>요금은 $ USD·세금 별도</strong> · 국가별 결제 조건이 다를 수 있음</td></tr><tr><td><strong>LayOut·PreDesign·IFC/DWG</strong> — 문서화와 호환</td><td><strong>웹에서는 확장 프로그램 사용 불가</strong> (데스크톱 전용)</td></tr><tr><td><strong>Claude Connector(MCP)</strong> — 대화로 .skp 생성</td><td><strong>v1은 새 .skp 생성만</strong> — 기존 파일 편집·렌더 불가</td></tr><tr><td><strong>SketchUp AI</strong> — AI 기반 3D 형상 생성·시각화</td><td>Connector <strong>무료 30개 모델</strong> · 세션 간 저장 안 됨 · Claude만 지원</td></tr></tbody></table></div>
 <p><strong>실무 체크리스트</strong> — SketchUp을 검토한다면, 다음 일곱 가지를 그대로 확인하시길 권한다.</p>
 <ul><li>[ ] 사무소 업무(상업용)라면 <strong>유료 구독</strong>(Go·Pro·Studio)을 골랐나 — Free는 비상업용</li><li>[ ] 데스크톱 모델러·LayOut·확장이 필요하면 <strong>Pro 이상</strong>을 확인했나</li><li>[ ] Revit·포인트 클라우드·V-Ray가 필요하면 <strong>Studio(Windows 전용)</strong> 를 확인했나</li><li>[ ] 요금이 <strong>$ USD, 세금·부가세 별도</strong>임을 확인했나</li><li>[ ] 연간 14일·월간 7일 <strong>환불 기간</strong>과 자동 갱신 조건을 확인했나</li><li>[ ] Claude Connector를 쓸 때 <strong>무료 30개 모델 한도</strong>·세션 간 미저장을 확인했나</li><li>[ ] Connector 결과(.skp)를 <strong>직접 열어 검토·수정</strong>할 사람을 정했나</li></ul>

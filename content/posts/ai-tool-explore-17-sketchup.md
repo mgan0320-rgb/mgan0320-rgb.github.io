@@ -5,13 +5,13 @@ order: 98
 category: AI·자동화
 sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, SketchUp, 스케치업, Trimble, 트림블, 3D모델링, LayOut, MCP, Claude커넥터, SketchUpFree, SketchUpAI, 3D Warehouse, Extension Warehouse
-summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑰편. Trimble SketchUp은 600여 개 확장 프로그램과 3D Warehouse를 갖춘 3D 모델링 소프트웨어로, SketchUp Free(무료·비상업용)부터 Go(월 $10.75)·Pro(월 $33.25)·Studio(월 $71.58) 구독까지 있습니다. 2026년 4월 발표된 Claude용 SketchUp Connector(MCP)는 대화로 .skp 파일을 만들어 주지만 v1은 새 파일 생성만 가능하고 무료 이용권은 30개 모델까지입니다. 비로그인으로 직접 본 공식 페이지 캡처 4장과 요금표, 기본 사용법 5단계를 정리했습니다.
+summary: 건축 모델을 만드는 일은 말로 설명하는 것뿐 아니라 실제 면과 선을 수정하는 일이기도 하다. SketchUp을 살필 때 프로그램 자체와 AI 연결 도구가 각각 무엇을 하는지 나눠 봤다.
 cover: assets/posts/ai-tool-explore-17-sketchup/cover.jpg
 cover_alt: 건축AI 도구 탐구 ⑰ SketchUp(Trimble) — 3D 모델링 소프트웨어와 Claude용 MCP 커넥터 표지
 slug: ai-tool-explore-17-sketchup
 ---
 
-모델링 창을 여는 순간 면 하나가 떠오른다. 선을 밀어 올리면 벽이 되고, 다시 밀면 방이 된다. 그 손놀림을 이제는 대화로 대신하려는 도구가 왔다. 다만 문 앞에는 로그인 벽이 서 있다.
+건축 모델을 만드는 일은 말로 설명하는 것뿐 아니라 실제 면과 선을 수정하는 일이기도 하다. SketchUp을 살필 때 프로그램 자체와 AI 연결 도구가 각각 무엇을 하는지 나눠 봤다.
 
 건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 "자세히, 천천히, 쉽게" 풀어 보는 연재 **「건축AI 도구 탐구」**의 ⑰편은 **SketchUp(Trimble)** 이다.
 
@@ -203,6 +203,8 @@ SketchUp 공식 홈페이지 첫 화면의 문장은 이렇다.
 ![슬라이드 11 — 기본 사용법 5단계](assets/posts/ai-tool-explore-17-sketchup/slide-11.jpg)
 
 ## 13. 좋은 점과 주의할 점·한계
+
+작성한 3D 파일을 보관하고 수정 전후의 치수를 대조한다. 모델을 만드는 작업과 허가·실시설계 판단을 각각 확인해야 한다.
 
 | 좋은 점 | 주의할 점·한계 |
 | --- | --- |

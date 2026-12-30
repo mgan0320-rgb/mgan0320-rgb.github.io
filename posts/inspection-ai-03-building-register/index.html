@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5..." />
+<meta name="description" content="세움터에서 건물 이름과 주소를 입력해 건축물대장을 찾는 일이 정기점검의 첫 자료 준비에 포함된다. 어떤 조회까지 AI에게 맡길지 정했다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/inspection-ai-03-building-register/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5..." />
+<meta property="og:description" content="세움터에서 건물 이름과 주소를 입력해 건축물대장을 찾는 일이 정기점검의 첫 자료 준비에 포함된다. 어떤 조회까지 AI에게 맡길지 정했다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-03-building-register/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/inspection-ai-03-building-register/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5..." />
+<meta name="twitter:description" content="세움터에서 건물 이름과 주소를 입력해 건축물대장을 찾는 일이 정기점검의 첫 자료 준비에 포함된다. 어떤 조회까지 AI에게 맡길지 정했다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/inspection-ai-03-building-register/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,17 +43,17 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-10">2026. 12. 10.</time></p>
       <h1 class="post-title">&quot;[정기점검 AI 착수 ③] 건축물대장 발급 — 세움터에서 AI와 나눠 하는 법&quot;</h1>
-      <p class="post-summary">정기점검 착수자료 9가지를 한 편씩 정리하는 시리즈의 세 번째, 건축물대장 발급입니다. 통보현황의 주소로 세움터에서 대장을 떼는 과정을 5단계로 나누고, 로그인·신청 승인은 사람이, 검색·발급·검증은 AI가 맡는 방식과 점검책임자가 확인할 것, 주의사항을 실제 화면과 함께 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">착수자료 9가지 중 세 번째</a></li><li><a href="#sec2">왜 건축물대장부터인가</a></li><li><a href="#sec3">발급 5단계 — 누가 무엇을 하나</a></li><li><a href="#sec4">AI에게 준 지침 — 스킬은 이렇게 생겼다</a></li><li><a href="#sec5">점검책임자가 확인할 것, 주의사항</a></li><li><a href="#sec6">자주 묻는 것</a></li><li><a href="#sec7">마치며</a></li></ol></nav>
       <div class="post-body">
-        <p>주소 하나가 목록에 뜬다. 그 한 줄에서 대장을 떼고, 배치도를 받고, 대가를 계산한다. 손은 로그인과 승인에서 멈춘다. 나머지는 차례로 밟힌다. 일은 그 한 줄 앞에서 시작된다.</p>
+        <p>세움터에서 건물 이름과 주소를 입력해 건축물대장을 찾는 일이 정기점검의 첫 자료 준비에 포함된다. 어떤 조회까지 AI에게 맡길지 정했다.</p>
 <p>이 글은 정기점검 AI 착수 시리즈의 한 편이고, 시리즈 전체 흐름은 <a href="/posts/inspection-ai-00-overview/">개요 편</a>에 정리했다.</p>
 <p>정기점검은 현장에 가기 전에 챙길 서류가 많다. 통보현황, 관리계획서 수립 여부, 건축물대장, 배치도, 업무대가, 토지이용계획, 승강기 검사이력, 시설물 안전관리현황, 전기 정기검사까지. 사이트도 다섯 곳이 넘는다.</p>
-<p>저희는 이 착수자료를 <strong>통보현황의 주소 하나로 AI가 차례로 모으는 방식</strong>을 만들어 쓰고 있다. 이 시리즈는 그 아홉 가지를 <strong>한 편에 하나씩</strong> 정리한다. 나중에 아홉 편을 모아 하나의 자동화 절차와 매뉴얼로 묶을 예정이라, 편마다 같은 틀로 쓴다.</p>
+<p>우리는 이 착수자료를 <strong>통보현황의 주소 하나로 AI가 차례로 모으는 방식</strong>을 만들어 쓰고 있다. 이 시리즈는 그 아홉 가지를 <strong>한 편에 하나씩</strong> 정리한다. 나중에 아홉 편을 모아 하나의 자동화 절차와 매뉴얼로 묶을 예정이라, 편마다 같은 틀로 쓴다.</p>
 <ul><li>왜 필요한가 (점검 기준)</li><li>단계별로 누가 무엇을 하나 (AI / 사람)</li><li>AI에게 준 지침(스킬)과 파일 이름 규칙</li><li>점검책임자가 확인할 것, 주의사항</li></ul>
 <p>이번 편은 <strong>③ 건축물대장</strong>이다.</p>
 <blockquote><p>예시는 실제 진행한 건이지만 주소·건물명·소유자 정보는 지웠고, 건물을 특정할 수 있는 값은 둥글렸다. 로그인 후 화면에는 계정 정보가 보여 싣지 않았다.</p></blockquote>
@@ -68,8 +68,9 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-03-building-register/slide-04.jpg" alt="슬라이드 4 — 다음 단계를 결정하는 문서 속 핵심 수치" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 다음 단계를 결정하는 문서 속 핵심 수치</figcaption></figure>
 <h2 id="sec3">발급 5단계 — 누가 무엇을 하나</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-03-building-register/slide-05.jpg" alt="슬라이드 5 — 사람과 인공지능이 나누어 일하는 5단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 사람과 인공지능이 나누어 일하는 5단계</figcaption></figure>
+<p>발급한 대장의 동·호수와 통보현황을 맞춰 보고 실제 PDF가 확보됐는지 확인한다. 비용이나 발급 신청이 필요한 지점은 직접 살핀다.</p>
 <h3>1단계. 주소와 대상 확인 (AI)</h3>
-<p>통보현황의 지번과 건축물명을 세움터 검색 후보와 대조한다. 저희는 지시를 대부분 말로 하는데, 음성 입력 오타는 조회 결과와 맞춰 AI가 바로잡고, 다른 건물일 가능성이 있으면 짧게 묻는다.</p>
+<p>통보현황의 지번과 건축물명을 세움터 검색 후보와 대조한다. 우리는 지시를 대부분 말로 하는데, 음성 입력 오타는 조회 결과와 맞춰 AI가 바로잡고, 다른 건물일 가능성이 있으면 짧게 묻는다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-03-building-register/slide-06.jpg" alt="슬라이드 6 — 1단계: 주소와 대상 건물 교차 확인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 1단계: 주소와 대상 건물 교차 확인</figcaption></figure>
 <h3>2단계. 세움터 로그인 (사람)</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-03-building-register/capture-01.jpg" alt="캡처 1 — 세움터 발급서비스 로그인 전 화면" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 세움터 발급서비스 로그인 전 화면</figcaption></figure>
@@ -82,7 +83,7 @@
 <ul><li><strong>집합건축물, 동 하나</strong>: 표제부 1건. 예시 건은 '동명칭없음' 하나만 있는 단일 동 오피스텔이었고, 전유부가 224건 있었지만 받지 않았다.</li><li><strong>집합건축물, 동 여럿</strong>: 총괄표제부와 대상 동의 표제부.</li><li><strong>일반건축물</strong>: 일반건축물대장.</li></ul>
 <h3>4단계. 발급 신청 승인 → 발급·PDF 저장 (사람 → AI)</h3>
 <p>'신청하기'는 <strong>민원 제출</strong>이다. 그래서 사람이 승인해야 누른다. 처음 지시할 때 &quot;대장 발급까지 해 줘&quot;라고 했다면 그 말을 승인으로 본다.</p>
-<p>신청 뒤 '발급' 버튼은 출력용 팝업을 연다. 처음 해 볼 때는 브라우저가 이 팝업을 막아서 제가 직접 눌렀고, &quot;발급 → 인쇄 아이콘 → PDF, 가로 방향 → 저장&quot; 순서로 저장된다는 걸 확인했다. 지금은 이 경험을 지침에 적어 두어서, AI가 같은 탭에서 출력 화면을 열고 PDF로 받는다. 막히면 그때만 사람에게 한 번 눌러 달라고 한다.</p>
+<p>신청 뒤 '발급' 버튼은 출력용 팝업을 연다. 처음 해 볼 때는 브라우저가 이 팝업을 막아서 내가 직접 눌렀고, &quot;발급 → 인쇄 아이콘 → PDF, 가로 방향 → 저장&quot; 순서로 저장된다는 걸 확인했다. 지금은 이 경험을 지침에 적어 두어서, AI가 같은 탭에서 출력 화면을 열고 PDF로 받는다. 막히면 그때만 사람에게 한 번 눌러 달라고 한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/inspection-ai-03-building-register/slide-09.jpg" alt="슬라이드 9 — 4단계: 사람의 최종 승인과 안전한 문서 저장" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 4단계: 사람의 최종 승인과 안전한 문서 저장</figcaption></figure>
 <h3>5단계. 검증·값 추출 → 점검책임자 확인 (AI → 사람)</h3>
 <p>AI는 받은 PDF를 열어 <strong>쪽수, 소재지, 건축물명, 발급일</strong>을 대조한다. 예시 건은 4쪽(표제부 갑 2쪽, 을 건축물현황, 을 변동사항)이었고 누락이 없었다. 그다음 다음 단계에 쓸 값을 뽑는다.</p>
@@ -122,9 +123,9 @@
 <p><strong>아이디는 따로 만들어야 하나요?</strong><br />
 아니다. 평소 쓰는 사무소 계정으로 <strong>사람이 로그인</strong>하고, AI는 로그인된 화면에서 일한다. 책임점검자와 점검자가 업무를 나누어 진행한다. 비밀번호는 노션이나 메모에 적혀 있어도 AI가 쓰지 않도록 지침에 못 박아 두었다.</p>
 <p><strong>프로그램을 따로 설치하거나 업데이트해야 하나요?</strong><br />
-별도 프로그램은 없다. AI가 브라우저를 직접 조작하고, 무엇을 어떻게 할지는 스킬(마크다운 지침)에 적혀 있다. 대신 <strong>세움터 화면이 바뀌면 지침을 고쳐야</strong> 한다. 이 점에서 지침은 하나의 프로그램이고, 저희는 막힌 날짜와 해결 방법을 지침에 기록해 가며 업데이트한다.</p>
+별도 프로그램은 없다. AI가 브라우저를 직접 조작하고, 무엇을 어떻게 할지는 스킬(마크다운 지침)에 적혀 있다. 대신 <strong>세움터 화면이 바뀌면 지침을 고쳐야</strong> 한다. 이 점에서 지침은 하나의 프로그램이고, 우리는 막힌 날짜와 해결 방법을 지침에 기록해 가며 업데이트한다.</p>
 <p><strong>Claude에서만 되나요?</strong><br />
-아니다. 저희는 같은 절차를 Claude와 ChatGPT 양쪽으로 돌리고 있다. 지침(마크다운)을 Claude에는 스킬로, ChatGPT에는 지시문으로 넣으면 된다. 자세한 이야기는 <a href="/posts/inspection-ai-04-site-plan/">④ 배치도 편</a>에 적었다.</p>
+아니다. 우리는 같은 절차를 Claude와 ChatGPT 양쪽으로 돌리고 있다. 지침(마크다운)을 Claude에는 스킬로, ChatGPT에는 지시문으로 넣으면 된다. 자세한 이야기는 <a href="/posts/inspection-ai-04-site-plan/">④ 배치도 편</a>에 적었다.</p>
 <p><strong>동영상으로도 볼 수 있나요?</strong><br />
 이번 시리즈는 단계별 캡처와 그림으로 먼저 정리한다. 아홉 편이 다 모이면, 통보현황에서 보고서 앞장까지 이어지는 전체 흐름을 짧은 영상으로 만들 계획이다.</p>
 <h2 id="sec7">마치며</h2>

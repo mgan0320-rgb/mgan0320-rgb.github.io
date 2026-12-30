@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소</title>
-<meta name="description" content="받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, Selen..." />
+<meta name="description" content="자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-10-inspection-automation-install/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소" />
-<meta property="og:description" content="받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, Selen..." />
+<meta property="og:description" content="자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-10-inspection-automation-install/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, Selen..." />
+<meta name="twitter:description" content="자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-13">2026. 12. 13.</time></p>
       <h1 class="post-title">[AI 실무 ⑩] 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 — 정기점검 자동화 프로그램 설치 안내</h1>
-      <p class="post-summary">받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, SeleniumBasic(필수)과 크롬(선택)을 설치하는 것까지입니다. 압축을 풀면 파일 280개 132MB가 생기고, 그중 실행 파일은 옆의 폴더를 함께 읽습니다. 설치에서 막히는 곳은 대개 셋입니다.</p>
+      
       <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 다운로드 다섯 개</a></li><li><a href="#sec2">2. 압축을 풀면 생기는 것</a></li><li><a href="#sec3">3. 왜 폴더째 풀어야 하나</a></li><li><a href="#sec4">4. 추가 설치 ① — SeleniumBasic 2.0.9.0 (필수)</a></li><li><a href="#sec5">5. 추가 설치 ② — ChromeSetup (선택)</a></li><li><a href="#sec6">6. 설치 끝을 확인하는 방법</a></li><li><a href="#sec7">7. 매크로를 허용한다</a></li><li><a href="#sec8">8. 함정 ① — 검은 창이 켜졌다 꺼진다</a></li><li><a href="#sec9">9. 함정 ② — 폴더 안을 나눴을 때</a></li><li><a href="#sec10">10. 설치 점검표</a></li><li><a href="#sec11">11. 정리 — 설치에서 막히는 곳은 셋</a></li><li><a href="#sec12">내려받기</a></li></ol></nav>
       <div class="post-body">
-        <p>파일을 내려받는다. 압축을 푼다. 설치 파일 두 개를 누른다. 그게 전부다. 그런데 대부분은 그 세 걸음 사이에서 멈춘다. 실행 파일만 꺼내 놓고, 설치를 건너뛰고, 검은 창이 사라지는 것을 본다. 막히는 자리는 늘 같다.</p>
+        <p>자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하는지 확인한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/cover.jpg" alt="표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다" loading="lazy" decoding="async" /></button><figcaption>표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-01.jpg" alt="슬라이드 1 — 표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다</figcaption></figure>
 <p>⑨편에서 프로그램이 무엇을 하는지 적었다. 이번 편은 그 프로그램을 <strong>내 컴퓨터에 놓는 일</strong>이다. 설치라고 하면 겁이 나지만, 실제로 하는 일은 세 가지뿐이다. <strong>다섯 개를 받고, 압축을 풀고, 두 개를 더 설치한다.</strong></p>
@@ -103,13 +103,13 @@
 <ul><li>[ ] 다섯 파일을 한 폴더에 받았다</li><li>[ ] 프로그램 압축을 폴더에 그대로 풀었다 (<code>_internal</code> 폴더가 함께 있다)</li><li>[ ] <code>SeleniumBasic-2.0.9.0.exe</code>를 설치했다</li><li>[ ] 엑셀에서 매크로를 허용하고 노란 버튼을 눌러 봤다</li><li>[ ] 실행 파일·보고서·사진 폴더를 고르는 창이 떴다</li></ul>
 <h2 id="sec11">11. 정리 — 설치에서 막히는 곳은 셋</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-10-inspection-automation-install/slide-12.jpg" alt="슬라이드 12 — 정리: 설치에서 막히는 곳은 셋" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 설치에서 막히는 곳은 셋</figcaption></figure>
+<p>설치 결과와 버전을 확인하고 작은 시험 자료로 실행해 본다. 오류가 난 지점은 설치 기록에 남겨 다음에 재현할 수 있게 한다.</p>
 <p>설치 안내를 만들면서, 막히는 지점이 세 곳으로 모인다는 것을 알았다.</p>
 <ol><li><strong>압축을 풀지 않고 실행 파일만 꺼냈다</strong> — <code>_internal</code>이 없어서 실행되지 않는다.</li><li><strong>SeleniumBasic을 건너뛰었다</strong> — 매크로가 크롬을 부르지 못한다.</li><li><strong>크롬이 구버전이다</strong> — 검은 창이 켜졌다 꺼진다.</li></ol>
 <p>이 셋만 넘기면 나머지는 어렵지 않는다. 다음 편은 <strong>엑셀 두 개</strong>이다. 사진분류 엑셀의 47행과 보고서 양식의 142행이 어떻게 짝을 이루는지, 그 표를 채우는 시간이 왜 곧 보고서의 품질인지 적었다.</p>
 <h2 id="sec12">내려받기</h2>
 <p>이 글에서 말한 다섯 개다. 어디에 두어도 되지만, 압축을 푼 프로그램 폴더 옆에 두면 찾기 쉽다.</p>
 <ul><li><strong><a href="https://drive.google.com/file/d/1k8NGJC4XVF-zdBTQYzSqnNgW--azAeJx/view?usp=sharing">자동화 프로그램(BLCM) 압축 파일 — 260722-BLCM.zip (Drive, 55MB)</a></strong> — 풀면 <code>260707-BLCM</code> 폴더가 생긴다.</li><li><strong><a href="/assets/files/inspection-lifecycle-macro.xlsm">생애이력 자동화 엑셀 (XLSM, 32KB)</a></strong> — 아이디·비밀번호 칸(C14·C15)에 공용 계정이 들어 있다.</li><li><strong><a href="/assets/files/inspection-photoclass-macro.xlsm">사진분류 자동화 엑셀 (XLSM, 33KB)</a></strong> — 아이디·비밀번호 칸(D1·D2)에 공용 계정이 들어 있다.</li><li><strong><a href="/assets/files/inspection-report-template.xlsx">보고서 양식 (XLSX, 26KB)</a></strong> — 항목 47개 × 3줄, 142행.</li><li><strong><a href="https://app.notion.com/p/1cebc680d736807687bec64d8ea2369e">추가 설치 프로그램 (SeleniumBasic·ChromeSetup) — 설치 안내 페이지</a></strong> — Notion 페이지에서 받는다.</li></ul>
-<p>읽어 주셔서 감사하다.</p>
 <hr />
 <p><em>이 글은 내려받은 압축 파일과 엑셀 두 개, 보고서 양식, 프로그램 폴더의 <code>config.json</code>·<code>scenario.json</code>·<code>NOTICE.txt</code>, 그리고 설치 안내 페이지의 순서를 직접 열어 확인하고 적었다. 파일 280개·132MB·55MB와 <code>SeleniumBasic-2.0.9.0</code>의 이름은 압축 파일에서, 매크로 이름과 버튼은 엑셀 파일 안에서 확인했다. 프로그램 압축 파일(①)은 Drive 주소를, 추가 설치 프로그램(⑤)은 Notion 설치 안내 페이지 주소를 걸었고, 엑셀 두 개와 보고서 양식은 이 사이트에서 내려받을 수 있게 붙였다. 엑셀의 아이디·비밀번호 칸은 원본에 들어 있던 공용 계정 그대로 두었다. 원문에 없는 수치·날짜는 만들지 않았다.</em></p>
       </div>

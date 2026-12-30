@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pi..." />
+<meta name="description" content="도면을 그린 뒤 바로 3D에서 형태와 법규 검토를 함께 볼 수 있을까. Glazir의 브라우저 화면에서 새 도면을 만드는 기능을 직접 살폈다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-10-glazir/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pi..." />
+<meta property="og:description" content="도면을 그린 뒤 바로 3D에서 형태와 법규 검토를 함께 볼 수 있을까. Glazir의 브라우저 화면에서 새 도면을 만드는 기능을 직접 살폈다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-10-glazir/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-10-glazir/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pi..." />
+<meta name="twitter:description" content="도면을 그린 뒤 바로 3D에서 형태와 법규 검토를 함께 볼 수 있을까. Glazir의 브라우저 화면에서 새 도면을 만드는 기능을 직접 살폈다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-10-glazir/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ⑩] Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pilot과 설계 기준으로 건축 법규까지 검토하는 웹 기반 2D·3D CAD입니다. 비로그인 Community로 새 도면을 만들어 본 실사 캡처 4장과 함께, Community 무료·Pro 연 US$100·Agent 연 US$170·TEAM 1인 연 US$200 요금, 한국 실무 적용 범위, 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 13분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 Glazir Draft</a></li><li><a href="#sec2">2. Glazir Draft는 무엇인가 — 브라우저 기반 2D·3D CAD</a></li><li><a href="#sec3">3. Community(무료)로 할 수 있는 것</a></li><li><a href="#sec4">4. AI 자동 작도 — AI Pilot</a></li><li><a href="#sec5">5. 건축 법규 검토 — 설계 기준과 도면 대조</a></li><li><a href="#sec6">6. Pro·Team에서 더 되는 것</a></li><li><a href="#sec7">7. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec8">8. 유료인가요, 무료인가요?</a></li><li><a href="#sec9">9. 한국 실무에 쓸 수 있나 — 한국어·국내 기준 포함</a></li><li><a href="#sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec11">11. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec12">12. 정리 — 숫자로 보는 Glazir Draft</a></li></ol></nav>
       <div class="post-body">
-        <p>브라우저를 연다. 설치도, 로그인도 없다. 빈 화면에 이름을 넣고 템플릿을 고르자 평면이 열린다. 전에는 책상 위에 쌓여 있던 도면이 지금은 탭 하나 안에 있다. 그렇다면 법규까지 이 안에서 대조된다는 말은 어디까지 사실인가.</p>
+        <p>도면을 그린 뒤 바로 3D에서 형태와 법규 검토를 함께 볼 수 있을까. Glazir의 브라우저 화면에서 새 도면을 만드는 기능을 직접 살폈다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑩편은 <strong>Glazir Draft(글래지어 드래프트)</strong> 이다.</p>
 <p>Glazir Draft 공식 홈페이지의 첫 제목은 이렇다.</p>
 <blockquote><p><strong>&quot;웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요&quot;</strong><br /><strong>&quot;Glazir Draft는 브라우저 기반 2D·3D CAD이다.&quot;</strong></p></blockquote>
@@ -84,6 +84,7 @@
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>등급</th><th>추가 기능</th></tr></thead><tbody><tr><td><strong>Pro</strong></td><td>벽·문·창 자동 인식, PDF 벡터 가져오기, IFC·3D 교환 형식 내보내기, 도면 공유 링크 발급, 물량 Excel 내보내기, 설계 기준 파일 첨부(PDF·XLSX·CSV)</td></tr><tr><td><strong>Team</strong></td><td>팀 생성·참여, 세트 공동 작업, 수정 요청 공유 및 진행 상황 확인, 변경 이력 서버 공유, 사내 파일 서버(Agent) — <strong>3인부터 신청</strong></td></tr></tbody></table></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/slide-07.jpg" alt="슬라이드 7 — Pro·Team에서 더 되는 것" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — Pro·Team에서 더 되는 것</figcaption></figure>
 <h2 id="sec7">7. 실사 캡처로 화면 짚어보기</h2>
+<p>그린 결과가 실제 작업 파일로 남고 다른 도구에서 다시 열리는지 확인해야 한다. AI가 제안한 판단의 근거도 도면에서 찾아볼 필요가 있다.</p>
 <p>2026년 12월 27일 새벽에 브라우저로 <strong>Glazir Draft 공식 페이지와 앱을 직접 열어</strong> 캡처했다. 로그인과 결제는 하지 않았다.</p>
 <h3>캡처 ① 메인 화면 — &quot;웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요&quot;</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-10-glazir/capture-home.jpg" alt="캡처 1 — Glazir Draft 공식 홈페이지 첫 화면. 상단 Windsoft 로고와 메뉴 Home·Product·App·Service·Order·Contact·ENG/KOR·로그인, 가운데 「웹 3D 작도 도구」 표시와 「웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요」 제목, 소개 문장, 「무료로 시작하기」·「사용 설명서」·「Glazir Draft GitHub 저장소」 링크, 「Community 기본 기능 무료 · 가입 없이 시작」 문구, 아래에 앱 화면 미리보기(Glazir Draft v0.97, 탐색기 이 기기, 아파트 세대 평면, Community 표시와 로그인 버튼)" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — Glazir Draft 공식 홈페이지 첫 화면. 상단 Windsoft 로고와 메뉴 Home·Product·App·Service·Order·Contact·ENG/KOR·로그인, 가운데 「웹 3D 작도 도구」 표시와 「웹 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 하세요」 제목, 소개 문장, 「무료로 시작하기」·「사용 설명서」·「Glazir Draft GitHub 저장소」 링크, 「Community 기본 기능 무료 · 가입 없이 시작」 문구, 아래에 앱 화면 미리보기(Glazir Draft v0.97, 탐색기 이 기기, 아파트 세대 평면, Community 표시와 로그인 버튼)</figcaption></figure>

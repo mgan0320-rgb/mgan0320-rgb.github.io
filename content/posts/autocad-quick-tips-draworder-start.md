@@ -5,13 +5,13 @@ order: 23
 category: AI·자동화
 sub_category: 설계공모·LLM
 tags: AutoCAD, 캐드, DRAWORDER, 드로우오더, TEXTTOFRONT, HATCHTOBACK, STARTMODE, GOTOSTART, ZOOM, ViewCube, 단축키, 실무 팁
-summary: 2026년 12월 14일 수집한 제미나이 최근 대화 목록에 「AutoCAD 객체 뒤로 보내기」와 「초기 화면 이동」 두 제목이 남아 있습니다. 본문은 열지 못해, Autodesk 공식 도움말을 기준으로 드로우오더(DRAWORDER)의 네 가지와 TEXTTOFRONT·HATCHTOBACK, 시작 탭(STARTMODE·GOTOSTART)과 이전 보기(ZOOM Previous)·ViewCube Home view를 정리했습니다. 같은 공간에서만 통하고, 시작 탭을 다시 켜려면 재시작이 필요하다는 점이 자주 걸리는 곳입니다.
+summary: 도면에서 겹쳐진 객체 하나를 뒤로 보내거나 시작 탭으로 돌아가는 일에도 시간이 든다. 작업 중 찾은 짧은 조작법을 기록해 둔 이유다.
 cover: assets/posts/autocad-quick-tips-draworder-start/cover.jpg
 cover_alt: AutoCAD 객체 뒤로 보내기·초기 화면 이동 — 드로우오더와 시작 탭, 짧은 실무 팁
 slug: autocad-quick-tips-draworder-start
 ---
 
-해치가 벽선을 가린다. 글자가 해치 속에 묻힌다. 시작 탭은 어느 날 사라져 있다. 명령을 찾는 사람은 큰 기능부터 의심하지만, 답은 대개 그 옆의 작은 한 줄에 있다.
+도면에서 겹쳐진 객체 하나를 뒤로 보내거나 시작 탭으로 돌아가는 일에도 시간이 든다. 작업 중 찾은 짧은 조작법을 기록해 둔 이유다.
 
 캐드에서 막히는 곳은 대개 큰 기능이 아니다. 해치가 선을 가리고, 글자가 표에서 빠지고, 시작 탭이 사라져 있는 식이다. 2026년 12월 14일 수집한 제미나이 최근 대화 35건의 제목 목록에는 **「AutoCAD 객체 뒤로 보내기」**와 **「초기 화면 이동」**이 나란히 남아 있다.
 
@@ -159,6 +159,6 @@ FILLET이나 PEDIT처럼 **여러 기존 객체로 새 객체를 만드는 명�
 
 ## 마무리 — 순서는 명령 한 줄로 돌아온다
 
-가려진 객체는 대개 **명령 한 줄**로 정리된다. 해치 전체면 HB, 문자·치수 전체면 TEXTTOFRONT, 하나만이면 DR. 그리고 순서를 바꿔도 안 되면 **같은 공간인지**를 먼저 본다. 초기 화면도 마찬가지다. 시작 탭은 STARTMODE와 GOTOSTART, 하던 보기는 Z → P와 ViewCube의 집. 네 가지 이름만 기억해 두면 도면을 열자마자 막히는 일은 줄어든다.
+다른 도면을 열었을 때 같은 명령이 실행되는지 확인하고, 객체의 실제 위치가 변한 것인지 표시 순서만 달라졌는지 구분한다.
 
-읽어 주셔서 감사하다.
+가려진 객체는 대개 **명령 한 줄**로 정리된다. 해치 전체면 HB, 문자·치수 전체면 TEXTTOFRONT, 하나만이면 DR. 그리고 순서를 바꿔도 안 되면 **같은 공간인지**를 먼저 본다. 초기 화면도 마찬가지다. 시작 탭은 STARTMODE와 GOTOSTART, 하던 보기는 Z → P와 ViewCube의 집. 네 가지 이름만 기억해 두면 도면을 열자마자 막히는 일은 줄어든다.

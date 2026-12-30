@@ -5,13 +5,13 @@ order: 112
 category: AI·자동화
 sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, Midjourney, 미드저니, AI이미지, 이미지생성, 컨셉이미지, 무드보드, V9, GPU시간, Fast, Relax, Stealth, 디스코드
-summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ㉑편. Midjourney는 커뮤니티 후원으로 운영되는 60명 규모 연구소가 만든 이미지·영상 생성 AI로, 2026-12-09부터 V9이 기본 버전입니다. 요금은 Basic $10/월(연 $96)·Standard $30/월($288)·Pro $60/월($576)·Mega $120/월($1,152)이고 연간 결제는 20% 할인, Discord와 midjourney.com에는 무료 체험이 없습니다. Pro·Mega만 Stealth(비공개) 모드를 씁니다. 비로그인으로 홈·요금 페이지·탐색(Explore)·로그인 모달을 직접 캡처한 4장과 기본 사용법 5단계를 정리했습니다.
+summary: 아이디어를 설명하기 위해 이미지가 필요한 단계와 도면을 작성해야 하는 단계는 다르다. Midjourney를 무드보드와 개념 이미지를 만드는 도구로 살펴봤다.
 cover: assets/posts/ai-tool-explore-21-midjourney/cover.jpg
 cover_alt: 건축AI 도구 탐구 ㉑ Midjourney — 건축가들이 무드보드·컨셉 이미지에 가장 널리 쓰는 이미지 생성 AI 표지
 slug: ai-tool-explore-21-midjourney
 ---
 
-프롬프트 창이 비어 있다. 머릿속의 장면은 아직 말이 되지 않는다. 몇 단어를 적어 넣는다. 잠시 뒤 화면에 그림 네 장이 걸린다. 이 도구는 어디서 시작되었나.
+아이디어를 설명하기 위해 이미지가 필요한 단계와 도면을 작성해야 하는 단계는 다르다. Midjourney를 무드보드와 개념 이미지를 만드는 도구로 살펴봤다.
 
 건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 "자세히, 천천히, 쉽게" 풀어 보는 연재 **「건축AI 도구 탐구」**의 ㉑편은 **Midjourney** 이다. 이번 편부터 **4부-B** — 4부를 마무리하는 두 편(㉑ Midjourney · ㉒ 건축 AI 지도)의 첫 편이다.
 
@@ -65,7 +65,7 @@ Midjourney는 **웹(midjourney.com)**과 **Discord** 두 곳에서 쓸 수 있�
 
 - 맨 위 프롬프트 입력칸은 **"이미지를 제작하려면 로그인하세요..."** 로 잠겨 있다(disabled)
 - 이미지를 누르면 **작업 상세**(midjourney.com/jobs/…)가 열린다 — 제작자, 프롬프트, 설정, **"프롬프트 복사"** 버튼
-- 제가 누른 작업의 설정은 **`--ar 9:16`  `--hd`  `--profile fnackid`  `--profile m4sihzp`  `--profile f7v6yqh`  `--v 9`  `--chaos 25`** 이었다
+- 내가 누른 작업의 설정은 **`--ar 9:16`  `--hd`  `--profile fnackid`  `--profile m4sihzp`  `--profile f7v6yqh`  `--v 9`  `--chaos 25`** 이었다
 - 도움말 FAQ — "탐색 페이지에서는 다른 멤버가 만든 이미지와 비디오를 둘러볼 수 있다. 결과물을 클릭하면 제작자, 프롬프트, 설정에 대한 정보가 표시된다." 로그인하면 그 프롬프트를 내 프롬프트에 쓰거나, 비슷한 이미지를 찾거나, 좋아요를 눌러 저장할 수 있다
 
 ![슬라이드 4 — 공개 탐색(Explore)](assets/posts/ai-tool-explore-21-midjourney/slide-04.jpg)
@@ -173,6 +173,8 @@ Midjourney는 **구독으로 GPU를 쓸 시간을 사는 구조**이다. 공식 
 ![슬라이드 9 — 저작권·상업 이용과 Stealth 모드](assets/posts/ai-tool-explore-21-midjourney/slide-09.jpg)
 
 ## 9. 실사 캡처로 화면 짚어보기
+
+생성한 이미지를 모아 재료와 공간의 느낌을 비교할 수 있다. 건축물의 실제 규모나 시공 가능성은 도면과 계산으로 검토한다.
 
 2026년 12월 27일 오전에 브라우저로 **Midjourney 공식 페이지를 직접 열어** 캡처했다. 로그인·회원가입·결제는 하지 않았다.
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기 | 미지안 건축사사무소</title>
-<meta name="description" content="2026년 12월, 클로드가 채팅과 코워크를 한 화면으로 합쳤습니다. 왜 웹이 아니라 데스크톱 앱이어야 하는지, 설치에서 구글 로그인까지..." />
+<meta name="description" content="클로드 데스크톱 앱을 열면 채팅과 코워크에서 맡길 수 있는 일이 다르다. 첫 실습 전에 어떤 프로젝트와 폴더에 접근할 수 있는지 확인하고..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기 | 미지안 건축사사무소" />
-<meta property="og:description" content="2026년 12월, 클로드가 채팅과 코워크를 한 화면으로 합쳤습니다. 왜 웹이 아니라 데스크톱 앱이어야 하는지, 설치에서 구글 로그인까지..." />
+<meta property="og:description" content="클로드 데스크톱 앱을 열면 채팅과 코워크에서 맡길 수 있는 일이 다르다. 첫 실습 전에 어떤 프로젝트와 폴더에 접근할 수 있는지 확인하고..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-desktop-5min-setup/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-desktop-5min-setup/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="2026년 12월, 클로드가 채팅과 코워크를 한 화면으로 합쳤습니다. 왜 웹이 아니라 데스크톱 앱이어야 하는지, 설치에서 구글 로그인까지..." />
+<meta name="twitter:description" content="클로드 데스크톱 앱을 열면 채팅과 코워크에서 맡길 수 있는 일이 다르다. 첫 실습 전에 어떤 프로젝트와 폴더에 접근할 수 있는지 확인하고..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-desktop-5min-setup/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-21">2026. 12. 21.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ①] 클로드 데스크톱 앱 5분 세팅 — 채팅과 코워크가 하나가 된 화면 읽기</h1>
-      <p class="post-summary">2026년 12월, 클로드가 채팅과 코워크를 한 화면으로 합쳤습니다. 왜 웹이 아니라 데스크톱 앱이어야 하는지, 설치에서 구글 로그인까지 5분, 바뀐 왼쪽 사이드바 여섯 메뉴와 폴더 권한, 채팅과 코워크의 차이, 무료·프로·맥스·울트라 요금을 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 9분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 2026년 12월, 클로드가 바뀌었다</a></li><li><a href="#sec2">2. 왜 웹이 아니라 데스크톱 앱일까</a></li><li><a href="#sec3">3. 설치 — 5분이면 끝난다</a></li><li><a href="#sec4">4. 요금제 — 2026년 12월 기준</a></li><li><a href="#sec5">5. 새 화면 한눈에 — 왼쪽 사이드바 여섯 메뉴</a></li><li><a href="#sec6">6. 파일 접근은 '업로드'가 아니라 '폴더 연결'</a></li><li><a href="#sec7">7. 채팅과 코워크 — 무엇이 달랐나</a></li><li><a href="#sec8">8. 에이전트는 채팅 상대가 아니라 팀원이다</a></li><li><a href="#sec9">9. 클로드 코드와 무엇이 다른가</a></li><li><a href="#sec10">10. 다음 편 — 에이전트에게 어떤 일을 맡길까</a></li></ol></nav>
       <div class="post-body">
-        <p>앱을 내려받는다. 구글 계정으로 로그인한다. 그다음, 화면 앞에서 멈춘다. 메뉴가 바뀌었고, 채팅과 코워크를 고르던 자리가 사라졌다. 설명은 어디서부터 읽어야 하는가.</p>
+        <p>클로드 데스크톱 앱을 열면 채팅과 코워크에서 맡길 수 있는 일이 다르다. 첫 실습 전에 어떤 프로젝트와 폴더에 접근할 수 있는지 확인하고 싶었다.</p>
 <p>이번에 새 연재 <strong>《클로드랑 친해지기》</strong>를 시작한다. 목표는 거창하지 않는다. 코딩 한 줄 없이, 클로드 데스크톱 앱을 설치하고, 우리 사무소의 파일을 맡겨 보는 것이다. 파일 이름 정리, 보고서 요약, 서류 사진 분류, 영수증 정리 — 지금 손으로 하고 있는 일을 에이전트에게 넘기는 데까지 가 본다.</p>
 <p>첫 편은 <strong>5분 세팅</strong>이다. 앱을 설치하고, 2026년 12월 달라진 화면을 읽고, 첫 업무를 맡기기 직전까지 간다.</p>
 <h2 id="sec1">1. 2026년 12월, 클로드가 바뀌었다</h2>
@@ -71,7 +71,7 @@
 <h2 id="sec4">4. 요금제 — 2026년 12월 기준</h2>
 <p>요금제는 2026년 12월 21일 공식 요금 페이지 기준으로 이렇게 나뉜다. 표시 가격은 미국 달러이고 세금은 별도다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>플랜</th><th>월 요금</th><th>사용량</th><th>메모</th></tr></thead><tbody><tr><td>Free</td><td>$0</td><td>5시간·주간 한도 안에서</td><td>제한된 사용량, 체험용</td></tr><tr><td>Pro</td><td>$20</td><td>Pro 기준 1배</td><td>연 결제 시 월 $17($200 선불)</td></tr><tr><td>Max</td><td>$100</td><td>Pro의 5배</td><td>월간 결제만</td></tr><tr><td>Ultra</td><td>$200</td><td>주간 Pro의 10배</td><td>인증 계정은 5시간 제한 없음</td></tr></tbody></table></div>
-<p>그러면 어느 플랜부터 시작하는가. 처음에는 <strong>Pro</strong>가 현실적이다. 하루 업무에 파일을 연결하고, 예약 작업을 돌리고, 스킬과 커넥터를 붙이려면 유료 플랜이 필요하다. Pro를 1년 연 결제로 내면 $200, 우리 돈으로 30만 원 안팎이다. 한 사람이 1년 동안 쓸 도구로 보면 큰돈은 아니다. 다만 사용량은 모델·대화 길이·파일 크기에 따라 달라지고, 어느 플랜에도 무제한은 없다. 업무시간 내내 파일을 돌리려면 Max가 필요할 수 있다. 저희는 먼저 Pro로 시작해 쓰면서 판단하려 한다.</p>
+<p>그러면 어느 플랜부터 시작하는가. 처음에는 <strong>Pro</strong>가 현실적이다. 하루 업무에 파일을 연결하고, 예약 작업을 돌리고, 스킬과 커넥터를 붙이려면 유료 플랜이 필요하다. Pro를 1년 연 결제로 내면 $200, 우리 돈으로 30만 원 안팎이다. 한 사람이 1년 동안 쓸 도구로 보면 큰돈은 아니다. 다만 사용량은 모델·대화 길이·파일 크기에 따라 달라지고, 어느 플랜에도 무제한은 없다. 업무시간 내내 파일을 돌리려면 Max가 필요할 수 있다. 우리는 먼저 Pro로 시작해 쓰면서 판단하려 한다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-desktop-5min-setup/slide-05.jpg" alt="슬라이드 5 — 요금제 한눈에" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 요금제 한눈에</figcaption></figure>
 <h2 id="sec5">5. 새 화면 한눈에 — 왼쪽 사이드바 여섯 메뉴</h2>
 <p>새 화면은 왼쪽 사이드바, 가운데 대화·작업 공간, 오른쪽 결과물 패널로 나뉜다. 왼쪽 위에서 아래로 보면 일하는 자리는 여섯이다.</p>
@@ -80,6 +80,7 @@
 <p>입력창 왼쪽의 <code>+</code>를 누르면 <strong>파일 업로드·폴더 추가·리서치·메모리</strong> 등이 나온다. 입력창 아래의 폴더 아이콘에서는 내 프로젝트나 내 PC 폴더를 고른다. 이 두 곳이 &quot;이번 대화는 어느 자료로 일할까&quot;를 정하는 스위치다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-desktop-5min-setup/slide-06.jpg" alt="슬라이드 6 — 새 화면의 왼쪽 사이드바 여섯 메뉴" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 새 화면의 왼쪽 사이드바 여섯 메뉴</figcaption></figure>
 <h2 id="sec6">6. 파일 접근은 '업로드'가 아니라 '폴더 연결'</h2>
+<p>설정이 끝나면 간단한 질문과 파일 읽기 작업을 각각 한 번 해 본다. 실제로 수행할 수 있는 범위에서 다음 실습을 시작한다.</p>
 <p>예전에는 파일을 하나씩 올렸다. 이제는 <strong>폴더를 하나 통째로 연결</strong>한다. <code>+</code> → <strong>폴더 추가</strong>를 누르고 작업할 폴더를 고르면, 그 폴더가 이 대화의 작업 공간이 된다.</p>
 <ul><li>에이전트는 <strong>허용한 폴더 안에서만</strong> 파일을 읽고, 정리하고, 이름을 바꾸고, 새 파일을 저장한다.</li><li>처음에 폴더를 열 때 접근을 허용해야 하고, 권한은 폴더마다 따로 준다.</li><li>기본적으로 Claude는 연결한 폴더의 파일을 영구 삭제하기 전에 확인을 묻는다.</li><li>작업은 샌드박스 환경에서 돌고, 내 PC의 원본이 허용한 폴더 밖으로 나가지 않는다.</li></ul>
 <p>여러 사람이 같은 파일을 본다면 구글 드라이브나 원드라이브처럼 공유되는 폴더를 연결해 두는 편이 좋다. 우리 사무소는 구글 드라이브의 연도·업무별 폴더를 연결해 두고, 에이전트가 그 안에서 이름을 정리하고 분류하게 할 것이다.</p>

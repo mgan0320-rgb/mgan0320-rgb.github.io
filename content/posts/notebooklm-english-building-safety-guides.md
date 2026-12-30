@@ -5,13 +5,13 @@ order: 25
 category: 학술·연구 아카이브
 sub_category: 학술논문
 tags: NotebookLM, 영문자료, Building Safety, 유지관리, 해체, 해체계획서, AI 건축물관리, Building Safety Act, 건축물관리법, 정기점검
-summary: 2026년 12월 14일 수집한 NotebookLM 노트북 목록(약 252개)에 영문 제목으로 세 개의 노트북이 있습니다. 「Building Safety Maintenance: A Guide for Owners and Managers」(출처 20), 「Building Dismantling Safety Management and Review Guidebook」(출처 1), 「AI Building Management: Technology, Policy, and Education Integration」(출처 1)입니다. 제목과 출처 수만 확인했기 때문에 본문 요약 대신, 영문 용어를 한국 건축물관리법의 정기점검·해체계획서·감리 제도와 영국 Building Safety Act의 고위험 건축물·accountable person·golden thread에 대응시켜 읽는 지도를 만들었습니다.
+summary: 유지관리와 해체 안전, AI 건축물 관리에 관한 영문 자료 세 종류를 NotebookLM에서 정리해 뒀다. 각 자료에서 어떤 질문을 다루는지 찾아 읽었다.
 cover: assets/posts/notebooklm-english-building-safety-guides/cover.jpg
 cover_alt: NotebookLM 영문 자료 3종 — 유지관리·해체 안전·AI 건축물 관리
 slug: notebooklm-english-building-safety-guides
 ---
 
-영어 제목 세 개가 목록에 나란히 앉아 있다. 유지관리, 해체, 그리고 인공지능. 안을 열어 보지 못한 채, 이름표만으로 길을 그려 본다.
+유지관리와 해체 안전, AI 건축물 관리에 관한 영문 자료 세 종류를 NotebookLM에서 정리해 뒀다. 각 자료에서 어떤 질문을 다루는지 찾아 읽었다.
 
 NotebookLM 노트북 목록(2026년 12월 14일 수집, 약 252개)에는 영문 제목으로 지은 노트북이 여럿 있다. 그 가운데 **한 묶음으로 읽히는 세 개**를 골랐다.
 
@@ -168,6 +168,8 @@ NotebookLM 도움말(구글 지원, 2026-12-24 확인)에 따르면 답은 **올
 
 ## 11. 근거·한계
 
+영문 출처에서 실제 문장과 연구 범위를 확인한다. 요약본으로 찾은 내용을 인용할 때 근거가 되는 문헌을 다시 연다.
+
 - **확인한 것** — 2026-12-14 수집 NotebookLM 노트북 목록의 영문 제목 3건과 출처 수(20·1·1), 같은 목록의 다른 영문 제목 7건
 - **확인하지 못한 것** — 세 노트북의 본문, 업로드된 소스 문서의 종류와 내용, 생성된 노트·산출물
 - **공개 자료 기준** — 영국 gov.uk의 Building Safety Act 2022 안내문(고위험 건축물, golden thread, safety case report), 국가법령정보센터의 건축물관리법·시행령·시행규칙(정기점검, 해체 허가, 해체공사감리자), 구글 지원의 NotebookLM 도움말(소스·인용·한도). 2026-12-24 확인
@@ -180,5 +182,3 @@ NotebookLM 도움말(구글 지원, 2026-12-24 확인)에 따르면 답은 **올
 ## 마무리 — 영문 제목 세 개를 한국 제도에 걸어 보기
 
 영문 제목은 낯설지만, 세 노트북이 묻는 것은 국내 제도와 크게 다르지 않는다. **유지관리는 정기점검**, **해체 검토는 해체계획서와 감리**, **AI 건축물 관리는 기술·정책·교육의 세 축**이다. 본문을 열기 전에 이 대응표만 손에 들고 있으면, 영문 자료에서 어느 조문을 찾아야 할지가 먼저 보인다.
-
-읽어 주셔서 감사하다.

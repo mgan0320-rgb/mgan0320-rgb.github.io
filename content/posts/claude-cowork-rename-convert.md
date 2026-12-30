@@ -4,14 +4,14 @@ date: 2026-12-22
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, ClaudeCowork, 코워크, 파일이름변경, 일괄이름변경, 포맷변환, 이미지리사이즈, PNG, JPG, XLSX, PDF병합, AI에이전트, 업무자동화
-summary: 현장 사진·서류의 이름을 YYYYMMDD_설명 하나로 통일하고, PNG→JPG·가로 2000px 리사이즈·XLSX→CSV·PDF 병합까지 한 번에 맡기는 실전편입니다. 가장 중요한 2줄(실행 전 계획 승인·승인 전 1장도 변경 금지)과 오인식이 났을 때 말로 고치는 법("3번은 전기 말고 발전기야!"), 확장자만 바꾸기와 동명 충돌(_01, _02) 두 가지 주의, 작업 도중 영문 전환 지시까지 가상 샘플 12장으로 직접 돌려 57.88MB→5.18MB(91.0% 절감)·원본 해시 15/15 일치를 실측했습니다.
+summary: 현장 사진 수십 장의 이름을 바꾸고 형식을 변환하는 일은 같은 동작이 반복된다. 실행하기 전에 어떤 파일이 어떻게 바뀔지 보고 싶었다.
 cover: assets/posts/claude-cowork-rename-convert/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑥ — 현장 사진·서류 일괄 이름 변경과 포맷 변환·리사이즈
 slug: claude-cowork-rename-convert
 order: 15
 ---
 
-폴더를 연다. 사진이 스무 장쯤 쏟아진다. 아이폰이 붙인 이름, 갤럭시가 붙인 이름, 카톡이 붙인 이름. 어느 것이 어느 현장의 무엇인지 이름만으로는 모른다. 그래서 먼저 계획표를 받는다. 승인하기 전에는 한 장도 바꾸지 않는다.
+현장 사진 수십 장의 이름을 바꾸고 형식을 변환하는 일은 같은 동작이 반복된다. 실행하기 전에 어떤 파일이 어떻게 바뀔지 보고 싶었다.
 
 [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙이라는 '그릇'을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리·이름 변경을 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했다.
 
@@ -22,6 +22,8 @@ order: 15
 ![슬라이드 1 — 클로드랑 친해지기 ⑥](assets/posts/claude-cowork-rename-convert/slide-01.jpg)
 
 ## 1. 파일 이름의 고통 — `IMG_...` vs `20261222_...`
+
+파일별 변경 목록을 확인하고 작업 사본에서 변환한다. 잘못 읽은 사진의 이름은 해당 번호를 지정해 바로잡는다.
 
 현장에서 사진을 찍으면, 찍은 기기마다 이름이 다르다.
 
@@ -266,7 +268,7 @@ order: 15
 | XLSX → CSV | `sample-checklist.xlsx` (시트 '점검항목') | `sample-checklist.csv` · UTF-8 BOM | 10행 + 머리글 | 5,706 B → 656 B |
 | PDF 병합 | `checklist-fire.pdf`(2쪽) + `checklist-electric.pdf`(1쪽) | `checklist-merged.pdf` | 2쪽 + 1쪽 → **3쪽** | 56,605 B → 54,994 B |
 
-CSV는 **UTF-8 BOM**으로 저장해 엑셀에서 바로 열어도 한글이 깨지지 않게 했다. 병합 PDF는 페이지를 그대로 이어 붙여 3쪽짜리 한 파일이 되었고, 첫 쪽·셋째 쪽을 열어 순서가 유지되는 것을 확인했다.
+CSV는 **UTF-8 BOM**으로 저장해 엑셀에서 바로 열어도 한글이 깨지지 않게 했다. 병합 PDF는 페이지를 그대로 이어 붙여 3쪽짜리 한 파일이 되었다. 첫 쪽·셋째 쪽을 열어 순서가 유지되는 것을 확인했다.
 
 ### 7-7. 실습 결과 다운로드 (가상 · 비식별)
 

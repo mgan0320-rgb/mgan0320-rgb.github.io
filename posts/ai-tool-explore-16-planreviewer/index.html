@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ⑯] PlanReviewer(플랜리뷰어) — 2D 도면을 공간으로 이해하고 체크리스트를 검토하는 AI | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑯편. PlanReviewer(플랜리뷰어)는 PDF 도면에서 3D 모델을 만들고 공간..." />
+<meta name="description" content="도면에서 체크리스트의 판단 근거가 되는 장소를 직접 찾아볼 수 있다면 검토가 쉬워진다. PlanReviewer의 공개 화면에서 계단 검토와..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-16-planreviewer/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ⑯] PlanReviewer(플랜리뷰어) — 2D 도면을 공간으로 이해하고 체크리스트를 검토하는 AI | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑯편. PlanReviewer(플랜리뷰어)는 PDF 도면에서 3D 모델을 만들고 공간..." />
+<meta property="og:description" content="도면에서 체크리스트의 판단 근거가 되는 장소를 직접 찾아볼 수 있다면 검토가 쉬워진다. PlanReviewer의 공개 화면에서 계단 검토와..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-16-planreviewer/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-16-planreviewer/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ⑯] PlanReviewer(플랜리뷰어) — 2D 도면을 공간으로 이해하고 체크리스트를 검토하는 AI | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑯편. PlanReviewer(플랜리뷰어)는 PDF 도면에서 3D 모델을 만들고 공간..." />
+<meta name="twitter:description" content="도면에서 체크리스트의 판단 근거가 되는 장소를 직접 찾아볼 수 있다면 검토가 쉬워진다. PlanReviewer의 공개 화면에서 계단 검토와..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-16-planreviewer/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ⑯] PlanReviewer(플랜리뷰어) — 2D 도면을 공간으로 이해하고 체크리스트를 검토하는 AI</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑯편. PlanReviewer(플랜리뷰어)는 PDF 도면에서 3D 모델을 만들고 공간의 연결과 설계개요를 분석해 체크리스트와 판정 근거를 도면 위에 보여 주는 AI입니다. 비로그인으로 직접 누른 판단 근거 4단계(계단 설치 통합 검토·조경 의무 설치) 캡처 4장과 함께, Free~Enterprise(월 89,000~389,000원) 요금, 망 분리 온프레미스·LH 실증, 한국 실무 적용 범위와 기본 사용법 5단계를 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 11분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 플랜리뷰어</a></li><li><a href="#sec2">2. 2D 도면을 공간으로 이해한다</a></li><li><a href="#sec3">3. 도면 검토 4단계 — PDF 도면 → 공간으로 이해 → 법규 검토</a></li><li><a href="#sec4">4. 판단의 근거를 한 단계씩 — 계단 설치 통합 검토 (준수)</a></li><li><a href="#sec5">5. 숫자를 다시 찾지 않아도 됩니다 — 조경 의무 설치 대상</a></li><li><a href="#sec6">6. 도면이 회사 밖으로 나가지 않습니다</a></li><li><a href="#sec7">7. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec8">8. 유료인가요, 무료인가요?</a></li><li><a href="#sec9">9. 한국 실무에 쓸 수 있나 — 한국 법령 조문과 도면 출처를 함께 보여 주는 검토 보조 도구</a></li><li><a href="#sec10">10. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec11">11. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec12">12. 정리 — 숫자로 보는 플랜리뷰어</a></li></ol></nav>
       <div class="post-body">
-        <p>도면 한 장을 화면에 올린다. 평면 위에 선이 촘촘하다. 계단 폭이 몇 mm인지, 불이 나면 계단까지 몇 m인지. 묻고 싶은 것은 많은데 도면은 대답하지 않는다. 그 침묵 앞에서 도구 하나를 꺼내 본다.</p>
+        <p>도면에서 체크리스트의 판단 근거가 되는 장소를 직접 찾아볼 수 있다면 검토가 쉬워진다. PlanReviewer의 공개 화면에서 계단 검토와 판정 근거를 눌러 봤다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑯편은 <strong>PlanReviewer(플랜리뷰어)</strong> 이다.</p>
 <p>플랜리뷰어 홈페이지 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;2D 도면을 공간으로 이해하고, 체크리스트를 검토하는 AI.&quot;</strong><br /><strong>&quot;AI 채팅은 어림잡고, 플랜리뷰어는 잰다.&quot;</strong></p></blockquote>
@@ -82,6 +82,7 @@
 <ul><li><strong>망 분리 환경에 설치</strong> — 보안 규정상 외부와 분리해 둔 <strong>내부 폐쇄망(온프레미스)</strong> 에 통째로 설치·운영. 도면도 검토 결과도 조직 밖으로 나가지 않는다</li><li><strong>도면 형식을 가리지 않는다</strong> — <strong>PDF · DWG/DXF · 이미지(JPG·PNG·TIFF)</strong>. 벡터 도면이면 선과 치수를 그대로, 스캔본이면 인식해서 읽는다</li><li><strong>실증</strong> — 한국토지주택공사(LH) 경기남부지역본부 <strong>신축매입약정 검토에 적용 중</strong>, 공공기관들과 실증 협의 중</li><li><strong>체크리스트 고객사별 추가</strong> — 기관·발주처마다 쓰는 검토 항목을 그대로 넣는다</li><li><strong>검토 결과와 표시는 도면 위에 그대로 얹어 PDF로 내려받는다</strong></li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-16-planreviewer/slide-07.jpg" alt="슬라이드 7 — 도면이 회사 밖으로 나가지 않습니다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 도면이 회사 밖으로 나가지 않습니다</figcaption></figure>
 <h2 id="sec7">7. 실사 캡처로 화면 짚어보기</h2>
+<p>판정표만 읽지 않고 표시된 도면 위치를 찾아 실제 치수와 연결을 살핀다. AI가 잘못 인식한 부분은 사람이 다시 확인할 수 있어야 한다.</p>
 <p>2026년 12월 27일 오전에 브라우저로 <strong>플랜리뷰어 공식 홈페이지를 직접 열어</strong> 캡처했다. 로그인·회원가입·결제는 하지 않았다.</p>
 <h3>캡처 ① 첫 화면 — 3D 모델과 &quot;2D 도면을 공간으로 이해하고, 체크리스트를 검토하는 AI.&quot;</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-16-planreviewer/capture-home.jpg" alt="캡처 1 — 플랜리뷰어(planreviewer.io) 첫 화면. 상단 PlanReviewer.io 로고와 시연 영상·요금제·상담 신청·로그인·검토화면 둘러보기 메뉴, 왼쪽 「2D 도면을 공간으로 이해하고, 체크리스트를 검토하는 AI.」 제목과 「도면에서 3D 모델을 만들고, 공간의 연결과 설계개요를 분석합니다. 기둥 경간·계단 규격·일조사선의 검토 결과와 근거를 도면과 모델에서 확인하세요.」 설명, 「검토 사례 보기」·「도입 상담 신청」 버튼, 오른쪽에 3D 모델·투시도 탭이 있는 3D 건물 모델 뷰어(주변 건물·일조사선 버튼)가 보인다" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 플랜리뷰어(planreviewer.io) 첫 화면. 상단 PlanReviewer.io 로고와 시연 영상·요금제·상담 신청·로그인·검토화면 둘러보기 메뉴, 왼쪽 「2D 도면을 공간으로 이해하고, 체크리스트를 검토하는 AI.」 제목과 「도면에서 3D 모델을 만들고, 공간의 연결과 설계개요를 분석합니다. 기둥 경간·계단 규격·일조사선의 검토 결과와 근거를 도면과 모델에서 확인하세요.」 설명, 「검토 사례 보기」·「도입 상담 신청」 버튼, 오른쪽에 3D 모델·투시도 탭이 있는 3D 건물 모델 뷰어(주변 건물·일조사선 버튼)가 보인다</figcaption></figure>

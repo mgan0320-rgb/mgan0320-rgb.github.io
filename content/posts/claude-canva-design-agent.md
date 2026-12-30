@@ -4,14 +4,14 @@ date: 2026-12-23
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, Canva, 캔바, Canva커넥터, CanvaMCP, AI디자이너, 포스터, 발표자료, 설계공모, 리사이즈, 프롬프트, 디자인초안, 업무자동화, ClaudeCowork, 코워크, OAuth, 플랜, 무료, Pro
-summary: ⑪편에서 커넥터의 개념을, ⑫편에서 Gmail 이메일 비서를 다뤘다면 ⑬편은 Canva(캔바) 커넥터로 디자인 초안을 만드는 AI 디자이너 에이전트 편입니다. 발표자료·인포그래픽·현상설계(설계공모) 설명 자료·주민센터·SNS 포스터처럼 건축 실무에서 반복되는 디자인을 몇 분 만에 초안으로 뽑습니다. Canva 커넥터 연결 4단계, 공식 문서로 확인한 기능과 무료(Free) vs Pro 플랜 차이, "'알잘깔딱센'은 안 된다"는 핵심 꿀팁과 Before/After 프롬프트, 실전 활용 3가지(정사각형 포스터·설계공모 8페이지 발표자료·플랫폼별 멀티 버전), 그리고 복잡한 인포그래픽·섬세한 타이포그래피·현장 사진·조감도 삽입에서의 한계까지 정리했습니다.
+summary: 발표자료와 포스터를 만들 때 같은 내용을 여러 크기의 화면으로 옮기는 일이 반복된다. Canva 연결에서 어떤 작업을 맡길 수 있는지 실무 사례와 함께 살펴본다.
 cover: assets/posts/claude-canva-design-agent/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑬ — Canva 연동: AI 디자이너 에이전트
 slug: claude-canva-design-agent
 order: 39
 ---
 
-포스터 한 장을 만든다. 빈 화면 앞에서 반나절이 간다. 글자를 키우고, 줄이고, 색을 바꾼다. 그러다 묻는다. AI에게 먼저 초안을 맡기면 어떨까. 잠시 뒤 편집할 수 있는 초안이 돌아온다. 마무리는 사람이 한다.
+발표자료와 포스터를 만들 때 같은 내용을 여러 크기의 화면으로 옮기는 일이 반복된다. Canva 연결에서 어떤 작업을 맡길 수 있는지 실무 사례와 함께 살펴본다.
 
 [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, [⑧편](/posts/claude-cowork-research-to-deck/)에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, [⑨편](/posts/claude-morning-brief-40days/)에서 평일 7:54 모닝 브리프를 40일 돌렸고, [⑩편](/posts/claude-cowork-excel-merge-analysis/)에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, [⑪편](/posts/claude-connectors-mcp-intro/)에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했고, [⑫편](/posts/claude-gmail-email-assistant/)에서 Gmail 커넥터를 이메일 비서 에이전트로 부려 봤다.
 
@@ -22,6 +22,8 @@ order: 39
 ![슬라이드 1 — 클로드랑 친해지기 ⑬](assets/posts/claude-canva-design-agent/slide-01.jpg)
 
 ## 1. 왜 디자인 감각이 없어도 괜찮은가
+
+디자인을 받은 뒤 편집 가능한 파일인지, 글과 수치가 원래 자료와 맞는지 먼저 확인한다. 템플릿에서 가져온 내용을 확정된 설계로 사용하지 않는다.
 
 건축 실무에서는 디자인이 계속 필요하다. 발표자료, 인포그래픽, 현상설계(설계공모) 설명 자료, 주민센터·SNS에 올릴 포스터까지 — 설계 공부보다 **배치와 글자 크기** 때문에 시간이 날아가는 일이 반복된다.
 

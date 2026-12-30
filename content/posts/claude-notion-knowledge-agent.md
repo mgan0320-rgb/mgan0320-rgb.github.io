@@ -4,14 +4,14 @@ date: 2026-12-23
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, Notion, 노션, Notion커넥터, NotionMCP, 노션MCP, MCP, 커넥터, 플러그인, 회의록, 프로젝트DB, 리서치, 체크리스트, 업무자동화, ClaudeCowork, 코워크, OAuth, Notetaker, AI에이전트
-summary: ⑪편에서 커넥터의 개념을, ⑫편에서 Gmail 이메일 비서를, ⑬편에서 Canva 디자인 초안을 다뤘다면 ⑭편은 Notion(노션) 연동 편입니다. 회의가 끝나면 머릿속엔 있는데 정리할 시간이 없는 기록을, Claude가 지정한 노션 페이지에 구조화해 저장하고 프로젝트 DB의 상태·담당자·마감일을 말로 바꿉니다. 2026년 12월 기준으로 정리한 커넥터 vs 플러그인(2026-11-30 Plugins 페이지 통합), 노션 연결 4단계와 연결 범위 선택, MCP(Model Context Protocol) 정의, 유료 Notion Notetaker와 무료 우회 루트(갤럭시 녹음→텍스트 변환→Claude 정리→Notion 저장), 실전 활용 3가지(회의록 자동 정리·프로젝트 DB 업데이트·리서치 모드와 체크리스트 결합), 운영 팁 4가지와 권한·주의사항까지 공식 문서로 확인해 정리했습니다.
+summary: 회의 결과와 조사 자료를 채팅에만 두면 며칠 뒤 찾기 어렵다. 노션의 어느 표에 어떤 속성으로 남길지 정하고 연결 기능을 살폈다.
 cover: assets/posts/claude-notion-knowledge-agent/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑭ — Notion 연동: 기록을 저장하는 에이전트
 slug: claude-notion-knowledge-agent
 order: 40
 ---
 
-회의가 끝나면 방이 조용해진다. 말은 남아 있는데, 적어 둔 것은 없다. 다음 회의가 시작되면 지난번의 말은 이미 흐려져 있다. 사람이 잊지 않으려고 종이에 적는 대신, 그 적는 일을 하나 맡겨 보면 어떨까.
+회의 결과와 조사 자료를 채팅에만 두면 며칠 뒤 찾기 어렵다. 노션의 어느 표에 어떤 속성으로 남길지 정하고 연결 기능을 살폈다.
 
 [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, [⑧편](/posts/claude-cowork-research-to-deck/)에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, [⑨편](/posts/claude-morning-brief-40days/)에서 평일 7:54 모닝 브리프를 40일 돌렸고, [⑩편](/posts/claude-cowork-excel-merge-analysis/)에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, [⑪편](/posts/claude-connectors-mcp-intro/)에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했고, [⑫편](/posts/claude-gmail-email-assistant/)에서 Gmail 커넥터를 이메일 비서 에이전트로 부려 봤고, [⑬편](/posts/claude-canva-design-agent/)에서 Canva 커넥터로 디자인 초안을 뽑았다.
 
@@ -164,6 +164,8 @@ Notion Developers 문서의 도구 목록과 Claude 마켓플레이스의 Notion
 ![슬라이드 7 — 실전 ① 설계 미팅·회의록 자동 정리](assets/posts/claude-notion-knowledge-agent/slide-07.jpg)
 
 ## 7. 실전 ② 프로젝트 DB 자동 업데이트
+
+저장한 페이지 주소와 제목, 날짜, 관련 프로젝트가 맞는지 열어 본다. 쓰기가 실패하면 다른 곳에 저장했다고 말하지 않고 확인할 일로 둔다.
 
 두 번째 활용은 **프로젝트 DB 자동 업데이트**이다. 노션을 직접 열지 않고 말로 시킨다.
 

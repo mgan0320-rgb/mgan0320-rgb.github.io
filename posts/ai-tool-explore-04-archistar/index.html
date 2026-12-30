@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ④] Archistar — 호주 땅의 규제·위험·수익성과 생성 설계를 한 화면에 | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ④편. Archistar는 호주 전역 필지의 조닝·위험·사업성·수익률을 한 화면에 보..." />
+<meta name="description" content="호주에서 특정 필지에 건물을 지으려면 조닝과 주변 조건부터 알아야 한다. Archistar의 공개 화면을 열어 위험 정보와 사업성, 개념..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-04-archistar/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ④] Archistar — 호주 땅의 규제·위험·수익성과 생성 설계를 한 화면에 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ④편. Archistar는 호주 전역 필지의 조닝·위험·사업성·수익률을 한 화면에 보..." />
+<meta property="og:description" content="호주에서 특정 필지에 건물을 지으려면 조닝과 주변 조건부터 알아야 한다. Archistar의 공개 화면을 열어 위험 정보와 사업성, 개념..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-04-archistar/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-04-archistar/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ④] Archistar — 호주 땅의 규제·위험·수익성과 생성 설계를 한 화면에 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ④편. Archistar는 호주 전역 필지의 조닝·위험·사업성·수익률을 한 화면에 보..." />
+<meta name="twitter:description" content="호주에서 특정 필지에 건물을 지으려면 조닝과 주변 조건부터 알아야 한다. Archistar의 공개 화면을 열어 위험 정보와 사업성, 개념..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-04-archistar/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ④] Archistar — 호주 땅의 규제·위험·수익성과 생성 설계를 한 화면에</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ④편. Archistar는 호주 전역 필지의 조닝·위험·사업성·수익률을 한 화면에 보여 주고 코드를 반영한 개념 설계를 생성하는 호주 시드니의 부동산 AI 플랫폼입니다. 비로그인으로 공개된 공식 홈페이지·제품·요금 페이지를 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(Free부터, Basic A$95/월)과 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 19분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 Archistar</a></li><li><a href="#sec2">2. Archistar는 무엇인가 — 호주 필지의 규제·위험·수익성을 한눈에</a></li><li><a href="#sec3">3. 핵심 기능 다섯 가지 — 쉽게 풀어보기</a></li><li><a href="#sec4">4. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec5">5. 유료인가요, 무료인가요?</a></li><li><a href="#sec6">6. 로그인과 확인 범위 — 어디까지 열어 봤나</a></li><li><a href="#sec7">7. 한국 건축사사무소에서 쓸 수 있나</a></li><li><a href="#sec8">8. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec9">9. 실무에서는 이 순서로 씁니다 — 5단계 흐름</a></li><li><a href="#sec10">10. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec11">11. 어떤 분께 먼저 추천하나</a></li><li><a href="#sec12">12. 정리 — 호주 땅을 한 화면에 담은 Archistar</a></li></ol></nav>
       <div class="post-body">
-        <p>지도에 핀 하나를 찍는다. 그 땅에 걸린 규제와 위험, 값어치와 수익, 지을 수 있는 건물의 모양까지 한 화면에 모인다. 다만 그 화면이 비추는 땅은 호주뿐이다.</p>
+        <p>호주에서 특정 필지에 건물을 지으려면 조닝과 주변 조건부터 알아야 한다. Archistar의 공개 화면을 열어 위험 정보와 사업성, 개념 설계가 한 화면에서 어떻게 이어지는지 살폈다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ④편은 <strong>Archistar(아키스타)</strong>이다.</p>
 <p>Archistar 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;Identify site opportunity &amp; feasibility anywhere in Australia&quot;</strong><br /><strong>&quot;호주 어디든, 필지의 기회와 사업성을 찾아내십시오.&quot;</strong></p></blockquote>
@@ -66,7 +66,7 @@
 <h2 id="sec2">2. Archistar는 무엇인가 — 호주 필지의 규제·위험·수익성을 한눈에</h2>
 <p>쉽게 말하면 <strong>호주 땅을 하나 찍으면, 그 땅에 걸린 규제와 위험, 값어치와 수익성, 그리고 지을 수 있는 건물 모양까지 한 화면에 보여 주는 도구</strong>이다.</p>
 <p>홈페이지는 &quot;중단된 도구들을 오가며 며칠을 쓰고, 사업성을 손으로 하나씩 계산하고, 설계 선택지는 유료 시간에 묶여 있다&quot;는 <strong>옛 방식</strong>과, &quot;25,000개 이상의 데이터 소스를 한 화면으로 보고, 몇 초 안에 사업성·수익률·가치를 계산하고, 몇 분 안에 수백 개의 개념 설계를 만든다&quot;는 <strong>Archistar 방식</strong>을 나란히 비교해 소개한다.</p>
-<p>회사는 2010년 <strong>Dr Benjamin Coorey</strong>(건축·생성 설계 전공 박사)가 세운 교육 포털 <strong>Archistar Academy</strong>(건축·생성 설계를 가르치는 온라인 강의)에서 출발했다. 그 강의 경험이 대학 연구 프로젝트로 이어져, <strong>2018년 Property Platform</strong>이 나왔다. 2022년에는 미건축 개발사업을 3D로 홍보하는 <strong>Snaploader</strong>를 인수했고, 지금은 지자체·인증기관의 도면 검토를 돕는 <strong>AI PreCheck</strong>(구 eCheck)를 함께 운영한다. 호주 시드니(388 George Street)와 캐나다 밴쿠버(1090 Homer St)에 사무실이 있다.</p>
+<p>회사는 2010년 <strong>Dr Benjamin Coorey</strong>(건축·생성 설계 전공 박사)가 세운 교육 포털 <strong>Archistar Academy</strong>(건축·생성 설계를 가르치는 온라인 강의)에서 출발했다. 그 강의 경험이 대학 연구 프로젝트로 이어져, <strong>2018년 Property Platform</strong>이 나왔다. 2022년에는 미건축 개발사업을 3D로 홍보하는 <strong>Snaploader</strong>를 인수했다. 지금은 지자체·인증기관의 도면 검토를 돕는 <strong>AI PreCheck</strong>(구 eCheck)를 함께 운영한다. 호주 시드니(388 George Street)와 캐나다 밴쿠버(1090 Homer St)에 사무실이 있다.</p>
 <p>홈페이지가 밝히는 규모는 이렇다. <strong>25,000개 이상 데이터 소스</strong>, <strong>연 850,000건 사업성 평가</strong>, <strong>연 1,100만 건 설계 생성</strong>, <strong>130,000명 이상 개인·1,000여 부동산 기업·30개 이상 지방정부</strong> 사용. 데이터 파트너로 Nearmap(항공사진), Domain, Cotality, Cordell 등을 내세운다.</p>
 <p>한 가지는 여기서 분명히 해 둔다. Archistar의 Property Platform은 <strong>호주 데이터 전용</strong>이다(요금 페이지 첫머리에 &quot;Property Platform: currently Australia datasets only&quot;라고 적혀 있다). AI PreCheck는 호주·캐나다·미국에서 운영된다. <strong>한국 필지·건축법·조례 데이터는 없다.</strong></p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-04-archistar/slide-03.jpg" alt="슬라이드 3 — Archistar는 무엇인가" loading="lazy" decoding="async" /></button><figcaption>슬라이드 3 — Archistar는 무엇인가</figcaption></figure>
@@ -113,6 +113,7 @@
 <blockquote><p><strong>어디까지 열어 봤나.</strong> 저는 2026-12-27 01:35~01:55(KST) 무렵 로그인·결제 없이 브라우저로 <strong>홈페이지 첫 화면, Property Platform 제품 페이지, 요금 페이지(연간·월간 전환, FAQ 펼침), 회사 소개, 무료 가입 화면</strong>까지만 열어 보았다. 계정을 만들지 않았으므로 <strong>지도에서 필지 검색·필지 요약 열기·사업성 계산기 입력·생성 설계 실행·보고서 다운로드는 하지 못했다.</strong> 또 이 환경에서 로그인 주소(start.archistar.ai)는 빈 화면으로 열려 로그인 화면 자체도 확인하지 못했다. 그 아래 8절의 2~5단계는 제품 페이지와 FAQ를 기준으로 정리한 것이다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-04-archistar/slide-09.jpg" alt="슬라이드 9 — 로그인과 확인 범위" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 로그인과 확인 범위</figcaption></figure>
 <h2 id="sec7">7. 한국 건축사사무소에서 쓸 수 있나</h2>
+<p>호주의 법규와 시장을 전제로 한 화면이다. 국내 대지에서 사용할 때에는 한국의 조례와 도면 조건을 각각 검토해야 한다.</p>
 <p>이 질문에 대한 답은 분명하다. <strong>호주 데이터 전용</strong>이라 한국 대지에는 쓸 수 없다. 요금 페이지는 &quot;Property Platform: currently Australia datasets only&quot;라고 못 박고 있고, FAQ도 &quot;부동산 조사는 호주 전역을 다루며, 플랜은 한 주에서 전국까지&quot;라고 설명한다. AI PreCheck도 호주·캐나다·미국에서만 운영된다. 한국의 지적도·토지이용계획·건축조례·용도지역 데이터는 없다.</p>
 <p>그럼에도 한국 건축사에게 참고가 되는 부분이 있다.</p>
 <ul><li><strong>&quot;규제 → 위험 → 사업성 → 생성 설계 → 보고서&quot;를 한 화면에 놓는 화면 설계</strong> — ①~③편 도구들과 견줘 볼 수 있다</li><li><strong>사업성 계산기의 입력 항목</strong> — 대지 면적, 분할 면적, 판매가, 원가, 위험 마진, 취득비처럼 사업성 검토에서 빼먹기 쉬운 항목을 점검하는 틀로 쓸 수 있다</li><li><strong>위험 레이어(홍수·산불·문화유산·전력선 등)</strong> 를 사업성 검토에 붙이는 방식</li><li>해외(호주) 프로젝트를 하는 경우라면 직접 사용할 가치가 있다</li></ul>

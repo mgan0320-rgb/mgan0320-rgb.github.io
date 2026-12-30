@@ -4,14 +4,14 @@ date: 2026-12-24
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: Claude, 업무자동화, CoWork, 엑셀병합, MCP, 커넥터, 스킬, 건축사실무, 프롬프트, 워크북
-summary: 클로드 데스크톱·코워크(Cowork)·커넥터·스킬로 2026년 12월 한 달 동안 실제 업무를 처리한 기록을 6개 모듈로 접은 실전 워크북입니다. 47섹션짜리 원본 교재의 학습 흐름과 틀만 빌리고 사례·프롬프트·수치·링크는 전부 미지안의 실제 기록으로 바꿨습니다. 모듈 1은 데스크톱 세팅과 미지안 6칸 프롬프트([역할][사실][판단][제약][형식][검증]), 모듈 2는 코워크 3대 실전(폴더 정리 38개·공고서 103쪽 원페이퍼·영수증 10장 엑셀·엑셀 5개 병합 98.6%), 모듈 3은 커넥터·MCP 기초와 평일 7:54 모닝 브리프 40일, 모듈 4는 Gmail·Canva·Notion·Fireflies 연동 실전(공식 문서 기반), 모듈 5는 SKILL.md와 skill-creator, 모듈 6은 교차검토·안전·한계입니다. 《클로드랑 친해지기》 ①~⑯편 16편 지도와 숫자로 보는 자동화 성과, 실습 체크리스트 24개까지 담았습니다.
+summary: 건축사무소에서 쓰는 AI를 모듈 여섯 개로 묶었다. 강의에서 배운 것을 바로 점검·설계·문서 작업에 연결할 수 있게 실습 순서부터 정했다.
 cover: assets/posts/claude-work-automation-practice-workbook/cover.jpg
 cover_alt: 미지안 클로드 업무 자동화 실습 — 6모듈로 압축한 건축사 실무 워크북
 slug: claude-work-automation-practice-workbook
 order: 13
 ---
 
-아침이 오면 화면을 연다. 반복되는 일을 한 번에 넘기는 방법을 묻는다. 사흘 동안 열여섯 편을 썼다. 그것을 한 권으로 접는다. 배운 것은 도구가 아니라 순서였다 — 분석 먼저, 승인 다음, 삭제 금지. 규칙 하나가 하루의 일을 줄인다.
+건축사무소에서 쓰는 AI를 모듈 여섯 개로 묶었다. 강의에서 배운 것을 바로 점검·설계·문서 작업에 연결할 수 있게 실습 순서부터 정했다.
 
 2026년 12월 21일부터 23일까지 사흘 동안 《클로드랑 친해지기》 ①~⑯편을 연달아 올렸다. [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, [⑧편](/posts/claude-cowork-research-to-deck/)에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, [⑨편](/posts/claude-morning-brief-40days/)에서 평일 7:54 모닝 브리프를 40일 돌렸고, [⑩편](/posts/claude-cowork-excel-merge-analysis/)에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, [⑪편](/posts/claude-connectors-mcp-intro/)에서 커넥터(Connectors)와 MCP를 정리했고, [⑫편](/posts/claude-gmail-email-assistant/) Gmail, [⑬편](/posts/claude-canva-design-agent/) Canva, [⑭편](/posts/claude-notion-knowledge-agent/) Notion, [⑮편](/posts/claude-fireflies-connector-wrapup/) Fireflies 연동을 다뤘고, [⑯편](/posts/claude-skills-agent-expertise/)에서 스킬(Skill)로 마무리했다.
 
@@ -82,6 +82,8 @@ order: 13
 ![슬라이드 3 — 모듈 1: 데스크톱 세팅과 6칸 프롬프트](assets/posts/claude-work-automation-practice-workbook/slide-03.jpg)
 
 ## 3. 모듈 2 — CoWork 3대 실전: 폴더 정리 · 보고서 · 엑셀
+
+각 모듈을 마친 뒤 어떤 파일이 만들어졌고 원문과 무엇을 대조했는지 확인한다. 같은 절차를 자기 사무소 자료에 적용할 수 있어야 한다.
 
 > 원본 MODULE 4-1(코워크 기초)을 미지안 실전 6편으로 대체했다. 공통 원칙은 하나 — **분석 먼저, 승인 다음, 삭제 금지**.
 

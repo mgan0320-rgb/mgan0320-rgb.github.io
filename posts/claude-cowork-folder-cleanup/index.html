@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습 | 미지안 건축사사무소</title>
-<meta name="description" content="클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안..." />
+<meta name="description" content="폴더 안에 여러 파일이 섞여 있다. 어떤 것을 옮기고 이름을 붙일지 먼저 목록으로 보고 싶었다. 파일을 지정해 실습할 때 확인한 전후 결과..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-cowork-folder-cleanup/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습 | 미지안 건축사사무소" />
-<meta property="og:description" content="클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안..." />
+<meta property="og:description" content="폴더 안에 여러 파일이 섞여 있다. 어떤 것을 옮기고 이름을 붙일지 먼저 목록으로 보고 싶었다. 파일을 지정해 실습할 때 확인한 전후 결과..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-folder-cleanup/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-cowork-folder-cleanup/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안..." />
+<meta name="twitter:description" content="폴더 안에 여러 파일이 섞여 있다. 어떤 것을 옮기고 이름을 붙일지 먼저 목록으로 보고 싶었다. 파일을 지정해 실습할 때 확인한 전후 결과..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-folder-cleanup/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-22">2026. 12. 22.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ④] 코워크에 폴더 맡기기 — 파일 정리·요약·일괄 이름 변경 실습</h1>
-      <p class="post-summary">클로드 데스크톱 앱의 코워크에 폴더를 통째로 맡기는 첫 실습입니다. 파일 업로드와 폴더 지정의 차이, 분석 먼저·삭제 금지·통째 백업의 안전 3원칙, 그대로 복사해 쓰는 실습 프롬프트 2종, 가상 테스트 폴더 38개로 직접 돌린 전/후 실측(이동 38건·이름 변경 29건·삭제 0건), 건축 실무의 프로젝트별 정리와 ③편 표준 폴더 트리 연결을 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 21분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. ①~③편 다음 — 눈으로 보기에서 일 맡기기로</a></li><li><a href="#sec2">2. 파일 업로드 vs 폴더 지정 — 무엇이 다른가</a></li><li><a href="#sec3">3. 안전 3원칙 — 분석 먼저, 삭제 금지, 통째 백업</a></li><li><a href="#sec4">4. 그대로 복사해 쓰는 실습 프롬프트 2종</a></li><li><a href="#sec5">5. 직접 돌려 본 가상 테스트 폴더 — 실습 전(Before)</a></li><li><a href="#sec6">6. 실행 계획 — 승인 전, 삭제 0건</a></li><li><a href="#sec7">7. After 폴더 트리 — 실제로 옮긴 결과</a></li><li><a href="#sec8">8. 일괄 이름 변경 — 전/후 비교 (rename-map 실제 결과)</a></li><li><a href="#sec9">9. Windows 탐색기에서 직접 확인하는 법</a></li><li><a href="#sec10">10. 건축 실무로 넓히기 — 유형별 → 프로젝트별 → 표준 트리</a></li><li><a href="#sec11">11. 체크리스트 &amp; 주의사항</a></li><li><a href="#sec12">12. 마무리</a></li></ol></nav>
       <div class="post-body">
-        <p>파일이 한곳에 쌓여 있다. 이름은 제각각이고, 어느 현장의 것인지 이름만으로는 보이지 않는다. 이번에는 그 폴더를 통째로 에이전트에게 맡긴다. 옮기고, 이름을 바꾸고, 정리까지 시킨다. 그러면 먼저 무엇을 정해야 하는가. 지우지 않는 것, 그리고 먼저 분석만 시키는 일이다.</p>
+        <p>폴더 안에 여러 파일이 섞여 있다. 어떤 것을 옮기고 이름을 붙일지 먼저 목록으로 보고 싶었다. 파일을 지정해 실습할 때 확인한 전후 결과를 읽는다.</p>
 <p><a href="/posts/claude-desktop-5min-setup/">①편</a>에서는 클로드 데스크톱 앱을 설치하고 바뀐 화면을 읽는 데서 멈췄고, <a href="/posts/claude-workflow-handover-rules/">②편</a>에서는 일을 맡기기 전에 정할 '그릇' — 폴더·파일 이름 규칙, AI 작업 인수인계 문서, 역할·전달물 절차 표 — 을 정리했다. <a href="/posts/claude-inspection-flow-and-folders/">③편</a>에서는 정기점검 13단계 흐름도와 에이전트용 표준 폴더 트리(<code>00_</code>~<code>08_</code>)를 실제 현장 폴더 4개에 대 보았다.</p>
 <p>이번 ④편은 눈으로 보는 데서 끝내지 않고 <strong>진짜 일을 맡기는 첫 실습</strong>이다. 클로드 데스크톱 앱의 <strong>코워크(Cowork)</strong>에 폴더 하나를 통째로 맡겨, 파일을 정리하고, 요약 보고를 받고, 이름을 일괄로 바꾼다. 바탕화면이나 다운로드 폴더처럼 파일이 뒤섞인 곳을 맡긴다고 생각하면 된다.</p>
 <blockquote><p><strong>실측 안내.</strong> 이 글의 전/후 수치는 실제 개인·현장 파일이 아니라 가명 더미 38개로 만든 가상 테스트 폴더(<code>work/claude-series-04/demo-folder/</code>)를 대상으로, 이 글에서 안내하는 규칙과 같은 순서(스캔 → 내용 확인 → 분류 계획 → 승인 → 이동·이름 변경 → 해시 검증)를 파이썬 스크립트로 직접 돌려 얻은 결과다. 실제 코워크 앱에 폴더를 맡긴 기록은 아니며, 화면 흐름은 2026-12-22 기준 공식 안내와 ①편 내용을 따랐다. 현장명·지명·인물·계정·연락처는 모두 <code>프로젝트 A</code> · <code>프로젝트 B</code> · <code>공통·일반</code> 가명만 썼다.</p></blockquote>
@@ -162,6 +162,7 @@
 <ul><li><strong><a href="/assets/posts/claude-cowork-folder-cleanup/rename-map-sample.csv">이름 변경표(rename-map) CSV 다운로드 (CSV, 29줄)</a></strong> — 원본 파일명·새 경로·프로젝트·유형·제목·수정일·이유.</li><li><strong><a href="/assets/posts/claude-cowork-folder-cleanup/move-log-sample.csv">이동 기록(move-log) CSV 다운로드 (CSV, 38줄)</a></strong> — 원본 파일명·옮긴 경로·구분·이름 변경 여부·이유.</li><li><strong><a href="/assets/posts/claude-cowork-folder-cleanup/folder-cleanup-demo-results.zip">실습 결과 전체 ZIP 다운로드 (ZIP, 12KB)</a></strong> — <code>before-tree.txt</code>·<code>after-tree.txt</code>·<code>before-summary.json</code>·<code>after-summary.json</code>·<code>rename-map.csv</code>·<code>move-log.csv</code> 6개 파일.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-folder-cleanup/slide-09.jpg" alt="슬라이드 9 — 실습 결과 ③ After 폴더 트리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 실습 결과 ③ After 폴더 트리</figcaption></figure>
 <h2 id="sec8">8. 일괄 이름 변경 — 전/후 비교 (rename-map 실제 결과)</h2>
+<p>이동과 이름 변경 계획을 먼저 확인한 뒤 사본에서 실행한다. 원래 파일을 찾을 수 있는지와 삭제되지 않았는지 확인한다.</p>
 <p>이름 규칙은 하나다. <strong><code>{프로젝트}_{유형}_{내용 제목}_{수정일}</code></strong> — 확장자는 그대로 둔다. 내용 제목은 문서 첫 줄이나 사진 설명에서 꺼냈고, 날짜는 파일을 수정한 날짜다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>#</th><th>Before (원본 이름)</th><th>After (바뀐 이름)</th></tr></thead><tbody><tr><td>1</td><td><code>최종_진짜최종_회의록.docx</code></td><td><code>프로젝트A_문서_회의록_최종_2026-12-01.docx</code></td></tr><tr><td>2</td><td><code>IMG_20261103_142233.jpg</code></td><td><code>프로젝트A_이미지_현장_사진_2026-11-03.jpg</code></td></tr><tr><td>3</td><td><code>A프로젝트_도면_수정.png</code></td><td><code>프로젝트A_이미지_도면_수정_2026-11-18.png</code></td></tr><tr><td>4</td><td><code>A현장_견적서_v3.docx</code></td><td><code>프로젝트A_문서_견적서_v3_2026-11-28.docx</code></td></tr><tr><td>5</td><td><code>A현장_물량내역.xlsx</code></td><td><code>프로젝트A_엑셀_물량_내역_2026-11-20.xlsx</code></td></tr><tr><td>6</td><td><code>A현장_도면메모.txt</code></td><td><code>프로젝트A_문서_도면_메모_2025-12-19.txt</code></td></tr><tr><td>7</td><td><code>B_스크린샷_1014.png</code></td><td><code>프로젝트B_이미지_보고서_화면_2026-10-16.png</code></td></tr><tr><td>8</td><td><code>B현장_견적비교.xlsx</code></td><td><code>프로젝트B_엑셀_견적_비교_2026-10-08.xlsx</code></td></tr><tr><td>9</td><td><code>IMG_20261014_093512.jpg</code></td><td><code>프로젝트B_이미지_현장_사진_02_2026-10-14.jpg</code></td></tr><tr><td>10</td><td><code>스크린샷_2026-12-10_1730.png</code></td><td><code>공통_이미지_사무실_화면_2026-12-10.png</code></td></tr><tr><td>11</td><td><code>회의록_20261127.docx</code></td><td><code>공통_문서_주간_회의록_2026-11-27.docx</code></td></tr><tr><td>12</td><td><code>사무실_비품목록.hwp</code></td><td><code>공통_문서_비품_목록_2025-09-18.hwp</code></td></tr><tr><td>13</td><td><code>사무실_좌석배치.pptx</code></td><td><code>공통_기타_좌석_배치_2026-12-09.pptx</code></td></tr><tr><td>14</td><td><code>프린터_설정_백업.zip</code></td><td><code>공통_기타_프린터_설정_백업_2025-07-15.zip</code></td></tr></tbody></table></div>
 <p>29건 전부는 <code>rename-map.csv</code>에 원본 이름·새 경로·프로젝트·유형·제목·수정일·이유까지 한 줄씩 남아 있다. 나중에 &quot;이 파일 원래 이름이 뭐였지?&quot;를 찾을 때 이 표 하나만 보면 된다.</p>

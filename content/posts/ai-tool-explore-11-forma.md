@@ -5,13 +5,13 @@ order: 82
 category: AI·자동화
 sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, AutodeskForma, FormaSiteDesign, 오토데스크, 포르마, 대지계획, 매스, 환경분석, 일조분석, 풍환경, 탄소, FormaBoard, Revit, AECCollection
-summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑪편. Autodesk Forma Site Design은 AI 자동화로 대지·매스를 만들고 일조·바람·소음·탄소 등 10가지 환경 분석을 제공하는 오토데스크의 클라우드 소프트웨어입니다. 공식 페이지·요금 페이지·앱 로그인 화면 실사 캡처 4장과 함께, 연 US$700·월 US$85·Flex US$99/33토큰 요금, 30일 무료 체험, 한국 실무 적용 범위와 기본 사용법 5단계를 쉽게 정리했습니다.
+summary: 건물을 대지에 앉힐 때 일조와 바람, 소음, 탄소 등 여러 조건을 같이 봐야 한다. Forma가 이런 분석을 어느 단계에서 보여 주는지 공식 화면을 살펴봤다.
 cover: assets/posts/ai-tool-explore-11-forma/cover.jpg
 cover_alt: 건축AI 도구 탐구 ⑪ Autodesk Forma Site Design — AI로 대지를 계획하고 분석하는 클라우드 소프트웨어 표지
 slug: ai-tool-explore-11-forma
 ---
 
-대지를 그린다. 지형을 불러오고, 매스를 올린다. 일조가 바뀌고, 바람이 바뀐다. 그 화면은 클라우드 위에 있다. 그리려면 로그인이 필요하다. 로그인 화면 앞에서 멈춘다. 거기까지가 이 글의 범위다.
+건물을 대지에 앉힐 때 일조와 바람, 소음, 탄소 등 여러 조건을 같이 봐야 한다. Forma가 이런 분석을 어느 단계에서 보여 주는지 공식 화면을 살펴봤다.
 
 건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 "자세히, 천천히, 쉽게" 풀어 보는 연재 **「건축AI 도구 탐구」**의 ⑪편은 **Autodesk Forma Site Design(오토데스크 포르마 사이트 디자인)**이다.
 
@@ -20,7 +20,7 @@ slug: ai-tool-explore-11-forma
 > **"Autodesk Forma Site Design: Plan every site with confidence"**
 > **"Your go-to AI-powered cloud software for site planning and analysis."**
 
-이 시리즈는 세 부분으로 쓴다. **① 쉬운 설명 → ② 실사 캡처로 화면 짚어보기 → ③ 제미나이(NotebookLM) 슬라이드.** Autodesk Forma Site Design은 **클라우드 소프트웨어**라서 실제 작업 화면은 **Autodesk 계정 로그인**이 있어야 들어간다. 이 글에서는 **제품 소개 페이지·환경 분석 섹션·요금 페이지·로그인 화면**까지 직접 열어 캡처했고, 앱(`app.autodeskforma.com`)은 **로그인 화면에서 멈췄다**는 점을 정직하게 밝혀 둔다.
+이 시리즈는 세 부분으로 쓴다. **① 쉬운 설명 → ② 실사 캡처로 화면 짚어보기 → ③ 제미나이(NotebookLM) 슬라이드.** Autodesk Forma Site Design은 **클라우드 소프트웨어**라서 실제 작업 화면은 **Autodesk 계정 로그인**이 있어야 들어간다. 이 글에서는 **제품 소개 페이지·환경 분석 섹션·요금 페이지·로그인 화면**까지 직접 열어 캡처했다. 앱(`app.autodeskforma.com`)은 **로그인 화면에서 멈췄다**는 점을 정직하게 밝혀 둔다.
 
 > **근거 안내.** 이 글은 2026-12-27 04:08~04:12(KST) 무렵 브라우저로 직접 연 Autodesk Forma Site Design 공식 페이지(autodesk.com/products/forma-site-design/overview), 구매·요금 페이지(buy), 앱 주소(app.autodeskforma.com)를 근거로 썼다. 앱 주소는 **signin.autodesk.com 로그인 화면**으로 넘어갔다. 로그인·결제·무료 체험 신청은 하지 않았다. 가격·기능은 바뀔 수 있어 도입 전 공식 페이지를 다시 확인하시길 권한다.
 
@@ -112,6 +112,8 @@ Revit·Rhino에서 지오메트리를 가져올 수 있다.
 ![슬라이드 7 — Forma Board와 다른 도구 연동](assets/posts/ai-tool-explore-11-forma/slide-07.jpg)
 
 ## 7. 실사 캡처로 화면 짚어보기
+
+로그인이 필요한 기능은 실제로 분석을 끝낸 것처럼 말할 수 없다. 다른 대안을 비교할 때 입력값을 같게 맞추고 분석 결과를 읽는 연습이 필요하다.
 
 2026년 12월 27일 새벽에 브라우저로 **Autodesk Forma Site Design 공식 페이지·요금 페이지·앱 주소를 직접 열어** 캡처했다. 로그인과 결제는 하지 않았다.
 

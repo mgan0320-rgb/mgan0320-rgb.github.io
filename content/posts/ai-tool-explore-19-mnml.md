@@ -5,13 +5,13 @@ order: 110
 category: AI·자동화
 sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, mnml, mnml.ai, AI렌더링, 렌더링, SketchUp, Revit, Rhino, Archicad, Blender, Grasshopper, AI시각화, MCP
-summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑲편. mnml.ai는 브라우저와 SketchUp·Revit·Rhino·Archicad·Blender 무료 플러그인, Claude·ChatGPT 등 MCP 커넥터로 스케치·사진·3D 뷰를 포토리얼 렌더로 바꾸는 건축AI 렌더링 스튜디오입니다. 요금은 월간 Lite $29·Plus $49·Studio $119, 연간 $24·$41·$99/월(2개월 무료)이고, 가입 시 100 무료 크레딧(카드 불필요)을 주며 Fast render는 10크레딧입니다. 비로그인으로 Exterior AI 화면까지 직접 열어 Try the example → Send가 가입 페이지로 넘어가는 것까지 확인한 실사 캡처 4장과 기본 사용법 5단계를 정리했습니다.
+summary: 렌더링을 만들려면 브라우저에서 시작할 수도 있고 작업 중인 BIM이나 SketchUp 화면에서 이어 갈 수도 있다. mnml.ai의 연결 방법과 결과물의 범위를 살폈다.
 cover: assets/posts/ai-tool-explore-19-mnml/cover.jpg
 cover_alt: 건축AI 도구 탐구 ⑲ mnml.ai — 브라우저와 BIM 플러그인으로 쓰는 건축AI 렌더링 스튜디오 표지
 slug: ai-tool-explore-19-mnml
 ---
 
-화면이 열린다. 렌더 스타일을 고르고, 시간과 날씨를 정하고, 프롬프트를 적는다. 그런데 Send를 누르는 순간 문이 하나 앞에 선다. 계정을 만들라는 문이다. 그 문 앞에서 확인할 수 있는 것과, 확인하지 못한 것을 나눠 적었다.
+렌더링을 만들려면 브라우저에서 시작할 수도 있고 작업 중인 BIM이나 SketchUp 화면에서 이어 갈 수도 있다. mnml.ai의 연결 방법과 결과물의 범위를 살폈다.
 
 건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 "자세히, 천천히, 쉽게" 풀어 보는 연재 **「건축AI 도구 탐구」**의 ⑲편은 **mnml.ai** 이다.
 
@@ -145,6 +145,8 @@ mnml.ai는 **기간 한정 무료 체험이 없고**, 대신 **가입하면 100 
 ![슬라이드 9 — 데이터 · 저작권](assets/posts/ai-tool-explore-19-mnml/slide-09.jpg)
 
 ## 9. 실사 캡처로 화면 짚어보기
+
+같은 모델을 입력해 비교할 경우에는 시점과 재료 조건을 유지한다. 표현을 고친 이미지가 도면의 구조나 치수를 바꿨는지도 확인한다.
 
 2026년 12월 27일 오전에 브라우저로 **mnml.ai 공식 페이지를 직접 열어** 캡처했다. 로그인·회원가입·결제는 하지 않았다.
 

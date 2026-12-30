@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[클로드랑 친해지기 ⑪] 커넥터: 에이전트에게 손과 발 달아 주기 — Gmail·Notion·Canva 연결과 MCP 기초 | 미지안 건축사사무소</title>
-<meta name="description" content="⑩편까지는 로컬 폴더 안에서 파일을 넘겨받아 분석했습니다. ⑪편은 에이전트에게 '손과 발'을 달아 주는 커넥터 이야기입니다. 사람이 하던..." />
+<meta name="description" content="파일로 복사해 넘기던 자료를 Gmail이나 Notion에서 직접 가져올 수 있을까. 커넥터로 연결하는 일을 살펴본 이유는 자료를 찾고 옮기..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-connectors-mcp-intro/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[클로드랑 친해지기 ⑪] 커넥터: 에이전트에게 손과 발 달아 주기 — Gmail·Notion·Canva 연결과 MCP 기초 | 미지안 건축사사무소" />
-<meta property="og:description" content="⑩편까지는 로컬 폴더 안에서 파일을 넘겨받아 분석했습니다. ⑪편은 에이전트에게 '손과 발'을 달아 주는 커넥터 이야기입니다. 사람이 하던..." />
+<meta property="og:description" content="파일로 복사해 넘기던 자료를 Gmail이나 Notion에서 직접 가져올 수 있을까. 커넥터로 연결하는 일을 살펴본 이유는 자료를 찾고 옮기..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-connectors-mcp-intro/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-connectors-mcp-intro/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[클로드랑 친해지기 ⑪] 커넥터: 에이전트에게 손과 발 달아 주기 — Gmail·Notion·Canva 연결과 MCP 기초 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="⑩편까지는 로컬 폴더 안에서 파일을 넘겨받아 분석했습니다. ⑪편은 에이전트에게 '손과 발'을 달아 주는 커넥터 이야기입니다. 사람이 하던..." />
+<meta name="twitter:description" content="파일로 복사해 넘기던 자료를 Gmail이나 Notion에서 직접 가져올 수 있을까. 커넥터로 연결하는 일을 살펴본 이유는 자료를 찾고 옮기..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-connectors-mcp-intro/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-23">2026. 12. 23.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ⑪] 커넥터: 에이전트에게 손과 발 달아 주기 — Gmail·Notion·Canva 연결과 MCP 기초</h1>
-      <p class="post-summary">⑩편까지는 로컬 폴더 안에서 파일을 넘겨받아 분석했습니다. ⑪편은 에이전트에게 '손과 발'을 달아 주는 커넥터 이야기입니다. 사람이 하던 복사·붙여넣기 병목을 없애고 Gmail·Notion·Canva 같은 외부 서비스에 직접 연결하는 개념, 커넥터 뒤의 MCP(Model Context Protocol)를 와이파이 공유기와 OAuth로 이해하기, Before/After 비교, 공식 커넥터 디렉터리와 카테고리, Claude 데스크톱 연결 4단계, 커스텀 커넥터(Add custom connector)와 카카오톡 '나에게 보내기' MCP 예고까지 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 17분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. ⑩편까지의 한계 — 파일은 잘하는데, 밖으로는 못 나간다</a></li><li><a href="#sec2">2. 커넥터 = 에이전트에게 손과 발 달아 주기</a></li><li><a href="#sec3">3. 연결하면 이렇게 흐른다 — 전체 워크플로우와 예약 작업</a></li><li><a href="#sec4">4. 솔직한 한계 — 국내 서비스, 그리고 사람의 승인</a></li><li><a href="#sec5">5. 기술적 배경 — MCP(Model Context Protocol)</a></li><li><a href="#sec6">6. 커넥터 없을 때 vs 있을 때 — Before / After</a></li><li><a href="#sec7">7. 공식 커넥터 디렉터리와 카테고리</a></li><li><a href="#sec8">8. 핵심 원칙 — 전부 연결할 필요 없다</a></li><li><a href="#sec9">9. Claude 데스크톱에서 커넥터 연결하기 — 4단계</a></li><li><a href="#sec10">10. 꿀팁 — 커스텀 커넥터(Add custom connector)와 카카오톡 '나에게 보내기' 예고</a></li><li><a href="#sec11">11. 다음 편 예고 — ⑫편 Gmail 연동 실전</a></li><li><a href="#sec12">12. 체크리스트 &amp; 주의사항</a></li><li><a href="#sec13">13. 마무리</a></li><li><a href="#sec14">14. 참고 출처</a></li></ol></nav>
       <div class="post-body">
-        <p>메일을 요약하려면 메일을 복사해 온다. 노션에 옮기려면 결과를 다시 붙여 넣는다. 똑똑한 두뇌는 책상 앞에 앉아 있고, 손과 발은 없었다. 그 사이를 사람이 오갔다. 사람이 오가는 길을 없애면, 그 오가던 시간은 어디로 가는가.</p>
+        <p>파일로 복사해 넘기던 자료를 Gmail이나 Notion에서 직접 가져올 수 있을까. 커넥터로 연결하는 일을 살펴본 이유는 자료를 찾고 옮기는 절차를 줄이고 싶었기 때문이다.</p>
 <p><a href="/posts/claude-desktop-5min-setup/">①편</a>에서 클로드 데스크톱 앱을 세팅했고, <a href="/posts/claude-workflow-handover-rules/">②편</a>에서 폴더·이름 규칙을 정했고, <a href="/posts/claude-inspection-flow-and-folders/">③편</a>에서 정기점검 13단계와 표준 폴더 트리를 만들었고, <a href="/posts/claude-cowork-folder-cleanup/">④편</a>에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, <a href="/posts/claude-cowork-brief-summary/">⑤편</a>에서 100쪽 공고서를 원페이퍼로 요약했고, <a href="/posts/claude-cowork-rename-convert/">⑥편</a>에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, <a href="/posts/claude-cowork-receipts-to-excel/">⑦편</a>에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, <a href="/posts/claude-cowork-research-to-deck/">⑧편</a>에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, <a href="/posts/claude-morning-brief-40days/">⑨편</a>에서 평일 7:54 모닝 브리프를 40일 돌렸고, <a href="/posts/claude-cowork-excel-merge-analysis/">⑩편</a>에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었다.</p>
 <p>이번 <strong>⑪편</strong>은 방향이 바뀐다. ⑩편까지는 <strong>내 컴퓨터의 로컬 폴더</strong> 안에서의 작업이었다. ⑪편부터는 <strong>외부 서비스와 직접 연결</strong>한다 — 에이전트에게 <strong>손과 발</strong>을 달아 주는 <strong>커넥터(Connectors)</strong> 이야기다. 그 뒤에 있는 기술 <strong>MCP(Model Context Protocol)</strong>도 와이파이 공유기에 빗대어 쉽게 풀어 본다.</p>
 <blockquote><p><strong>확인 기준 안내.</strong> 이 글은 Anthropic 공식 도움말과 Claude Docs(Claude Help Center·claude.com/docs·claude.com/marketplace), MCP 공식 문서를 <strong>2026년 12월 23일</strong> 기준으로 확인해 정리했다. 실제 앱 화면의 메뉴 이름·위치는 버전에 따라 조금씩 다를 수 있다. 개인 이메일 주소·계정·이름은 쓰지 않았고, 화면 캡처 대신 설명용 도해와 노트북 발표자 슬라이드로 구성했다.</p></blockquote>
@@ -61,6 +61,7 @@
 <p>결국 <strong>1~4단계 AI</strong>를 아무리 써도, 중간중간 <strong>사람이 복사·붙여넣기</strong>를 해야 했다. 그게 병목이었다. 일의 양이 아니라 <strong>서비스와 서비스 사이를 사람이 이어 주는 일</strong>이 오래 걸렸다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-connectors-mcp-intro/slide-02.jpg" alt="슬라이드 2 — ⑩편까지의 한계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 2 — ⑩편까지의 한계</figcaption></figure>
 <h2 id="sec2">2. 커넥터 = 에이전트에게 손과 발 달아 주기</h2>
+<p>연결된 계정과 실제로 열리는 문서를 확인한다. 결과를 저장하거나 공개할 권한도 읽기 권한과 따로 살펴야 한다.</p>
 <p>비유하자면 이렇다.</p>
 <ul><li><strong>코워크</strong>는 파일 읽기·분석을 잘하는, <strong>뛰어난 두뇌</strong>를 가진 에이전트다.</li><li><strong>커넥터</strong>는 그 에이전트에게 달아 주는 <strong>손과 발</strong>이다.</li></ul>
 <p><strong>인턴 비유</strong>가 더 쉽다. 지금까지 코워크는 사무실에 앉아서 <strong>넘겨받은 서류만 검토하는 인턴</strong>이었다. 대단히 똑똑하지만, 내가 서류를 가져다주지 않으면 아무것도 할 수 없었다. 여기에 커넥터를 달아 주면 — 이메일도 확인하고, 디자인 시안도 요청하고, 회의록도 정리해 주는 <strong>다재다능한 팀원</strong>이 된다.</p>

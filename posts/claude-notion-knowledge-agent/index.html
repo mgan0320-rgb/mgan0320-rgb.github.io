@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[클로드랑 친해지기 ⑭] Notion 연동: 기록을 저장하는 에이전트 — 회의록·프로젝트 DB·리서치 자동 기록 | 미지안 건축사사무소</title>
-<meta name="description" content="⑪편에서 커넥터의 개념을, ⑫편에서 Gmail 이메일 비서를, ⑬편에서 Canva 디자인 초안을 다뤘다면 ⑭편은 Notion(노션) 연동..." />
+<meta name="description" content="회의 결과와 조사 자료를 채팅에만 두면 며칠 뒤 찾기 어렵다. 노션의 어느 표에 어떤 속성으로 남길지 정하고 연결 기능을 살폈다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-notion-knowledge-agent/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[클로드랑 친해지기 ⑭] Notion 연동: 기록을 저장하는 에이전트 — 회의록·프로젝트 DB·리서치 자동 기록 | 미지안 건축사사무소" />
-<meta property="og:description" content="⑪편에서 커넥터의 개념을, ⑫편에서 Gmail 이메일 비서를, ⑬편에서 Canva 디자인 초안을 다뤘다면 ⑭편은 Notion(노션) 연동..." />
+<meta property="og:description" content="회의 결과와 조사 자료를 채팅에만 두면 며칠 뒤 찾기 어렵다. 노션의 어느 표에 어떤 속성으로 남길지 정하고 연결 기능을 살폈다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-notion-knowledge-agent/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-notion-knowledge-agent/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[클로드랑 친해지기 ⑭] Notion 연동: 기록을 저장하는 에이전트 — 회의록·프로젝트 DB·리서치 자동 기록 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="⑪편에서 커넥터의 개념을, ⑫편에서 Gmail 이메일 비서를, ⑬편에서 Canva 디자인 초안을 다뤘다면 ⑭편은 Notion(노션) 연동..." />
+<meta name="twitter:description" content="회의 결과와 조사 자료를 채팅에만 두면 며칠 뒤 찾기 어렵다. 노션의 어느 표에 어떤 속성으로 남길지 정하고 연결 기능을 살폈다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-notion-knowledge-agent/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-23">2026. 12. 23.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ⑭] Notion 연동: 기록을 저장하는 에이전트 — 회의록·프로젝트 DB·리서치 자동 기록</h1>
-      <p class="post-summary">⑪편에서 커넥터의 개념을, ⑫편에서 Gmail 이메일 비서를, ⑬편에서 Canva 디자인 초안을 다뤘다면 ⑭편은 Notion(노션) 연동 편입니다. 회의가 끝나면 머릿속엔 있는데 정리할 시간이 없는 기록을, Claude가 지정한 노션 페이지에 구조화해 저장하고 프로젝트 DB의 상태·담당자·마감일을 말로 바꿉니다. 2026년 12월 기준으로 정리한 커넥터 vs 플러그인(2026-11-30 Plugins 페이지 통합), 노션 연결 4단계와 연결 범위 선택, MCP(Model Context Protocol) 정의, 유료 Notion Notetaker와 무료 우회 루트(갤럭시 녹음→텍스트 변환→Claude 정리→Notion 저장), 실전 활용 3가지(회의록 자동 정리·프로젝트 DB 업데이트·리서치 모드와 체크리스트 결합), 운영 팁 4가지와 권한·주의사항까지 공식 문서로 확인해 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 22분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 왜 노션 연동이 필요한가</a></li><li><a href="#sec2">2. 녹음 꿀팁 — 유료 Notion 노트테이커와 무료 우회 루트</a></li><li><a href="#sec3">3. 커넥터(Connector) vs 플러그인(Plugin) — 2026년 12월 기준</a></li><li><a href="#sec4">4. 노션 연결 4단계 — 그리고 연결 범위 선택</a></li><li><a href="#sec5">5. MCP 짧고 정확하게 — &quot;프롬프터&quot;가 아니라 &quot;프로토콜&quot;</a></li><li><a href="#sec6">6. 실전 ① 설계 미팅·회의록 자동 정리</a></li><li><a href="#sec7">7. 실전 ② 프로젝트 DB 자동 업데이트</a></li><li><a href="#sec8">8. 실전 ③ 리서치 모드(⑧편 연계) + 체크리스트 결합</a></li><li><a href="#sec9">9. 실전 운영 팁 4가지 — 그리고 핵심 철학</a></li><li><a href="#sec10">10. 주의와 권한 — &quot;연결은 출입증&quot;</a></li><li><a href="#sec11">11. 다음 편 예고 — ⑮편 Fireflies(파이어플라이즈) 연동</a></li><li><a href="#sec12">12. 체크리스트 &amp; 주의사항</a></li><li><a href="#sec13">13. 마무리</a></li><li><a href="#sec14">14. 참고 출처</a></li></ol></nav>
       <div class="post-body">
-        <p>회의가 끝나면 방이 조용해진다. 말은 남아 있는데, 적어 둔 것은 없다. 다음 회의가 시작되면 지난번의 말은 이미 흐려져 있다. 사람이 잊지 않으려고 종이에 적는 대신, 그 적는 일을 하나 맡겨 보면 어떨까.</p>
+        <p>회의 결과와 조사 자료를 채팅에만 두면 며칠 뒤 찾기 어렵다. 노션의 어느 표에 어떤 속성으로 남길지 정하고 연결 기능을 살폈다.</p>
 <p><a href="/posts/claude-desktop-5min-setup/">①편</a>에서 클로드 데스크톱 앱을 세팅했고, <a href="/posts/claude-workflow-handover-rules/">②편</a>에서 폴더·이름 규칙을 정했고, <a href="/posts/claude-inspection-flow-and-folders/">③편</a>에서 정기점검 13단계와 표준 폴더 트리를 만들었고, <a href="/posts/claude-cowork-folder-cleanup/">④편</a>에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, <a href="/posts/claude-cowork-brief-summary/">⑤편</a>에서 100쪽 공고서를 원페이퍼로 요약했고, <a href="/posts/claude-cowork-rename-convert/">⑥편</a>에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, <a href="/posts/claude-cowork-receipts-to-excel/">⑦편</a>에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, <a href="/posts/claude-cowork-research-to-deck/">⑧편</a>에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, <a href="/posts/claude-morning-brief-40days/">⑨편</a>에서 평일 7:54 모닝 브리프를 40일 돌렸고, <a href="/posts/claude-cowork-excel-merge-analysis/">⑩편</a>에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, <a href="/posts/claude-connectors-mcp-intro/">⑪편</a>에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했고, <a href="/posts/claude-gmail-email-assistant/">⑫편</a>에서 Gmail 커넥터를 이메일 비서 에이전트로 부려 봤고, <a href="/posts/claude-canva-design-agent/">⑬편</a>에서 Canva 커넥터로 디자인 초안을 뽑았다.</p>
 <p>이번 <strong>⑭편</strong>은 ⑪편에서 개념으로 다뤘던 커넥터를 <strong>Notion(노션)</strong> 에 붙여, <strong>회의록·프로젝트 DB·리서치를 자동으로 기록하는 에이전트</strong>로 부려 보는 실전 편이다.</p>
 <blockquote><p><strong>확인 기준 안내.</strong> 이 글은 Anthropic Claude Help Center, Claude Docs, Claude 마켓플레이스(Notion 플러그인), Notion Help Center(Notion MCP·Notion Notetaker·요금제), Notion Developers 문서, Model Context Protocol 공식 문서를 <strong>2026년 12월 23일</strong> 기준으로 확인해 정리했다. 실제 앱 화면의 메뉴 이름·위치는 버전에 따라 조금씩 다를 수 있다. 개인 이름·이메일 주소·사업명·지번은 쓰지 않았고, 예시는 모두 비식별(○○)이다. 화면 캡처 대신 설명용 도해와 노트북 발표자 슬라이드로 구성했다.</p></blockquote>
@@ -108,6 +108,7 @@
 <p>이때 <strong>페이지 이름을 정확히</strong> 불러야 한다. &quot;회의록에 추가해 줘&quot;가 아니라 &quot;2027년 ○○ 설계 회의록 페이지에 추가해 줘&quot;처럼. 비식별은 사람이 한 번 더 본다 — 개인 이름·상세 지번·이메일 주소는 빼고 ○○로 둔다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-notion-knowledge-agent/slide-07.jpg" alt="슬라이드 7 — 실전 ① 설계 미팅·회의록 자동 정리" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 실전 ① 설계 미팅·회의록 자동 정리</figcaption></figure>
 <h2 id="sec7">7. 실전 ② 프로젝트 DB 자동 업데이트</h2>
+<p>저장한 페이지 주소와 제목, 날짜, 관련 프로젝트가 맞는지 열어 본다. 쓰기가 실패하면 다른 곳에 저장했다고 말하지 않고 확인할 일로 둔다.</p>
 <p>두 번째 활용은 <strong>프로젝트 DB 자동 업데이트</strong>이다. 노션을 직접 열지 않고 말로 시킨다.</p>
 <div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">○○ 프로젝트 상태를 진행 중 → 검토로 바꾸고,
 메모에 "클라이언트 최종 검토 대기 중"을 추가해 줘.</code></pre></div>

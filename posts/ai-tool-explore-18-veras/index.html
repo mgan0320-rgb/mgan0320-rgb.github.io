@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ⑱] Veras(Chaos) — 건축AI 렌더링 플러그인 | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑱편. Chaos의 Veras는 SketchUp·Revit·Rhino·Archicad..." />
+<meta name="description" content="스케치나 모델을 이미지로 바꾸는 과정에서 의도한 형태가 그대로 남는지 확인할 필요가 있다. Veras의 플러그인이 기존 CAD·BIM 작업..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-18-veras/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ⑱] Veras(Chaos) — 건축AI 렌더링 플러그인 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑱편. Chaos의 Veras는 SketchUp·Revit·Rhino·Archicad..." />
+<meta property="og:description" content="스케치나 모델을 이미지로 바꾸는 과정에서 의도한 형태가 그대로 남는지 확인할 필요가 있다. Veras의 플러그인이 기존 CAD·BIM 작업..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-18-veras/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-18-veras/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ⑱] Veras(Chaos) — 건축AI 렌더링 플러그인 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑱편. Chaos의 Veras는 SketchUp·Revit·Rhino·Archicad..." />
+<meta name="twitter:description" content="스케치나 모델을 이미지로 바꾸는 과정에서 의도한 형태가 그대로 남는지 확인할 필요가 있다. Veras의 플러그인이 기존 CAD·BIM 작업..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-18-veras/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ⑱] Veras(Chaos) — 건축AI 렌더링 플러그인</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑱편. Chaos의 Veras는 SketchUp·Revit·Rhino·Archicad·AutoCAD 등 BIM/CAD 안에서 스케치·이미지·3D 모델을 AI로 포토리얼 이미지·영상·3D로 바꾸는 렌더링 플러그인입니다. 가격은 Veras Starter ₩24,000/월(연간 결제, 연 ₩288,000)·Pro ₩41,000/월(연 ₩492,000)·Ultra ₩181,000/월(월간)이고 무료 상시 플랜 없이 14일 무료 체험(100 크레딧, 영상 렌더 20편)을 제공합니다. 30+ AI 모델과 8개 CAD/BIM 프로그램 지원, 데이터 처리·저작권 FAQ, 비로그인 공식 페이지 캡처 4장과 기본 사용법 5단계를 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 15분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 Veras</a></li><li><a href="#sec2">2. 지원 프로그램 — BIM · CAD · 엔진</a></li><li><a href="#sec3">3. 주요 기능 — 워크플로 4 + 기능 16</a></li><li><a href="#sec4">4. 요금 — Veras 플랜 (KRW, 세금 별도)</a></li><li><a href="#sec5">5. 무료인가요? — 14일 무료 체험 (무료 상시 플랜 없음)</a></li><li><a href="#sec6">6. AI 모델 — 무엇이 그리나</a></li><li><a href="#sec7">7. 새 소식 — What's new (2026)</a></li><li><a href="#sec8">8. 데이터와 저작권 — 공식 FAQ</a></li><li><a href="#sec9">9. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec10">10. 비로그인 직접 해 본 것</a></li><li><a href="#sec11">11. 한국 실무에 쓸 수 있나</a></li><li><a href="#sec12">12. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec13">13. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec14">14. 정리 — 숫자로 보는 Veras</a></li></ol></nav>
       <div class="post-body">
-        <p>스케치 한 장을 걸어 둔다. 잠시 뒤, 같은 구도에 빛이 내려앉고 재료가 깔린다. 손은 선 하나도 다시 긋지 않았다. 다만 그 문 앞에는 로그인 벽이 서 있다.</p>
+        <p>스케치나 모델을 이미지로 바꾸는 과정에서 의도한 형태가 그대로 남는지 확인할 필요가 있다. Veras의 플러그인이 기존 CAD·BIM 작업 중 어디에서 쓰이는지 살폈다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑱편은 <strong>Veras(Chaos)</strong> 이다. 이번 편부터 <strong>4부(렌더링)</strong> 이다.</p>
 <p>Veras 공식 홈페이지 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;Your AI creative partner for faster design exploration &amp; modeling.&quot;</strong><br /><strong>&quot;From a sketch, image, or prompt to a fully editable 3D scene. From a 3D model to a photoreal image or animation. All natively in your BIM, in minutes.&quot;</strong></p></blockquote>
@@ -96,6 +96,7 @@
 <ul><li><strong>클라우드로 보내는 것</strong> — 카메라 뷰와 형상 스냅샷(essential data)만 보내며, 원본 이미지·형상은 저장·공유하지 않는다고 FAQ에 적혀 있다</li><li><strong>암호화</strong> — 전송·저장 모두 AES-256 · TLS 1.2 (REST API), Firebase/Firestore</li><li><strong>처리 서버</strong> — 미국 내 보안 서버(AWS·Azure, ISO 27001)</li><li><strong>AI 모델 학습에 사용하지 않음</strong>, 제3자 공유 없음</li><li><strong>저작권</strong> — Chaos는 출력물 소유권을 주장하지 않는다. 다만 제품 운영·개선을 위한 제한적 사용 권한은 보유한다</li><li>&quot;As long as the input is yours, the output is yours.&quot; — 입력이 당신의 것이면 출력도 당신의 것</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-18-veras/slide-09.jpg" alt="슬라이드 9 — 데이터와 저작권 (공식 FAQ)" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 데이터와 저작권 (공식 FAQ)</figcaption></figure>
 <h2 id="sec9">9. 실사 캡처로 화면 짚어보기</h2>
+<p>렌더링 이미지는 재료와 분위기를 검토하는 자료가 될 수 있다. 모델보다 그럴듯하게 그려진 부분은 실제 설계도면에서 구분해 확인한다.</p>
 <p>2026년 12월 27일 오전에 브라우저로 <strong>Veras 공식 페이지를 직접 열어</strong> 캡처했다. 로그인·회원가입·결제는 하지 않았다.</p>
 <h3>캡처 ① 첫 화면 — &quot;Your AI creative partner for faster design exploration &amp; modeling.&quot;</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-18-veras/capture-home.jpg" alt="캡처 1 — Veras 공식 홈페이지(chaos.com/veras) 첫 화면. 상단 Chaos 로고와 Products·Industry solutions·Learning &amp; Community·Support·Pricing 메뉴, Try·Buy 버튼, 「Nano Banana 3 is here. Get 5,000 bonus credits and go bananas!」 배너와 「Until 31 Dec · Go annual and get 5,000 bonus credits.」, See annual plans·Start your free trial 버튼, 겨울 통나무집 렌더 이미지가 보인다" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — Veras 공식 홈페이지(chaos.com/veras) 첫 화면. 상단 Chaos 로고와 Products·Industry solutions·Learning &amp; Community·Support·Pricing 메뉴, Try·Buy 버튼, 「Nano Banana 3 is here. Get 5,000 bonus credits and go bananas!」 배너와 「Until 31 Dec · Go annual and get 5,000 bonus credits.」, See annual plans·Start your free trial 버튼, 겨울 통나무집 렌더 이미지가 보인다</figcaption></figure>

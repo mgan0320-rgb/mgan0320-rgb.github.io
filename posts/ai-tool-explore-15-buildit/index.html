@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ⑮] 빌드잇(BUILDIT) — 필지 선택만으로 아파트 단지 배치안을 30분 만에 | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑮편. 빌드잇(BUILDIT)은 필지 선택만으로 아파트·다세대주택·오피스텔 배치안 1..." />
+<meta name="description" content="공동주택 단지의 배치안을 열어 보면 동 위치와 세대수, 주차대수, 용적률이 함께 달라진다. 빌드잇의 샘플 프로젝트를 보면서 어떤 수치를 서..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-15-buildit/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ⑮] 빌드잇(BUILDIT) — 필지 선택만으로 아파트 단지 배치안을 30분 만에 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑮편. 빌드잇(BUILDIT)은 필지 선택만으로 아파트·다세대주택·오피스텔 배치안 1..." />
+<meta property="og:description" content="공동주택 단지의 배치안을 열어 보면 동 위치와 세대수, 주차대수, 용적률이 함께 달라진다. 빌드잇의 샘플 프로젝트를 보면서 어떤 수치를 서..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-15-buildit/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-15-buildit/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ⑮] 빌드잇(BUILDIT) — 필지 선택만으로 아파트 단지 배치안을 30분 만에 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑮편. 빌드잇(BUILDIT)은 필지 선택만으로 아파트·다세대주택·오피스텔 배치안 1..." />
+<meta name="twitter:description" content="공동주택 단지의 배치안을 열어 보면 동 위치와 세대수, 주차대수, 용적률이 함께 달라진다. 빌드잇의 샘플 프로젝트를 보면서 어떤 수치를 서..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-15-buildit/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ⑮] 빌드잇(BUILDIT) — 필지 선택만으로 아파트 단지 배치안을 30분 만에</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑮편. 빌드잇(BUILDIT)은 필지 선택만으로 아파트·다세대주택·오피스텔 배치안 10개를 도출해 CAD 도면·3D 모델·환경 분석·건축 개요를 주는 AI 건축설계 플랫폼입니다. 비로그인으로 직접 연 샘플 프로젝트(용적률 249.97%, 591세대, 최고 29층) 캡처 4장과 함께, Education 월 1만 원~Premium 월 55만 원 요금제, 기본·종합 컨설팅, 공동주택 실무 적용 범위와 기본 사용법 5단계를 정리했습니다.</p>
-      <p class="post-meta"><span>약 11분</span><span>미지안 건축사사무소</span></p>
+      
+      <p class="post-meta"><span>약 12분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 빌드잇</a></li><li><a href="#sec2">2. BUILDIT 시스템 — 세 가지 솔루션</a></li><li><a href="#sec3">3. 프로젝트 3종과 빌드잇을 선택하는 이유</a></li><li><a href="#sec4">4. 비로그인 직접 해 본 것 ① 샘플 결과 10안</a></li><li><a href="#sec5">5. 비로그인 직접 해 본 것 ② 1번 결과 건축개요</a></li><li><a href="#sec6">6. 비로그인 직접 해 본 것 ③ 3D VIEWER</a></li><li><a href="#sec7">7. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec8">8. 유료인가요, 무료인가요?</a></li><li><a href="#sec9">9. 컨설팅 서비스</a></li><li><a href="#sec10">10. 한국 실무에 쓸 수 있나 — 공동주택 배치에 특화된 국내 서비스</a></li><li><a href="#sec11">11. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec12">12. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec13">13. 정리 — 숫자로 보는 빌드잇</a></li></ol></nav>
       <div class="post-body">
-        <p>필지 하나를 화면에 올린다. 사업영역을 그리고 조건을 넣는다. 잠시 뒤 배치안 열 가지가 줄지어 선다. 용적률과 세대수, 일조시간이 카드마다 적혀 있다. 사람이 며칠 씨름하던 첫 그림이 몇십 분 만에 나온다. 이제 무엇을 믿고 무엇을 의심할 것인가.</p>
+        <p>공동주택 단지의 배치안을 열어 보면 동 위치와 세대수, 주차대수, 용적률이 함께 달라진다. 빌드잇의 샘플 프로젝트를 보면서 어떤 수치를 서로 비교할 수 있는지 살폈다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>의 ⑮편은 <strong>빌드잇(BUILDIT)</strong> 이다.</p>
 <p>빌드잇 홈페이지 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;Build it better, Build it smarter.&quot;</strong><br /><strong>&quot;대지영역 설정만으로 복잡한 건축법을 자동 적용하며, 최적의 용적률과 일조량을 확보하는 다양한 배치안을 제공한다.&quot;</strong><br /><strong>&quot;2,000 세대 아파트 단지도 30분 만에 도출하여 CAD 도면, 3D 모델, 환경 분석, 건축 개요 등을 제공한다.&quot;</strong></p></blockquote>
@@ -86,6 +86,7 @@
 <ul><li>왼쪽 패널에 1번~10번 결과 목록(달성용적률·세대수·평균 일조시간)</li><li>가운데 3D 화면에 단지 매스와 주변 지형·건물</li><li>첫 진입 시 조작 안내 창이 뜨고 닫으면 바로 3D 화면이 된다</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-15-buildit/slide-07.jpg" alt="슬라이드 7 — 비로그인 직접 해 본 것 ③ 3D VIEWER" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 비로그인 직접 해 본 것 ③ 3D VIEWER</figcaption></figure>
 <h2 id="sec7">7. 실사 캡처로 화면 짚어보기</h2>
+<p>자동으로 나온 대안 열 개는 검토할 출발점이 된다. 특정 안을 선택하기 전에는 대지와 일조, 동선, 법규 조건을 나란히 놓는다.</p>
 <p>2026년 12월 27일 오전에 브라우저로 <strong>빌드잇 공식 홈페이지와 샘플 결과를 직접 열어</strong> 캡처했다. 회원가입·결제는 하지 않았다.</p>
 <h3>캡처 ① 첫 화면 — &quot;Build it better, Build it smarter.&quot;</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-15-buildit/capture-home.jpg" alt="캡처 1 — 빌드잇(buildit.co.kr) 첫 화면. 상단 BUILDIT 로고와 소개·샘플결과 및 사례·서비스 플랜 및 가격·BUILDIT START 메뉴, 「Build it better, Build it smarter.」 제목과 「설정은 1분 안에 끝 · 결과는 30분만에 도출 · 3D뷰로 손쉽게 편집」 배지, 「대지영역 설정만으로 복잡한 건축법을 자동 적용하며, 최적의 용적률과 일조량을 확보하는 다양한 배치안을 제공합니다」 문구, 그 아래 프로젝트 설정 화면 미리보기(서울특별시 마포구 상암동 1634 - 프로젝트)가 보인다" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 빌드잇(buildit.co.kr) 첫 화면. 상단 BUILDIT 로고와 소개·샘플결과 및 사례·서비스 플랜 및 가격·BUILDIT START 메뉴, 「Build it better, Build it smarter.」 제목과 「설정은 1분 안에 끝 · 결과는 30분만에 도출 · 3D뷰로 손쉽게 편집」 배지, 「대지영역 설정만으로 복잡한 건축법을 자동 적용하며, 최적의 용적률과 일조량을 확보하는 다양한 배치안을 제공합니다」 문구, 그 아래 프로젝트 설정 화면 미리보기(서울특별시 마포구 상암동 1634 - 프로젝트)가 보인다</figcaption></figure>

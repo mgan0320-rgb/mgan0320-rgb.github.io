@@ -4,14 +4,14 @@ date: 2026-12-23
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, 스킬, Skill, SKILL.md, skill-creator, 빌트인, 커스텀, 파트너, 커넥터, 에이전트, Agent Skills, 마크다운, 업무자동화, AI에이전트, 경비정산, 영수증, 프롬프트
-summary: ⑪~⑮편의 커넥터로 에이전트에게 손과 발을 달아 줬다면, ⑯편은 스킬(Skill)로 전문성을 심는 편입니다. 커넥터가 있어도 며칠 지나면 같은 지시를 반복하게 되는 이유, 앤트로픽 기본 제공 빌트인 스킬과 내가 만드는 커스텀 스킬, 서비스사가 만든 파트너 스킬의 3가지 유형, 커넥터 vs 스킬 구분, SKILL.md의 YAML 프런트매터와 description이 가장 중요한 이유, scripts·references·assets 폴더 구조와 코드 실행·플랜별 기본 활성화, 그리고 IT 전문가가 아니어도 되는 실전 방법 — "클로드에게 스킬 만들어 달라고 하기(skill-creator)" 4단계를 정리했습니다. 건축사사무소 경비·영수증 정산표 스킬 샘플을 실제 다운로드(ZIP)할 수 있고, 과업지시서 분석·매일 브리핑 → Notion 아이디어와 여러 스킬 조합 시나리오까지 담았습니다. 다음 ⑰편은 스킬 실전 사례편입니다.
+summary: 같은 업무를 맡길 때마다 질문과 기준을 다시 입력하는 일이 있었다. 스킬 파일에 반복해서 지켜야 하는 기준을 넣는 이유다.
 cover: assets/posts/claude-skills-agent-expertise/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑯ — 스킬(Skill): 에이전트에게 전문성 부여하기
 slug: claude-skills-agent-expertise
 order: 42
 ---
 
-같은 말을 또 한다. "이 순서대로 해." 며칠 뒤에 또 같은 말을 한다. 능력은 있는데, 일하는 방식은 남아 있지 않다. 그러면 그 방식을 어디에 적어 두어야 하는가. 한 번 가르쳐 두면, 다음부터는 알아서 꺼내 쓰는 매뉴얼. 그것이 스킬이다.
+같은 업무를 맡길 때마다 질문과 기준을 다시 입력하는 일이 있었다. 스킬 파일에 반복해서 지켜야 하는 기준을 넣는 이유다.
 
 [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, [⑧편](/posts/claude-cowork-research-to-deck/)에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, [⑨편](/posts/claude-morning-brief-40days/)에서 평일 7:54 모닝 브리프를 40일 돌렸고, [⑩편](/posts/claude-cowork-excel-merge-analysis/)에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, [⑪편](/posts/claude-connectors-mcp-intro/)에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했고, [⑫편](/posts/claude-gmail-email-assistant/)에서 Gmail 커넥터를 이메일 비서 에이전트로 부려 봤고, [⑬편](/posts/claude-canva-design-agent/)에서 Canva 커넥터로 디자인 초안을 뽑았고, [⑭편](/posts/claude-notion-knowledge-agent/)에서 Notion 커넥터로 회의록·프로젝트 DB·리서치를 기록하는 에이전트를 만들었고, [⑮편](/posts/claude-fireflies-connector-wrapup/)에서 Fireflies로 회의록 전담 에이전트를 만들고 커넥터 4종을 정리했다.
 
@@ -22,6 +22,8 @@ order: 42
 ![슬라이드 1 — 클로드랑 친해지기 ⑯ 스킬(Skill)](assets/posts/claude-skills-agent-expertise/slide-01.jpg)
 
 ## 1. 왜 스킬이 필요한가 — "신입 직원을 6개월 차 경력직으로"
+
+실제 자료 한 건으로 스킬을 시험하면서 지시가 어느 부분에서 적용됐는지 확인한다. 결과가 달라졌다면 사용한 기준을 다시 읽고 수정한다.
 
 ⑪~⑮편에서 커넥터로 에이전트의 **손과 발**을 달아 줬다. 이메일을 읽고, 노션에 적고, 캔바로 디자인하고, 회의를 녹음했다. 그런데 며칠만 지나면 이런 말이 나온다.
 

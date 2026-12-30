@@ -4,14 +4,14 @@ date: 2026-12-23
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, 커넥터, Connectors, MCP, ModelContextProtocol, OAuth, Gmail, Notion, Canva, GoogleDrive, Microsoft365, ClaudeCowork, 코워크, AI에이전트, 업무자동화, 예약작업, 커스텀커넥터
-summary: ⑩편까지는 로컬 폴더 안에서 파일을 넘겨받아 분석했습니다. ⑪편은 에이전트에게 '손과 발'을 달아 주는 커넥터 이야기입니다. 사람이 하던 복사·붙여넣기 병목을 없애고 Gmail·Notion·Canva 같은 외부 서비스에 직접 연결하는 개념, 커넥터 뒤의 MCP(Model Context Protocol)를 와이파이 공유기와 OAuth로 이해하기, Before/After 비교, 공식 커넥터 디렉터리와 카테고리, Claude 데스크톱 연결 4단계, 커스텀 커넥터(Add custom connector)와 카카오톡 '나에게 보내기' MCP 예고까지 정리했습니다.
+summary: 파일로 복사해 넘기던 자료를 Gmail이나 Notion에서 직접 가져올 수 있을까. 커넥터로 연결하는 일을 살펴본 이유는 자료를 찾고 옮기는 절차를 줄이고 싶었기 때문이다.
 cover: assets/posts/claude-connectors-mcp-intro/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑪ — 커넥터: 에이전트에게 손과 발 달아 주기
 slug: claude-connectors-mcp-intro
 order: 37
 ---
 
-메일을 요약하려면 메일을 복사해 온다. 노션에 옮기려면 결과를 다시 붙여 넣는다. 똑똑한 두뇌는 책상 앞에 앉아 있고, 손과 발은 없었다. 그 사이를 사람이 오갔다. 사람이 오가는 길을 없애면, 그 오가던 시간은 어디로 가는가.
+파일로 복사해 넘기던 자료를 Gmail이나 Notion에서 직접 가져올 수 있을까. 커넥터로 연결하는 일을 살펴본 이유는 자료를 찾고 옮기는 절차를 줄이고 싶었기 때문이다.
 
 [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, [⑧편](/posts/claude-cowork-research-to-deck/)에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, [⑨편](/posts/claude-morning-brief-40days/)에서 평일 7:54 모닝 브리프를 40일 돌렸고, [⑩편](/posts/claude-cowork-excel-merge-analysis/)에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었다.
 
@@ -34,6 +34,8 @@ order: 37
 ![슬라이드 2 — ⑩편까지의 한계](assets/posts/claude-connectors-mcp-intro/slide-02.jpg)
 
 ## 2. 커넥터 = 에이전트에게 손과 발 달아 주기
+
+연결된 계정과 실제로 열리는 문서를 확인한다. 결과를 저장하거나 공개할 권한도 읽기 권한과 따로 살펴야 한다.
 
 비유하자면 이렇다.
 

@@ -4,14 +4,14 @@ date: 2026-12-22
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, ClaudeCowork, 코워크, 설계공모, 레퍼런스조사, 리서치, PPT, Word, PDF, 보고서자동화, python-pptx, python-docx, AI에이전트, 업무자동화
-summary: 설계공모 레퍼런스 조사를 한 번의 흐름으로 끝내고 발표용 PPT 7장·상세 Word 보고서·회의 배포용 PDF 2쪽을 같은 데이터에서 한 번에 만드는 실전편입니다. 처음 질문 ‘○○병원 증축 설계’를 2021~2026년 주민공동시설·주민센터 설계공모 12건으로 구체화하는 법, 주제·기간·규모·출력 항목·출처 URL 다섯 요소를 못 박는 프롬프트, 왼쪽 사이드바의 작업 계획·진행 확인, 코워크 빌트인 스킬로 3종을 한 흐름에 생성하는 구조, 거짓말·환각을 막는 URL·수치 검증과 수정 재생성, 보고서 품질을 높이는 3가지 꿀팁까지 정리했습니다. 12건 수치는 실습용 가상 데이터로 표기하고, 공식 출처 5건(건축HUB·국가법령정보센터)은 2026-12-22 직접 열어 HTTP 200을 확인했으며, 같은 단일 데이터로 만든 세 파일의 핵심 수치 29개 검증 항목이 모두 일치했습니다.
+summary: 설계공모 레퍼런스를 찾은 뒤 보고서 세 종류를 만들 때마다 같은 내용을 다시 옮기곤 한다. 조사와 작성, 내보낼 형식을 어떻게 연결할지 실습했다.
 cover: assets/posts/claude-cowork-research-to-deck/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑧ — 설계공모 레퍼런스 조사부터 PPT·워드·PDF 3종 보고서까지 한 번에
 slug: claude-cowork-research-to-deck
 order: 18
 ---
 
-공모 사례를 찾는다. 표를 다시 짓는다. 같은 숫자를 PPT에, 워드에, PDF에 세 번 옮겨 적는다. 어느 하나가 어긋나면 처음부터 다시 맞춘다. 그 세 번의 손끝을 한 번의 흐름으로 바꾸는 이야기.
+설계공모 레퍼런스를 찾은 뒤 보고서 세 종류를 만들 때마다 같은 내용을 다시 옮기곤 한다. 조사와 작성, 내보낼 형식을 어떻게 연결할지 실습했다.
 
 [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했다.
 
@@ -182,6 +182,8 @@ Word는 "발표에서 뺀 것을 다 담는" 문서다.
 ## 8. 회의 배포용 PDF 2쪽 — 회의 직전에 읽는 요약
 
 ![PDF 2쪽 미리보기 — reference-summary-2p.pdf (A4 2쪽)](assets/posts/claude-cowork-research-to-deck/preview-pdf.jpg)
+
+레퍼런스 출처를 원문에서 확인하고 PPT·워드·PDF가 같은 내용과 수치를 담고 있는지 비교한다.
 
 | 쪽 | 담은 것 |
 | ---: | --- |

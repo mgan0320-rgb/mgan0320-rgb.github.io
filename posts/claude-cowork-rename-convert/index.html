@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[클로드랑 친해지기 ⑥] 현장 사진·서류 일괄 이름 변경과 포맷 변환·리사이즈 — 실행 전 계획 승인 필수 | 미지안 건축사사무소</title>
-<meta name="description" content="현장 사진·서류의 이름을 YYYYMMDD_설명 하나로 통일하고, PNG→JPG·가로 2000px 리사이즈·XLSX→CSV·PDF 병합까지..." />
+<meta name="description" content="현장 사진 수십 장의 이름을 바꾸고 형식을 변환하는 일은 같은 동작이 반복된다. 실행하기 전에 어떤 파일이 어떻게 바뀔지 보고 싶었다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-cowork-rename-convert/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[클로드랑 친해지기 ⑥] 현장 사진·서류 일괄 이름 변경과 포맷 변환·리사이즈 — 실행 전 계획 승인 필수 | 미지안 건축사사무소" />
-<meta property="og:description" content="현장 사진·서류의 이름을 YYYYMMDD_설명 하나로 통일하고, PNG→JPG·가로 2000px 리사이즈·XLSX→CSV·PDF 병합까지..." />
+<meta property="og:description" content="현장 사진 수십 장의 이름을 바꾸고 형식을 변환하는 일은 같은 동작이 반복된다. 실행하기 전에 어떤 파일이 어떻게 바뀔지 보고 싶었다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-rename-convert/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-cowork-rename-convert/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[클로드랑 친해지기 ⑥] 현장 사진·서류 일괄 이름 변경과 포맷 변환·리사이즈 — 실행 전 계획 승인 필수 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="현장 사진·서류의 이름을 YYYYMMDD_설명 하나로 통일하고, PNG→JPG·가로 2000px 리사이즈·XLSX→CSV·PDF 병합까지..." />
+<meta name="twitter:description" content="현장 사진 수십 장의 이름을 바꾸고 형식을 변환하는 일은 같은 동작이 반복된다. 실행하기 전에 어떤 파일이 어떻게 바뀔지 보고 싶었다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-rename-convert/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,19 +43,20 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-22">2026. 12. 22.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ⑥] 현장 사진·서류 일괄 이름 변경과 포맷 변환·리사이즈 — 실행 전 계획 승인 필수</h1>
-      <p class="post-summary">현장 사진·서류의 이름을 YYYYMMDD_설명 하나로 통일하고, PNG→JPG·가로 2000px 리사이즈·XLSX→CSV·PDF 병합까지 한 번에 맡기는 실전편입니다. 가장 중요한 2줄(실행 전 계획 승인·승인 전 1장도 변경 금지)과 오인식이 났을 때 말로 고치는 법(&quot;3번은 전기 말고 발전기야!&quot;), 확장자만 바꾸기와 동명 충돌(_01, _02) 두 가지 주의, 작업 도중 영문 전환 지시까지 가상 샘플 12장으로 직접 돌려 57.88MB→5.18MB(91.0% 절감)·원본 해시 15/15 일치를 실측했습니다.</p>
-      <p class="post-meta"><span>약 23분</span><span>미지안 건축사사무소</span></p>
+      
+      <p class="post-meta"><span>약 24분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 파일 이름의 고통 — IMG_... vs 20261222_...</a></li><li><a href="#sec2">2. 가장 중요한 2줄 — 실행 전 계획 승인</a></li><li><a href="#sec3">3. 포맷 변환 + 리사이즈 + 병합을 한 번에</a></li><li><a href="#sec4">4. 절대 주의 ① — 확장자만 바꾸기 ❌ vs 실제 변환 ⭕</a></li><li><a href="#sec5">5. 절대 주의 ② — 동명 충돌 시 덮어쓰기 금지</a></li><li><a href="#sec6">6. 작업 도중 실시간 추가 지시 — \&quot;잠깐, 한글 말고 영문으로 바꿔 줘!\&quot;</a></li><li><a href="#sec7">7. 직접 돌린 가상 샘플 실측 — Before → 계획 → 정정 → After</a></li><li><a href="#sec8">8. ④~⑥편 총정리 — 3가지 핵심 무기와 안전 4원칙</a></li><li><a href="#sec9">9. 다음 ⑦편 예고 — 영수증·경조사비 사진 10장, 폴더째 맡겨 엑셀까지</a></li><li><a href="#sec10">10. 체크리스트 &amp; 주의사항</a></li><li><a href="#sec11">11. 마무리</a></li></ol></nav>
       <div class="post-body">
-        <p>폴더를 연다. 사진이 스무 장쯤 쏟아진다. 아이폰이 붙인 이름, 갤럭시가 붙인 이름, 카톡이 붙인 이름. 어느 것이 어느 현장의 무엇인지 이름만으로는 모른다. 그래서 먼저 계획표를 받는다. 승인하기 전에는 한 장도 바꾸지 않는다.</p>
+        <p>현장 사진 수십 장의 이름을 바꾸고 형식을 변환하는 일은 같은 동작이 반복된다. 실행하기 전에 어떤 파일이 어떻게 바뀔지 보고 싶었다.</p>
 <p><a href="/posts/claude-desktop-5min-setup/">①편</a>에서 클로드 데스크톱 앱을 세팅했고, <a href="/posts/claude-workflow-handover-rules/">②편</a>에서 폴더·이름 규칙이라는 '그릇'을 정했고, <a href="/posts/claude-inspection-flow-and-folders/">③편</a>에서 정기점검 13단계와 표준 폴더 트리를 만들었고, <a href="/posts/claude-cowork-folder-cleanup/">④편</a>에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리·이름 변경을 실습했고, <a href="/posts/claude-cowork-brief-summary/">⑤편</a>에서 100쪽 공고서를 원페이퍼로 요약했다.</p>
 <p>이번 ⑥편은 <strong>이름과 형식</strong>이다. 폴더에 굴러다니는 현장 사진 — 아이폰이 붙인 <code>IMG_4821.png</code>, 갤럭시가 붙인 <code>20261218_093015.png</code>, 카톡으로 받은 <code>KakaoTalk_20261220_101530123.png</code> — 을 <strong><code>YYYYMMDD_설명</code> 하나로 통일</strong>하고, 그 김에 <strong>PNG → JPG 변환 · 가로 2000px 리사이즈 · XLSX → CSV · PDF 병합</strong>까지 한 번에 맡긴다. 핵심은 순서 하나다. <strong>계획표를 먼저 받아 말로 고치고, 승인한 다음에만 실행</strong>한다.</p>
 <blockquote><p><strong>실측 안내.</strong> 이 글의 사진·서류·수치는 실제 개인·현장 자료가 아니라, 파이썬(Pillow·openpyxl·pymupdf)으로 그린 <strong>가상(비식별) 샘플</strong>이다. 점검표·발전기 외관·분전반·옥상 균열·압력계·체크리스트 같은 도해 이미지 12장(<code>가상 샘플 · 비식별 도해</code> 표기)과 엑셀 1개, PDF 2개를 <code>work/claude-series-06/original/</code>에 만들고, 이 글에서 안내하는 순서(1차 계획표 → 말로 정정 → 승인 → 일괄 실행 → 검증)를 파이썬 스크립트(<code>work/claude-series-06/rename_convert_sim.py</code>)로 직접 돌렸다. 실제 코워크 데스크톱 앱을 실행한 기록은 아니며, 현장명·기관명·인명·연락처는 모두 <code>○○</code>·가명이다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-rename-convert/slide-01.jpg" alt="슬라이드 1 — 클로드랑 친해지기 ⑥" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 클로드랑 친해지기 ⑥</figcaption></figure>
 <h2 id="sec1">1. 파일 이름의 고통 — <code>IMG_...</code> vs <code>20261222_...</code></h2>
+<p>파일별 변경 목록을 확인하고 작업 사본에서 변환한다. 잘못 읽은 사진의 이름은 해당 번호를 지정해 바로잡는다.</p>
 <p>현장에서 사진을 찍으면, 찍은 기기마다 이름이 다르다.</p>
 <ul><li><strong>아이폰</strong> — <code>IMG_4821.png</code>. 연도도 시각도 없다. 찍은 순번만 4자리.</li><li><strong>갤럭시</strong> — <code>20261218_093015.png</code>. 날짜와 시각이 들어 있지만, 설명은 없다.</li><li><strong>카톡으로 받은 사진</strong> — <code>KakaoTalk_20261220_101530123.png</code>. 받은 날짜만 있고, 촬영 정보는 지워져 있다.</li><li><strong>그리고 문서</strong> — <code>최종_최종_진짜최종.docx</code>, <code>사본</code>, <code>(1)</code>.</li></ul>
 <p>한 폴더에 이 넷이 섞이면, 파일 탐색기에서 <strong>\&quot;어느 게 어느 현장의 무엇인지\&quot;가 이름만으로는 안 보인다.</strong> 열어 봐야 안다. ④편에서 정리와 이름 변경을 다뤘지만, 그때는 <code>프로젝트_유형_제목_수정일</code> 규칙이었다. 이번 ⑥편은 현장 사진·서류에 맞는 더 단순한 규칙 하나를 쓴다.</p>
@@ -144,7 +145,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-rename-convert/slide-09.jpg" alt="슬라이드 9 — 직접 돌린 가상 샘플 실측 Before → After" loading="lazy" decoding="async" /></button><figcaption>슬라이드 9 — 직접 돌린 가상 샘플 실측 Before → After</figcaption></figure>
 <h3>7-6. 서류 변환 실측 — XLSX → CSV, PDF 2종 → 1개 병합</h3>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>변환</th><th>원본</th><th>결과</th><th>분량</th><th>용량</th></tr></thead><tbody><tr><td>XLSX → CSV</td><td><code>sample-checklist.xlsx</code> (시트 '점검항목')</td><td><code>sample-checklist.csv</code> · UTF-8 BOM</td><td>10행 + 머리글</td><td>5,706 B → 656 B</td></tr><tr><td>PDF 병합</td><td><code>checklist-fire.pdf</code>(2쪽) + <code>checklist-electric.pdf</code>(1쪽)</td><td><code>checklist-merged.pdf</code></td><td>2쪽 + 1쪽 → <strong>3쪽</strong></td><td>56,605 B → 54,994 B</td></tr></tbody></table></div>
-<p>CSV는 <strong>UTF-8 BOM</strong>으로 저장해 엑셀에서 바로 열어도 한글이 깨지지 않게 했다. 병합 PDF는 페이지를 그대로 이어 붙여 3쪽짜리 한 파일이 되었고, 첫 쪽·셋째 쪽을 열어 순서가 유지되는 것을 확인했다.</p>
+<p>CSV는 <strong>UTF-8 BOM</strong>으로 저장해 엑셀에서 바로 열어도 한글이 깨지지 않게 했다. 병합 PDF는 페이지를 그대로 이어 붙여 3쪽짜리 한 파일이 되었다. 첫 쪽·셋째 쪽을 열어 순서가 유지되는 것을 확인했다.</p>
 <h3>7-7. 실습 결과 다운로드 (가상 · 비식별)</h3>
 <p>이 실습에 쓴 결과 파일을 그대로 내려받을 수 있다. 도해 이미지·표·PDF 모두 가상 샘플이며, 현장명·기관명·인명·연락처는 <code>○○</code>·가명만 들어 있다.</p>
 <ul><li><strong><a href="/assets/posts/claude-cowork-rename-convert/rename-plan-sample.csv">변경 계획·결과 표 CSV 다운로드 (CSV, 12행)</a></strong> — 번호 · 원본파일명 · 1차 자동판독 · 최종 설명 · 판독상태 · 변경 후 파일명 · 형식 전후 · 해상도 전후 · 용량 전후 · 절감률 · 처리단계 · 비고.</li><li><strong><a href="/assets/posts/claude-cowork-rename-convert/rename-convert-demo-results.zip">실습 결과 전체 ZIP 다운로드 (ZIP, 71KB)</a></strong> — <code>01_rename-plan-v1.csv</code> · <code>02_rename-plan.csv</code> · <code>03_plan-history.csv</code> · <code>04_after-result.csv</code> · <code>05_docs-result.csv</code> · <code>06_verify.json</code> · <code>rename_convert.py</code>(변환·리사이즈·병합 스크립트) · <code>make_samples.py</code>(샘플 생성 스크립트) · <code>sample-checklist.csv</code> · <code>sample-merged-checklist.pdf</code> · <code>README.txt</code>.</li></ul>

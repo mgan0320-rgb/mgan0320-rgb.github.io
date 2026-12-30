@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기 | 미지안 건축사사무소</title>
-<meta name="description" content="매뉴얼 해설서 PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;라고 말한 데서 시작해, 47개 점검 항목을 데이터로 만들고, PDF가 깨지..." />
+<meta name="description" content="매뉴얼에서 47개 항목을 한 줄씩 찾고 보고서에 옮기는 시간이 반복됐다. AI 스튜디오에서 그 항목을 형태가 갖춰진 보고서로 만드는 앱을..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-06-inspection-ai-report/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기 | 미지안 건축사사무소" />
-<meta property="og:description" content="매뉴얼 해설서 PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;라고 말한 데서 시작해, 47개 점검 항목을 데이터로 만들고, PDF가 깨지..." />
+<meta property="og:description" content="매뉴얼에서 47개 항목을 한 줄씩 찾고 보고서에 옮기는 시간이 반복됐다. AI 스튜디오에서 그 항목을 형태가 갖춰진 보고서로 만드는 앱을..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-06-inspection-ai-report/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-06-inspection-ai-report/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="매뉴얼 해설서 PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;라고 말한 데서 시작해, 47개 점검 항목을 데이터로 만들고, PDF가 깨지..." />
+<meta name="twitter:description" content="매뉴얼에서 47개 항목을 한 줄씩 찾고 보고서에 옮기는 시간이 반복됐다. AI 스튜디오에서 그 항목을 형태가 갖춰진 보고서로 만드는 앱을..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-06-inspection-ai-report/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-13">2026. 12. 13.</time></p>
       <h1 class="post-title">[AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기</h1>
-      <p class="post-summary">매뉴얼 해설서 PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;라고 말한 데서 시작해, 47개 점검 항목을 데이터로 만들고, PDF가 깨지고 기능을 욕심내다 오류가 터진 끝에 범위를 좁혀 완성한 기록입니다. 마지막에는 API 키를 브라우저에서 서버로 옮겨 누구나 열어 쓸 수 있는 구조까지. 프롬프트와 코드에서 무엇이 실제로 보고서를 만들었는지 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 12분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 출발 — PDF 한 권을 올리고 &quot;이걸로 보고서를 써 줘&quot;</a></li><li><a href="#sec2">2. 페르소나 — 역할·임무·규칙·출력 형식 네 줄</a></li><li><a href="#sec3">3. 막힘 ① — PDF가 깨졌다: oklch를 모르는 라이브러리</a></li><li><a href="#sec4">4. 막힘 ② — 욕심이 만든 오류</a></li><li><a href="#sec5">5. 완성 — API 키를 브라우저에서 서버로</a></li><li><a href="#sec6">6. 검증과 방어 — AI에게 일을 맡기면 입구를 좁혀야 한다</a></li><li><a href="#sec7">7. 출력물 — 화면에서 끝나지 않게</a></li><li><a href="#sec8">8. 이 앱이 하지 않는 일</a></li><li><a href="#sec9">9. 이 편의 실습 세 가지</a></li><li><a href="#sec10">10. 정리 — 남은 것은 코드가 아니라 범위</a></li></ol></nav>
       <div class="post-body">
-        <p>매뉴얼 한 권을 창에 올린다. 말 한 줄을 적는다. 잠시 뒤 화면에 보고서가 서 있다. 코드는 한 줄도 직접 쓰지 않았다.</p>
+        <p>매뉴얼에서 47개 항목을 한 줄씩 찾고 보고서에 옮기는 시간이 반복됐다. AI 스튜디오에서 그 항목을 형태가 갖춰진 보고서로 만드는 앱을 개발했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/cover.jpg" alt="표지 — 매뉴얼 한 권에서 47개 항목 보고서까지" loading="lazy" decoding="async" /></button><figcaption>표지 — 매뉴얼 한 권에서 47개 항목 보고서까지</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-01.jpg" alt="슬라이드 1 — 표지 — 매뉴얼 한 권에서 47개 항목 보고서까지" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 매뉴얼 한 권에서 47개 항목 보고서까지</figcaption></figure>
 <p>지난 편들(①~⑤)은 도구를 고르고, 줄이고, 가르치는 이야기였다. 이번 편은 조금 다르다. <strong>직접 만들었다.</strong> 정기점검 현장 사진을 올리면, 매뉴얼 기준으로 항목별 검토의견서를 써 주는 프로그램이다.</p>
@@ -69,6 +69,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-04.jpg" alt="슬라이드 4 — 항목마다 4번·5번 질문을 붙인다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 항목마다 4번·5번 질문을 붙인다</figcaption></figure>
 <p>이게 이 앱에서 가장 손이 많이 간 부분이다. 보고서의 품질은 프롬프트 문장보다 <strong>&quot;무엇을 기준값으로 삼을지&quot;</strong> 에서 갈렸다. 조경이면 조경면적, 건폐율이면 사용승인 시 건폐율, 방화구획이면 방화문과 관통부. 기준값이 없으면 AI는 &quot;양호해 보인다&quot;에서 멈춘다.</p>
 <h2 id="sec2">2. 페르소나 — 역할·임무·규칙·출력 형식 네 줄</h2>
+<p>매뉴얼과 만들어진 표의 항목 수, 각 항목의 판단과 근거를 실제로 대조한다. 기본값이 미확인 사항을 판정 완료로 표시하지 않게 확인한다.</p>
 <p>매뉴얼을 올린 다음에 쓴 프롬프트는 네 덩어리였다.</p>
 <div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">[역할]
 귀하는 '건축물 정기점검 매뉴얼 및 해설서' 전문 검토관입니다.
@@ -101,7 +102,7 @@ Markdown 형식을 사용하여 가독성 있게 출력합니다.
 <p>지시는 거창했고, 결과는 같았다. <strong><code>There was an unexpected error. Finish what you were doing.</code></strong> 이 문장이 연달아 떴다. 한 번이 아니라 여러 번, 그것도 화면에 여러 줄로 쌓였다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-07.jpg" alt="슬라이드 7 — 막힘 ②: 욕심이 만든 오류" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 막힘 ②: 욕심이 만든 오류</figcaption></figure>
 <p>지금 돌아보면 원인은 분명하다. 한 번의 요청에 47개 폴더 규칙, 분류 로직, 다운로드 압축, 초기화 상태 관리, 검토기 로직이 한꺼번에 들어갔다. 사람에게도 무리인 주문을 AI에게 한 것이다. 게다가 그중 몇 가지는 <strong>매뉴얼에 근거가 없는 판단</strong>(사진 한 장을 47개 중 하나로 단정하는 일)을 요구했다.</p>
-<p>그때 대표님이 선을 그었다.</p>
+<p>그때 내가 선을 그었다.</p>
 <blockquote><p><strong>&quot;어떤 것이 근거 없는 주장이니? 못 만드는 거야? 될 수 있는 만큼만 하자.&quot;</strong></p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-08.jpg" alt="슬라이드 8 — &quot;될 수 있는 만큼만 하자&quot;" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — &quot;될 수 있는 만큼만 하자&quot;</figcaption></figure>
 <p>이 한마디가 프로젝트를 살렸다. 세 가지를 정리했다.</p>
@@ -121,7 +122,7 @@ Keep the app's UI and behavior the same.</code></pre></div>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>서버 라우트</th><th>하는 일</th></tr></thead><tbody><tr><td><code>/api/gemini/extract-building-info</code></td><td>건축물대장 이미지·PDF에서 허가일·용도·면적·구조 등을 JSON으로 추출</td></tr><tr><td><code>/api/gemini/inspection-report</code></td><td>선택한 항목 하나에 대한 검토의견서</td></tr><tr><td><code>/api/gemini/full-inspection-report</code></td><td>47개 항목 전체 보고서</td></tr></tbody></table></div>
 <p>키는 앱 설정의 <strong><code>Settings &gt; Secrets</code></strong> 패널에 두고, 서버가 그 값을 읽어 호출한다. 브라우저는 이제 키를 모른다. 이 전환을 하고 나서 앱의 성격이 달라졌다. <strong>&quot;내가 쓰는 도구&quot;에서 &quot;링크를 주면 동료가 쓸 수 있는 도구&quot;</strong>가 되었다.</p>
 <h2 id="sec6">6. 검증과 방어 — AI에게 일을 맡기면 입구를 좁혀야 한다</h2>
-<p>서버로 옮기면서 검증 코드도 함께 들어왔다. 이 부분은 제가 시킨 것이 아니라, 서버 전환을 지시했을 때 AI가 같이 넣은 것이다. 보고 나서 &quot;이건 남겨야겠다&quot; 싶었던 장치들이다.</p>
+<p>서버로 옮기면서 검증 코드도 함께 들어왔다. 이 부분은 내가 시킨 것이 아니라, 서버 전환을 지시했을 때 AI가 같이 넣은 것이다. 보고 나서 &quot;이건 남겨야겠다&quot; 싶었던 장치들이다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>장치</th><th>값</th><th>왜</th></tr></thead><tbody><tr><td>파일 형식</td><td><code>image/*</code>, <code>application/pdf</code>만</td><td>엉뚱한 파일이 들어오면 호출 자체를 막음</td></tr><tr><td>파일 수</td><td>요청당 최대 50개</td><td>47개 항목에 사진을 몰아넣는 사용을 상정</td></tr><tr><td>요청 크기</td><td>50mb</td><td>초과하면 &quot;파일 수나 용량을 줄여 주세요&quot; 안내</td></tr><tr><td>이미지 축소</td><td>긴 변 1600px</td><td>보내기 전에 브라우저에서 줄여 전송량을 낮춤</td></tr><tr><td>온도(temperature)</td><td>0.2</td><td>같은 사진에 같은 판정이 나오도록 낮게</td></tr></tbody></table></div>
 <p>온도 0.2는 특히 마음에 든다. 보고서는 창의성이 필요한 글이 아니다. <strong>같은 현장을 두 번 점검했을 때 다른 말이 나오면 그 보고서는 신뢰를 잃는다.</strong> 반대로 사진과 도면을 구분하는 일은 앱이 나누지 않았다. 업로드한 파일을 전부 한 목록으로 넘기면서, 코드에는 이렇게 적혀 있다. <em>&quot;We pass all files as photos to the service, the AI will distinguish them.&quot;</em> 사람이 규칙으로 나누는 것보다, 판단을 AI에게 맡기는 편이 나은 지점이 있었다.</p>
 <h2 id="sec7">7. 출력물 — 화면에서 끝나지 않게</h2>
@@ -144,9 +145,8 @@ Keep the app's UI and behavior the same.</code></pre></div>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-06-inspection-ai-report/slide-12.jpg" alt="슬라이드 12 — 정리: 세 번의 경계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리: 세 번의 경계</figcaption></figure>
 <p>①편에서 좋은 질문이 좋은 초안을 만든다고 했다. 이번에 하나를 더 배웠다. <strong>좋은 질문은 좋은 범위에서만 작동한다.</strong> 범위가 넓으면 질문도 넓어지고, 넓어진 질문은 결국 &quot;안 되는 것&quot; 목록이 된다.</p>
 <p>매뉴얼은 그 범위를 정해 주는 물건이다. 47개 항목, 항목마다 기준값, 7단 서식. AI가 잘하는 일은 이 구조를 <strong>빠짐없이 채우는 것</strong>이고, 사람이 해야 하는 일은 그 구조가 지금 현장에 맞는지 <strong>확인하는 것</strong>이다.</p>
-<p>읽어 주셔서 감사하다.</p>
 <hr />
-<p><em>이 앱은 Google AI Studio에서 대표가 직접 지시하며 만들었고, 화면·코드·프롬프트는 그 앱의 실제 구성에서 확인한 내용만 적었다. 매뉴얼의 항목 번호와 서식은 「건축물 정기점검 매뉴얼 해설서(25.12.개정)」를 따랐으며, 이 글에는 원문에 없는 수치·날짜·법령 조문을 넣지 않았다.</em></p>
+<p><em>이 앱은 Google AI Studio에서 내가 직접 지시하며 만들었고, 화면·코드·프롬프트는 그 앱의 실제 구성에서 확인한 내용만 적었다. 매뉴얼의 항목 번호와 서식은 「건축물 정기점검 매뉴얼 해설서(25.12.개정)」를 따랐으며, 이 글에는 원문에 없는 수치·날짜·법령 조문을 넣지 않았다.</em></p>
       </div>
       <div class="post-tags"><span class="tag">#바이브코딩</span><span class="tag">#Google AI Studio</span><span class="tag">#제미나이</span><span class="tag">#건축물 정기점검</span><span class="tag">#매뉴얼 해설서</span><span class="tag">#47개 항목</span><span class="tag">#프롬프트 설계</span><span class="tag">#html2canvas</span><span class="tag">#oklch</span><span class="tag">#Express</span><span class="tag">#PDF</span><span class="tag">#엑셀</span></div>
       <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-practice-06-inspection-ai-report" data-title="[AI 실무 ⑥] 매뉴얼 한 권에서 47개 항목 보고서까지 — AI 스튜디오로 만든 건축물 정기점검 보고서 생성기">

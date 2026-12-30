@@ -4,14 +4,14 @@ date: 2026-12-23
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, Gmail, Gmail커넥터, 이메일비서, AI에이전트, 아침브리핑, 초안작성, 자연어검색, 업무자동화, ClaudeCowork, 코워크, OAuth, 예약작업, 다중계정, 데이터학습, 보안
-summary: ⑪편에서 커넥터의 개념과 연결 방법을 다뤘다면, ⑫편은 가장 자주 쓰는 Gmail 커넥터를 실제 이메일 비서로 부려 보는 실전 편입니다. 네이버 메일에는 공식 커넥터가 없어 Gmail 전용으로 다룹니다. 아침 메일 브리핑(핵심 3가지 요약·급한 메일 표시), "언제까지 완료하겠다"는 답장 초안, 첨부만 온 메일 정리, 과거 프로젝트 메일 자연어 검색, 지난달 100~200통 카테고리 분류, 실전 팁 3가지(중요 메일 기준·다중 계정 베타·데이터 학습 정책)까지 공식 문서로 확인해 정리했습니다.
+summary: 아침마다 메일을 열고 신고·입찰·일정에 필요한 내용을 찾는다. Gmail을 연결했을 때 읽기와 초안 작성, 발송 단계에서 무엇을 맡길지 살폈다.
 cover: assets/posts/claude-gmail-email-assistant/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑫ — Gmail 연동 실전: 이메일 비서 에이전트 만들기
 slug: claude-gmail-email-assistant
 order: 38
 ---
 
-아침에 메일함을 연다. 광고가 있고, 참조만 걸린 메일이 있고, 어제 답하지 못한 메일이 그 사이 아래로 밀려 있다. 무엇이 급한 일인지 가려내는 데만 몇 분이 간다. 읽기도 전에 지친다. 그런데 메일함은 읽고 버리는 곳이 아니라, 기록이 되어 남는 곳이기도 하다. 누가 이 더미를 먼저 치워 줄 수 있는가.
+아침마다 메일을 열고 신고·입찰·일정에 필요한 내용을 찾는다. Gmail을 연결했을 때 읽기와 초안 작성, 발송 단계에서 무엇을 맡길지 살폈다.
 
 [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, [⑧편](/posts/claude-cowork-research-to-deck/)에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, [⑨편](/posts/claude-morning-brief-40days/)에서 평일 7:54 모닝 브리프를 40일 돌렸고, [⑩편](/posts/claude-cowork-excel-merge-analysis/)에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, [⑪편](/posts/claude-connectors-mcp-intro/)에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했다.
 
@@ -153,6 +153,8 @@ Anthropic 공식 문서(Use Google Workspace connectors, Gmail 커넥터 문서)
 - "그때 그 현장"의 **담당자·연락처 변경** 확인
 
 ## 7. 4단계 — 대량 이메일 카테고리 분류·분석
+
+메일 초안을 작성한 뒤 수신자와 첨부 파일, 실제 발송 여부를 확인한다. 자동 검색 결과도 원래 메일을 열어 읽는다.
 
 한 달치 메일을 한 번에 정리할 수도 있다.
 

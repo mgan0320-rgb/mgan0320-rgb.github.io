@@ -4,14 +4,14 @@ date: 2026-12-23
 category: AI·자동화
 sub_category: 클로드랑 친해지기
 tags: 클로드, Claude, Fireflies, 파이어플라이즈, Fireflies커넥터, 회의록, 전사, Transcription, 회의녹음, 액션아이템, Notion, Gmail, Canva, 커넥터, MCP, 통신비밀보호법, 녹음동의, 예약작업, 스킬, 마크다운, 업무자동화, AI에이전트
-summary: ⑪편 커넥터 개념에서 시작한 시리즈를 ⑮편에서 마무리합니다. ⑭편의 Notion 노트테이커가 Business 이상 유료 플랜이라면, 유료 노션을 쓰지 않는 사무소는 회의록 전담 에이전트로 Fireflies.ai를 씁니다. Zoom·Google Meet·Microsoft Teams 회의에 봇이 들어가 자동 녹음·전사하고, Claude가 전사본에서 핵심 요약·화자 구분·결정 사항·체크리스트·액션 아이템을 뽑아 Notion 회의록 페이지와 DB에 기록합니다. 2026년 12월 기준 Fireflies 요금제(Free·Pro·Business·Enterprise)와 무제한 전사 조건, 커넥터 연결 4단계와 MCP 도구, 실전 활용 3가지, 통신비밀보호법 제3조·제14조를 정확히 정리한 녹음·사전 동의 절차, 그리고 Gmail·Canva·Notion·Fireflies 커넥터 4종 총정리와 연결 테스트·트러블슈팅·보안 체크리스트까지 담았습니다. 다음 ⑯편은 스킬(Skill)과 마크다운(Markdown) 예고입니다.
+summary: 회의를 마친 뒤 녹취를 다시 듣고 할 일을 뽑는 데 시간이 든다. Fireflies와 연결했을 때 참석자와 회의 내용을 어떻게 기록하는지 살폈다.
 cover: assets/posts/claude-fireflies-connector-wrapup/cover.jpg
 cover_alt: 클로드랑 친해지기 ⑮ — Fireflies 연동과 커넥터 총정리
 slug: claude-fireflies-connector-wrapup
 order: 41
 ---
 
-회의가 끝난다. 머릿속에는 남는데, 손은 바쁘다. 누가 말했는지, 무엇을 하기로 했는지, 그 문장은 다시 듣지 못한다. 봇 하나가 들어가고, 정리는 다른 AI가 맡는다. 이번 편까지 이어진 네 개의 손을 한자리에 모았다.
+회의를 마친 뒤 녹취를 다시 듣고 할 일을 뽑는 데 시간이 든다. Fireflies와 연결했을 때 참석자와 회의 내용을 어떻게 기록하는지 살폈다.
 
 [①편](/posts/claude-desktop-5min-setup/)에서 클로드 데스크톱 앱을 세팅했고, [②편](/posts/claude-workflow-handover-rules/)에서 폴더·이름 규칙을 정했고, [③편](/posts/claude-inspection-flow-and-folders/)에서 정기점검 13단계와 표준 폴더 트리를 만들었고, [④편](/posts/claude-cowork-folder-cleanup/)에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, [⑤편](/posts/claude-cowork-brief-summary/)에서 100쪽 공고서를 원페이퍼로 요약했고, [⑥편](/posts/claude-cowork-rename-convert/)에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, [⑦편](/posts/claude-cowork-receipts-to-excel/)에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, [⑧편](/posts/claude-cowork-research-to-deck/)에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었고, [⑨편](/posts/claude-morning-brief-40days/)에서 평일 7:54 모닝 브리프를 40일 돌렸고, [⑩편](/posts/claude-cowork-excel-merge-analysis/)에서 양식이 다른 엑셀 5개를 병합해 면적을 분석하고 PPT 보고서까지 만들었고, [⑪편](/posts/claude-connectors-mcp-intro/)에서 커넥터(Connectors)의 개념과 MCP·연결 방법을 정리했고, [⑫편](/posts/claude-gmail-email-assistant/)에서 Gmail 커넥터를 이메일 비서 에이전트로 부려 봤고, [⑬편](/posts/claude-canva-design-agent/)에서 Canva 커넥터로 디자인 초안을 뽑았고, [⑭편](/posts/claude-notion-knowledge-agent/)에서 Notion 커넥터로 회의록·프로젝트 DB·리서치를 기록하는 에이전트를 만들었다.
 
@@ -122,6 +122,8 @@ Fireflies API 문서의 MCP 도구 목록(2026년 12월)을 보면, **읽기 도
 ![슬라이드 5 — Fireflies MCP 도구](assets/posts/claude-fireflies-connector-wrapup/slide-05.jpg)
 
 ## 5. 실전 ① — 긴 1~2시간 회의 전사본 → 핵심 요약·화자 구분·결정 사항·시간순 정리
+
+전사 내용에서 실제 결정과 제안, 누가 언제까지 할 일을 구분한다. 자동 요약을 읽고 회의록에 남길 내용을 사람이 확인한다.
 
 첫 번째 활용은 **긴 회의 전사본을 정리하는 것**이다. 1~2시간짜리 회의도 전사본은 수만 자다. Claude가 이 텍스트를 읽고 **핵심 요약 · 화자 구분 · 결정 사항 · 시간순 진행**으로 구조화한다.
 

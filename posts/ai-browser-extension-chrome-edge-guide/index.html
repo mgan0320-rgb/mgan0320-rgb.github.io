@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어 | 미지안 건축사사무소</title>
-<meta name="description" content="2026-12-28 블로그 이관 작업 중 겪은 크롬·엣지 확장 프로그램 연결 혼선을 정리했습니다. AI에게 브라우저를 맡기려면 내가 로그인..." />
+<meta name="description" content="브라우저에는 계정이 열려 있는데 AI 쪽에서는 페이지가 보이지 않았다. 크롬과 엣지 확장 프로그램의 연결 상태를 구분해서 확인했다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어 | 미지안 건축사사무소" />
-<meta property="og:description" content="2026-12-28 블로그 이관 작업 중 겪은 크롬·엣지 확장 프로그램 연결 혼선을 정리했습니다. AI에게 브라우저를 맡기려면 내가 로그인..." />
+<meta property="og:description" content="브라우저에는 계정이 열려 있는데 AI 쪽에서는 페이지가 보이지 않았다. 크롬과 엣지 확장 프로그램의 연결 상태를 구분해서 확인했다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-browser-extension-chrome-edge-guide/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="2026-12-28 블로그 이관 작업 중 겪은 크롬·엣지 확장 프로그램 연결 혼선을 정리했습니다. AI에게 브라우저를 맡기려면 내가 로그인..." />
+<meta name="twitter:description" content="브라우저에는 계정이 열려 있는데 AI 쪽에서는 페이지가 보이지 않았다. 크롬과 엣지 확장 프로그램의 연결 상태를 구분해서 확인했다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-browser-extension-chrome-edge-guide/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,16 +43,16 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-28">2026. 12. 28.</time></p>
       <h1 class="post-title">로그인했는데 왜 안 보이지? — 크롬·엣지 AI 확장 프로그램 연결 정리와 “눈으로 보며 맡기는” 브라우저 제어</h1>
-      <p class="post-summary">2026-12-28 블로그 이관 작업 중 겪은 크롬·엣지 확장 프로그램 연결 혼선을 정리했습니다. AI에게 브라우저를 맡기려면 내가 로그인한 그 브라우저에 확장이 있어야 하고, Muse·ChatGPT·Claude처럼 사이드 패널에서 말하며 그 브라우저를 씁니다. 크롬 세팅 5단계, 안 될 때 체크 2가지(Use this browser · 설치 브라우저와 로그인 브라우저 일치), 엣지에서 쓸 때의 지원 범위, 그리고 백그라운드 자동화 대신 확장을 쓰는 진짜 이유인 “AI가 무슨 일을 하는지 내 눈으로 보며 맡긴다”를 공식 문서와 함께 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 11분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 무슨 일이었나 — 로그인했는데 AI는 안 보인다</a></li><li><a href="#sec2">2. 그날 헷갈린 세 가지</a></li><li><a href="#sec3">3. 핵심 원리 — AI는 &quot;내가 로그인한 그 브라우저&quot;만 본다</a></li><li><a href="#sec4">4. 한눈에 보는 세 AI 확장 프로그램</a></li><li><a href="#sec5">5. 크롬 세팅 순서 5단계</a></li><li><a href="#sec6">6. 안 될 때 체크 2가지</a></li><li><a href="#sec7">7. 엣지에서 쓰려면 — 원칙은 같고 지원 범위는 다르다</a></li><li><a href="#sec8">8. 구조가 다른 것 — 피클 같은 원격 브라우저</a></li><li><a href="#sec9">9. 확장 프로그램을 쓰는 진짜 이유 — &quot;내 눈으로 보며 맡긴다&quot;</a></li><li><a href="#sec10">10. 무슨 일까지 맡길 수 있나 — 실무 예</a></li><li><a href="#sec11">11. 안전 — 무엇을 보고, 무엇을 못 보나</a></li><li><a href="#sec12">12. 정리 — 세 줄, 그리고 체크리스트</a></li></ol></nav>
       <div class="post-body">
-        <p>크롬을 연다. 엣지도 연다. 로그인은 엣지에 해 두었다. 그런데 AI는 크롬을 본다. 글쓰기 버튼이 없다. 어디에 로그인해 두었는지 다시 본다.</p>
+        <p>브라우저에는 계정이 열려 있는데 AI 쪽에서는 페이지가 보이지 않았다. 크롬과 엣지 확장 프로그램의 연결 상태를 구분해서 확인했다.</p>
 <blockquote><p><strong>&quot;AI에게 브라우저를 맡길 때는, 내가 로그인한 그 브라우저에 확장 프로그램이 있어야 한다.&quot;</strong></p></blockquote>
-<p>2026년 12월 28일, 홈페이지 글을 블로그로 옮기는 작업을 시작하면서 크롬과 엣지 사이에서 한참 헤맸다. 엣지에 로그인해 두었는데 AI는 크롬을 보고 있었고, 링크를 누르면 기본 브라우저인 엣지가 먼저 열렸고, 연결된 크롬이 두 개로 보이기도 했다. 결국 <strong>실제로 로그인된 크롬 쪽으로 다시 연결한 뒤에야</strong> AI 쪽에 글쓰기 버튼이 보였다.</p>
+<p>2026년 12월 28일, 홈페이지 글을 블로그로 옮기는 작업을 시작하면서 크롬과 엣지 사이에서 한참 헤맸다. 엣지에 로그인해 두었는데 AI는 크롬을 보고 있었다. 링크를 누르면 기본 브라우저인 엣지가 먼저 열렸고, 연결된 크롬이 두 개로 보이기도 했다. 결국 <strong>실제로 로그인된 크롬 쪽으로 다시 연결한 뒤에야</strong> AI 쪽에 글쓰기 버튼이 보였다.</p>
 <p>이 글은 그날 겪은 혼선을 정리한 기록이다. Muse, ChatGPT, Claude처럼 <strong>브라우저 확장 프로그램(사이드 패널)으로 내 브라우저를 쓰는 AI</strong>들은 이름만 다를 뿐 연결 원리와 세팅 흐름이 사실상 같다. 헷갈리기 쉬운 세 가지와 핵심 원리, 세 AI의 비교, 크롬에서 5단계로 세팅하는 법, 안 될 때 확인할 두 가지, 엣지에서 쓸 때의 지원 범위, 구조가 다른 원격 브라우저와의 차이, 그리고 <strong>왜 굳이 백그라운드 자동화가 아니라 &quot;눈으로 보며 맡기는&quot; 확장 프로그램을 쓰는지</strong>까지 한 번에 정리했다.</p>
 <blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-28(KST) 직접 겪은 연결 과정과 그날의 기록을 바탕으로, 같은 날 확인한 공식 문서 — Meta 헬프센터 「How your Muse agent browses the web」, Claude 헬프센터 「Get started with Claude in Chrome」, ChatGPT Learn 「Browser extension」, Microsoft 지원 「Microsoft Edge에서 확장 추가, 해제 또는 제거」, Chrome 웹 스토어의 Muse from Meta · Claude · ChatGPT 목록 — 을 대조해 썼다. 메뉴 이름과 지원 범위는 서비스 업데이트에 따라 달라질 수 있으니, 설치 전에는 각 공식 페이지를 다시 확인하시길 권한다. 개인 계정·이메일·상세 주소는 싣지 않았다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-browser-extension-chrome-edge-guide/cover.jpg" alt="표지 — 로그인했는데 왜 안 보이지? 크롬·엣지 AI 확장 프로그램 연결 정리" loading="lazy" decoding="async" /></button><figcaption>표지 — 로그인했는데 왜 안 보이지? 크롬·엣지 AI 확장 프로그램 연결 정리</figcaption></figure>
@@ -92,6 +92,7 @@
 <ul><li><strong>Edge도 Chrome 웹 스토어의 확장을 설치할 수 있다.</strong> Edge 설정 → 확장 → <strong>&quot;다른 스토어의 확장 허용&quot;</strong> 을 켜고 Chrome 웹 스토어에서 추가하면 된다.</li><li>하지만 <strong>공식 지원 범위 밖</strong>이면 동작을 보장하지 않는다. <strong>Edge 스토어에 있는 비슷한 이름의 확장</strong>은 제작자가 Meta·Anthropic·OpenAI가 아닌 비공식인 경우가 많으니 주의해야 한다.</li><li><strong>원칙은 같다.</strong> AI를 쓸 브라우저에 확장을 설치하고, <strong>그 브라우저에서</strong> 로그인한다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-browser-extension-chrome-edge-guide/slide-07.jpg" alt="슬라이드 7 — 엣지(Edge)에서 쓰려면? 지원 범위 확인" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — 엣지(Edge)에서 쓰려면? 지원 범위 확인</figcaption></figure>
 <h2 id="sec8">8. 구조가 다른 것 — 피클 같은 원격 브라우저</h2>
+<p>브라우저에 로그인했는지와 AI에 해당 페이지 접근을 허용했는지를 따로 점검한다. 실제로 열리는 화면을 확인한 뒤 조작을 맡긴다.</p>
 <p>여기서 한 가지 구분을 해 두겠다. <strong>피클(Pickle)처럼 원격 브라우저(별도의 크롬)를 쓰는 방식</strong>은 이 확장 사이드 패널과 <strong>동작 구조가 다르다.</strong></p>
 <ul><li><strong>확장 사이드 패널</strong> — 내 크롬의 <strong>로그인 상태를 그대로</strong> 쓴다.</li><li><strong>원격 브라우저</strong> — 내 컴퓨터의 크롬이 아니라 <strong>따로 떠 있는 브라우저</strong>라서, 내가 로그인한 사이트가 저절로 보이지 않는다.</li><li>그래서 <strong>&quot;어느 구조인지&quot;를 먼저</strong> 알고 세팅해야 한다. 원격 브라우저에 내 로그인을 기대하면 같은 혼선이 반복된다.</li><li>두 방식 모두 <strong>AI가 브라우저를 쓴다</strong>는 점은 같다. 다른 것은 <strong>어느 브라우저를, 어떻게 보느냐</strong>이다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-browser-extension-chrome-edge-guide/slide-08.jpg" alt="슬라이드 8 — 구조의 차이: AI가 브라우저를 쓰는 두 가지 방식" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 구조의 차이: AI가 브라우저를 쓰는 두 가지 방식</figcaption></figure>

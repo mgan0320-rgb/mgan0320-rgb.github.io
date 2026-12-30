@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>해체장비 계산을 대신해 주는 엑셀 — 해체계획서 적정성 사전검토 Tool(장비편)을 열어 보았습니다 | 미지안 건축사사무소</title>
-<meta name="description" content="시트 두 개짜리 엑셀 하나에 이동식크레인 전도·지지력·인양·줄걸이와 굴착기 작업능력 검토가 들어 있습니다. Pmax 산식과 계수 네 개,..." />
+<meta name="description" content="굴착기나 크레인의 조건을 엑셀에 넣으면 해체계획서에서 검토할 계산 내용을 확인할 수 있다. 장비편 사전검토 도구에서 어떤 계산이 이루어지는..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/haeche-20260731-224363724821/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="해체장비 계산을 대신해 주는 엑셀 — 해체계획서 적정성 사전검토 Tool(장비편)을 열어 보았습니다 | 미지안 건축사사무소" />
-<meta property="og:description" content="시트 두 개짜리 엑셀 하나에 이동식크레인 전도·지지력·인양·줄걸이와 굴착기 작업능력 검토가 들어 있습니다. Pmax 산식과 계수 네 개,..." />
+<meta property="og:description" content="굴착기나 크레인의 조건을 엑셀에 넣으면 해체계획서에서 검토할 계산 내용을 확인할 수 있다. 장비편 사전검토 도구에서 어떤 계산이 이루어지는..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/haeche-20260731-224363724821/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/haeche-20260731-224363724821/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="해체장비 계산을 대신해 주는 엑셀 — 해체계획서 적정성 사전검토 Tool(장비편)을 열어 보았습니다 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="시트 두 개짜리 엑셀 하나에 이동식크레인 전도·지지력·인양·줄걸이와 굴착기 작업능력 검토가 들어 있습니다. Pmax 산식과 계수 네 개,..." />
+<meta name="twitter:description" content="굴착기나 크레인의 조건을 엑셀에 넣으면 해체계획서에서 검토할 계산 내용을 확인할 수 있다. 장비편 사전검토 도구에서 어떤 계산이 이루어지는..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/haeche-20260731-224363724821/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,15 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>해체·석면<span class="slash">/</span><time datetime="2026-12-14">2026. 12. 14.</time></p>
       <h1 class="post-title">해체장비 계산을 대신해 주는 엑셀 — 해체계획서 적정성 사전검토 Tool(장비편)을 열어 보았습니다</h1>
-      <p class="post-summary">시트 두 개짜리 엑셀 하나에 이동식크레인 전도·지지력·인양·줄걸이와 굴착기 작업능력 검토가 들어 있습니다. Pmax 산식과 계수 네 개, 지내력 일곱 단계, 수정 이력 두 건을 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 9분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 2026년 7월에 링크만 올렸던 글입니다</a></li><li><a href="#sec2">2. 같은 Tool이 두 곳에 있습니다</a></li><li><a href="#sec3">3. 이 Tool이 다루는 것은 '해체장비 사용계획' 하나입니다</a></li><li><a href="#sec4">4. 파일을 열면 시트 두 개뿐입니다</a></li><li><a href="#sec5">5. 이동식크레인 — 전도 안전성 검토</a></li><li><a href="#sec6">6. 지반 지내력은 표에서 가져옵니다</a></li><li><a href="#sec7">7. 보강철판 — 지지력·휨·전단 세 가지</a></li><li><a href="#sec8">8. 인양능력과 간섭 여부</a></li><li><a href="#sec9">9. 줄걸이·샤클·슬링밸트</a></li><li><a href="#sec10">10. 굴착기 — 네 가지 판정</a></li><li><a href="#sec11">11. 수정이력 두 건, 그리고 확인할 세 가지</a></li><li><a href="#sec12">12. 정리 — 이 Tool은 계산기입니다</a></li><li><a href="#sec13">내려받기</a></li></ol></nav>
       <div class="post-body">
-        <p>엑셀 파일 하나를 연다. 시트가 두 장이다. 크레인이 서는 자리, 굴착기가 파고드는 깊이. 전에는 계산기와 표를 오가며 손으로 곱하던 것들이다. 그러면 계산은 기계에 맡기고, 사람은 무엇을 봐야 하는가.</p>
+        <p>굴착기나 크레인의 조건을 엑셀에 넣으면 해체계획서에서 검토할 계산 내용을 확인할 수 있다. 장비편 사전검토 도구에서 어떤 계산이 이루어지는지 살폈다.</p>
+<p>엑셀 파일 하나를 연다. 시트가 두 장이다. 크레인이 서는 자리, 굴착기가 파고드는 깊이. 전에는 계산기와 표를 오가며 손으로 곱하던 것들이다. 그러면 계산은 기계에 맡기고, 사람은 무엇을 봐야 하는가.</p>
 <h2 id="sec1">1. 2026년 7월에 링크만 올렸던 글입니다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363724821/slide-01.jpg" alt="슬라이드 1 — 1. 2026년 7월에 링크만 올렸던 글 — 그 Tool을 열어 보았다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 1. 2026년 7월에 링크만 올렸던 글 — 그 Tool을 열어 보았다</figcaption></figure>
 <p>2026년 7월 31일, 「해체계획서 적정성 사전검토 Tool(장비편)」이라는 제목으로 링크 두 개만 올렸다. 건축물관리지원센터 자료실과 국토안전관리원 자료실이다. 본문은 &quot;아래를 클릭하세요&quot; 세 줄이 전부였다.</p>
@@ -125,13 +126,13 @@
 <p><strong>③ 지반 값.</strong> 표 값은 기본값이다. 지반조사 결과가 있으면 그 값을 넣는다.</p>
 <h2 id="sec12">12. 정리 — 이 Tool은 계산기입니다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/haeche-20260731-224363724821/slide-12.jpg" alt="슬라이드 12 — 정리 — 이 Tool은 계산기, 판정 근거는 입력값" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 정리 — 이 Tool은 계산기, 판정 근거는 입력값</figcaption></figure>
+<p>장비 제원과 작업 반경, 입력값의 출처를 실제 계획서와 맞춘다. 계산 결과는 대상 현장의 구조안전 판단과 별도로 검토한다.</p>
 <ul><li>해체계획서의 <strong>'해체장비 사용계획' 한 항목</strong>만 검토한다.</li><li>이동식크레인은 전도·지지력·보강철판·인양능력·간섭·줄걸이를, 굴착기는 작업능력과 이격거리를 본다.</li><li>판정은 <code>OK</code>/<code>NG</code> 두 글자로 나오지만, <strong>근거는 입력값</strong>이다. 입력이 틀리면 판정도 틀린다.</li><li>2025년 8월·9월 두 차례 수정되었으니, 받은 날짜를 확인한다.</li></ul>
 <p>이 Tool이 생기면서 달라진 것은 <strong>검토 시간</strong>이다. 예전에는 크레인 제원표를 펴고 계산기를 두드려 Pmax를 구하고, 지내력 표를 찾아 비교하고, 줄걸이 각도별 계수를 곱했다. 지금은 칸을 채우면 판정이 나온다. 그 시간에 현장을 한 번 더 보는 것이 낫다.</p>
 <h2 id="sec13">내려받기</h2>
 <p><strong><a href="https://www.kalis.or.kr/www/brd/m_435/view.do?seq=206">국토안전관리원 자료실 — 해체계획서 적정성 사전검토 Tool(장비편)</a></strong> — 첨부 <code>[배포] 해체계획서 적정성 사전검토 Tool(장비편).xlsx</code></p>
 <p><strong><a href="https://www.kbmsc.or.kr/page/library_2/library_2_15.html">건축물관리지원센터 안내 페이지</a></strong></p>
 <p><strong><a href="https://youtu.be/05Fin1tD8oI">사용법 안내영상</a></strong></p>
-<p>읽어 주셔서 감사하다.</p>
 <hr />
 <p><em>이 글은 국토안전관리원 자료실(seq=206)에서 <code>[배포] 해체계획서 적정성 사전검토 Tool(장비편).xlsx</code>를 직접 내려받아(319,499바이트) 시트 구성·입력칸·계산식·판정 셀·지내력 표·하중계수 표를 열어 확인하고 적었다. 시트 두 개의 행·열 수(117×80, 364×38), Pmax 산식의 계수 네 개(0.85·1.3·0.5·1.5), 지내력 일곱 단계(6,000~150), 줄걸이 각도별 하중계수, 안전율(와이어로프 6·벨트슬링 7), 매다는 방법 계수(1·0.8·2)는 모두 시트에서 그대로 옮겼다. 수정 이력 두 건(2025.8.1, 2025.9.18)과 게시일·조회수(9,121)는 국토안전관리원 게시글에서, 배포 목적 문구는 건축물관리지원센터 게시글에서 확인했다. 시트에 들어 있던 예시 값(현장명·중량·반경 등)은 인용하지 않았고, 산식의 구조만 설명했다. 파일 안 계산 결과의 정확성을 별도로 검증하지는 않았다 — 판정은 입력값과 파일의 식에 따른 것이므로, 중요한 현장에서는 결과를 구조기술사 등 관계전문가에게 확인해야 한다.</em></p>
       </div>

@@ -5,13 +5,13 @@ order: 79
 category: AI·자동화
 sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, CodeComply, 코드컴플라이, AIPlanReview, PlanChat, EgressCapacity, IBC, NFPA, ADA, FHA, 미국건축코드, 도면검토, 컴플라이언스
-summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑧편. CodeComply.AI는 도면 PDF를 벡터화해 방·문·계단·재실 부하를 구조화된 데이터로 읽고, IBC·NFPA·ADA·FHA와 지역 조례로 검토하는 미국의 AI 컴플라이언스 서비스입니다. 비로그인으로 직접 열어 본 공개 인터랙티브 투어(Egress Capacity Fail 화면)를 포함한 실사 캡처 4장과 함께, 무료 플랜 없음·단일 사용자 라이선스 월 250달러부터, 한국 건축법에는 쓸 수 없는 이유, 기본 사용법 5단계를 쉽게 정리했습니다.
+summary: 도면 PDF에는 방과 문, 계단, 면적이 함께 표시돼 있다. CodeComply가 이를 읽어 미국 건축 코드의 검토 항목과 연결한다는 안내를 살펴봤다.
 cover: assets/posts/ai-tool-explore-08-codecomply/cover.jpg
 cover_alt: 건축AI 도구 탐구 ⑧ CodeComply.AI — 도면을 읽고 미국 건축 코드로 검토하는 AI 표지
 slug: ai-tool-explore-08-codecomply
 ---
 
-도면 한 장이 들어온다. 납작한 PDF다. 사람은 표시를 달고, 다시 표시를 단다. 그러면 AI는 그 도면을 무엇으로 읽는가. 방과 문과 계단과 사람 수로 나눈다. 읽은 것이 숫자가 되면, 코드와 대조하는 일이 시작된다.
+도면 PDF에는 방과 문, 계단, 면적이 함께 표시돼 있다. CodeComply가 이를 읽어 미국 건축 코드의 검토 항목과 연결한다는 안내를 살펴봤다.
 
 건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 "자세히, 천천히, 쉽게" 풀어 보는 연재 **「건축AI 도구 탐구」**의 ⑧편은 **CodeComply.AI(코드컴플라이)**이다.
 
@@ -117,7 +117,7 @@ CodeComply.AI 첫 화면의 문장은 이렇다.
 | **IssueHub** | 걸린 모든 이슈를 한 작업 공간에 모아 검토·진행 추적·업무 배정·협업 |
 | **Collaboration Tools** | 댓글·배정·알림을 한곳에, 프로젝트에 영구히 붙여 둠 |
 
-홈페이지는 "Everything your design workflow needs. Nothing it doesn't."라며 **기능마다 짧은 인터랙티브 투어**를 붙여 두었다. 제가 직접 열어 본 것은 첫 번째 **AI Plan Review 투어**이다.
+홈페이지는 "Everything your design workflow needs. Nothing it doesn't."라며 **기능마다 짧은 인터랙티브 투어**를 붙여 두었다. 내가 직접 열어 본 것은 첫 번째 **AI Plan Review 투어**이다.
 
 ![슬라이드 7 — 기능 8가지](assets/posts/ai-tool-explore-08-codecomply/slide-07.jpg)
 
@@ -179,6 +179,8 @@ CodeComply.AI 첫 화면의 문장은 이렇다.
 ![슬라이드 9 — 요금제: 유료인가요, 무료인가요?](assets/posts/ai-tool-explore-08-codecomply/slide-09.jpg)
 
 ## 9. 한국 건축법에 쓸 수 있나 — 미국 코드 전용입니다
+
+도면에서 읽은 객체와 적용 코드가 정확해야 검토 결과를 설명할 수 있다. 미국 기준으로 만든 결과를 국내 법규 판정에 그대로 옮겨서는 곤란하다.
 
 이 질문에 대한 답은 분명하다. **CodeComply.AI는 미국 건축 코드 전용**이다. 홈페이지가 밝히는 코드 범위는 **ICC(IBC, International Building Code — 미국 국제건축법), NFPA(미국방화협회 소방 코드), ADA(미국 장애인법), FHA(미국 공정주택법)** 와 **관할 지역 조례(local amendments)** 이다. 투어 화면에 뜬 코드 목록도 **Florida Building Code(FBC) 2023, NFPA 70 2023, NFPA 101 2024** 등 미국 코드였다.
 

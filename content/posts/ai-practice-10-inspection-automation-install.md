@@ -4,14 +4,14 @@ date: 2026-12-13
 category: 건축물 정기점검
 sub_category: 점검 AI
 tags: 건축물 정기점검, 자동화, 설치 안내, SeleniumBasic, 크롬, 엑셀 매크로, PyInstaller, 트러블슈팅
-summary: 받을 파일은 다섯 개입니다. 프로그램 압축 파일, 엑셀 두 개, 보고서 양식, 추가 설치 프로그램. 순서는 압축을 폴더에 풀고, SeleniumBasic(필수)과 크롬(선택)을 설치하는 것까지입니다. 압축을 풀면 파일 280개 132MB가 생기고, 그중 실행 파일은 옆의 폴더를 함께 읽습니다. 설치에서 막히는 곳은 대개 셋입니다.
+summary: 자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하는지 확인한다.
 cover: assets/posts/ai-practice-10-inspection-automation-install/cover.jpg
 cover_alt: 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다 표지
 slug: ai-practice-10-inspection-automation-install
 order: 10
 ---
 
-파일을 내려받는다. 압축을 푼다. 설치 파일 두 개를 누른다. 그게 전부다. 그런데 대부분은 그 세 걸음 사이에서 멈춘다. 실행 파일만 꺼내 놓고, 설치를 건너뛰고, 검은 창이 사라지는 것을 본다. 막히는 자리는 늘 같다.
+자동화 프로그램을 실행하려면 먼저 다섯 파일을 받고 필요한 두 프로그램을 설치해야 했다. 실행하기 전에 어떤 파일이 어느 폴더에 있어야 하는지 확인한다.
 
 ![표지 — 다섯 파일을 받아 압축을 풀고, 두 개를 더 설치한다](assets/posts/ai-practice-10-inspection-automation-install/cover.jpg)
 
@@ -133,6 +133,8 @@ order: 10
 
 ![슬라이드 12 — 정리: 설치에서 막히는 곳은 셋](assets/posts/ai-practice-10-inspection-automation-install/slide-12.jpg)
 
+설치 결과와 버전을 확인하고 작은 시험 자료로 실행해 본다. 오류가 난 지점은 설치 기록에 남겨 다음에 재현할 수 있게 한다.
+
 설치 안내를 만들면서, 막히는 지점이 세 곳으로 모인다는 것을 알았다.
 
 1. **압축을 풀지 않고 실행 파일만 꺼냈다** — `_internal`이 없어서 실행되지 않는다.
@@ -151,7 +153,7 @@ order: 10
 - **[보고서 양식 (XLSX, 26KB)](assets/files/inspection-report-template.xlsx)** — 항목 47개 × 3줄, 142행.
 - **[추가 설치 프로그램 (SeleniumBasic·ChromeSetup) — 설치 안내 페이지](https://app.notion.com/p/1cebc680d736807687bec64d8ea2369e)** — Notion 페이지에서 받는다.
 
-읽어 주셔서 감사하다.
+
 
 ---
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&quot;[피클 실무] 피클·ChatGPT·뮤즈 기록을 한 스키마로 — 노션 기록 DB 3종 통합과 ChatGPT 3년치 소급기&quot; | 미지안 건축사사무소</title>
-<meta name="description" content="2026년 12월 24일, 노션 `서재원 ai` 아래에 피클·ChatGPT·뮤즈 세 AI의 기록을 같은 7개 속성 스키마로 담는 DB 3종..." />
+<meta name="description" content="피클과 ChatGPT, 뮤즈의 기록을 한곳에서 찾으려면 날짜와 제목, 구분을 같게 맞출 필요가 있었다. 노션 기록 표 세 종을 비교하며 이..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/pickle-three-ai-notion-record-db-sync/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="&quot;[피클 실무] 피클·ChatGPT·뮤즈 기록을 한 스키마로 — 노션 기록 DB 3종 통합과 ChatGPT 3년치 소급기&quot; | 미지안 건축사사무소" />
-<meta property="og:description" content="2026년 12월 24일, 노션 `서재원 ai` 아래에 피클·ChatGPT·뮤즈 세 AI의 기록을 같은 7개 속성 스키마로 담는 DB 3종..." />
+<meta property="og:description" content="피클과 ChatGPT, 뮤즈의 기록을 한곳에서 찾으려면 날짜와 제목, 구분을 같게 맞출 필요가 있었다. 노션 기록 표 세 종을 비교하며 이..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-three-ai-notion-record-db-sync/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/pickle-three-ai-notion-record-db-sync/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="&quot;[피클 실무] 피클·ChatGPT·뮤즈 기록을 한 스키마로 — 노션 기록 DB 3종 통합과 ChatGPT 3년치 소급기&quot; | 미지안 건축사사무소" />
-<meta name="twitter:description" content="2026년 12월 24일, 노션 `서재원 ai` 아래에 피클·ChatGPT·뮤즈 세 AI의 기록을 같은 7개 속성 스키마로 담는 DB 3종..." />
+<meta name="twitter:description" content="피클과 ChatGPT, 뮤즈의 기록을 한곳에서 찾으려면 날짜와 제목, 구분을 같게 맞출 필요가 있었다. 노션 기록 표 세 종을 비교하며 이..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/pickle-three-ai-notion-record-db-sync/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,15 +43,15 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
       <h1 class="post-title">&quot;[피클 실무] 피클·ChatGPT·뮤즈 기록을 한 스키마로 — 노션 기록 DB 3종 통합과 ChatGPT 3년치 소급기&quot;</h1>
-      <p class="post-summary">2026년 12월 24일, 노션 `서재원 ai` 아래에 피클·ChatGPT·뮤즈 세 AI의 기록을 같은 7개 속성 스키마로 담는 DB 3종을 만들었습니다. 피클 기록 142건(오늘 10건 + 소급 132건), ChatGPT 기록 468행(최근 대화 957건에서 선별한 387행 + 프로젝트 80행 + 첫 행), 뮤즈 기록 12행 이관. 기록 → 선별 → 발행 파이프라인과 소급 입력의 한계까지 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 왜 노션 기록 DB인가</a></li><li><a href="#sec2">2. 서재원 ai 아래 세 개의 DB</a></li><li><a href="#sec3">3. 7개 속성, 한 스키마</a></li><li><a href="#sec4">4. 피클 기록 — 142건에서 시작</a></li><li><a href="#sec5">5. ChatGPT 기록 — 첫 행</a></li><li><a href="#sec6">6. 사이드바 957건을 긁다</a></li><li><a href="#sec7">7. 프로젝트 80개</a></li><li><a href="#sec8">8. 선별 — 957건에서 387행으로</a></li><li><a href="#sec9">9. 468행의 지형</a></li><li><a href="#sec10">10. 뮤즈 기록 12행 이관</a></li><li><a href="#sec11">11. 기록 → 선별 → 발행</a></li><li><a href="#sec12">12. 숫자로 보면, 그리고 남은 것</a></li></ol></nav>
       <div class="post-body">
-        <p>기록은 흩어진 채로 쌓인다. 홈페이지에 결과가 남고, 대화창에 말이 남고, 폴더에 파일이 남는다. 어느 것도 스스로 붙지 않는다. 그러면 순서를 바꿔 보면 어떨까. 먼저 한곳에 쌓고, 그다음에 고른다. 같은 모양의 서랍 세 개가 서면 흩어져 있던 날들이 비로소 한 줄로 읽힌다.</p>
-<p>2026년 12월 24일, 대표가 노션 기록 구조를 이렇게 지시했다. <strong>&quot;서재원 AI 페이지에 데이터베이스를 만들고, 날짜별로 프로젝트를 계속 쌓아 줘. 우리가 원래 홈페이지에 기록을 했는데, 이제는 노션에 먼저 데이터베이스를 만들자.&quot;</strong> 그날 하루 동안 피클·ChatGPT·뮤즈, 세 AI가 남긴 기록이 <strong>같은 모양의 DB 세 개</strong>로 정리됐다.</p>
+        <p>피클과 ChatGPT, 뮤즈의 기록을 한곳에서 찾으려면 날짜와 제목, 구분을 같게 맞출 필요가 있었다. 노션 기록 표 세 종을 비교하며 이전 대화까지 정리했다.</p>
+<p>2026년 12월 24일, 내가 노션 기록 구조를 이렇게 지시했다. <strong>&quot;서재원 AI 페이지에 데이터베이스를 만들고, 날짜별로 프로젝트를 계속 쌓아 줘. 우리가 원래 홈페이지에 기록을 했는데, 이제는 노션에 먼저 데이터베이스를 만들자.&quot;</strong> 그날 하루 동안 피클·ChatGPT·뮤즈, 세 AI가 남긴 기록이 <strong>같은 모양의 DB 세 개</strong>로 정리됐다.</p>
 <blockquote><p><strong>근거 안내.</strong> 이 글은 2026-12-24 노션 기록 DB 신설·이관 작업과 ChatGPT 기록 소급 입력 작업의 기록(로컬 작업 폴더와 노션 조회 결과)을 근거로 썼다. 노션 페이지·DB ID, 계정 주소, 워크스페이스 이름, 개인 실명이 들어간 행 제목은 싣지 않았거나 <code>○○</code>로 가렸다. 수치는 2026-12-24 18시경 기준이다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-three-ai-notion-record-db-sync/cover.jpg" alt="표지 — 피클·ChatGPT·뮤즈 기록을 한 스키마로" loading="lazy" decoding="async" /></button><figcaption>표지 — 피클·ChatGPT·뮤즈 기록을 한 스키마로</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-three-ai-notion-record-db-sync/slide-01.jpg" alt="슬라이드 1 — 피클·ChatGPT·뮤즈 기록을 한 스키마로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 피클·ChatGPT·뮤즈 기록을 한 스키마로</figcaption></figure>
@@ -73,7 +73,7 @@
 <h2 id="sec4">4. 피클 기록 — 142건에서 시작</h2>
 <p>피클 기록 DB는 2026-12-24에 만들어졌다.</p>
 <ul><li>그날 주요 작업 <strong>10건</strong>을 바로 넣었다</li><li>이어 <strong>2026-11-19~12-23(35일)</strong> 구간을 소급했다 — 에피소드 493건을 검토해 의미 있는 <strong>132건</strong>을 비식별 처리해 추가, 실패 0건</li><li>11월 27일은 사용자 요청 작업이 없어 제외했다</li><li>합계 <strong>142건</strong> — 발행 완료 48 · 발행 후보 41 · 기록 전용 53</li><li>같은 날 14:41 첫 자동 실행이 오후 마일스톤 4건을 추가했다</li></ul>
-<p>피클 기록은 작업 하나하나가 아니라 <strong>대표가 맡긴 일의 결과 단위</strong>로 쓴다. 그래서 &quot;발행 후보&quot;의 비중이 다른 DB보다 높다.</p>
+<p>피클 기록은 작업 하나하나가 아니라 <strong>내가 맡긴 일의 결과 단위</strong>로 쓴다. 그래서 &quot;발행 후보&quot;의 비중이 다른 DB보다 높다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-three-ai-notion-record-db-sync/slide-05.jpg" alt="슬라이드 5 — 피클 기록: 142건에서 시작" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 피클 기록: 142건에서 시작</figcaption></figure>
 <h2 id="sec5">5. ChatGPT 기록 — 첫 행</h2>
 <p>ChatGPT 기록 DB 역시 같은 7개 속성으로 새로 만들고, 첫 행에 오늘 이관한 <strong>양성화 사전검토 1건</strong>(<code>○○시 ○○구 ○○동 다세대주택 ○○호 양성화 사전검토</code>)을 넣었다. 지번·호수·이름은 <code>○○</code>로 가린 기록이다.</p>
@@ -105,6 +105,7 @@
 <p>원래 구분(쇼츠·릴스, 앱 개발, 책·출판 등)은 8종 구분으로 옮기고, <strong>비고에 &quot;기존 뮤즈 기록에서 이관(2026-12-24) · 원 구분: …&quot;</strong> 을 남겼다. <strong>원본 페이지는 지우지 않고 그대로 보존</strong>했다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/pickle-three-ai-notion-record-db-sync/slide-11.jpg" alt="슬라이드 11 — 뮤즈 기록 12행 이관" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 뮤즈 기록 12행 이관</figcaption></figure>
 <h2 id="sec11">11. 기록 → 선별 → 발행</h2>
+<p>원래 기록의 서비스와 날짜, 링크가 남는지 확인한다. 소급해 옮긴 건과 오늘 새로 기록한 건을 구분할 수 있어야 한다.</p>
 <p>세 DB가 한 스키마가 되면서 상태의 의미가 분명해졌다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>상태</th><th>뜻</th><th>다음 동작</th></tr></thead><tbody><tr><td><strong>발행 완료</strong></td><td>홈페이지에 글이 올라갔다</td><td>관련 링크에 라이브 URL</td></tr><tr><td><strong>발행 후보</strong></td><td>글감이 될 수 있다</td><td>선별해 집필</td></tr><tr><td><strong>보류</strong></td><td>지금은 쓰지 않는다</td><td>나중에 재검토</td></tr><tr><td><strong>기록 전용</strong></td><td>참고·이력으로만 남긴다</td><td>—</td></tr></tbody></table></div>
 <p>오늘 발행한 이 글을 포함한 5편과 양성화 사전검토 1편은, 각 기록 행을 <strong>발행 완료</strong>로 바꾸고 라이브 URL을 연결했다. 피클 기록 DB에는 아직 <strong>발행 후보 48건</strong>이 대기 중이다. 다음 글감은 여기서 나온다.</p>

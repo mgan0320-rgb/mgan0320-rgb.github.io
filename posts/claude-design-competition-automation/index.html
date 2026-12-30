@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지 | 미지안 건축사사무소</title>
-<meta name="description" content="건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4건을 추려내고, 8단 표준 폴더·지침서 분석·스페이스프로그램 시트·아래아한글 서..." />
+<meta name="description" content="설계공모를 준비할 때 공고를 읽고 필요한 양식을 찾아 폴더를 만드는 일부터 시작한다. 클로드에게 이 준비를 맡긴 과정이다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-design-competition-automation/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4건을 추려내고, 8단 표준 폴더·지침서 분석·스페이스프로그램 시트·아래아한글 서..." />
+<meta property="og:description" content="설계공모를 준비할 때 공고를 읽고 필요한 양식을 찾아 폴더를 만드는 일부터 시작한다. 클로드에게 이 준비를 맡긴 과정이다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-design-competition-automation/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-design-competition-automation/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4건을 추려내고, 8단 표준 폴더·지침서 분석·스페이스프로그램 시트·아래아한글 서..." />
+<meta name="twitter:description" content="설계공모를 준비할 때 공고를 읽고 필요한 양식을 찾아 폴더를 만드는 일부터 시작한다. 클로드에게 이 준비를 맡긴 과정이다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-design-competition-automation/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-12">2026. 12. 12.</time></p>
       <h1 class="post-title">건축HUB 설계공모(현상설계) 준비를 클로드로 자동화한 기록 — 공고 선별부터 아래아한글 서식·폴더 체계까지</h1>
-      <p class="post-summary">건축HUB에 흩어진 설계공모 공고 33건 중 참가 가능한 4건을 추려내고, 8단 표준 폴더·지침서 분석·스페이스프로그램 시트·아래아한글 서식 8종까지 한 번에 세팅한 과정을 비식별 사례로 정리했습니다. 클로드 인 크롬(엣지)과 컴퓨터 유즈의 역할 차이, HWPX 구역 불일치 해결법까지 담았습니다.</p>
+      
       <p class="post-meta"><span>약 6분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 어디서 무엇을 찾았나 — 건축HUB 33건 선별</a></li><li><a href="#sec2">2. 왜 도구 역할이 나뉘나 — 클로드 인 크롬 vs 컴퓨터 유즈</a></li><li><a href="#sec3">3. 한 번에 세팅한 8단 폴더와 4종 문서</a></li><li><a href="#sec4">4. 아래아한글(HWPX) 서식 자동 채우기에서 부딪힌 벽과 해결법</a></li><li><a href="#sec5">5. 다음 공모부터는 한 줄로</a></li></ol></nav>
       <div class="post-body">
-        <p>공모 공고가 뜬다. 지침서는 수십 쪽이고, 폴더는 아직 없다. 서식마다 사무소 이름을 적어 넣고, 일정표에 날짜를 옮겨 적는다. 도면을 그리기도 전에 하루가 저문다. 무엇부터 해야 하는가.</p>
+        <p>설계공모를 준비할 때 공고를 읽고 필요한 양식을 찾아 폴더를 만드는 일부터 시작한다. 클로드에게 이 준비를 맡긴 과정이다.</p>
 <p>공공 건축 설계공모(현상설계)를 준비할 때마다 가장 먼저 부딪히는 일은 생각보다 도면이 아니다. <strong>공고를 찾고, 수십 장짜리 지침서를 읽고, 폴더를 나누고, 서식마다 사무소 정보를 채워 넣는 앞단 행정</strong>에서 하루가 꼬박 지나간다.</p>
 <p>이번 글에서는 <strong>건축HUB(hub.go.kr)</strong>에서 진행 중인 설계공모를 훑어 참가 대상을 고르고, 구글 드라이브 표준 폴더와 지침서 분석·면적표·아래아한글 서식까지 클로드로 한 번에 세팅한 실무 기록을 정리했다. (실제 공모명·지역·발주처·식별 정보는 모두 <code>OO</code>으로 비식별 처리했다.)</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-design-competition-automation/slide-01.jpg" alt="슬라이드 1 — 공고에서 서식까지: 현상설계 준비를 클로드로" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 공고에서 서식까지: 현상설계 준비를 클로드로</figcaption></figure>
@@ -71,6 +71,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-design-competition-automation/slide-05.jpg" alt="슬라이드 5 — 로그인은 브라우저에서, 파일은 내 PC에서" loading="lazy" decoding="async" /></button><figcaption>슬라이드 5 — 로그인은 브라우저에서, 파일은 내 PC에서</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-design-competition-automation/diagram-workflow.jpg" alt="도해 — 도구는 둘, 폴더는 여덟: 브라우저 확장·내 PC·클라우드의 역할과 8단 폴더 구조" loading="lazy" decoding="async" /></button><figcaption>도해 — 도구는 둘, 폴더는 여덟: 브라우저 확장·내 PC·클라우드의 역할과 8단 폴더 구조</figcaption></figure>
 <h2 id="sec3">3. 한 번에 세팅한 8단 폴더와 4종 문서</h2>
+<p>공고의 참가 자격과 등록 날짜, 제출 서류를 원문에서 대조하고 HWP와 폴더에 실제로 정리됐는지 확인한다.</p>
 <p>대상 공모가 정해지자마자 구글 드라이브 아래 표준 8단 폴더를 만들고 공고문·지침서(<code>.hwpx</code>)를 파싱해 4가지 문서를 뽑았다.</p>
 <ul><li><strong>표준 폴더 체계</strong>: <code>00_관리</code> → <code>01_공고문·지침서(원본)</code> → <code>02_질의회신·공지</code> → <code>03_대지분석·제공자료</code> → <code>04_참가등록</code> → <code>05_설계작업(01~05)</code> → <code>06_제출본(최종)</code> → <code>07_심사·결과</code></li><li><strong>README &amp; 일정표</strong>: 공식 일정(등록·질의·제출·심사)과 내부 준비 일정을 한 표로 묶고, 공고문과 HUB 화면의 시각 불일치(예: 09:00 vs 10:00)까지 질의 후보로 뽑았다.</li><li><strong>지침서 분석 &amp; 스페이스프로그램 시트</strong>: 수십 쪽 지침서 표에서 수식 찌꺼기를 걸러내 실별 면적표(<code>.csv</code>/구글 시트)를 만들고 지침서 소계와 합계를 대조했다.</li><li><strong>서류 체크리스트</strong>: 참가등록 서류 11종·공모안 제출 서류 4종을 나눠, 사무소가 직접 날인·발급해야 할 일(인감증명서, 원본대조필, 행정처분 조회서 등)만 남겼다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-design-competition-automation/slide-06.jpg" alt="슬라이드 6 — 공모 1건마다 만드는 표준 8단 폴더" loading="lazy" decoding="async" /></button><figcaption>슬라이드 6 — 공모 1건마다 만드는 표준 8단 폴더</figcaption></figure>

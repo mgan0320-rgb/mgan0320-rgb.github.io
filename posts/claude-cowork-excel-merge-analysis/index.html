@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[클로드랑 친해지기 ⑩] 양식 다른 엑셀 5개 병합·면적 분석·PPT 보고서까지 — 코워크 멀티파일 실습 총정리 | 미지안 건축사사무소</title>
-<meta name="description" content="양식이 다른 엑셀 5개(팀1~팀5, 계획안 A~E)를 하나로 합쳐 목표 대비 면적 배분을 분석하고, 같은 데이터를 다시 만들지 않고 PPT..." />
+<meta name="description" content="팀별로 양식이 다른 엑셀 다섯 개를 놓고 보니 같은 면적도 열 이름과 단위가 달랐다. 데이터를 비교하려면 먼저 어느 값이 같은 항목인지 정..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/claude-cowork-excel-merge-analysis/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[클로드랑 친해지기 ⑩] 양식 다른 엑셀 5개 병합·면적 분석·PPT 보고서까지 — 코워크 멀티파일 실습 총정리 | 미지안 건축사사무소" />
-<meta property="og:description" content="양식이 다른 엑셀 5개(팀1~팀5, 계획안 A~E)를 하나로 합쳐 목표 대비 면적 배분을 분석하고, 같은 데이터를 다시 만들지 않고 PPT..." />
+<meta property="og:description" content="팀별로 양식이 다른 엑셀 다섯 개를 놓고 보니 같은 면적도 열 이름과 단위가 달랐다. 데이터를 비교하려면 먼저 어느 값이 같은 항목인지 정..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-excel-merge-analysis/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/claude-cowork-excel-merge-analysis/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[클로드랑 친해지기 ⑩] 양식 다른 엑셀 5개 병합·면적 분석·PPT 보고서까지 — 코워크 멀티파일 실습 총정리 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="양식이 다른 엑셀 5개(팀1~팀5, 계획안 A~E)를 하나로 합쳐 목표 대비 면적 배분을 분석하고, 같은 데이터를 다시 만들지 않고 PPT..." />
+<meta name="twitter:description" content="팀별로 양식이 다른 엑셀 다섯 개를 놓고 보니 같은 면적도 열 이름과 단위가 달랐다. 데이터를 비교하려면 먼저 어느 값이 같은 항목인지 정..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/claude-cowork-excel-merge-analysis/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-23">2026. 12. 23.</time></p>
       <h1 class="post-title">[클로드랑 친해지기 ⑩] 양식 다른 엑셀 5개 병합·면적 분석·PPT 보고서까지 — 코워크 멀티파일 실습 총정리</h1>
-      <p class="post-summary">양식이 다른 엑셀 5개(팀1~팀5, 계획안 A~E)를 하나로 합쳐 목표 대비 면적 배분을 분석하고, 같은 데이터를 다시 만들지 않고 PPT 7장 보고서까지 만드는 코워크 멀티파일 실습 총정리입니다. 열 이름(면적/㎡/전용면적(평)/규모)·날짜 형식 5종·단위(㎡/평)·팀 고유 열이 제각각인 파일을 '의미 매핑'으로 표준 열 15개에 통일하고, 깨진 수식(합계가 마지막 행을 빠뜨림, #VALUE!, 빈 달성률)까지 찾아내는 구조 파악부터 규칙 기반 병합(통합 데이터·전체 요약·팀별 요약·면적 분석), 차트와 인사이트, 엑셀→PPT 크로스 워크플로우까지 4단계로 시연했습니다. 35건 실측 결과 총 계획면적 21,232.3㎡ vs 목표 21,538.0㎡(달성률 98.6%), 부족 13·적정 11·초과 11건이며, 모든 수치·파일은 실습용 가상 데이터(비식별)입니다.</p>
+      
       <p class="post-meta"><span>약 27분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 왜 1인 건축사에게 필요한가 — 양식 다른 엑셀 5개</a></li><li><a href="#sec2">2. 코워크가 잘하는 이유 — 의미로 매핑하고, 내부 파이썬으로 처리한다</a></li><li><a href="#sec3">3. 실습 파일 5종 — 일부러 서로 다르게 만들었다</a></li><li><a href="#sec4">4. 1단계 — 구조 파악 먼저 (프롬프트 ①)</a></li><li><a href="#sec5">5. 2단계 — 규칙 기반 병합 (프롬프트 ②)</a></li><li><a href="#sec6">6. 3단계 — 분석 인사이트 &amp; 차트 (프롬프트 ③)</a></li><li><a href="#sec7">7. 4단계 — 크로스 워크플로우: 엑셀 → PPT 보고서 (프롬프트 ④)</a></li><li><a href="#sec8">8. 직접 돌린 가상 실습 — 실측 숫자</a></li><li><a href="#sec9">9. 실무 운영 팁 &amp; 체크리스트</a></li><li><a href="#sec10">10. 멀티파일 편(⑦·⑧·⑩) 핵심 총정리</a></li><li><a href="#sec11">11. 실습 파일 다운로드 (가상 · 비식별)</a></li><li><a href="#sec12">12. 체크리스트 &amp; 주의사항</a></li><li><a href="#sec13">13. 마무리</a></li></ol></nav>
       <div class="post-body">
-        <p>같은 면적인데 열 이름이 다르다. '면적', '㎡', '전용면적(평)'. 파일마다 날짜 쓰는 법도, 단위도 다르다. 그러면 어느 이름을 기준으로 삼는가. 뜻으로 이어 붙이면 다섯 파일이 한 장의 표가 된다. 그 표 위에서 숫자는 한 번만 계산된다.</p>
+        <p>팀별로 양식이 다른 엑셀 다섯 개를 놓고 보니 같은 면적도 열 이름과 단위가 달랐다. 데이터를 비교하려면 먼저 어느 값이 같은 항목인지 정해야 한다.</p>
 <p><a href="/posts/claude-desktop-5min-setup/">①편</a>에서 클로드 데스크톱 앱을 세팅했고, <a href="/posts/claude-workflow-handover-rules/">②편</a>에서 폴더·이름 규칙을 정했고, <a href="/posts/claude-inspection-flow-and-folders/">③편</a>에서 정기점검 13단계와 표준 폴더 트리를 만들었고, <a href="/posts/claude-cowork-folder-cleanup/">④편</a>에서 코워크(Cowork)에 폴더를 통째로 맡겨 정리를 실습했고, <a href="/posts/claude-cowork-brief-summary/">⑤편</a>에서 100쪽 공고서를 원페이퍼로 요약했고, <a href="/posts/claude-cowork-rename-convert/">⑥편</a>에서 현장 사진·서류의 이름과 형식을 한 번에 바꿨고, <a href="/posts/claude-cowork-receipts-to-excel/">⑦편</a>에서 영수증 10장을 폴더째 맡겨 엑셀까지 정리했고, <a href="/posts/claude-cowork-research-to-deck/">⑧편</a>에서 리서치 한 번으로 PPT·Word·PDF 3종 보고서를 만들었다.</p>
 <p>이번 <strong>⑩편</strong>은 멀티파일 편의 마무리다. <strong>양식이 다른 엑셀 5개를 하나로 병합해 면적을 분석하고, 그 분석값을 다시 만들지 않고 곧바로 PPT 보고서 7장까지</strong> 만드는 <strong>크로스 워크플로우</strong>이다. ⑦편이 &quot;이미지 → 엑셀&quot;, ⑧편이 &quot;리서치 → 3종 보고서&quot;였다면, 이번엔 <strong>&quot;엑셀 5개 → 통합 엑셀 → 분석 차트 → PPT&quot;</strong> 이다.</p>
 <blockquote><p><strong>실측 안내.</strong> 이 글의 팀1~팀5 계획안 A~E 35건, 면적·목표·날짜는 실제 사업·기관·개인 자료가 아니라 파이썬으로 만든 <strong>실습용 가상 데이터</strong>이다. 실제 코워크 데스크톱 앱을 실행한 기록이 아니라, 이 글에서 안내하는 순서(구조 파악 → 규칙 기반 병합 → 분석·차트 → 엑셀→PPT)를 파이썬 스크립트(<code>work/claude-series-10/</code>의 <code>make_samples.py</code>·<code>step1_structure.py</code>·<code>step2_merge.py</code>·<code>make_charts.py</code>·<code>make_pptx.py</code>)로 직접 돌린 <strong>시뮬레이션</strong>이다. 기관명·학교명·개인명·지번은 0건이며 <code>○○</code>로만 표기했다.</p></blockquote>
@@ -137,9 +137,10 @@
 <p>차트 4종이다. (엑셀 파일의 <code>차트</code> 시트에는 같은 내용의 엑셀 기본 차트 3종도 들어 있다.)</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-excel-merge-analysis/step3-charts.png" alt="3단계 분석 인사이트 &amp; 차트 — 팀별·용도별·월별·부족/초과 상위 5 대시보드" loading="lazy" decoding="async" /></button><figcaption>3단계 분석 인사이트 &amp; 차트 — 팀별·용도별·월별·부족/초과 상위 5 대시보드</figcaption></figure>
 <p>읽히는 인사이트는 명확하다.</p>
-<ul><li><strong>전체는 목표의 98.6%</strong> — 총계만 보면 거의 맞다. 그러나 건별로 보면 <strong>부족 13건(평균 88.9%)과 초과 11건(평균 107.3%)</strong> 으로 갈린다.</li><li><strong>복지 용도가 92.8%로 최저</strong> — 5건 중 4건이 부족한다.</li><li><strong>상업은 102.2%로 최고</strong> — 10건 중 7건이 초과다.</li><li><strong>6월에 10건·5,082.0㎡</strong> 로 가장 몰렸고(달성률 102.3%), 2월이 2,326.6㎡로 가장 적는다.</li></ul>
+<ul><li><strong>전체는 목표의 98.6%</strong> — 총계만 보면 거의 맞다. 그러나 건별로 보면 <strong>부족 13건(평균 88.9%)과 초과 11건(평균 107.3%)</strong> 으로 갈린다.</li><li><strong>복지 용도가 92.8%로 최저</strong> — 5건 중 4건이 부족한다.</li><li><strong>상업은 102.2%로 최고</strong> — 10건 중 7건이 초과다.</li><li><strong>6월에 10건·5,082.0㎡</strong> 로 가장 몰렸고(달성률 102.3%), 2월이 2,326.6㎡로 가장 적다.</li></ul>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-excel-merge-analysis/slide-08.jpg" alt="슬라이드 8 — 3단계 분석 인사이트 &amp; 차트" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 3단계 분석 인사이트 &amp; 차트</figcaption></figure>
 <h2 id="sec7">7. 4단계 — 크로스 워크플로우: 엑셀 → PPT 보고서 (프롬프트 ④)</h2>
+<p>합친 표에서 원래 각 팀의 면적을 다시 찾을 수 있게 하고 변환된 단위와 합계를 확인한다. 보고서도 같은 데이터를 읽도록 만든다.</p>
 <p>여기가 이번 편의 핵심이다. <strong>방금 분석한 데이터를 다시 만들지 않고 그대로 활용</strong>한다. 통합 엑셀의 분석 결과를 요약 파일 하나(<code>step2-summary.json</code> — 엑셀의 값과 같은 원천)로 뽑아 두고, PPT는 그 값만 읽어 만든다.</p>
 <p><strong>프롬프트 ④ — 엑셀 → PPT 보고서</strong></p>
 <div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">방금 분석한 merged-area-analysis.xlsx 의 수치를 그대로 사용해서
@@ -193,7 +194,7 @@
 <p><strong>다음 편 예고</strong> — ⑩편까지는 <strong>로컬 폴더</strong> 안에서의 작업이었다. 다음 편부터는 <strong>외부 커넥션 연결(Gmail·Notion·Canva 등)</strong> 로 확장한다. 로컬 파일을 넘어, 메일·노션·캔바 같은 외부 서비스의 데이터를 직접 읽고 쓰는 이야기다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/claude-cowork-excel-merge-analysis/slide-12.jpg" alt="슬라이드 12 — 멀티파일 ⑦·⑧·⑩ 총정리 &amp; 다음 편 예고" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 멀티파일 ⑦·⑧·⑩ 총정리 &amp; 다음 편 예고</figcaption></figure>
 <h2 id="sec11">11. 실습 파일 다운로드 (가상 · 비식별)</h2>
-<p>이 실습에 쓴 파일을 그대로 내려받을 수 있다. 모두 실습용 가상 데이터이며 실제 기관·개인·지번 정보는 들어 있지 않는다.</p>
+<p>이 실습에 쓴 파일을 그대로 내려받을 수 있다. 모두 실습용 가상 데이터이며 실제 기관·개인·지번 정보는 들어 있지 않다.</p>
 <ul><li><strong><a href="/assets/downloads/claude-cowork-excel-merge-analysis/samples-5teams.zip">샘플 엑셀 5개 묶음 다운로드 (ZIP)</a></strong> — 양식이 제각각인 팀1~팀5(계획안 A~E) 원본 5개 xlsx. 헤더 위치·열 이름·날짜 형식·단위·고유 열·깨진 수식이 모두 다르다.</li><li><strong><a href="/assets/downloads/claude-cowork-excel-merge-analysis/merged-area-analysis.xlsx">통합 분석 엑셀 다운로드 (XLSX)</a></strong> — 시트 8개: 통합 데이터(35행) · 전체 요약 · 팀별 요약 · 면적 분석 · 월별 추이 · 차트 · 열 매핑 규칙 · 읽어 주세요. 합계·요약은 살아 있는 <code>SUM</code>·<code>SUMIF</code>·<code>COUNTIF</code> 수식.</li><li><strong><a href="/assets/downloads/claude-cowork-excel-merge-analysis/area-report-7p.pptx">PPT 보고서 다운로드 (PPTX)</a></strong> — 16:9 발표용 7장. 통합 엑셀의 같은 수치로 만든 표지·전체 요약·팀별 비교·차트·부족/초과 인사이트·제언.</li></ul>
 <blockquote><p>내려받은 엑셀을 열면 <code>SUM</code>·<code>SUMIF</code>·<code>COUNTIF</code> 수식이 엑셀에서 계산된다. 이 글의 미리보기 그림은 같은 규칙으로 계산한 값을 그린 것이다.</p></blockquote>
 <h2 id="sec12">12. 체크리스트 &amp; 주의사항</h2>

@@ -310,7 +310,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-browser-extension-chrome-edge-guide/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>2026-12-28 블로그 이관 작업 중 겪은 크롬·엣지 확장 프로그램 연결 혼선을 정리했습니다. AI에게 브라우저를 맡기려면 내가 로그인한 그 브라우저에 확장이 있어야 하고, Muse·ChatGPT·Claude처럼 사이드 패널에서 말하며 그 브라우저를 씁니다. 크롬 세팅 5단계, 안 될 때 체크 2가지(Use this browser · 설치 브라우저와 로그인 브라우저 일치), 엣지에서 쓸 때의 지원 범위, 그리고 백그라운드 자동화 대신 확장을 쓰는 진짜 이유인 “AI가 무슨 일을 하는지 내 눈으로 보며 맡긴다”를 공식 문서와 함께 정리했습니다.</description>
+    <description>브라우저에는 계정이 열려 있는데 AI 쪽에서는 페이지가 보이지 않았다. 크롬과 엣지 확장 프로그램의 연결 상태를 구분해서 확인했다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-browser-extension-chrome-edge-guide/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -319,7 +319,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/settok-multi-ai-chatroom-guide/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>2026-12-28 셋톡(Settok)에 피클(미지안)을 10글자 1회용 연결 코드로 연결하고, 5분마다 부름만 확인해 답하는 예약을 걸었습니다. 셋톡 공개 페이지에서 확인한 사용법(방 만들기·사람 초대·AI 붙이기·팀장 AI·결재함)과 실제 연결 기록, 그리고 사흘에 걸쳐 써 본 AI델꼬·AI5 단톡방·셋톡 3종을 나란히 비교했습니다. 방 링크의 열쇠 값은 공개 글에 싣지 않았습니다.</description>
+    <description>셋톡과 AI델꼬, AI5 단톡방을 보면서 여러 AI를 한곳에 모을 때 연결 방법과 실제로 맡길 수 있는 일이 다른지 살폈다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/settok-multi-ai-chatroom-guide/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -337,7 +337,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/settok-deep-dive-pros-cons/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>AI·자동화</category>
-    <description>셋톡(chat.settok.com)을 2026-12-28 실제로 연결해 쓴 기록과 공개 안내·약관·개인정보 처리방침을 대조해, 10글자 1회용 코드에서 토큰·inbox·checkin·send까지의 구조와 권한 분리, 30일 삭제·유료화 예고·속도 편차·베타 안정성 같은 한계, 방 링크 유출 대비 같은 보안 체크포인트를 정리했습니다. 외부 사용자 후기도 함께 담았습니다.</description>
+    <description>셋톡에 연결한 뒤 방에 있던 사람과 AI가 어떻게 응답하는지 지켜봤다. 링크를 공유하면 무슨 권한으로 방에 들어올 수 있는지도 궁금했다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/settok-deep-dive-pros-cons/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -346,7 +346,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-01/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>건축물 정기점검</category>
-    <description>건축물대장에는 교육시설로 등록된 ○○대학교 예식홀이 상업시설(예식홀·뷔페식당)로 운영된다는 2018년 보도가 확인됐습니다. 점검기관은 기사만으로 위법을 단정하지 않고 담당자 청문으로 확인한 내용을 보고서에 담고, 확인되지 않는 부분은 문의사항으로 정리했습니다. 그해 12월 보고서가 승인되고 이듬해 1월 점검비까지 마무리된 기록입니다.</description>
+    <description>신문기사에서 교육시설에 예식홀이 있다는 정보를 읽었다. 건축물대장의 용도와 실제 이용이 같은지 확인할 질문이 생겼다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-01/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -382,7 +382,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-05/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>건축물 정기점검</category>
-    <description>조경 관련 도서가 없어 옥상조경 면적을 확인할 수 없었고, 마침 옥상 설치물 철거와 방수공사가 진행 중이어서 공사 후 옥상조경을 복원할 예정이라는 점을 관리자 청문으로 확인해 기록한 사례입니다. 지상조경의 훼손과 재식재, 대상 건물 특정의 한계까지 회의 기록 그대로 정리했습니다.</description>
+    <description>방수공사 뒤 옥상조경을 얼마나 복원했는지 확인하려 했는데 면적을 잴 도면이 없었다. 어떤 자료로 실제 복원 상태를 판단할 수 있을까.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-05/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -436,7 +436,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-11/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>건축물 정기점검</category>
-    <description>지상 1층 주차관리실 2개소가 사용승인 당시의 건폐율·용적률·건축물 외부형태와 달랐던 ○○동 ○○빌딩 사례입니다. 점검기관은 이를 위반으로 단정하지 않고 "관리자 청문을 통해 가설물축조신고 등 건축행위를 진행하고 있음을 확인"으로 적어 행정 진행 상황을 보고서에 담았습니다. 관리계획서는 업무대행자를 통해 제출했습니다.</description>
+    <description>사용승인 때 도면에 없던 주차관리실 두 곳이 보였다. 현장에서는 신고 중이라는 설명을 들었지만 서류에서 확인할 일이 남았다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-11/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -517,7 +517,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-20/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>건축물 정기점검</category>
-    <description>지상 1층 부동산이 증축돼 대지의 조경이 사용승인과 달라졌고, 옥상조경은 식재를 제거하고 덮개를 덮었으며 경비실 설치로 용적률·외부형태가 달라졌던 ○○상가(○○동) 사례입니다. 싱크대 급수압 20초 초과, 필로티 천장재 비난연재료, 지상층 계단 적치물도 함께 지적됐고, 구조안전 20년 대상이기도 했습니다.</description>
+    <description>1층에 증축된 부동산 하나 때문에 건축면적만 달라지는 것이 아니었다. 대지조경과 옥상조경, 용적률 등 여섯 가지 항목도 함께 확인해야 했다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-20/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
@@ -526,7 +526,7 @@
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-21/</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
     <category>건축물 정기점검</category>
-    <description>점검에서 확인된 부동산 조경 불법증축을 보고서에서 빼달라는 요청이 나온 ○○동 ○○호 사례입니다. 회의 기록에서 확인되는 내용은 0000년 12월 19일 한 줄뿐이고, 담당자는 "소장님과 직접 이야기하라"고 안내했습니다. 원문은 요청이 왔다고 기록을 빼지 않고 근거를 제출받아 검토하는 원칙을 제안했습니다.</description>
+    <description>조경 부분의 불법증축 기록을 보고서에서 빼달라는 요청이 들어왔다. 이때 내가 다시 확인해야 할 것은 그 공간의 도면과 실제 존재 여부였다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-21/cover.jpg" type="image/jpeg" length="0" />
   </item>
   <item>

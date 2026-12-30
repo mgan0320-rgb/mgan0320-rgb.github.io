@@ -5,13 +5,13 @@ order: 81
 category: AI·자동화
 sub_category: 건축AI 도구 탐구
 tags: 건축AI, 건축AI 도구 탐구, GlazirDraft, 글래지어드래프트, 윈드소프트, Windsoft, 웹CAD, 3DCAD, AIPilot, 건축법규검토, KS, LH설계지침, BIM
-summary: 건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ⑩편. Glazir Draft는 브라우저에서 도면을 그리고 3D로 만들며, AI Pilot과 설계 기준으로 건축 법규까지 검토하는 웹 기반 2D·3D CAD입니다. 비로그인 Community로 새 도면을 만들어 본 실사 캡처 4장과 함께, Community 무료·Pro 연 US$100·Agent 연 US$170·TEAM 1인 연 US$200 요금, 한국 실무 적용 범위, 기본 사용법 5단계를 쉽게 정리했습니다.
+summary: 도면을 그린 뒤 바로 3D에서 형태와 법규 검토를 함께 볼 수 있을까. Glazir의 브라우저 화면에서 새 도면을 만드는 기능을 직접 살폈다.
 cover: assets/posts/ai-tool-explore-10-glazir/cover.jpg
 cover_alt: 건축AI 도구 탐구 ⑩ Glazir Draft — 브라우저에서 AI로 3D 모델을 만들고 건축 법규까지 검토 표지
 slug: ai-tool-explore-10-glazir
 ---
 
-브라우저를 연다. 설치도, 로그인도 없다. 빈 화면에 이름을 넣고 템플릿을 고르자 평면이 열린다. 전에는 책상 위에 쌓여 있던 도면이 지금은 탭 하나 안에 있다. 그렇다면 법규까지 이 안에서 대조된다는 말은 어디까지 사실인가.
+도면을 그린 뒤 바로 3D에서 형태와 법규 검토를 함께 볼 수 있을까. Glazir의 브라우저 화면에서 새 도면을 만드는 기능을 직접 살폈다.
 
 건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 "자세히, 천천히, 쉽게" 풀어 보는 연재 **「건축AI 도구 탐구」**의 ⑩편은 **Glazir Draft(글래지어 드래프트)** 이다.
 
@@ -105,6 +105,8 @@ Glazir Draft 공식 홈페이지의 첫 제목은 이렇다.
 ![슬라이드 7 — Pro·Team에서 더 되는 것](assets/posts/ai-tool-explore-10-glazir/slide-07.jpg)
 
 ## 7. 실사 캡처로 화면 짚어보기
+
+그린 결과가 실제 작업 파일로 남고 다른 도구에서 다시 열리는지 확인해야 한다. AI가 제안한 판단의 근거도 도면에서 찾아볼 필요가 있다.
 
 2026년 12월 27일 새벽에 브라우저로 **Glazir Draft 공식 페이지와 앱을 직접 열어** 캡처했다. 로그인과 결제는 하지 않았다.
 

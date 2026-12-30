@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑳] 홈택스 세금계산서 발급 자동화 — 매월 24일 8시 34분, AI에게 절대 맡기지 않은 것 3가지 | 미지안 건축사사무소</title>
-<meta name="description" content="매월 같은 날, 같은 금액, 같은 품목으로 나가는 세금계산서 한 장. 사람이 하면 다섯 단계, AI가 하면 입력과 대조까지입니다. 다만 [..." />
+<meta name="description" content="매월 24일 세금계산서를 발급하려고 같은 화면을 열어 같은 정보를 확인하는 일이 반복됐다. 발급 업무 중 AI에게 맡길 곳과 직접 확인할..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-20-hometax-tax-invoice/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑳] 홈택스 세금계산서 발급 자동화 — 매월 24일 8시 34분, AI에게 절대 맡기지 않은 것 3가지 | 미지안 건축사사무소" />
-<meta property="og:description" content="매월 같은 날, 같은 금액, 같은 품목으로 나가는 세금계산서 한 장. 사람이 하면 다섯 단계, AI가 하면 입력과 대조까지입니다. 다만 [..." />
+<meta property="og:description" content="매월 24일 세금계산서를 발급하려고 같은 화면을 열어 같은 정보를 확인하는 일이 반복됐다. 발급 업무 중 AI에게 맡길 곳과 직접 확인할..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-20-hometax-tax-invoice/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-20-hometax-tax-invoice/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑳] 홈택스 세금계산서 발급 자동화 — 매월 24일 8시 34분, AI에게 절대 맡기지 않은 것 3가지 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="매월 같은 날, 같은 금액, 같은 품목으로 나가는 세금계산서 한 장. 사람이 하면 다섯 단계, AI가 하면 입력과 대조까지입니다. 다만 [..." />
+<meta name="twitter:description" content="매월 24일 세금계산서를 발급하려고 같은 화면을 열어 같은 정보를 확인하는 일이 반복됐다. 발급 업무 중 AI에게 맡길 곳과 직접 확인할..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-20-hometax-tax-invoice/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-14">2026. 12. 14.</time></p>
       <h1 class="post-title">[AI 실무 ⑳] 홈택스 세금계산서 발급 자동화 — 매월 24일 8시 34분, AI에게 절대 맡기지 않은 것 3가지</h1>
-      <p class="post-summary">매월 같은 날, 같은 금액, 같은 품목으로 나가는 세금계산서 한 장. 사람이 하면 다섯 단계, AI가 하면 입력과 대조까지입니다. 다만 [발급하기]와 인증서 비밀번호, 로그아웃은 지침에 금지로 못 박았습니다. 예약 작업이 실제로 어떻게 등록되어 있고, 어디서 다섯 번 넘어졌는지 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 8분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한 장의 세금계산서에 다섯 단계가 붙는다</a></li><li><a href="#sec2">2. 역할을 나눈 방식</a></li><li><a href="#sec3">3. AI에게 절대 맡기지 않은 것 3가지</a></li><li><a href="#sec4">4. 실제로 발급한 세 건 — 금액보다 구조</a></li><li><a href="#sec5">5. 다섯 번 넘어졌다</a></li><li><a href="#sec6">6. 홈택스는 한 브라우저에서만</a></li><li><a href="#sec7">7. 예약 작업이 실제로 하는 일</a></li><li><a href="#sec8">8. 계약이 끝나면 스스로 멈추게 했다</a></li><li><a href="#sec9">9. 지금 상태 — 설계와 등록은 끝났고, 첫 실행 전이다</a></li><li><a href="#sec10">10. 예약이 돌려면 컴퓨터가 켜져 있어야 한다</a></li><li><a href="#sec11">11. 남는 것은 서명</a></li></ol></nav>
       <div class="post-body">
-        <p>매달 같은 날, 같은 금액, 같은 품목이다. 바뀌는 것은 연·월뿐이다. 그 한 장을 내기까지 다섯 번 버튼을 누른다. 사람이 누르든 기계가 누르든, 마지막 버튼 앞에서는 손이 멈칫한다. 그 버튼은 누구의 손끝에 두어야 하는가.</p>
+        <p>매월 24일 세금계산서를 발급하려고 같은 화면을 열어 같은 정보를 확인하는 일이 반복됐다. 발급 업무 중 AI에게 맡길 곳과 직접 확인할 곳을 정했다.</p>
 <p><a href="/posts/ai-practice-19-longterm-repair-plan/">⑲편</a>까지가 정기점검 서류 이야기였다. 이번 ⑳편은 사무실 행정이다. <strong>매월 24일 아침 8시 34분에 도는 예약 작업</strong> 하나를 만들면서 배운 것들이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-20-hometax-tax-invoice/cover.jpg" alt="표지 — 매월 24일 8시 34분" loading="lazy" decoding="async" /></button><figcaption>표지 — 매월 24일 8시 34분</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-20-hometax-tax-invoice/slide-01.jpg" alt="슬라이드 1 — 표지: 매월 24일 8시 34분" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지: 매월 24일 8시 34분</figcaption></figure>
@@ -65,6 +65,7 @@
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>사람</th><th>AI</th></tr></thead><tbody><tr><td>1</td><td>—</td><td>새 대화를 열고 계약서·사업자등록증 확인</td></tr><tr><td>2</td><td>—</td><td>계약서의 갑·을, 금액, 부가세 확인. 로그인한 사업자가 계약서의 '을'인지 대조</td></tr><tr><td>3</td><td>Chrome 홈택스 탭에서 해당 사업자 공동인증서로 로그인 → &quot;로그인했어&quot;</td><td>건별발급 화면 입력(작성일자·품목·공급받는자), 미리보기까지</td></tr><tr><td>4</td><td>미리보기 확인 → <strong>[발급하기] + 인증서 서명</strong></td><td>미리보기 화면 캡처와 값 대조표 전송</td></tr><tr><td>5</td><td>&quot;발급했어&quot;</td><td>승인번호 확인, 발급 이력 기록, 일정 완료 처리</td></tr></tbody></table></div>
 <p>표에서 눈에 띄는 것이 2단계다. <strong>로그인한 사업자가 계약서의 '을'인지</strong>를 본다. 사무소는 사업자가 셋이다. 용도와 이름이 달라서, 계약서의 을과 로그인한 사업자가 다를 수 있다. 그 상태로 발급하면 세금계산서는 나오지만 <strong>엉뚱한 사업자의 매출</strong>로 잡힌다. 나중에 수정발급을 해야 하고, 부가세 신고 때 드러난다. 그래서 이 대조를 첫 단계에 넣었다.</p>
 <h2 id="sec3">3. AI에게 절대 맡기지 않은 것 3가지</h2>
+<p>사업자와 금액, 실제 발급하기 전의 정보를 대조한다. 발급과 같은 중요한 결정을 누르기 전에 내가 확인할 세 가지를 유지한다.</p>
 <p>예약 작업 지침의 '금지' 항목은 짧다.</p>
 <ol><li><strong>[발급하기]·[발급보류]를 누르지 않는다</strong></li><li><strong>인증서 비밀번호를 입력하지 않는다</strong></li><li><strong>로그아웃하지 않는다. 기존 발급분을 수정·취소하지 않는다</strong></li></ol>
 <p>첫 번째는 <strong>돈이 나가는 버튼</strong>이기 때문이다. 세금계산서는 발급되는 순간 매출과 부가세가 확정된다. 잘못 발급하면 수정발급이라는 별도 절차가 필요하고, 그 흔적은 국세청에 남는다. 되돌리는 데 드는 비용이 버튼 한 번의 편리함보다 크다.</p>
@@ -115,7 +116,6 @@
 <ul><li><strong>로그인</strong> — 공동인증서가 필요한 순간</li><li><strong>발급 버튼</strong> — 매출과 부가세가 확정되는 순간</li><li><strong>확인</strong> — 이번 달 금액이 계약대로인지 사람이 마지막으로 보는 일</li></ul>
 <p>세 가지가 남아 있으니 자동화의 값어치가 줄어들까. 그렇지 않는다. <strong>8시 34분에 화면이 열려 있고, 값이 다 채워져 있고, 미리보기가 떠 있는 상태</strong>에서 30초면 끝나는 일과, 아무것도 없이 홈택스부터 여는 일은 다르다. 자동화가 줄이는 것은 판단이 아니라 <strong>시작 비용</strong>이다.</p>
 <p>그리고 이 경계는 사무실의 다른 자동화에도 그대로 적용했다. 발급, 신고, 제출, 서명 — <strong>되돌릴 수 없는 버튼은 사람의 손끝에 둔다.</strong> 그 선을 넘지 않는 한, 나머지는 얼마든지 맡길 수 있다.</p>
-<p>읽어 주셔서 감사하다.</p>
 <hr />
 <p><em>이 글은 2026년 12월 14일 사무소 클로드 프로젝트 「서류 자동화 발급」의 세금계산서 발급 지침(5.8kB, 2026-11-20)과 예약 작업 「○○오피스텔 임대료 세금계산서 (매월 24일)」의 지침 전문, 그리고 2026년 11월 20~24일에 실제로 발급한 3건의 기록을 근거로 썼다. 거래처·건물·사업자등록번호·담당자 이름·이메일은 모두 가렸고, 금액은 반올림한 금액대로만 적었다. 예약 작업은 2026년 12월 14일 현재 활성·실행 0회이며, 첫 실행은 2026년 12월 24일 08:34이다.</em></p>
       </div>

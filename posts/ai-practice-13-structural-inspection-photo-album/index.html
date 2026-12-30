@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑬] 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다 — 엑셀 매크로로 접는 구조 육안점검 사진첩 | 미지안 건축사사무소</title>
-<meta name="description" content="결함정리 시트에 리스트만 채우면 사진첩 시트가 4행 블록으로 다시 만들어지고, 결함 내용이 좌우 칸에 옮겨지고, 사진 폴더에서 네 자리 번..." />
+<meta name="description" content="구조 육안점검 사진을 붙이고 칸에 맞추는 일이 반복돼 매크로로 바꿔 보았다. 네 번의 버튼을 누르면 어떤 서식 파일이 만들어지는지 살펴봤다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-13-structural-inspection-photo-album/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑬] 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다 — 엑셀 매크로로 접는 구조 육안점검 사진첩 | 미지안 건축사사무소" />
-<meta property="og:description" content="결함정리 시트에 리스트만 채우면 사진첩 시트가 4행 블록으로 다시 만들어지고, 결함 내용이 좌우 칸에 옮겨지고, 사진 폴더에서 네 자리 번..." />
+<meta property="og:description" content="구조 육안점검 사진을 붙이고 칸에 맞추는 일이 반복돼 매크로로 바꿔 보았다. 네 번의 버튼을 누르면 어떤 서식 파일이 만들어지는지 살펴봤다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-13-structural-inspection-photo-album/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-13-structural-inspection-photo-album/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑬] 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다 — 엑셀 매크로로 접는 구조 육안점검 사진첩 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="결함정리 시트에 리스트만 채우면 사진첩 시트가 4행 블록으로 다시 만들어지고, 결함 내용이 좌우 칸에 옮겨지고, 사진 폴더에서 네 자리 번..." />
+<meta name="twitter:description" content="구조 육안점검 사진을 붙이고 칸에 맞추는 일이 반복돼 매크로로 바꿔 보았다. 네 번의 버튼을 누르면 어떤 서식 파일이 만들어지는지 살펴봤다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-13-structural-inspection-photo-album/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-13">2026. 12. 13.</time></p>
       <h1 class="post-title">[AI 실무 ⑬] 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다 — 엑셀 매크로로 접는 구조 육안점검 사진첩</h1>
-      <p class="post-summary">결함정리 시트에 리스트만 채우면 사진첩 시트가 4행 블록으로 다시 만들어지고, 결함 내용이 좌우 칸에 옮겨지고, 사진 폴더에서 네 자리 번호가 맞는 사진이 8.3 × 6.2cm로 가운데 놓이고, 인쇄영역이 A2:H(마지막+1)로 12행마다 끊깁니다. 버튼 네 번입니다. 그 네 버튼이 실제로 세는 숫자와, 매크로가 하지 않는 일을 적었습니다.</p>
+      
       <p class="post-meta"><span>약 10분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 리스트는 이미 있는데, 사진첩은 손으로 만들었다</a></li><li><a href="#sec2">2. 리스트부터 — 두 줄 머리글과 자동 계산 열</a></li><li><a href="#sec3">3. 사진 번호는 세지 않는다</a></li><li><a href="#sec4">4. 사진첩의 모양 — 4행 블록, 좌우 두 칸, 버튼 네 개</a></li><li><a href="#sec5">5. 버튼 1 — 지우고, 세고, 복사한다</a></li><li><a href="#sec6">6. 버튼 2 — 다섯 칸 옮기기</a></li><li><a href="#sec7">7. 버튼 3 — 폴더와 네 자리</a></li><li><a href="#sec8">8. 사진 한 장이 놓이는 자리</a></li><li><a href="#sec9">9. 버튼 4 — 12행마다 한 장</a></li><li><a href="#sec10">10. 네 버튼이 지나간 자리</a></li><li><a href="#sec11">11. 매크로가 하지 않는 일</a></li><li><a href="#sec12">12. ⑫편과 ⑬편 사이</a></li></ol></nav>
       <div class="post-body">
-        <p>사진을 붙이고, 칸을 맞추고, 인쇄 범위를 잡는다. 오후가 그 안에서 녹는다. 버튼 하나로 끝날 일이라면, 사람의 손은 어디에 남아야 하는가.</p>
+        <p>구조 육안점검 사진을 붙이고 칸에 맞추는 일이 반복돼 매크로로 바꿔 보았다. 네 번의 버튼을 누르면 어떤 서식 파일이 만들어지는지 살펴봤다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/cover.jpg" alt="표지 — 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다" loading="lazy" decoding="async" /></button><figcaption>표지 — 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-01.jpg" alt="슬라이드 1 — 표지 — 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지 — 사진 붙이고 칸 맞추던 오후가 버튼 네 번이 되었다</figcaption></figure>
 <p>⑨편부터 ⑫편까지는 웹 화면 이야기였다. 셀레니움이 크롬을 열고, 시스템의 칸을 채우고, 저장 알림을 넘겼다. 이번 편은 각도가 다르다. <strong>크롬도, 파이썬도 없다.</strong> 엑셀 파일 하나 안에서 시작하고 끝난다.</p>
@@ -72,6 +72,7 @@
 <p>예를 들어 4층 복도 보에 폭 0.15mm, 길이 1000mm의 직선균열이 있으면, 균열 등급은 폭 기준으로 <code>b</code>가 된다. 망상균열이면 폭×길이를 판재면적으로 나눠 면적률로 본다. O열의 등급은 그렇게 계산된 값들 중 <strong>가장 나쁜 하나</strong>를 골라 낸다. 리스트를 채우는 순간 등급까지 같이 정해지는 구조다.</p>
 <h2 id="sec3">3. 사진 번호는 세지 않는다</h2>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-13-structural-inspection-photo-album/slide-04.jpg" alt="슬라이드 4 — 사진 번호는 세지 않는다" loading="lazy" decoding="async" /></button><figcaption>슬라이드 4 — 사진 번호는 세지 않는다</figcaption></figure>
+<p>원래 사진 수와 출력된 사진첩의 위치를 대조한다. 사진의 방향, 항목 이름, 실제 측정값까지 같은지 확인한 뒤 사용한다.</p>
 <p>사진첩에서 가장 성가신 일이 &quot;이 사진이 몇 번째 사진인가&quot;였다. 리스트에 한 줄을 끼워 넣으면 뒤의 번호가 전부 밀린다.</p>
 <p>이 파일은 그 일을 하지 않는다. M열의 식이 이렇게 되어 있다.</p>
 <div class="code-block"><span class="code-lang">text</span><pre><code class="language-text">=IF(ISNUMBER(P4), MATCH(P4, FILTER(P:P, ISNUMBER(P:P)), 0), "-")</code></pre></div>
@@ -126,7 +127,6 @@
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th></th><th>⑫편</th><th>⑬편</th></tr></thead><tbody><tr><td>어디서 도나</td><td>크롬(웹 화면)</td><td>엑셀 안</td></tr><tr><td>무엇을 채우나</td><td>시스템의 입력 칸</td><td>엑셀의 셀과 그림</td></tr><tr><td>누가 시작하나</td><td>검은 창에서 엔터</td><td>시트의 버튼</td></tr><tr><td>마지막에 사람이</td><td>저장 확인</td><td>사진 이름, 구조·비구조 판단</td></tr></tbody></table></div>
 <p>⑨편에서 &quot;세팅 먼저, 입력 나중&quot;이라고 적었다. 이 파일도 같다. <strong>리스트를 제대로 채워 두면, 나머지는 버튼이 접는다.</strong> 결함정리에 한 줄을 적는 일은 여전히 사람의 몫이고, 그 한 줄이 사진첩의 한 칸이 되는 일은 이제 매크로의 몫이다.</p>
 <p>사진첩을 만들던 오후가 버튼 네 번이 되었다. 그 오후에 하던 일을 없앤 게 아니라, 사진을 고르고 이름을 붙이고 등급을 판단하는 일에 쓸 수 있게 남겨 둔 것이다.</p>
-<p>읽어 주셔서 감사하다.</p>
 <hr />
 <p><em>이 글은 <code>260812-구조육안점검.xlsm</code>의 시트 세 개(결함정리·사진첩·상태평가(구))와 그 안의 VBA 모듈 11개를 직접 열어 확인한 내용만 적었다. 행·열 수, 판재면적 3000×2400, 사진 23장, 블록 12개, 사진 자리 24칸, 사진 8.3×6.2cm, 사진 자리 높이 180pt, 12행 페이지 구분, A2:H 인쇄영역, 앞/뒤 네 자리 매칭은 파일과 코드에 적힌 값 그대로다. 실제 건축물명·주소·현장 사진은 넣지 않았고, 내려받기 파일의 사진 자리도 예시용 그림으로 바꾸었다. 예시는 파일 안의 일반적인 결함 표기(층·실·부재·결함 유형)만 옮겼다.</em></p>
       </div>

@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기 | 미지안 건축사사무소</title>
-<meta name="description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ①편. 랜드북은 지도에서 필지를 누르면 도시계획 결정도와 용적률·건폐율·높이 한도를..." />
+<meta name="description" content="토지를 검토할 때 지도에서 필지를 찾는 것과 그 땅에 실제로 적용되는 고시를 읽는 일은 이어져야 한다. 랜드북에서 내가 먼저 보고 싶은 것..." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기 | 미지안 건축사사무소" />
-<meta property="og:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ①편. 랜드북은 지도에서 필지를 누르면 도시계획 결정도와 용적률·건폐율·높이 한도를..." />
+<meta property="og:description" content="토지를 검토할 때 지도에서 필지를 찾는 것과 그 땅에 실제로 적용되는 고시를 읽는 일은 이어져야 한다. 랜드북에서 내가 먼저 보고 싶은 것..." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-01-landbook/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-tool-explore-01-landbook/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ①편. 랜드북은 지도에서 필지를 누르면 도시계획 결정도와 용적률·건폐율·높이 한도를..." />
+<meta name="twitter:description" content="토지를 검토할 때 지도에서 필지를 찾는 것과 그 땅에 실제로 적용되는 고시를 읽는 일은 이어져야 한다. 랜드북에서 내가 먼저 보고 싶은 것..." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-tool-explore-01-landbook/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2026-12-27">2026. 12. 27.</time></p>
       <h1 class="post-title">[건축AI 도구 탐구 ①] 랜드북(Landbook) — 지도에서 필지·규모·높이를 읽고, 고시 원문까지 쉽게 풀어보기</h1>
-      <p class="post-summary">건축 AI 도구 22개를 하나씩 직접 열어 보는 연재 ①편. 랜드북은 지도에서 필지를 누르면 도시계획 결정도와 용적률·건폐율·높이 한도를 근거 고시 원문까지 보여 주는 스페이스워크의 AI 서비스입니다. 비로그인으로 공개된 화면을 직접 눌러 본 실사 캡처 4장과 함께, 유료·무료 구분(Free 0원부터)과 기본 사용법 5단계를 쉽게 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 17분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 한눈에 보는 랜드북</a></li><li><a href="#sec2">2. 랜드북은 무엇인가 — 지도 위에 올려 놓은 도시계획 판</a></li><li><a href="#sec3">3. 핵심 기능 다섯 가지 — 쉽게 풀어보기</a></li><li><a href="#sec4">4. 실사 캡처로 화면 짚어보기</a></li><li><a href="#sec5">5. 홈페이지 시연 6단계 — 직접 눌러 본 순서</a></li><li><a href="#sec6">6. 유료인가요, 무료인가요?</a></li><li><a href="#sec7">7. 로그인과 확인 범위 — 어디까지 열어 봤나</a></li><li><a href="#sec8">8. 어떻게 쓰나요? — 기본 사용법 5단계</a></li><li><a href="#sec9">9. 실무에서는 이 순서로 씁니다 — 5단계 흐름</a></li><li><a href="#sec10">10. 좋은 점과 주의할 점·한계</a></li><li><a href="#sec11">11. 어떤 분께 먼저 추천하나</a></li><li><a href="#sec12">12. 정리 — 지도에서 근거 원문까지, 한 번에</a></li></ol></nav>
       <div class="post-body">
-        <p>지도를 연다. 필지 하나를 누른다. 그 땅에 걸린 선이 지도 위에 떠오르고, 용적률이 몇 퍼센트인지, 높이가 어디까지인지, 그 숫자가 어느 고시의 몇 쪽에서 왔는지가 같은 화면에 나온다. 서류 한 묶음을 뒤지던 일이 지도 위에서 끝난다.</p>
+        <p>토지를 검토할 때 지도에서 필지를 찾는 것과 그 땅에 실제로 적용되는 고시를 읽는 일은 이어져야 한다. 랜드북에서 내가 먼저 보고 싶은 것은 표시된 건폐율과 높이가 어느 고시에서 나왔는지다.</p>
 <p>건축 AI 도구 스물두 개를 하나씩 직접 열어 보고 &quot;자세히, 천천히, 쉽게&quot; 풀어 보는 연재 <strong>「건축AI 도구 탐구」</strong>를 시작한다. ①편은 <strong>랜드북(Landbook)</strong>이다.</p>
 <p>랜드북 첫 화면의 문장은 이렇다.</p>
 <blockquote><p><strong>&quot;도시 전체에서, 필지의 숫자 하나까지.&quot;</strong></p></blockquote>
@@ -85,6 +85,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-01-landbook/slide-07.jpg" alt="슬라이드 7 — ④ AI 채팅과 분석보고서" loading="lazy" decoding="async" /></button><figcaption>슬라이드 7 — ④ AI 채팅과 분석보고서</figcaption></figure>
 <blockquote><p>덧붙이면, 같은 Spacewalk 계정 하나로 <strong>PlanReviewer</strong>(도면 법규 검토)·<strong>ArchiBench</strong>(도면 → BIM)·<strong>LBDeveloper</strong>(정비사업 검토)도 함께 쓴다. 요금제 페이지 첫 줄에도 &quot;구독 하나로 Landbook, PlanReviewer, ArchiBench, LBDeveloper를 함께 이용할 수 있다&quot;라고 적혀 있다.</p></blockquote>
 <h2 id="sec4">4. 실사 캡처로 화면 짚어보기</h2>
+<p>필지를 누른 뒤 화면의 요약값과 근거 원문을 나란히 놓고 확인한다. 고시 날짜와 대상 필지가 일치해야 설계의 첫 조건으로 쓸 수 있다.</p>
 <p>글로만 읽으면 아직 감이 안 올 수 있어, 2026년 12월 27일 새벽에 브라우저로 랜드북 공식 홈페이지를 <strong>직접 열고, 시연 지도의 단계 탭을 하나씩 눌러 보며</strong> 캡처했다. 회원가입과 결제는 하지 않았다.</p>
 <h3>캡처 ① 메인 화면 — 첫눈에 지도가 열립니다</h3>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-01-landbook/capture-home.jpg" alt="캡처 1 — 랜드북 공식 홈페이지 첫 화면. 왼쪽 위 로고, 오른쪽 위 지도·3D·가격·문의하기·랜드북 시작하기 메뉴, 가운데 &quot;무료로 랜드북 시작하기 →&quot; 버튼과 시연 지도. 캡처 시점에 「광역인프라」 탭이 켜져 있어 GTX-B 카드(진행 단계 공사 중, 사업기간 2021년~2031년, 구간 인천대입구~용산·상봉~마석 62.8km 복선전철 신설 및 기존선 개량)가 떠 있다" loading="lazy" decoding="async" /></button><figcaption>캡처 1 — 랜드북 공식 홈페이지 첫 화면. 왼쪽 위 로고, 오른쪽 위 지도·3D·가격·문의하기·랜드북 시작하기 메뉴, 가운데 &quot;무료로 랜드북 시작하기 →&quot; 버튼과 시연 지도. 캡처 시점에 「광역인프라」 탭이 켜져 있어 GTX-B 카드(진행 단계 공사 중, 사업기간 2021년~2031년, 구간 인천대입구~용산·상봉~마석 62.8km 복선전철 신설 및 기존선 개량)가 떠 있다</figcaption></figure>
@@ -103,7 +104,7 @@
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-01-landbook/capture-pricing.jpg" alt="캡처 4 — 랜드북 홈페이지의 Pricing 절. 1인·월 기준·부가세 별도. Free 무료(개인 연구), Plus 89,000원(실무 사용자), Pro 259,000원(헤비유저), Enterprise 389,000원(기업·기관, 최소 5계정·최소 6개월) 네 칸과 아래 안내 문구 &quot;개인·임직원 10인 이하 사업자는 Free·Plus·Pro, 10인 초과 조직은 Enterprise를 이용합니다.&quot;가 보인다" loading="lazy" decoding="async" /></button><figcaption>캡처 4 — 랜드북 홈페이지의 Pricing 절. 1인·월 기준·부가세 별도. Free 무료(개인 연구), Plus 89,000원(실무 사용자), Pro 259,000원(헤비유저), Enterprise 389,000원(기업·기관, 최소 5계정·최소 6개월) 네 칸과 아래 안내 문구 &quot;개인·임직원 10인 이하 사업자는 Free·Plus·Pro, 10인 초과 조직은 Enterprise를 이용합니다.&quot;가 보인다</figcaption></figure>
 <p>「가격」 메뉴를 누르면 이 네 칸이 먼저 나온다. 각 칸의 자세한 내용은 아래 6절 표에 그대로 옮겼다.</p>
 <h2 id="sec5">5. 홈페이지 시연 6단계 — 직접 눌러 본 순서</h2>
-<p>홈페이지 시연 지도의 여섯 탭은 도시를 읽는 순서 그대로다. 제가 직접 눌러 본 차례대로 적었다.</p>
+<p>홈페이지 시연 지도의 여섯 탭은 도시를 읽는 순서 그대로다. 내가 직접 눌러 본 차례대로 적었다.</p>
 <div class="table-wrap"><table class="info-table post-table"><thead><tr><th>단계</th><th>탭</th><th>화면에 뜨는 것</th></tr></thead><tbody><tr><td>1</td><td>광역인프라</td><td>노선을 누르면 사업과 단계 — GTX-B 카드: 공사 중, 2021년~2031년, 인천대입구~용산·상봉~마석 62.8km, 발표·고시 원문 보기</td></tr><tr><td>2</td><td>도시기본계획</td><td>중심지 설명과 원문 쪽</td></tr><tr><td>3</td><td>지구단위계획구역</td><td>가까이 가면 경계와 결정도</td></tr><tr><td>4</td><td>결정도</td><td>건축한계선 · 공공보행통로 · 공동개발로 묶인 필지</td></tr><tr><td>5</td><td>산정표</td><td>기준 800% · 허용 880% (용적률·건폐율·높이)</td></tr><tr><td>6</td><td>근거 원문</td><td>서울시 고시 제2025-247호 3쪽</td></tr></tbody></table></div>
 <p>큰 그림에서 시작해(광역인프라 → 도시기본계획), 구역으로 좁히고(지구단위계획구역 → 결정도), 숫자로 내려와(산정표), 마지막에 원문으로 확인하는(근거 원문) 순서다. <strong>&quot;왜 이 숫자인가&quot;를 끝까지 따라가는 구조</strong>라는 점이 인상적이었다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-01-landbook/slide-08.jpg" alt="슬라이드 8 — 홈페이지 시연 6단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 8 — 홈페이지 시연 6단계</figcaption></figure>
@@ -123,7 +124,7 @@
 <p>처음 들어간 건축사·일반 사용자가 그대로 따라 할 수 있도록, 화면에서 본 순서대로 다섯 단계로 정리했다. <strong>1~2단계는 직접 해 본 범위(로그인 화면까지), 3~5단계는 홈페이지 시연 화면과 공식 안내 기준</strong>이다.</p>
 <p><strong>1단계 — 접속.</strong> 주소창에 <code>landbook.net</code>을 입력해 첫 화면을 연다. 오른쪽 위 <strong>「랜드북 시작하기 ↗」</strong> 또는 가운데 <strong>「무료로 랜드북 시작하기 →」</strong>를 누른다. 주소창에 <code>landbook.net/app</code>을 바로 넣어도 된다.</p>
 <p><strong>2단계 — 로그인.</strong> id.spacewalk.tech의 「랜드북에 로그인」 화면에서 <strong>구글·카카오·네이버</strong> 중 하나를 고른다. 처음이면 Free로 시작한다. 이미 계정이 있는데 다른 방법으로 로그인하면 별도 계정이 만들어질 수 있으니, 이전에 쓴 방법을 고른다.</p>
-<p><strong>3단계 — 지도에서 필지 찾기.</strong> 로그인하면 앱의 지도 화면이 열린다. 검색창에 주소나 지번을 넣고, 지도에서 필지를 클릭하면 <strong>필지 카드</strong>가 뜬다. (홈페이지 시연 화면의 검색창에는 서울특별시 서초구 주소가 들어 있었고, 왼쪽에는 지도 도구 아이콘이 세로로 놓여 있었다.)</p>
+<p><strong>3단계 — 지도에서 필지 찾기.</strong> 로그인하면 앱의 지도 화면이 열린다. 검색창에 주소나 지번을 넣고, 지도에서 필지를 클릭하면 <strong>필지 카드</strong>가 뜬다. (홈페이지 시연 화면의 검색창에는 서울특별시 서초구 주소가 들어 있었다. 왼쪽에는 지도 도구 아이콘이 세로로 놓여 있었다.)</p>
 <p><strong>4단계 — 숫자와 조건 보기.</strong> 필지 카드에서 <strong>산정표</strong>(용적률·건폐율·높이 탭)를 열어 기준·허용·상한 용적률을 읽고, 숫자 옆 <strong>「근거」</strong>를 눌러 고시 원문 쪽을 연다. <strong>「3D 보기」</strong>로 지형·주변 건물·고저차, 문화유산 앙각, 가로구역 높이를 확인하고, 옆의 <strong>AI 채팅</strong>에 이 대지의 조건을 물어 규모검토(세대수·면적)를 받는다.</p>
 <p><strong>5단계 — 정리하고 확인.</strong> 찾은 자료와 검토 내용을 <strong>분석보고서</strong>로 정리한다. 보고서에 담긴 숫자는 반드시 고시·조례 원문과 현장에서 다시 확인한다. 랜드북의 숫자는 검토의 출발점이지, 최종 인허가의 판단이 아니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-tool-explore-01-landbook/slide-11.jpg" alt="슬라이드 11 — 기본 사용법 5단계" loading="lazy" decoding="async" /></button><figcaption>슬라이드 11 — 기본 사용법 5단계</figcaption></figure>

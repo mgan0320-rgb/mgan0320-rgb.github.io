@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>[AI 실무 ⑱] 표 8개와 HWP 12개 모듈 — 건축물 관리계획서 자동 작성의 뼈대 | 미지안 건축사사무소</title>
-<meta name="description" content="관리계획서는 표 여덟 개짜리 문서입니다. 수립 표 네 개와 수선이력 표 네 개, 그 사이를 잇는 장별 규칙. 이 문서를 AI가 직접 채우게..." />
+<meta name="description" content="건축물 관리계획서의 같은 자료를 여러 HWP 양식에 반복해서 옮겨야 했다. 표 여덟 개와 12개 모듈이 어떤 순서로 이어지는지 정리했다." />
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-practice-18-management-plan/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="[AI 실무 ⑱] 표 8개와 HWP 12개 모듈 — 건축물 관리계획서 자동 작성의 뼈대 | 미지안 건축사사무소" />
-<meta property="og:description" content="관리계획서는 표 여덟 개짜리 문서입니다. 수립 표 네 개와 수선이력 표 네 개, 그 사이를 잇는 장별 규칙. 이 문서를 AI가 직접 채우게..." />
+<meta property="og:description" content="건축물 관리계획서의 같은 자료를 여러 HWP 양식에 반복해서 옮겨야 했다. 표 여덟 개와 12개 모듈이 어떤 순서로 이어지는지 정리했다." />
 <meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-18-management-plan/cover.jpg" />
 <meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-practice-18-management-plan/" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="[AI 실무 ⑱] 표 8개와 HWP 12개 모듈 — 건축물 관리계획서 자동 작성의 뼈대 | 미지안 건축사사무소" />
-<meta name="twitter:description" content="관리계획서는 표 여덟 개짜리 문서입니다. 수립 표 네 개와 수선이력 표 네 개, 그 사이를 잇는 장별 규칙. 이 문서를 AI가 직접 채우게..." />
+<meta name="twitter:description" content="건축물 관리계획서의 같은 자료를 여러 HWP 양식에 반복해서 옮겨야 했다. 표 여덟 개와 12개 모듈이 어떤 순서로 이어지는지 정리했다." />
 <meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-practice-18-management-plan/cover.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
 <link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
@@ -43,14 +43,14 @@
       <a class="back-link" href="/blog/"><span aria-hidden="true">&larr;</span> 사례·작업 노트</a>
       <p class="rubric"><span class="dot"></span>건축물 정기점검<span class="slash">/</span><time datetime="2026-12-14">2026. 12. 14.</time></p>
       <h1 class="post-title">[AI 실무 ⑱] 표 8개와 HWP 12개 모듈 — 건축물 관리계획서 자동 작성의 뼈대</h1>
-      <p class="post-summary">관리계획서는 표 여덟 개짜리 문서입니다. 수립 표 네 개와 수선이력 표 네 개, 그 사이를 잇는 장별 규칙. 이 문서를 AI가 직접 채우게 하려고 한글 양식을 다루는 파이썬 모듈을 장마다 열두 개로 쪼갰습니다. 검토 스킬의 7단계, 자주 나온 판단 열다섯 건, 그리고 &quot;틀렸으면 정정 절을 쓴다&quot;는 규칙까지 정리했습니다.</p>
+      
       <p class="post-meta"><span>약 7분</span><span>미지안 건축사사무소</span></p>
     </div></header>
 
     <div class="post-wrap">
       <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 관리계획서는 글이 아니라 표다</a></li><li><a href="#sec2">2. 세 가지 함정 — 표에 없는 칸을 찾지 않는다</a></li><li><a href="#sec3">3. HWP를 다루는 모듈 열두 개</a></li><li><a href="#sec4">4. 검토 스킬의 7단계</a></li><li><a href="#sec5">5. 추가서식은 빠지면 가장 확실한 보완 요구가 된다</a></li><li><a href="#sec6">6. 자주 나온 판단 열다섯 건</a></li><li><a href="#sec7">7. 틀렸으면 &quot;정정&quot; 절을 쓴다</a></li><li><a href="#sec8">8. 양식을 복사하면 다른 건물 값이 따라온다</a></li><li><a href="#sec9">9. 결과물은 세 종류다</a></li><li><a href="#sec10">10. 저장까지, 제출은 사람</a></li><li><a href="#sec11">11. 정리하면</a></li></ol></nav>
       <div class="post-body">
-        <p>관리계획서를 펼친다. 장이 여덟 개고, 글은 빽빽하다. 그런데 손이 가는 곳은 정해져 있다. 표 여덟 개다. 나머지 글은 그 표를 떠받치느라 있다. 그러니 어디서부터 손을 대야 하는가. 글에서가 아니라 표에서다. 문서가 두꺼울수록 일은 오히려 단순해진다. 찾아야 할 자리가 몇 개 되지 않기 때문이다.</p>
+        <p>건축물 관리계획서의 같은 자료를 여러 HWP 양식에 반복해서 옮겨야 했다. 표 여덟 개와 12개 모듈이 어떤 순서로 이어지는지 정리했다.</p>
 <p><a href="/posts/ai-practice-17-inspection-review/">⑰편</a>은 남이 쓴 보고서를 검토하는 이야기였다. 이번 ⑱편은 그 옆에 있는 문서, <strong>건축물 관리계획서</strong>이다. 검토와 작성이 한 몸인 문서라서 ⑰편과 같이 다룬다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-18-management-plan/cover.jpg" alt="표지 — 표 8개와 HWP 12개 모듈" loading="lazy" decoding="async" /></button><figcaption>표지 — 표 8개와 HWP 12개 모듈</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-18-management-plan/slide-01.jpg" alt="슬라이드 1 — 표지: 관리계획서의 뼈대" loading="lazy" decoding="async" /></button><figcaption>슬라이드 1 — 표지: 관리계획서의 뼈대</figcaption></figure>
@@ -113,10 +113,10 @@
 <p>마지막 항목은 지침에 굵게 적어 두었다. 자동화가 잘될수록 마지막 버튼을 누르고 싶어지는데, 그 버튼이 이 문서에서는 <strong>법적 책임이 붙는 행위</strong>이다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-practice-18-management-plan/slide-12.jpg" alt="슬라이드 12 — 저장은 자동, 제출은 사람" loading="lazy" decoding="async" /></button><figcaption>슬라이드 12 — 저장은 자동, 제출은 사람</figcaption></figure>
 <h2 id="sec11">11. 정리하면</h2>
+<p>엑셀의 원래 자료와 출력된 한글 문서의 수치와 제목을 대조한다. 작성하지 않은 항목과 실제 입력이 완료된 항목을 나눠 확인한다.</p>
 <p>관리계획서 자동화에서 실제로 한 일은 세 가지다.</p>
 <ol><li><strong>표 여덟 개를 기준으로 삼았다</strong> — 글은 표를 떠받치는 것이고, 검토도 표에서 시작한다</li><li><strong>한글 양식을 다루는 도구를 장별로 나눴다</strong> — 한 장만 다시 돌릴 수 있어야 검토가 된다</li><li><strong>판단을 표로 쌓았다</strong> — 열다섯 건의 판단이 매번 같은 논쟁을 줄인다</li></ol>
 <p>이 세 가지가 있으면 AI는 문서를 &quot;써 주는&quot; 것이 아니라 <strong>채우고, 대조하고, 틀린 곳을 목록으로 남기는</strong> 일을 한다. 사람은 마지막에 읽고 서명한다.</p>
-<p>읽어 주셔서 감사하다.</p>
 <hr />
 <p><em>이 글은 2026년 12월 14일 사무소 클로드 프로젝트 「건축물관리계획서 작성 및 검토」의 컨텍스트 18개(지침·SKILL.md 5.3kB·장기수선계획 작성지침 12.7kB·파이썬 모듈 12개·실제 현장 적용 사례 2건)를 근거로 썼다. 건물명·지번·수임처는 ○○으로 가렸고, 모듈 크기와 단계 수는 프로젝트 파일 목록에 적힌 값을 그대로 옮겼다. 판단 열다섯 건은 사무소 지침의 표에서 일부만 인용했다.</em></p>
       </div>
