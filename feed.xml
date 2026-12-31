@@ -6,7 +6,15 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>구두 지시로 시작한 관리계획서 재수립, 제출한 날 취하됐다</title>
+    <link>https://mgan0320-rgb.github.io/posts/management-plan-oral-instruction-withdraw/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/management-plan-oral-instruction-withdraw/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+    <category>건축물 정기점검</category>
+    <description>○○시청의 구두 지시로 건축물관리계획서를 다시 만들어 제출했다. 제출한 날 오후, 다른 주무관이 재수립 대상이 아니라고 하며 취하를 요청했다. 정기점검과 생애이력은 그대로 납품했고, 용역비는 3회 분납으로 정산했다. 다음부터는 시청의 서면 확인을 받고 착수하자는 기준을 남겼다.</description>
+  </item>
   <item>
     <title>건축사의 노션 ⑯ — 답장을 썼다. 보냈다는 기록은 어디 있나</title>
     <link>https://mgan0320-rgb.github.io/posts/notion-16-meeting-notes-reports/</link>
@@ -537,15 +545,6 @@
     <category>건축물 정기점검</category>
     <description>한 단지 안에 커뮤니티, 요양시설, 지하주차장이 있다. 돌보는 곳이 모두 다르다. 지하주차장은 세 회사가 함께 가지고 있다. 그래서 계약도 점검도 보고서도 나눠서 했다. 문을 닫은 시설의 보고서에는 문을 닫았다고 첫 장에 적었다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-22/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #23] 계단 적치물, 열린 방화문, 성적서 없는 마감재 — 두 건물에서 같은 화재안전 지적</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-23/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-23/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>비슷한 때 두 건물을 점검했다. 두 곳 모두 계단에 물건이 쌓여 있었다. 마감재가 불에 견딘다는 성적서도 두 곳 모두 없었다. 한 곳은 방화문이 열린 채 고정돼 있었다. 무엇이 나왔고 어떻게 고치라고 했는지 적었다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-23/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
