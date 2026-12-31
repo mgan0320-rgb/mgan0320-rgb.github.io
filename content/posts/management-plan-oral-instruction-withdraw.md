@@ -14,8 +14,6 @@ slug: management-plan-oral-instruction-withdraw
 
 ![그림 1: 구두 지시로 시작한 관리계획서 재수립, 제출한 날 취하됐다](assets/posts/management-plan-oral-instruction-withdraw/slide-01.jpg)
 
-그림 1은 이 글의 표지다. 관리계획서 한 장이 제출되고, 같은 날 취하되는 흐름을 한눈에 보도록 그렸다.
-
 ## 1. 상황과 타임라인
 
 2026년 1월 19일 오전, 관리실에서 연락이 왔다. 주차장 일부를 허가받아 분리수거장으로 바꿨는데 시청이 관리계획서를 수정해 제출하라고 했다는 내용이었다. 정기점검도 함께 해 달라는 부탁이 붙었다. 비용은 정기점검과 별도였다.
@@ -38,8 +36,6 @@ slug: management-plan-oral-instruction-withdraw
 
 ![그림 2: 이 건의 타임라인 다섯 단계](assets/posts/management-plan-oral-instruction-withdraw/slide-02.jpg)
 
-그림 2는 같은 흐름을 다섯 단계로 줄인 것이다. 1월 착수, 3월 26일 오전 제출, 같은 날 오후 취하 요청, 다음 날 시청 확인과 정산 합의, 6월 정산 종료 순서다.
-
 ## 2. 왜 같은 날 취하가 났나
 
 제출은 오전에 끝났다. 취하는 같은 날 오후에 요청됐다. 하루가 아니라 몇 시간 사이에 일이 뒤집혔다.
@@ -48,15 +44,11 @@ slug: management-plan-oral-instruction-withdraw
 
 ![그림 3: 두 목소리: 구두 지시와 재수립 대상 아님](assets/posts/management-plan-oral-instruction-withdraw/slide-03.jpg)
 
-그림 3은 이 간격을 두 목소리로 보여 준다. 한쪽은 1월의 구두 지시이고, 다른 쪽은 3월의 재수립 대상 아님이다.
-
 왜 이런 일이 났을까. 첫째, 지시가 구두(口頭)로만 전달됐다. 기록에는 시청에서 하라고 했다는 관리실의 전달만 있다. 우리 쪽에는 언제, 누구에게, 어떤 말로 들었는지 적은 메모가 없다. 3월 26일 대화에서 "그 내용 언제 통화했는지 기록 있어?"라는 질문에 "협업 사무소에서 전달받은 내용이라 제가 가진 기록은 없어요"라는 답이 돌아왔다.
 
 둘째, 기존 관리계획서가 어떤 상태인지 확인하지 않았다. 이미 수립된 계획서가 있었고, 분리수거장 증설이 재수립 사유인지도 따져 보지 않았다. 관리실의 말을 듣고 바로 착수했다.
 
 ![그림 4: 비어 있던 두 칸: 지시 기록과 기존 계획서 확인](assets/posts/management-plan-oral-instruction-withdraw/slide-04.jpg)
-
-그림 4는 이번 건에서 비어 있던 두 칸을 보여 준다. 지시 기록과 기존 계획서 확인이다.
 
 기록에는 이렇게 남겼다. 행정청의 지시는 서면이나 기록으로 확인되기 전까지 확정으로 보지 않는다. 공문이 없으면 통화 일시, 부서, 이름, 요지를 메모라도 남긴다.
 
@@ -68,11 +60,7 @@ slug: management-plan-oral-instruction-withdraw
 
 ![그림 5: 무엇이 남고 무엇이 취하됐나](assets/posts/management-plan-oral-instruction-withdraw/slide-05.jpg)
 
-그림 5는 같은 날 낸 두 묶음을 나눈 것이다. 왼쪽의 정기점검과 생애이력은 납품했고, 오른쪽의 관리계획서만 취하됐다.
-
 ![그림 6: 의무와 대행의 경계](assets/posts/management-plan-oral-instruction-withdraw/slide-06.jpg)
-
-그림 6은 의무와 대행의 경계를 보여 준다. 수립과 제출의 의무는 관리자에게 있고, 점검기관은 검토와 대행을 맡는다.
 
 ## 4. 정산은 어떻게 했나
 
@@ -83,8 +71,6 @@ slug: management-plan-oral-instruction-withdraw
 5월 18일 2회차가 입금돼 다음 날 세금계산서를 냈다. 6월 16일에는 마지막 회차 세금계산서를 발행했다. 1회차 입금일과 일정 경위는 확인이 필요한 부분이다. 당시 메모의 "3~5월"과 뒤 기록이 서로 맞지 않는다. 뒤 기록에는 5월 18일이 2회차, 6월 16일이 마지막 회차로 남아 있다. 마지막 회차의 실제 입금일은 기록이 6월 16일 오전 "아직 입금 전"에서 끝나 있어 확인되지 않았다.
 
 ![그림 7: 3회 분납 흐름](assets/posts/management-plan-oral-instruction-withdraw/slide-07.jpg)
-
-그림 7은 3회 분납의 흐름이다. 분납 합의와 청구서 일괄 발행, 회차별 세금계산서 발행을 한 줄로 놓았다.
 
 위탁 관리업체는 관리소장과 건물 쪽에는 알리지 말아 달라고도 했다. 이해관계가 걸린 부탁은 그대로 따르지 않고 사실과 결과만 담담히 남기는 편이 낫다.
 
@@ -103,13 +89,9 @@ slug: management-plan-oral-instruction-withdraw
 
 ![그림 8: 보고서 기재: 최종 상태와 취하 이력](assets/posts/management-plan-oral-instruction-withdraw/slide-08.jpg)
 
-그림 8은 보고서에 적을 최종 상태와 취하 이력을 한 장에 보여 준다.
-
 추측은 쓰지 않는다. "주무관이 착각한 것으로 보임" 같은 표현 대신 "시청 확인 결과 재수립 대상 아님"처럼 사실만 적는다. 보고서에는 수행한 정기점검, 생애이력, 관리계획서의 상태를 적는다. 회계에는 취하된 관리계획서 용역비 정산을 따로 기록한다.
 
 ![그림 9: 쓰지 않을 말과 사실만 적은 말](assets/posts/management-plan-oral-instruction-withdraw/slide-09.jpg)
-
-그림 9는 쓰지 않을 말과 사실만 적은 말을 나란히 놓은 것이다.
 
 ## 6. 그때 택한 것과 다음에 권하는 것
 
@@ -122,8 +104,6 @@ slug: management-plan-oral-instruction-withdraw
 | C. 관리실 요청대로 먼저 수행·제출 | 제출이 빠르다 | 취하될 때 비용과 신뢰 문제가 생긴다 |
 
 ![그림 10: 세 가지 선택지](assets/posts/management-plan-oral-instruction-withdraw/slide-10.jpg)
-
-그림 10은 세 선택지를 나란히 놓고 비교한 것이다.
 
 이번에는 C를 택했다. 시청 요청으로 관리계획서만 취하했고, 정기점검과 생애이력은 납품했으며, 대금은 3회 분납으로 받았다. 다음부터는 B를 권한다. 시청 확인 전에는 관리계획서 착수를 보류한다. 최소한 구두 지시의 일시, 부서, 성명을 메모로 남기고 착수한다.
 
@@ -140,10 +120,6 @@ slug: management-plan-oral-instruction-withdraw
 
 ![그림 11: 실무 체크리스트](assets/posts/management-plan-oral-instruction-withdraw/slide-11.jpg)
 
-그림 11은 위 여덟 가지 가운데 핵심을 다섯 단계로 줄이고, 아래에 표준 절차를 놓았다. 시청 지시, 공문 요청, 근거 확인, 계약, 착수 순서다.
-
 한 줄 기준으로 남긴다. 관리계획서는 시청 확인서 없이는 다시 수립하지 않는다.
 
 ![그림 12: 한 줄 기준: 시청 확인서 없이는 다시 수립하지 않는다](assets/posts/management-plan-oral-instruction-withdraw/slide-12.jpg)
-
-그림 12는 이 글의 마지막 장이다. 맨 아래에 한 줄 기준을 도장처럼 박았다.
