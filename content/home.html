@@ -136,6 +136,9 @@
       // 「전체」 기본 화면(topic 없음)에는 대분류마다 대표 4편만 두고, 대분류를 골랐을 때만 나머지 숨김 카드를 펼친다.
       const closedInAll = card.dataset.extra === '1' && !topic;
       card.hidden = !topicOK || !subOK || closedInAll;
+      // 3단 게시글 번호(A안): 전체 탭은 전체 번호, 대분류 탭은 대분류 번호, 세부 분야 탭은 세부 번호.
+      const no = card.querySelector('.post-no');
+      if (no) no.textContent = '#' + (!topic ? card.dataset.noAll : (names.length && subtopic ? card.dataset.noSub : card.dataset.noCat));
       if (!card.hidden) shown++;
     }
     return shown;

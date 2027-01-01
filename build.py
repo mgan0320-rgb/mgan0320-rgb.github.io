@@ -719,6 +719,33 @@ def post_sort_key(p):
     return (p["date"], -p["order"])
 
 
+def assign_numbers(posts):
+    """3단 게시글 번호(A안, 2027-01-01): 오래된 글 = 1번, 최신 글 = 마지막 번호.
+
+    posts 는 최신 글이 앞에 오도록 정렬된 목록(post_sort_key, reverse=True)이어야 한다.
+    - no_all: 전체 글에서의 번호
+    - no_cat: 같은 대분류 안에서의 번호
+    - no_sub: 같은 대분류·세부 분야 안에서의 번호(세부 분야가 없는 분류는 None)
+    최신 글이 마지막 번호를 받으므로 새 글이 올라와도 기존 글의 번호는 밀리지 않는다.
+    """
+    total = len(posts)
+    for i, post in enumerate(posts):
+        post["no_all"] = total - i
+        post["no_cat"] = None
+        post["no_sub"] = None
+    groups = {}
+    for post in posts:
+        groups.setdefault(("no_cat", post["category"]), []).append(post)
+        if post["sub_category"]:
+            groups.setdefault(("no_sub", post["category"], post["sub_category"]), []).append(post)
+    for key, rows in groups.items():
+        n = len(rows)
+        field = key[0]
+        for i, post in enumerate(rows):
+            post[field] = n - i
+    return posts
+
+
 # ---------------------------------------------------------------- 공통 템플릿
 
 # ---- 검색엔진 등록·구조화 데이터 (Google Search Console + Naver Search Advisor + JSON-LD) ----
@@ -987,11 +1014,12 @@ def record_card(post, topic, title, place, summary, badge, extra=False):
     """홈 '과거와 현재의 기록' 카드 한 장. extra 는 대분류를 골랐을 때만 드러나는 카드다(「전체」 기본 화면에는 숨김)."""
     extra_attr = ' data-extra="1" hidden' if extra else ""
     place_html = f'<p class="record-place">{esc(place)}</p>' if place else ""
-    return f"""<article class="record-card" data-topic="{esc(topic)}" data-subtopic="{esc(post['sub_category'])}"{extra_attr}>
+    no_sub = post["no_sub"] if post["no_sub"] is not None else ""
+    return f"""<article class="record-card" data-topic="{esc(topic)}" data-subtopic="{esc(post['sub_category'])}" data-no-all="{post['no_all']}" data-no-cat="{post['no_cat']}" data-no-sub="{no_sub}"{extra_attr}>
   <a class="record-link" href="{post['href']}">
     <div class="record-thumb">{thumb_html(post, title)}</div>
     <div class="record-body">
-      <div class="record-meta"><span class="record-topic">{esc(topic)}</span><span class="record-badge">{esc(badge)}</span></div>
+      <div class="record-meta"><span class="post-no" data-role="no">#{post['no_all']}</span><span class="record-topic">{esc(topic)}</span><span class="record-badge">{esc(badge)}</span></div>
       <h3 class="record-title">{esc(title)}</h3>
       {place_html}
       <p class="record-summary">{esc(summary)}</p>
@@ -1163,11 +1191,12 @@ def page_blog(posts):
             group = "현장 사례·점검 자료"
         title = titles.get(post["slug"], post["title"])
         keywords = " ".join([post["title"], post["summary"], *post["tags"]])
-        groups[group].append(f"""<article class="library-item" data-category="{esc(category)}" data-subcat="{esc(post['sub_category'])}" data-keywords="{esc(keywords)}">
+        no_sub = post["no_sub"] if post["no_sub"] is not None else ""
+        groups[group].append(f"""<article class="library-item" data-category="{esc(category)}" data-subcat="{esc(post['sub_category'])}" data-no-all="{post['no_all']}" data-no-cat="{post['no_cat']}" data-no-sub="{no_sub}" data-keywords="{esc(keywords)}">
   <a href="{post['href']}">
     <div class="library-thumb">{thumb_html(post, title)}</div>
     <div class="library-info">
-      <div class="library-meta"><span class="meta">{esc(category)}</span><time datetime="{post['date']}">{post['display_date']}</time></div>
+      <div class="library-meta"><span class="post-no" data-role="no">#{post['no_all']}</span><span class="meta">{esc(category)}</span><time datetime="{post['date']}">{post['display_date']}</time></div>
       <strong>{esc(title)}</strong>
       <p class="library-summary">{esc(post['summary'])}</p>
     </div>
@@ -1628,6 +1657,13 @@ def page_posts(posts):
             if hub_link else ""
         )
 
+        # 3단 게시글 번호(A안): 전체 · 대분류 · 세부 분야.
+        no_parts = [f'<span>전체 <b>#{post["no_all"]}</b></span>',
+                    f'<span>{esc(post["category"])} <b>#{post["no_cat"]}</b></span>']
+        if post["sub_category"] and post["no_sub"] is not None:
+            no_parts.append(f'<span>{esc(post["sub_category"])} <b>#{post["no_sub"]}</b></span>')
+        post_nos = '<p class="post-nos">' + '<span class="sep" aria-hidden="true">·</span>'.join(no_parts) + '</p>'
+
         body = f"""
 <main class="post-main">
   <article class="post-article">
@@ -1637,6 +1673,7 @@ def page_posts(posts):
       <h1 class="post-title">{esc(post['title'])}</h1>
       {f'<p class="post-summary">{esc(post["summary"])}</p>' if post['show_summary'] else ''}
       <p class="post-meta"><span>약 {post['read_time']}분</span><span>{SITE['name']}</span></p>
+      {post_nos}
     </div></header>
 
     <div class="post-wrap">
@@ -2007,6 +2044,7 @@ def write_moved(posts_dir):
 def main():
     posts = [parse_post(p) for p in sorted(CONTENT_DIR.glob("*.md"))]
     posts.sort(key=post_sort_key, reverse=True)
+    assign_numbers(posts)
     check_subcategories(posts)
 
     posts_dir = ROOT / "posts"
