@@ -31,11 +31,13 @@ slug: yangseonghwa-ten-units-one-left-review
 | 남은 호실 | 3층 소매점, 전유 19.24㎡, 공용 계단 6.89㎡ |
 | 위반 | 2009.01.21 주거용 용도변경 / 2009.04.27 무단증축 5.10㎡ |
 
+![그림 2: 건물 개요, 지상 4층 10호 근린생활시설](assets/posts/yangseonghwa-ten-units-one-left-review/slide-02.jpg)
+
 남은 호실은 3층에 있다. 대장에는 소매점으로 적혀 있고, 전유면적은 19.24㎡다. 공용 계단 6.89㎡는 전유면적에 들어가지 않는다. 소유권은 한 사람에게 1/1로 되어 있고, 2011년 4월 29일에 이전됐다.
 
 표제부에는 도로후퇴면적 18㎡도 적혀 있다. 건축법 제36조에 따른 기재이고, 2007년 3월 20일 기준이다. 도로 경계와 건축선은 현장에서 확인해야 한다.
 
-![그림 2: 건물 개요, 지상 4층 10호 근린생활시설](assets/posts/yangseonghwa-ten-units-one-left-review/slide-02.jpg)
+![그림 3: 남은 호실, 3층 소매점 전유 19.24㎡와 도로후퇴면적 18㎡](assets/posts/yangseonghwa-ten-units-one-left-review/slide-03.jpg)
 
 ## 2. 2009년에 10호가 한꺼번에 올라갔다
 
@@ -43,7 +45,7 @@ slug: yangseonghwa-ten-units-one-left-review
 
 이듬해인 2009년 1월 21일, 10호 전체가 위반건축물로 등재됐다. 1월 28일에는 네 호실이 추가로 올라갔고, 4월 27일에는 3층에 5.10㎡ 무단증축이 더해졌다. 등재 당시의 문서 번호까지 대장 변동사항에 남아 있다.
 
-![그림 3: 위반 등재와 해제 흐름, 2009년 10호 등재와 2011~2020년 9호 해제](assets/posts/yangseonghwa-ten-units-one-left-review/slide-03.jpg)
+![그림 4: 2009년 위반 등재 흐름, 10호 일괄 등재와 3층 5.10㎡ 무단증축](assets/posts/yangseonghwa-ten-units-one-left-review/slide-04.jpg)
 
 ## 3. 해제 기록: 9호는 해제, 한 호실은 한 건이 남았다
 
@@ -60,19 +62,23 @@ slug: yangseonghwa-ten-units-one-left-review
 | 2020년 | 1호 | 표시 해제 |
 | 합계 | 9호 | 남은 1호는 3층 |
 
+![그림 5: 해제 기록, 2011~2020년 9호 해제와 남은 3층 한 호실](assets/posts/yangseonghwa-ten-units-one-left-review/slide-05.jpg)
+
 해제는 시정하거나 법령이 바뀌어 적법해진 일을 대장에 남긴 행정 기록이다(건축물대장 기재·관리 규칙 제8조). 그러나 지금도 10호의 공부상 용도는 모두 근린생활시설이다. 4층만 사무소로 적혀 있다.
 
 해제 당시 어떤 방법으로 시정했는지, 그 뒤 다시 주거로 썼는지는 대장에 없다. 2018년에 해제된 한 호실은 두 건의 등재 가운데 한 건만 해제가 확인됐다. 나머지 한 건의 처리는 관할 구청에 물어야 한다.
 
 그래서 과거 적발과 해제 이력만으로는 기준일이나 현재의 주거용 면적을 인정할 수 없다. 이 건의 기준일은 2023년 12월 31일이다. 보고서는 이 점을 분명히 적었다.
 
-![그림 4: 해제 기록, 해제 연도별 호실 수와 남은 3층 한 호실](assets/posts/yangseonghwa-ten-units-one-left-review/slide-04.jpg)
+![그림 6: 해제가 말해 주지 않는 것, 공부상 용도는 지금도 근린생활시설](assets/posts/yangseonghwa-ten-units-one-left-review/slide-06.jpg)
 
 ## 4. 면적: 85㎡는 넉넉하고 50%가 막힌다
 
 특별법은 위반 유형을 나눠 정리한다. 무단 건축·증축은 제2조제1항제1호 가목, 무단 용도변경은 같은 호 다목이다. 기준일 이전부터 근린생활시설을 주택으로 쓴 경우는 제3조제1항제3호에 있다. 보고서는 두 위반을 하나의 양성화 업무로 함께 검토했다.
 
 먼저 호실 하나의 면적을 봤다. 19.24㎡에 5.10㎡를 더하면 24.34㎡다. 주거전용 85㎡ 이하 기준에는 여유가 60.66㎡ 남는다. 다만 다세대주택으로 볼 수 있는지와 주거전용면적은 실측과 도면 대조 뒤에 확정한다.
+
+![그림 7: 호실 하나의 면적, 24.34㎡와 85㎡까지 여유 60.66㎡](assets/posts/yangseonghwa-ten-units-one-left-review/slide-07.jpg)
 
 문제는 다음 기준이다. 다세대주택은 건물 전체 면적의 50% 이상이 주거용이어야 한다. 그런데 표 3처럼 공부상 용도에는 주택이 한 호도 없다.
 
@@ -88,7 +94,7 @@ slug: yangseonghwa-ten-units-one-left-review
 
 보고서는 이 계산을 단순 예시로 두었다. 공용부 배분과 다른 호실의 추가 위반 면적을 반영하지 않았기 때문이다. 그렇더라도 공부상 용도가 전부 근린생활시설인 건물에서 호실 하나만으로 50%를 채울 수 없다는 점은 분명하다.
 
-![그림 5: 면적, 85㎡까지 여유 60.66㎡와 50%에서 24.34㎡가 차지하는 약 7.32%](assets/posts/yangseonghwa-ten-units-one-left-review/slide-05.jpg)
+![그림 8: 층별 면적과 50% 기준, 24.34㎡는 약 7.32%](assets/posts/yangseonghwa-ten-units-one-left-review/slide-08.jpg)
 
 ## 5. 특별법 요건: 충족보다 미확인이 많다
 
@@ -109,7 +115,7 @@ slug: yangseonghwa-ten-units-one-left-review
 
 대지권과 공용부도 확인 대상이다. 소유권이 1/1이라는 사실만으로는 대지 사용 권리나 공용 부분의 권리가 갖춰졌다고 볼 수 없다. 필요하면 관리단 결의 같은 증빙을 받아야 한다(법 제6조제1항제1호).
 
-![그림 6: 특별법 요건 점검, 확인된 것과 아직 아닌 것](assets/posts/yangseonghwa-ten-units-one-left-review/slide-06.jpg)
+![그림 9: 특별법 요건, 충족보다 미확인이 많다](assets/posts/yangseonghwa-ten-units-one-left-review/slide-09.jpg)
 
 ## 6. 부설주차장: 대장 2대, 가정 6대
 
@@ -121,7 +127,7 @@ slug: yangseonghwa-ten-units-one-left-review
 
 호실 하나만 신고하는 경우도 단순하지 않다. 24.34㎡는 소규모 주택 기준에서 0.5대를 산정하는 요소지만, 그렇다고 추가 의무가 0대라고 단정할 수 없다. 기존 주차장을 인정할지, 설치비용 납부가 가능한지, 인근에 설치할 수 있는지 관할 구청과 협의해야 한다.
 
-![그림 7: 부설주차장, 대장 2대와 가정 산정 6대](assets/posts/yangseonghwa-ten-units-one-left-review/slide-07.jpg)
+![그림 10: 부설주차장, 대장 2대와 가정 산정 6대](assets/posts/yangseonghwa-ten-units-one-left-review/slide-10.jpg)
 
 ## 7. 다음 순서
 
@@ -133,6 +139,8 @@ slug: yangseonghwa-ten-units-one-left-review
 | 2 | 사용승인도면, 2008년 11월 14일 정정도면과 CAD 원본. 호실 현장사진·실측, 다른 호실 현황 |
 | 3 | 관할 구청의 위반 해제 통보와 시정완료 자료, 토지이용계획확인서, 대지권 등기, 이행강제금 내역, 주차·소방 현황 |
 
+![그림 11: 다음 순서, 모아야 할 자료 세 묶음](assets/posts/yangseonghwa-ten-units-one-left-review/slide-11.jpg)
+
 업무는 네 단계로 나눠 진행한다. 전유부 10건과 표제부를 대조하는 사전검토, 관할 구청 사전협의, 현장 실측과 도면 대조, 정식 용역 순서다. 구청 협의에서 물을 것은 50% 산정, 호실 단독 신고와 복합 신고의 차이, 주차대수와 소방, 제외지역 적용이다.
 
 일정은 세 달로 나눴다. 2027년 1월에는 호실별 주거면적 조사와 구청 사전협의를 한다. 2월에는 계약하고 신고 접수를 목표로 한다. 3~4월에는 심의와 사용승인, 대장 변경을 목표로 한다. 신고기간은 2026년 12월 17일부터 2028년 6월 16일까지이고, 법 제6조의 심의·사용승인 절차를 밟는다. 이 일정은 자료 확보와 협의 결과에 따라 달라진다.
@@ -141,4 +149,4 @@ slug: yangseonghwa-ten-units-one-left-review
 
 한 줄로 남긴다. 10호 가운데 9호가 정리됐다는 사실은 이 건의 답이 아니다. 50%와 주차 2대를 관할 구청과 먼저 확인한다.
 
-![그림 8: 다음 순서, 사전검토와 구청 사전협의, 현장·도면, 정식 용역](assets/posts/yangseonghwa-ten-units-one-left-review/slide-08.jpg)
+![그림 12: 진행과 일정, 사전검토·구청 사전협의·현장 실측·정식 용역](assets/posts/yangseonghwa-ten-units-one-left-review/slide-12.jpg)

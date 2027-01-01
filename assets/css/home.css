@@ -278,7 +278,11 @@ img { max-width: 100%; height: auto; }
 .friend-head { display: flex; align-items: center; gap: 8px; }
 .friend-name { font-size: 22px; line-height: 1.35; letter-spacing: -.03em; }
 .friend-role { color: var(--accent); font-size: 15px; font-weight: 700; letter-spacing: -.01em; }
-.friend-line { margin-top: 7px; color: #2c3d49; font-size: 20px; line-height: 1.7; }
+.friend-facts { display: grid; gap: 8px; margin-top: 10px; padding-top: 11px; border-top: 1px solid var(--rule); }
+.friend-facts > div { display: grid; grid-template-columns: 60px minmax(0, 1fr); gap: 8px; align-items: start; }
+.friend-facts dt { padding-top: 3px; color: var(--accent); font-size: 14px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; }
+.friend-facts dd { color: #2c3d49; font-size: 17.5px; line-height: 1.62; }
+.friend-facts > div:last-child dd { color: var(--ink); font-weight: 650; }
 .friends-note { margin-top: 22px; color: var(--muted); font-size: 15px; line-height: 1.8; }
 
 /* ---- 소개: 숫자 ---- */
@@ -531,7 +535,10 @@ body.lightbox-open { overflow: hidden; }
   .friend-body { padding: 13px 14px 15px; }
   .friend-name { font-size: 21px; }
   .friend-role { font-size: 14.5px; }
-  .friend-line { margin-top: 5px; font-size: 18.5px; line-height: 1.65; }
+  .friend-facts { gap: 6px; margin-top: 8px; padding-top: 8px; }
+  .friend-facts > div { grid-template-columns: 52px minmax(0, 1fr); gap: 6px; }
+  .friend-facts dt { font-size: 13px; }
+  .friend-facts dd { font-size: 16px; line-height: 1.58; }
   .friends-note { font-size: 14.5px; }
 }
 

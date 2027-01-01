@@ -30,9 +30,11 @@ slug: yangseonghwa-multifamily-rooftop-75-review
 | 주차 / 내진 | 옥외 자주식 3대 / 내진설계 비적용(대장 표기) |
 | 위반 표기 | 옥상층 주거용 75㎡ (2023.10.25 등재) |
 
+![그림 2: 건물 개요, 다가구용 단독주택 지하 1층·지상 3층](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-02.jpg)
+
 건축주는 이전 소유자 때부터 경사지붕 안쪽을 막아 방 두 개로 썼다는 말을 들었다고 했다. 과거에 이행강제금을 낸 적이 있다는 설명도 함께 들었다고 했다. 물은 것은 두 가지다. 옥상 공간을 계속 쓸 수 있는지, 양성화 절차와 비용이 얼마인지였다.
 
-![그림 2: 건물 개요, 다가구용 단독주택 지하 1층·지상 3층](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-02.jpg)
+![그림 3: 의뢰 내용, 건축주가 물은 두 가지](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-03.jpg)
 
 ## 2. 층별 면적: 75㎡를 더하면 464.04㎡
 
@@ -49,15 +51,19 @@ slug: yangseonghwa-multifamily-rooftop-75-review
 | 옥상층 위반 | 주거 / 조립식패널(2023.10.25) | 75.00㎡ |
 | 가정 연면적 | 389.04 + 75.00 | 464.04㎡ |
 
+![그림 4: 층별 면적, 389.04 + 75.00 = 464.04㎡](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-04.jpg)
+
 기존 연면적 389.04㎡에 위반 75㎡를 더하면 464.04㎡다. 특별법이 정한 다가구주택 한도 660㎡의 70.31%이고, 195.96㎡가 남는다. 위반 면적 75㎡를 주거용으로 따로 잡으면 주거면적은 367.87㎡(79.27%)이고, 용적률은 약 187.59%가 된다. 기존 주거 비율은 75.28%였다.
 
 옥탑 계단실 12.24㎡가 기존 연면적에 들어가는지, 75㎡와 겹치는지는 더 봐야 한다. 별도로 산입하더라도 476.28㎡로 한도 안이다. 정확한 면적은 실측으로 맞춘다.
 
-![그림 3: 층별 면적, 389.04 + 75.00 = 464.04㎡와 660㎡ 한도의 70.31%](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-03.jpg)
+![그림 5: 한도와 비율, 660㎡의 70.31%와 주거 비율 79.27%](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-05.jpg)
 
 ## 3. 개정 시행령: 다가구 주거용 층수 4개 층
 
 개정 시행령은 2026년 11월 10일에 고쳐져 11월 12일부터 시행됐다(대통령령 제36817호). 다가구주택의 주거용 층수를 지하층을 뺀 3개 층 이하에서 4개 층 이하로 넓혔다. 주택용 바닥면적 합계도 660㎡ 이하에서 1,000㎡ 미만으로 바꿨다. 표 3은 개정 전후를 본 건에 맞춰 놓은 것이다.
+
+![그림 6: 개정 시행령, 다가구 주거용 층수 4개 층](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-06.jpg)
 
 | 구분 | 개정 전 | 개정 후 | 본 건 |
 | --- | --- | --- | --- |
@@ -70,7 +76,7 @@ slug: yangseonghwa-multifamily-rooftop-75-review
 
 국토교통부 업무처리 가이드(2026년 12월 16일) 21쪽 질의 13도 근거가 된다. 다가구주택 위에 무단 옥탑방을 지어 주거용 층수가 5개 층이 되더라도 양성화할 수 있다는 취지다. 특별법 제6조제1항제2호의 특례로 건축기준을 배제한다는 것이다. 다만 도로와 건축선에 관한 제44조·제46조·제47조 등은 따로 확인해야 하고, 특례 사용승인은 건축물대장에 구분해 적는다.
 
-![그림 4: 개정 시행령, 다가구 주거용 층수 4개 층과 국토교통부 가이드 질의 13](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-04.jpg)
+![그림 7: 개정 전후 비교와 국토교통부 가이드 질의 13](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-07.jpg)
 
 ## 4. 85㎡ 기준은 다세대의 기준이다
 
@@ -78,7 +84,7 @@ slug: yangseonghwa-multifamily-rooftop-75-review
 
 옥탑 계단실 12.24㎡는 건축면적 97.97㎡의 약 1/8이다. 무단증축 75㎡는 약 76.55%로, 단순 계단탑 제외 규정과 구분해야 한다. 승인 단면도와 실측으로 평균 층고, 바닥면적, 계단, 구조, 실사용을 대조해 다락인지 독립된 주거층인지 확정한다. 보고서는 현 상태 유지가 1차 검토 방향이라고 적었다.
 
-![그림 5: 85㎡ 기준은 다세대 기준, 계단실 12.24㎡와 위반 75㎡](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-05.jpg)
+![그림 8: 85㎡ 기준은 다세대 기준, 계단실 12.24㎡와 위반 75㎡](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-08.jpg)
 
 ## 5. 요건별 판정
 
@@ -96,7 +102,7 @@ slug: yangseonghwa-multifamily-rooftop-75-review
 
 보고서의 종합 판단은 양성화 가능성이 높고 승인요건을 더 확인해야 한다는 것이다. 최종 승인은 현장 실측, 안전성, 제외지역, 관할청 심의로 정해진다.
 
-![그림 6: 요건별 판정, 세 가지 충족과 더 확인할 것](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-06.jpg)
+![그림 9: 요건별 판정, 충족 3·조건부 2·확인 2](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-09.jpg)
 
 ## 6. 위반 이력, 과태료, 주차, 조례
 
@@ -104,11 +110,13 @@ slug: yangseonghwa-multifamily-rooftop-75-review
 
 과태료는 법 제9조에 따른다. 부과 이력이 없거나 추가 위반이 있으면 5회분을 낸다. 5회 미만 부과 이력이 있으면 이미 낸 금액을 뺀다. 부과·납부 횟수와 금액이 확인되지 않아 보고서는 금액을 확정하지 않았다. 과거 납부 이력은 건축주가 전 소유자에게 들은 말이라 공식 내역을 확인해야 한다.
 
+![그림 10: 위반 이력과 과태료, 2003년·2023년 등재와 법 제9조](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-10.jpg)
+
 주차는 대장에 3대다. 가구수 변동이 없는 증축이면 특별법 제7조로 추가 주차장 설치가 면제되는지 검토한다. 가구수가 늘면 이야기가 달라진다.
 
 성남시 조례 개정안(시의회 의안 제6443호)은 단독주택 범위를 330㎡로 넓히는 내용이다. 다만 이 건에 적용되는 다가구 660㎡와는 별개이고, 최종 공포된 조문은 확인하지 못했다.
 
-![그림 7: 위반 이력, 과태료, 주차, 조례](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-07.jpg)
+![그림 11: 주차 3대와 성남시 조례 개정안 330㎡](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-11.jpg)
 
 ## 7. 진행 절차와 일정
 
@@ -120,4 +128,4 @@ slug: yangseonghwa-multifamily-rooftop-75-review
 
 한 줄로 남긴다. 다가구주택의 옥상 75㎡는 개정 시행령 뒤에 4개 층으로 볼 수 있다. 다만 다락인지 주거층인지는 실측이 가른다.
 
-![그림 8: 진행 절차, 자료·협의·신고·사용승인](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-08.jpg)
+![그림 12: 진행 절차와 일정, 자료·협의·신고·사용승인](assets/posts/yangseonghwa-multifamily-rooftop-75-review/slide-12.jpg)
