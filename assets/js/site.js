@@ -51,7 +51,9 @@
       var target = document.querySelector('.filters') || document.getElementById('post-grid');
       if (!target) return;
       var top = target.getBoundingClientRect().top + window.pageYOffset - 96;
-      window.scrollTo({ top: top, behavior: 'smooth' });
+      // 움직임 줄이기를 켠 기기에서는 부드러운 스크롤 대신 바로 이동한다.
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
     });
   });
 
