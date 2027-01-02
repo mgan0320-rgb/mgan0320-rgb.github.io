@@ -6,7 +6,52 @@
   <atom:link href="https://mgan0320-rgb.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>AI가 78.8점 줬는데 왜 바로 쓰면 안 될까</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-01-cadfromimage-78/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-01-cadfromimage-78/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>한국어 다가구주택 평면도를 CADFromImage에 올렸더니 품질 78.8점, 오류 0건이 나왔습니다. 그런데 자동 스케일 ~18.2 mm/px는 보정 전 값이었습니다. 점수는 도구가 스스로 채점한 자동 감사입니다. 스케일 보정과 원본 오버레이 대조는 사람이 해야 합니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>건축사사무소 AI 셋 — 만드는 1, 검사하는 2, 결정하는 사람</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-02-ai-three-roles/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-02-ai-three-roles/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>소규모 건축사사무소가 사흘 동안 AI 셋을 썼습니다. Claude 하나가 만들고, Codex와 Gemini 둘이 읽기 전용으로 검사했습니다. 결정은 사람이 했고, 승인은 세 번이었습니다. 의견이 갈리면 법령 원문을 봤고, 풀지 못한 것은 미검증으로 남겼습니다. AI별 역할 분담과 건축 AI 지도 142개도 함께 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch1-02-ai-three-roles/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>AI에 도면·현장 자료 넣기 전, 보안·비식별 5단계</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-03-anonymize-5-steps/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-03-anonymize-5-steps/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>사무소 드라이브에서 링크를 아는 누구나 열 수 있던 문서 세 건의 공개를 잠그고 팀원 권한만 남겼습니다. 문서 안에 다른 시스템의 비밀번호가 적혀 있었습니다. AI에 도면과 현장 자료를 넣기 전에도 같은 차례가 필요합니다. 이름과 연락처를 가리고, 공개 범위를 먼저 정하고, 밖에 보여 줄 때 한 번 더 봅니다. 다섯 단계를 체크표로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch1-03-anonymize-5-steps/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>AI가 실제로 틀린 건축 사례 3가지</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-04-ai-mistakes-3/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-04-ai-mistakes-3/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>300제곱미터 대지가 토지이음만 보면 7층이지만, 지구단위계획까지 보면 5층 약 300%로 바뀝니다. 36×18m 오피스 도면은 벽을 외선과 내선 두 선으로 세어 길이 총합이 두 배가 나왔습니다. ChatGPT가 3ds Max로 만든 3D 모델은 파사드가 뒤집히고 벽이 빠졌습니다. 틀린 사례 세 가지와 그래서 정한 검증 규칙을 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch1-04-ai-mistakes-3/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>건축사의 AI 활용 체크리스트 10문항</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-05-checklist-10/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-05-checklist-10/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>1장 「시작과 원칙」에서 다룬 내용을 AI 활용 체크리스트 10문항으로 줄였습니다. AI에 넣기 전 2문항, 결과를 받은 뒤 6문항, 밖에 보여 줄 때와 마지막에 2문항입니다. 다음 2장 「기획·법규·규모검토」 예고와 「건축사를 위한 AI 활용 지침서」 구성도 함께 안내합니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch1-05-checklist-10/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
   <item>
     <title>아파트 발코니 확장 양성화 개정안, 아직 법이 아니다</title>
     <link>https://mgan0320-rgb.github.io/posts/special-act-balcony-extension-amendment-2027/</link>
@@ -496,51 +541,6 @@
     <category>건축물 정기점검</category>
     <description>모두가 함께 쓰는 옥상을 10층 집이 정원으로 쓰고 있었다. 문을 열어 주지 않아 드론을 띄웠다. 지붕과 조경이 보였다. 도면에는 없었다. 옥상은 불이 났을 때 대피하는 곳이라고 보고서에 적었다. 조경 무게를 견디는지는 확인할 수 없었다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-12/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #13] 10년 전에 단 샷시, 3년 전 점검은 통과했다 — 오늘의 기준으로 다시 본다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-13/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-13/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>교회 2층에 나중에 단 창이 있었다. 단 지 10년쯤 됐고 3년 전 점검에서는 아무 말이 없었다. 그래도 다시 보았다. 용적률에 맞지 않을 수 있었다. 관리자는 몰랐고 앞으로 신고하겠다고 했다. 그 말을 보고서에 적었다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-13/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #14] 지상조경이 15%를 넘으면 옥상조경은 지울 수 있다 — 26대의 4%는 2대</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-14/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-14/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>장애인주차 4대를 2대로 줄일 수 있을까. 옥상조경은 없애도 될까. 법에 적힌 숫자로 계산해 보았다. 26대의 4%는 1.04대, 그래서 2대다. 땅 위의 조경이 15%를 넘으면 옥상조경은 없어도 된다. 실제로 줄였는지는 기록에 없다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-14/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #15] 베란다·코아 슬라브를 빼달라는 소유주 — 기록은 요청으로 지워지지 않는다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-15/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-15/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>집주인이 사무실로 찾아왔다. 베란다와 코아 슬라브를 늘린 것을 보고서에서 빼 달라고 했다. 빼지 않았다. 대신 지금 주인은 몰랐다는 것을 비고에 적었다. 용적률은 바로잡자고 제안했다. 바로잡았는지는 기록에 없다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-15/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #16] 옥상조경을 지우고 지상조경으로 면적을 맞췄다 — 조경면적 정정신고</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-16/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-16/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>옥상에 있던 조경을 걷어 냈다. 그러면 그만큼 땅 위에 다시 만들어야 한다. 넓이가 바뀌었으니 관청에 바로잡는 신고도 해야 한다. 같은 건물에서 임대인이 세운 벽, 비를 막는 지붕, 물 새는 지하 벽도 나왔다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-16/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #17] 공공조경을 가린 지붕과 판매대 — 조경은 누구의 것인가</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-17/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-17/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>1층 조경 자리에 가림막과 지붕, 판매대가 있었다. 쉬는 자리에도 지붕이 있었다. 지붕을 보고서에서 빼 달라는 말이 나와 소장이 관리소장에게 전화했다. 지붕은 장사하려고 만든 것이 아니라는 관리자의 말을 함께 적었다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-17/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>

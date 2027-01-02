@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mgan0320-rgb.github.io/</loc><lastmod>2027-01-01</lastmod><priority>1.0</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/blog/</loc><lastmod>2027-01-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/about/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/contact/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/hanmunje/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/notion/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/inspection/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mgan0320-rgb.github.io/ai/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/</loc><lastmod>2027-01-02</lastmod><priority>1.0</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/blog/</loc><lastmod>2027-01-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/about/</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/contact/</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/hanmunje/</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/notion/</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/inspection/</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/ai/</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-01-cadfromimage-78/</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-02-ai-three-roles/</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-03-anonymize-5-steps/</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-04-ai-mistakes-3/</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mgan0320-rgb.github.io/posts/ai-guideline-ch1-05-checklist-10/</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mgan0320-rgb.github.io/posts/special-act-balcony-extension-amendment-2027/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mgan0320-rgb.github.io/posts/yangseonghwa-multifamily-rooftop-75-review/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mgan0320-rgb.github.io/posts/yangseonghwa-ten-units-one-left-review/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
