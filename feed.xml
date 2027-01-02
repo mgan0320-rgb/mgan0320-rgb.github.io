@@ -107,6 +107,60 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch2-06-foreign-tools-checklist-8/slide-01.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>이미지·PDF를 DXF로, 변환 도구가 하는 네 단계</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-01-image-pdf-to-dxf/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-01-image-pdf-to-dxf/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>CADFromImage는 평면도 이미지와 PDF를 AIA·NCS 레이어 DXF와 DWG로 바꿉니다. 처리 순서는 전처리, 의미 해석, 도면으로 묶기, 픽셀 자체 검수 네 단계입니다. 요금은 크레딧제로 도면당 1.32~3.00달러입니다. 받은 파일은 스케일 보정과 원본 오버레이 대조부터 시작합니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch3-01-image-pdf-to-dxf/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>스캔 도면과 PDF, 데스크톱 변환기 Scan2CAD가 하는 일</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-02-scan2cad-ocr/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-02-scan2cad-ocr/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>Scan2CAD는 이미지와 PDF 도면을 레이어·텍스트·객체·축척이 살아 있는 DXF/DWG로 바꾸는 데스크톱 프로그램입니다. OCR, 일괄 변환, Business 플랜의 Python API를 갖췄고 Pro는 월 89달러입니다. CADFromImage와 같은 평면도로 비교할 항목 일곱 가지를 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch3-02-scan2cad-ocr/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>AI가 CAD를 여는 세 도구, Claude·Datum·Assistant</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-03-ai-opens-cad/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-03-ai-opens-cad/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>클로드가 AutoCAD를 열어 2층 주택 엔티티 524개를 88.6초에 만들었다는 기록이 있습니다. Datum은 PDF 상세도를 읽어 치수 사슬을 검증하고 레이어·형상·해치 순서로 12분 만에 다시 그립니다. AutoCAD의 Autodesk Assistant는 기술 프리뷰입니다. 숫자는 제작자 보고이므로 도면은 사람이 대조합니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>도면 세트 만들기, Solvaix 6시트와 hyperseven MCP</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-04-drawing-set-mcp/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-04-drawing-set-mcp/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>Solvaix는 CAD 없이 2층 주택 도면 6시트 13,747객체를 DXF로 만들었다고 소개합니다. hyperseven-cad-mcp는 평면도 한 장이나 한 줄 요청으로 BIM·IFC·DWG·PDF 도면 세트를 만드는 MCP 서버입니다. 두 사례 모두 제작자 기록이라 시트·축척·레이어·정합성을 직접 대조해야 합니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch3-04-drawing-set-mcp/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>손스케치에서 도면까지, 되묻는 AI와 국내 사례</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-05-sketch-to-drawing/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-05-sketch-to-drawing/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>현장 손스케치를 올리고 벽체 두께 200mm를 넣으면 AI가 모호한 치수와 문·창을 질문으로 되묻습니다. 코덱스로 이 앱을 직접 만든 기록과, GPT로 평면도에서 CAD·스케치업까지 12분에 마친 특강 시연, Archicad 자동 실측 튜토리얼을 정리했습니다. 치수와 문·창 위치는 사람이 원본과 대조합니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch3-05-sketch-to-drawing/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>아이폰 LiDAR 현장 스캔, 3장 변환 도면 체크리스트 8단계</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-06-lidar-survey-checklist-8/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-06-lidar-survey-checklist-8/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>아이폰 LiDAR로 방을 스캔하면 사무소 PC에 현황 평면도 초안이 생깁니다. 레이저 실측과 비교하면 가로 -29mm, 세로 -10mm 차이였고 붙박이 주문 전에는 재실측이 필요합니다. 3장 여섯 편을 변환 도면을 받는 순서 8단계로 줄이고, 3장 여섯 편을 한 표로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch3-06-lidar-survey-checklist-8/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>아파트 발코니 확장 양성화 개정안, 아직 법이 아니다</title>
     <link>https://mgan0320-rgb.github.io/posts/special-act-balcony-extension-amendment-2027/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-act-balcony-extension-amendment-2027/</guid>
@@ -487,60 +541,6 @@
     <category>AI·자동화</category>
     <description>셋톡에 연결한 뒤 방에 있던 사람과 AI가 어떻게 응답하는지 지켜봤다. 링크를 공유하면 무슨 권한으로 방에 들어올 수 있는지도 궁금했다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/settok-deep-dive-pros-cons/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #01] 교육시설에 예식홀이? 신문기사 한 줄에서 시작된 용도변경 점검</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-01/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-01/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>신문기사 한 줄에서 시작된 일이다. 학교 건물에 예식홀이 있다고 했다. 서류에는 교육시설이다. 기사만 믿고 "불법"이라고 쓸 수는 없었다. 담당자에게 어떻게 물었고 보고서에 무엇을 적었는지 정리했다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-01/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #02] 한 세대만 빼고 전 세대 현관문이 도면과 달랐다 — 아파트 전실 확장</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-02/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-02/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>아파트 현관문이 도면보다 앞으로 나와 있었다. 한 집만 도면 그대로였다. 그 한 집 덕분에 나머지가 바뀌었다는 것을 알 수 있었다. 관리자의 말은 사실로 쓰지 않고 "주장함"으로 적었다. 단지 이름과 점검일, 보고서 결과는 기록에 없다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-02/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #03] 도면도 보고서도 없었다 — '확인불가'로 선등록한 2종시설물</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-03/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-03/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>도면이 없다. 지난 점검보고서도 없다. 점검 기한은 4월 30일이다. 도면 없이 할 수 있는 것부터 먼저 했다. 구청에서 받은 도면은 '내부용'이라 붙이지 않고 글로만 적었다. 끝까지 알 수 없는 것은 '확인불가'라고 썼다. 기한 안에 마쳤다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-03/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #04] 대장엔 내진설계, 구조도면엔 표기가 없었다 — 자문까지 간 세 가지 대조</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-04/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-04/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>건축물대장에는 지진에 견디게 설계했다고 적혀 있다. 구조도면에는 그 글자가 없다. 어느 쪽이 맞을까. 옛 법의 기준을 따져 보고 자문비를 내고 물어보았다. 대장 확인서를 붙여 정리했다. 구조계산서를 본 결과와 자문 서류는 기록에 없다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-04/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #05] 옥상조경 면적을 잴 도면이 없다 — 방수 후 복원을 청문으로 확인</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-05/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-05/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>옥상조경 넓이를 확인해야 한다. 그런데 도면이 없다. 옥상은 방수공사 중이다. 넓이를 짐작해서 적지 않았다. '확인불가'라고 쓰고, 공사가 끝나면 조경을 되돌려 놓겠다는 관리자의 말을 함께 적었다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-05/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #06] 누수 민원 뒤에 숨은 옥상조경 덮개 — 덮개 밑 면적은 '확인불가'</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-06/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-06/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>옥상조경 위에 덮개가 덮여 있다. 물이 샌다는 민원 때문에 덮었다고 관리자가 말했다. 왜 덮었는지는 들은 대로 적었다. 덮개 밑의 넓이는 볼 수 없으니 '확인불가'라고 적었다. 언제 덮었는지, 무엇으로 만들었는지는 기록에 없다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-06/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>

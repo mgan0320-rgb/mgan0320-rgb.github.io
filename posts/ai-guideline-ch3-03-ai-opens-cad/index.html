@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI가 CAD를 여는 세 도구, Claude·Datum·Assistant | 미지안 건축사사무소</title>
+<meta name="description" content="클로드가 AutoCAD를 열어 2층 주택 엔티티 524개를 88.6초에 만들었다는 기록이 있습니다. Datum은 PDF 상세도를 읽어 치수..." />
+<link rel="canonical" href="https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-03-ai-opens-cad/" />
+<meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
+<meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
+<meta name="theme-color" content="#0a2547" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="미지안 건축사사무소" />
+<meta property="og:title" content="AI가 CAD를 여는 세 도구, Claude·Datum·Assistant | 미지안 건축사사무소" />
+<meta property="og:description" content="클로드가 AutoCAD를 열어 2층 주택 엔티티 524개를 88.6초에 만들었다는 기록이 있습니다. Datum은 PDF 상세도를 읽어 치수..." />
+<meta property="og:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-01.jpg" />
+<meta property="og:url" content="https://mgan0320-rgb.github.io/posts/ai-guideline-ch3-03-ai-opens-cad/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AI가 CAD를 여는 세 도구, Claude·Datum·Assistant | 미지안 건축사사무소" />
+<meta name="twitter:description" content="클로드가 AutoCAD를 열어 2층 주택 엔티티 524개를 88.6초에 만들었다는 기록이 있습니다. Datum은 PDF 상세도를 읽어 치수..." />
+<meta name="twitter:image" content="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-01.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ArchitecturalFirm","@id":"https://mgan0320-rgb.github.io/#organization","name":"미지안 건축사사무소","alternateName":"MIGIAN Architects","url":"https://mgan0320-rgb.github.io/","logo":"https://mgan0320-rgb.github.io/assets/favicon.svg","image":"https://mgan0320-rgb.github.io/assets/og-default.png","description":"미지안 건축사사무소 · 건축물 정기점검, 위반건축물 양성화, 해체·석면, 설계 VE 실무 사례와 무료 진단 안내.","telephone":"070-8211-0324","email":"mabc0320@gmail.com","address":{"@type":"PostalAddress","streetAddress":"탄천상로 164, A동 4층 457호","addressLocality":"성남시 분당구","addressRegion":"경기도","addressCountry":"KR"},"founder":{"@type":"Person","name":"서재원","jobTitle":"건축사"},"foundingDate":"2020-03-18","areaServed":{"@type":"Country","name":"대한민국"},"knowsAbout":["위반건축물 양성화","건축물 정기점검","해체·석면","설계·실무","AI·자동화","학술·연구 아카이브"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"미지안 건축사사무소 서비스","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"위반건축물 양성화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"건축물 정기점검"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"해체·석면"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"설계·실무"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI·자동화"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"학술·연구 아카이브"}}]}}</script>
+<link rel="alternate" type="application/rss+xml" title="미지안 건축사사무소 새 글" href="https://mgan0320-rgb.github.io/feed.xml" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="/assets/css/home.css?v=2af3cf685c" />
+</head>
+<body>
+<a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
+
+<header class="site-head is-solid" id="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="/" aria-label="미지안 건축사사무소 홈">
+      <img class="brand-mark" src="/assets/field/brand-mark.svg" width="38" height="38" alt="" />
+      <span class="brand-txt"><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span>
+    </a>
+    <nav class="head-nav" aria-label="주 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/" aria-current="page">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-search" href="/blog/#find-record" aria-label="기록 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.6 15.6 21 21"/></svg><span>검색</span></a>
+      <a class="btn btn-orange head-btn" href="/contact/">문의하기</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="메뉴">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menu-panel">
+    <nav aria-label="모바일 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+      <a href="/contact/">문의하기</a>
+    </nav>
+    <p class="menu-contact">
+      <a href="tel:070-8211-0324">070-8211-0324</a>
+      <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a>
+    </p>
+  </div>
+</header>
+
+<main class="post-main">
+  <article class="post-article">
+    <header class="post-head"><div class="shell">
+      <a class="back-link" href="/ai/"><span aria-hidden="true">&larr;</span> AI 글 차례</a>
+      <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2027-01-02">2027. 1. 2.</time></p>
+      <h1 class="post-title">AI가 CAD를 여는 세 도구, Claude·Datum·Assistant</h1>
+      <p class="post-summary">클로드가 AutoCAD를 열어 2층 주택 엔티티 524개를 88.6초에 만들었다는 기록이 있습니다. Datum은 PDF 상세도를 읽어 치수 사슬을 검증하고 레이어·형상·해치 순서로 12분 만에 다시 그립니다. AutoCAD의 Autodesk Assistant는 기술 프리뷰입니다. 숫자는 제작자 보고이므로 도면은 사람이 대조합니다.</p>
+      <p class="post-meta"><span>약 6분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-nos"><span>전체 <b>#444</b></span><span class="sep" aria-hidden="true">·</span><span>AI·자동화 <b>#209</b></span><span class="sep" aria-hidden="true">·</span><span>건축사 AI 지침서 <b>#4</b></span></p>
+    </div></header>
+
+    <div class="post-wrap">
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. AI가 CAD에 닿는 네 가지 자리</a></li><li><a href="#sec2">2. 클로드가 AutoCAD를 열면: 88.6초, 524개 엔티티</a></li><li><a href="#sec3">3. Datum: PDF 상세도를 다시 그리는 순서</a></li><li><a href="#sec4">4. 코덱스로 사진 한 장을 단면도로</a></li><li><a href="#sec5">5. Datum의 새 이름, Dorcad</a></li><li><a href="#sec6">6. AutoCAD Autodesk Assistant: 도면 표준 검사</a></li><li><a href="#sec7">7. 도구(파랑)가 하는 일과 사람(주황)이 하는 일</a></li><li><a href="#sec8">8. 정리</a></li></ol></nav>
+      <div class="post-body">
+        <p>클로드 코드에게 AutoCAD 안에서 상세도를 다시 그려 달라고 합니다. 기준은 PDF 한 장입니다. 클로드는 먼저 종이에 적힌 치수를 읽어 목록으로 적습니다. 그리고 치수 사슬이 더해 맞는지 확인합니다. 그다음 레이어와 스타일, 형상, 해치, 치수, 주석 순서로 CAD 안에 직접 그립니다. 공개 영상에서 이 작업은 약 12분 걸렸습니다.</p>
+<p>AI가 CAD에 닿는 방법은 하나가 아닙니다. CAD 프로그램을 직접 조작하는 방법이 있습니다. MCP 커넥터로 CAD 객체를 다루는 방법도 있습니다. CAD 안에 들어온 AI 비서를 쓰는 방법도 있습니다. 이 글은 세 방법의 공개 사례와 숫자를 정리합니다.</p>
+<blockquote><p>근거 안내. 이 글은 「건축사를 위한 AI 활용 지침서」 3장 「도면·CAD·현장실측」의 셋째 편입니다. 공개 영상 설명과 스레드 기록, 도구 공식 사이트 안내를 바탕으로 썼습니다. 수치와 기능은 공식 안내를 확인해야 합니다.</p></blockquote>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-01.jpg" alt="그림 1: AI가 CAD를 여는 세 도구, Claude·Datum·Assistant. 건축사를 위한 AI 활용 지침서 3장 ③" loading="lazy" decoding="async" /></button><figcaption>그림 1: AI가 CAD를 여는 세 도구, Claude·Datum·Assistant. 건축사를 위한 AI 활용 지침서 3장 ③</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-02.jpg" alt="그림 2: 도입 장면: PDF 상세도 한 장을 읽어 치수 목록을 적고, 치수 사슬을 더해 확인한 뒤 AutoCAD에 직접 그림" loading="lazy" decoding="async" /></button><figcaption>그림 2: 도입 장면: PDF 상세도 한 장을 읽어 치수 목록을 적고, 치수 사슬을 더해 확인한 뒤 AutoCAD에 직접 그림</figcaption></figure>
+<h2 id="sec1">1. AI가 CAD에 닿는 네 가지 자리</h2>
+<p>표 1. AI가 CAD에 닿는 네 가지 자리</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>방식</th><th>도구</th><th>무엇을 하나</th></tr></thead><tbody><tr><td>CAD 직접 조작</td><td>클로드 + AutoCAD</td><td>명령으로 평면·정면도·주석·문·창 명세를 생성</td></tr><tr><td>MCP 커넥터</td><td>Datum + 클로드 코드·코덱스</td><td>PDF·사진을 읽어 네이티브 AutoCAD·Revit 도면으로 다시 그림</td></tr><tr><td>CAD 안의 AI 비서</td><td>AutoCAD Autodesk Assistant</td><td>도면 표준 검사, 비준수 항목 표와 CSV 보고</td></tr><tr><td>첫 스킬 만들기</td><td>클로드 데스크톱 + AutoCAD</td><td>독립기초 설계에서 PDF 계산서와 CAD 작도까지</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-03.jpg" alt="그림 3: AI가 CAD에 닿는 네 가지 자리: 직접 조작, Datum MCP 커넥터, Autodesk Assistant, 클로드 데스크톱의 첫 스킬" loading="lazy" decoding="async" /></button><figcaption>그림 3: AI가 CAD에 닿는 네 가지 자리: 직접 조작, Datum MCP 커넥터, Autodesk Assistant, 클로드 데스크톱의 첫 스킬</figcaption></figure>
+<p>네 가지는 AI가 CAD에 닿는 방법이 다릅니다. 첫째는 AI가 CAD 프로그램을 직접 열어 명령을 넣는 방식입니다. 둘째는 MCP 커넥터를 통해 CAD 안의 객체를 다루는 방식입니다. 셋째는 CAD 회사가 자기 프로그램 안에 AI 비서를 넣는 방식입니다. 넷째는 클로드 데스크톱에 첫 스킬을 만들어 붙이는 방식입니다.</p>
+<p>클로드 데스크톱에 AutoCAD를 연결해 독립기초 설계 스킬을 만드는 튜토리얼도 있습니다. 설계를 마치면 PDF 계산서와 CAD 작도를 함께 내는 과정입니다. 이 튜토리얼은 SET 프레임워크를 함께 소개합니다.</p>
+<h2 id="sec2">2. 클로드가 AutoCAD를 열면: 88.6초, 524개 엔티티</h2>
+<p>클로드가 AutoCAD를 직접 열어 2층 주택의 공사도면을 만들었다는 공개 기록이 있습니다. 결과물은 524개 엔티티입니다. 두 개 층의 평면과 정면도, 표제란, 시공 주석, 문·창 명세가 들어 있습니다. 시간은 88.6초였습니다.</p>
+<p>다만 기록에도 단서가 붙어 있습니다. 수치와 시간은 클로드가 스스로 보고한 값이라는 것입니다. 그리고 건축법 코드 대조는 하지 않았습니다. 빠르게 그려졌다는 것과 규정에 맞게 그려졌다는 것은 다른 문제입니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-04.jpg" alt="그림 4: 88.6초에 524개 엔티티: 2개 층 평면, 정면도, 표제란, 시공 주석, 문·창 명세" loading="lazy" decoding="async" /></button><figcaption>그림 4: 88.6초에 524개 엔티티: 2개 층 평면, 정면도, 표제란, 시공 주석, 문·창 명세</figcaption></figure>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-05.jpg" alt="그림 5: 자체 보고와 코드 대조: 수치·시간은 클로드 스스로 보고, 건축법 코드 대조는 하지 않음" loading="lazy" decoding="async" /></button><figcaption>그림 5: 자체 보고와 코드 대조: 수치·시간은 클로드 스스로 보고, 건축법 코드 대조는 하지 않음</figcaption></figure>
+<h2 id="sec3">3. Datum: PDF 상세도를 다시 그리는 순서</h2>
+<p>Datum은 클로드 코드와 코덱스가 AutoCAD와 Revit 안에서 직접 도면을 그리게 하는 MCP 커넥터입니다. 공개 영상에서 클로드 코드는 기초 상세도 PDF 한 장을 받아 네이티브 AutoCAD 상세도로 다시 그렸습니다.</p>
+<p>PDF에는 기초 평면, 단면 두 개, 앵커볼트 상세, 일람표, 작은 글씨 노트가 들어 있었습니다. 클로드가 먼저 한 일은 그리기가 아니었습니다. 시트를 읽고 요소와 치수를 모두 적은 브리프를 만들었습니다. 그다음 치수 사슬이 더해 맞는지 확인했습니다.</p>
+<p>그리고 네 번에 나눠 그립니다. 레이어와 스타일을 먼저 잡고, 형상을 그리고, 해치와 치수, 노트를 붙입니다. 한 시트 안에서 1:24 배율로 그렸습니다. 패스마다 도면을 출력해 PDF와 비교하고 다른 곳을 고쳤습니다. 영상 설명은 이 전체 작업이 약 12분 걸렸다고 말합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-06.jpg" alt="그림 6: Datum이 PDF 상세도를 다시 그리는 순서: 브리프 작성 → 치수 사슬 검증 → 레이어·스타일 → 형상 → 해치·치수·노트" loading="lazy" decoding="async" /></button><figcaption>그림 6: Datum이 PDF 상세도를 다시 그리는 순서: 브리프 작성 → 치수 사슬 검증 → 레이어·스타일 → 형상 → 해치·치수·노트</figcaption></figure>
+<p>눈에 띄는 대목이 있습니다. PDF에 든 앵커볼트 상세는 도면 축척이 실제와 달랐습니다. 그래서 두 배 크기로 그리고, 치수에는 실제 값을 적었습니다. 도형을 따라 그리는 대신 적힌 숫자에서 도형을 만들었다는 뜻입니다. 레이어는 AIA 표준을 따랐고, 구조는 A 대신 S를 썼습니다. 치수 스타일은 실제 AutoCAD 스타일이고 글꼴도 원본과 맞췄습니다. 클로드는 끝에 바뀐 곳과 PDF와 다른 점을 보고했습니다.</p>
+<p>영상 설명에 따르면 PDF를 AutoCAD로 그대로 내보내면 치수가 깨지고 글자가 뒤틀리고 레이어도 남지 않습니다. 윤곽을 따라 그리는 방식은 거친 선만 남습니다. Datum은 읽고 이해한 뒤 다시 그리는 쪽을 택합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-07.jpg" alt="그림 7: 적힌 숫자에서 도형을 만든다: 치수 사슬 검증, 축척이 다른 앵커볼트 상세는 두 배로 그리고 치수는 실제 값, 패스마다 PDF와 비교" loading="lazy" decoding="async" /></button><figcaption>그림 7: 적힌 숫자에서 도형을 만든다: 치수 사슬 검증, 축척이 다른 앵커볼트 상세는 두 배로 그리고 치수는 실제 값, 패스마다 PDF와 비교</figcaption></figure>
+<h2 id="sec4">4. 코덱스로 사진 한 장을 단면도로</h2>
+<p>Datum은 코덱스로도 씁니다. 공개 시연에서는 건물 단면 사진 한 장이 AutoCAD 네이티브 단면도로 바뀌었습니다. 레이어와 해치, 라벨이 함께 들어갔습니다. 영상 설명은 같은 방식의 시험에서 코덱스도 잘했다고 전합니다.</p>
+<p>지원 버전은 AutoCAD와 Revit의 최근 여러 버전입니다. 정확한 지원 범위는 공식 안내를 확인해야 합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-08.jpg" alt="그림 8: 코덱스로 사진 한 장을 단면도로: 레이어·해치·라벨이 있는 네이티브 AutoCAD 단면도, AutoCAD·Revit 최근 여러 버전" loading="lazy" decoding="async" /></button><figcaption>그림 8: 코덱스로 사진 한 장을 단면도로: 레이어·해치·라벨이 있는 네이티브 AutoCAD 단면도, AutoCAD·Revit 최근 여러 버전</figcaption></figure>
+<h2 id="sec5">5. Datum의 새 이름, Dorcad</h2>
+<p>도구의 공식 사이트는 지금 이 커넥터를 Dorcad라는 이름으로 소개합니다. 안내에는 AutoCAD 도구 82개, Revit 도구 68개, 작도 스킬 27개가 적혀 있습니다. 모든 동작이 내 PC 안에서 돈다고 말합니다.</p>
+<p>연결 방법은 세 단계입니다. Autodesk App Store에서 설치하고, AI 앱과 연결하고, 파일에 대해 묻습니다. 연결 대상은 클로드 데스크톱과 챗GPT 앱, 커서, 클로드 코드입니다. AI 구독은 포함하지 않아 내 AI 계정을 씁니다. 브라우저의 웹 앱이 아니라 데스크톱 앱에서만 PC의 CAD에 닿는다고 안내합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-09.jpg" alt="그림 9: Dorcad(새 이름): AutoCAD 도구 82개·Revit 도구 68개·작도 스킬 27개, 100% 내 PC에서 실행, 데스크톱 앱만 연결" loading="lazy" decoding="async" /></button><figcaption>그림 9: Dorcad(새 이름): AutoCAD 도구 82개·Revit 도구 68개·작도 스킬 27개, 100% 내 PC에서 실행, 데스크톱 앱만 연결</figcaption></figure>
+<p>요금은 Dorcad-DWG와 Dorcad-Revit 모두 한 번 결제에 149달러입니다. 각각 2주 무료 체험이 붙습니다. 다만 공식 사이트는 지금 Autodesk App Store 심사 중이라고 적고 있습니다. 승인 뒤 설치할 수 있다는 뜻입니다. 출시 여부와 요금은 공식 안내를 확인해야 합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-10.jpg" alt="그림 10: Dorcad 가격과 상태: Dorcad-DWG $149 한 번 결제, Dorcad-Revit $149 한 번 결제, 2주 무료 체험, Autodesk App Store 심사 중" loading="lazy" decoding="async" /></button><figcaption>그림 10: Dorcad 가격과 상태: Dorcad-DWG $149 한 번 결제, Dorcad-Revit $149 한 번 결제, 2주 무료 체험, Autodesk App Store 심사 중</figcaption></figure>
+<h2 id="sec6">6. AutoCAD Autodesk Assistant: 도면 표준 검사</h2>
+<p>AutoCAD에는 Autodesk Assistant라는 기술 프리뷰가 있습니다. MCP로 도면의 맥락과 의도를 읽습니다. 레이어 색과 속성 같은 CAD 표준을 검사하고, 비준수 항목 표와 CSV 보고를 자동으로 만듭니다.</p>
+<p>기술 프리뷰는 정식 기능 전에 공개하는 시험판입니다. 정식 출시 여부와 가격, 한국어 대응은 공식 안내를 확인해야 합니다. 한 가지 더 있습니다. Autodesk의 공식 AutoCAD MCP 서버는 Autodesk Assistant 전용입니다. 클로드나 챗GPT에서는 직접 쓰지 못한다고 커넥터 가이드가 적습니다. AI에게 AutoCAD를 붙이려면 별도 커넥터가 필요합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-11.jpg" alt="그림 11: AutoCAD Autodesk Assistant(기술 프리뷰): 도면 맥락을 읽어 CAD 표준 검사와 비준수 항목 표·CSV 보고 생성" loading="lazy" decoding="async" /></button><figcaption>그림 11: AutoCAD Autodesk Assistant(기술 프리뷰): 도면 맥락을 읽어 CAD 표준 검사와 비준수 항목 표·CSV 보고 생성</figcaption></figure>
+<h2 id="sec7">7. 도구(파랑)가 하는 일과 사람(주황)이 하는 일</h2>
+<p>표 2. 도구(파랑)가 하는 일과 사람(주황)이 하는 일</p>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>AI·도구(파랑)가 하는 일</th><th>사람(주황)이 하는 일</th></tr></thead><tbody><tr><td>PDF·사진을 읽어 요소와 치수 브리프를 만듦</td><td>원본 PDF와 시트 구성을 확인</td></tr><tr><td>치수 사슬을 더해 맞는지 검사</td><td>기준 치수와 축척을 정하고 원본과 대조</td></tr><tr><td>레이어·형상·해치·치수·노트를 순서대로 작도</td><td>레이어 이름과 치수 스타일이 사무소 기준인지 확인</td></tr><tr><td>CAD 표준 검사와 비준수 보고를 만듦</td><td>건축법·구조 기준 대조와 최종 판단</td></tr></tbody></table></div>
+<p>영상의 수치는 제작자의 발표입니다. 12분, 88.6초, 524개 엔티티는 모두 제작자 보고입니다. 상세도 한 장을 Dorcad로 다시 그려 레이어, 치수, 해치를 원본과 대조하는 일은 다음 과제로 남아 있습니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch3-03-ai-opens-cad/slide-12.jpg" alt="그림 12: 도구(파랑)와 사람(주황)이 나누는 일: 읽기·치수 사슬 검사·작도는 도구, 기준 확인·법규 대조·최종 판단은 사람" loading="lazy" decoding="async" /></button><figcaption>그림 12: 도구(파랑)와 사람(주황)이 나누는 일: 읽기·치수 사슬 검사·작도는 도구, 기준 확인·법규 대조·최종 판단은 사람</figcaption></figure>
+<h2 id="sec8">8. 정리</h2>
+<p>AI는 이제 CAD 파일을 읽고 그 안에 직접 그립니다. 치수 사슬을 먼저 검증하고 레이어와 스타일을 먼저 잡는 방식은 사람이 도면을 그리는 순서와 닮았습니다. 다만 작업 시간과 코드 대조 여부는 제작자의 말과 기록을 나눠 읽어야 합니다.</p>
+<p>다음 편에서는 도면 세트를 통째로 만드는 사례를 봅니다. Solvaix의 6시트와 hyperseven-cad-mcp입니다.</p>
+      </div>
+      <p><a class="ghost" href="/ai/">AI 글 차례 보기 <span aria-hidden="true">&rarr;</span></a></p>
+      <nav class="post-nav" aria-label="다른 글">
+        <a class="postnav-item is-prev" href="/posts/ai-guideline-ch3-02-scan2cad-ocr/"><span class="postnav-arrow" aria-hidden="true">&larr;</span><span class="postnav-text"><span class="postnav-label">이전 글</span><span class="postnav-title">스캔 도면과 PDF, 데스크톱 변환기 Scan2CAD가 하는 일</span></span></a>
+        <a class="postnav-item is-next" href="/posts/ai-guideline-ch3-04-drawing-set-mcp/"><span class="postnav-text"><span class="postnav-label">다음 글</span><span class="postnav-title">도면 세트 만들기, Solvaix 6시트와 hyperseven MCP</span></span><span class="postnav-arrow" aria-hidden="true">&rarr;</span></a>
+      </nav>
+      <div class="post-tags"><span class="tag">#건축사를 위한 AI 활용 지침서</span><span class="tag">#건축사 AI</span><span class="tag">#Claude Code</span><span class="tag">#Datum for AutoCAD</span><span class="tag">#Dorcad</span><span class="tag">#AutoCAD</span><span class="tag">#Autodesk Assistant</span><span class="tag">#MCP</span><span class="tag">#치수 체인</span><span class="tag">#도면 자동화</span><span class="tag">#건축AI 도구</span></div>
+      <section class="post-react" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-guideline-ch3-03-ai-opens-cad" data-title="AI가 CAD를 여는 세 도구, Claude·Datum·Assistant">
+  <div class="post-react-inner">
+    <span class="post-react-views" aria-live="polite">
+      <span class="post-react-ico" aria-hidden="true">&#128065;</span>
+      <span class="post-react-num" data-role="views">0</span>
+      <span class="post-react-lbl">읽음</span>
+    </span>
+    <button class="post-react-heart" type="button" data-role="heart" aria-pressed="false">
+      <span class="post-react-ico" aria-hidden="true">&#10084;&#65039;</span>
+      <span class="post-react-lbl">좋아요</span>
+      <span class="post-react-num" data-role="hearts">0</span>
+    </button>
+  </div>
+</section>
+      <section class="post-comments" data-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec" data-slug="ai-guideline-ch3-03-ai-opens-cad" data-title="AI가 CAD를 여는 세 도구, Claude·Datum·Assistant">
+  <div class="post-comments-head">
+    <h2 class="post-comments-title">댓글 <span class="post-comments-count" data-role="count">0</span></h2>
+    <p class="post-comments-note">이름을 비워 두면 익명으로 남습니다. 글과 관련된 이야기를 남겨 주세요.</p>
+  </div>
+  <form class="comment-form" data-role="form" autocomplete="off">
+    <div class="comment-field">
+      <label class="comment-label" for="comment-author-ai-guideline-ch3-03-ai-opens-cad">이름 <span>선택</span></label>
+      <input class="comment-input" id="comment-author-ai-guideline-ch3-03-ai-opens-cad" type="text" maxlength="30" placeholder="익명" data-role="author" />
+    </div>
+    <div class="comment-field">
+      <label class="comment-label" for="comment-body-ai-guideline-ch3-03-ai-opens-cad">댓글</label>
+      <textarea class="comment-input comment-textarea" id="comment-body-ai-guideline-ch3-03-ai-opens-cad" rows="3" maxlength="1000" placeholder="댓글을 남겨 주세요 (1,000자까지)" data-role="content" required></textarea>
+    </div>
+    <div class="comment-form-foot">
+      <span class="comment-msg" data-role="message" role="status"></span>
+      <button class="comment-submit" type="submit" data-role="submit">등록</button>
+    </div>
+  </form>
+  <ol class="comment-list" data-role="list"></ol>
+  <p class="comment-empty" data-role="empty">아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+</section>
+      <p class="disclaimer">
+        이 글은 2027. 1. 2. 기준으로 정리한 기록입니다. 본문에서 안내한 외부 링크·자료는 해당 기관의 최신 안내를 함께 확인해 주세요.
+      </p>
+      <section class="ebook-cta" aria-labelledby="ebook-cta-title" data-analytics-api="https://script.google.com/macros/s/AKfycbwRKzUuE5sNax-oNYPv0hBkZxpwt5H_dAfH4GJberMAfh_AMcUUxgr0klE0w_OW4I67QQ/exec"><div class="shell">
+  <div class="ebook-card">
+    <p class="rubric"><span class="dot"></span>부크크 출간 준비 중</p>
+    <h2 id="ebook-cta-title">📚 미지안 AI 실무 전자책 5권 시리즈</h2>
+    <p class="ebook-lead">건축 실무에 AI를 붙여 온 기록을 권별로 묶었습니다. 지금은 부크크 출간 준비(심사 대기) 중이며, <strong>출간 소식과 새 실무 사례는 아래 뉴스레터로 가장 먼저 보내드립니다.</strong></p>
+    <ol class="ebook-list"><li><span class="ebook-no">총론</span><span class="ebook-name">건축사 AI 에이전트 협업의 기술</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">1권</span><span class="ebook-name">건축물 정기점검 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">2권</span><span class="ebook-name">건축물 해체공사 × AI 실무</span><span class="ebook-price">14,900원 예정</span></li><li><span class="ebook-no">3권</span><span class="ebook-name">건축사를 위한 클로드 업무 자동화</span><span class="ebook-price">12,900원 예정</span></li><li><span class="ebook-no">4권</span><span class="ebook-name">건축사를 위한 피클 업무 자동화 실무</span><span class="ebook-price">14,900원 예정</span></li></ol>
+    <div class="ebook-actions">
+      <a class="ebook-btn is-primary" href="#subscribe" data-ebook-subscribe data-cta-slug="ebook-cta-newsletter">출간 알림 뉴스레터 구독</a>
+      <a class="ebook-btn" href="/contact/" data-ebook-contact data-cta-slug="ebook-cta-contact">강의·컨설팅 문의</a>
+    </div>
+    <p class="ebook-note">정가와 출간 일정은 부크크 심사 결과에 따라 달라질 수 있습니다.</p>
+  </div>
+</div></section>
+    </div>
+  </article>
+</main>
+<script>try{localStorage.setItem('mijian_interest_cat',"AI·자동화");}catch(_){}</script>
+<script src="/assets/js/site.js?v=6b18a2091a" defer></script>
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title" data-bg="#0f2d52"><div class="wrap subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="eyebrow eyebrow--light">NEWSLETTER · 새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다. 새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box cta-panel">
+    <form class="subscribe-form sub-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+  
+  <div class="sub-row subscribe-row">
+    <label class="sr" for="subscribe-email">이메일 주소</label>
+    <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+    <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="btn btn-orange" type="submit">구독하기</button>
+  </div>
+  <label class="sub-agree subscribe-agree">
+    <input name="agree" type="checkbox" required />
+    <span>개인정보 수집·이용에 동의합니다. 이메일 주소는 새 글 안내에만 씁니다.</span>
+  </label>
+  <p class="sub-msg subscribe-msg" role="status" aria-live="polite"></p>
+  <p class="sub-note">언제든 메일 하단 링크로 구독을 해지하실 수 있습니다. <a href="/feed.xml">RSS로 구독하기</a></p>
+</form>
+  </div>
+</div></section><script src="/assets/js/subscribe.js?v=1dc0097603" defer></script><footer class="site-foot">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <img src="/assets/field/brand-mark.svg" width="40" height="40" alt="" />
+      <div>
+        <p class="foot-mark">미지안 건축사사무소</p>
+        <p class="foot-en">MIGIAN Architects</p>
+        <p class="foot-tag">현장에서 만난 문제와 판단을 기록합니다.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="바닥글 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+      <a href="/contact/">문의</a>
+    </nav>
+    <dl class="foot-info">
+      <div><dt>대표</dt><dd>서재원 건축사</dd></div>
+      <div><dt>주소</dt><dd>경기도 성남시 분당구 탄천상로 164, A동 4층 457호</dd></div>
+      <div><dt>전화</dt><dd><a href="tel:070-8211-0324">070-8211-0324</a></dd></div>
+      <div><dt>메일</dt><dd><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></dd></div>
+    </dl>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>&copy; 2027 미지안 건축사사무소 MIGIAN Architects</p>
+    <p class="foot-links"><a href="/inspection/">건축물 정기점검 차례</a><span aria-hidden="true">·</span><a href="/ai/">건축 AI 차례</a><span aria-hidden="true">·</span><a href="/notion/">노션 33편 차례</a><span aria-hidden="true">·</span><a href="/hanmunje/">한문제 7종</a><span aria-hidden="true">·</span><a href="/admin/">관리자</a></p>
+  </div>
+</footer>
+<script src="/assets/js/ui.js?v=1e98c877ad" defer></script>
+</body></html>
