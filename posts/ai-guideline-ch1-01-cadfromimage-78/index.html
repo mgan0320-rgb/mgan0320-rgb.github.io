@@ -73,16 +73,16 @@
       <p class="rubric"><span class="dot"></span>AI·자동화<span class="slash">/</span><time datetime="2027-01-02">2027. 1. 2.</time></p>
       <h1 class="post-title">AI가 78.8점 줬는데 왜 바로 쓰면 안 될까</h1>
       <p class="post-summary">한국어 다가구주택 평면도를 CADFromImage에 올렸더니 품질 78.8점, 오류 0건이 나왔습니다. 그런데 자동 스케일 ~18.2 mm/px는 보정 전 값이었습니다. 점수는 도구가 스스로 채점한 자동 감사입니다. 스케일 보정과 원본 오버레이 대조는 사람이 해야 합니다.</p>
-      <p class="post-meta"><span>약 5분</span><span>미지안 건축사사무소</span></p>
+      <p class="post-meta"><span>약 4분</span><span>미지안 건축사사무소</span></p>
       <p class="post-nos"><span>전체 <b>#445</b></span><span class="sep" aria-hidden="true">·</span><span>AI·자동화 <b>#210</b></span><span class="sep" aria-hidden="true">·</span><span>건축사 AI 지침서 <b>#5</b></span></p>
     </div></header>
 
     <div class="post-wrap">
-      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 무엇을 열었나</a></li><li><a href="#sec2">2. 결과 화면에 뜬 숫자</a></li><li><a href="#sec3">3. 점수 0 오류가 가장 조심할 숫자입니다</a></li><li><a href="#sec4">4. 자동 스케일은 보정 전 값입니다</a></li><li><a href="#sec5">5. 아직 확인하지 못한 것</a></li><li><a href="#sec6">6. 왜 직접 써 보게 됐나</a></li><li><a href="#sec7">7. 지금 말할 수 있는 것</a></li></ol></nav>
+      <nav class="post-toc" aria-label="이 글의 목차"><p>이 글의 목차</p><ol><li><a href="#sec1">1. 무엇을 열었나</a></li><li><a href="#sec2">2. 결과 화면에 뜬 숫자</a></li><li><a href="#sec3">3. 점수 0 오류가 가장 조심할 숫자입니다</a></li><li><a href="#sec4">4. 자동 스케일은 보정 전 값입니다</a></li><li><a href="#sec5">5. 다음에 확인할 순서</a></li><li><a href="#sec6">6. 왜 직접 써 보게 됐나</a></li><li><a href="#sec7">7. 지금 말할 수 있는 것</a></li></ol></nav>
       <div class="post-body">
         <p>평면도 한 장을 올립니다. 한국어로 방 이름이 적힌 다가구주택 201·202호 평면도입니다. 몇 분 뒤 화면에 점수가 뜹니다. 78.8점, 오류 0건입니다.</p>
 <p>점수만 보면 합격입니다. 그런데 화면에는 내보내기 전에 해야 할 일이 하나 적혀 있었습니다. 자동으로 잡힌 스케일이 보정되지 않은 값이었습니다. 이 글은 그 화면 앞에서 정한 순서입니다. AI에게 어디까지 맡기고, 어디서 제가 원본을 여는지 적었습니다.</p>
-<blockquote><p>근거 안내. 이 글은 「건축사를 위한 AI 활용 지침서」 1장 「시작과 원칙」의 첫 편입니다. 직접 테스트한 평면도와 그때 남긴 메모, 수집한 건축 AI 자료 130건을 바탕으로 썼습니다. 테스트 화면의 비식별 처리 여부는 아직 확인하지 못했습니다.</p></blockquote>
+<blockquote><p>근거 안내. 이 글은 「건축사를 위한 AI 활용 지침서」 1장 「시작과 원칙」의 첫 편입니다. 직접 테스트한 평면도와 그때 남긴 메모, 수집한 건축 AI 자료 130건을 바탕으로 썼습니다.</p></blockquote>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-01.jpg" alt="그림 1: AI가 78.8점 줬는데 왜 바로 쓰면 안 될까, 건축사를 위한 AI 활용 지침서 1장 ① CADFromImage 실테스트" loading="lazy" decoding="async" /></button><figcaption>그림 1: AI가 78.8점 줬는데 왜 바로 쓰면 안 될까, 건축사를 위한 AI 활용 지침서 1장 ① CADFromImage 실테스트</figcaption></figure>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-02.jpg" alt="그림 2: 평면도 한 장을 올려 78.8점·오류 0건, 그러나 화면에 적힌 자동 스케일 미보정" loading="lazy" decoding="async" /></button><figcaption>그림 2: 평면도 한 장을 올려 78.8점·오류 0건, 그러나 화면에 적힌 자동 스케일 미보정</figcaption></figure>
 <h2 id="sec1">1. 무엇을 열었나</h2>
@@ -96,8 +96,8 @@
 <p>테스트 결과는 표 2에 정리했습니다. 품질·감사 점수는 78.8/100이고 오류는 0건입니다. 한글 방 이름은 주방, 침실, 거실(다가구주택 202호), 안방, 욕실, 발코니, 확장발코니까지 읽었습니다. 외곽 치수 9,100, 8,900, 7,750도 잡았습니다. 벽체 해치, 문 스윙, 창문, 주방 설비는 레이어 색으로 나뉘었습니다. 화면 오른쪽에는 &quot;일정 46&quot;개가 감지되었다고 나왔습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-05.jpg" alt="그림 5: 결과 화면에 뜬 숫자: 품질 감사 78.8/100·오류 0건, 한글 방 이름 7개, 외곽 치수 9,100·8,900·7,750, 레이어 4종, 우측 &quot;일정 46&quot;개" loading="lazy" decoding="async" /></button><figcaption>그림 5: 결과 화면에 뜬 숫자: 품질 감사 78.8/100·오류 0건, 한글 방 이름 7개, 외곽 치수 9,100·8,900·7,750, 레이어 4종, 우측 &quot;일정 46&quot;개</figcaption></figure>
 <p>표 2. CADFromImage 테스트 결과와 제가 확인할 것</p>
-<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>테스트 결과</th><th>제가 확인할 것</th></tr></thead><tbody><tr><td>품질 감사</td><td>78.8/100, 0 오류</td><td>도구가 스스로 채점한 값입니다. 도면이 맞다는 뜻이 아닙니다</td></tr><tr><td>자동 스케일</td><td>~18.2 mm/px(AI)</td><td>미보정 값입니다. 내보내기 전 &quot;픽 2 포인트&quot;로 실제 mm를 잡아야 합니다</td></tr><tr><td>한글 방 이름</td><td>주방·침실·거실(다가구주택 202호)·안방·욕실·발코니·확장발코니</td><td>원본 표기와 같은지 봅니다</td></tr><tr><td>외곽 치수</td><td>9,100 · 8,900 · 7,750</td><td>원본 도면과 같은지 봅니다</td></tr><tr><td>레이어</td><td>벽체 해치·문 스윙·창문·주방 설비를 색으로 분리</td><td>레이어 이름과 색이 실무 기준에 맞는지 봅니다</td></tr><tr><td>감지 요소</td><td>우측 &quot;일정 46&quot;개</td><td>무엇을 잡은 것인지 봅니다</td></tr><tr><td>어긋남</td><td>일부 어긋남과 간섭</td><td>원본과 겹쳐(오버레이) 대조합니다. 201호·계단실 결과는 아직 확인 전입니다</td></tr></tbody></table></div>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-06.jpg" alt="그림 6: 읽은 것과 확인할 것: 방 이름, 외곽 치수, 레이어 색 분리는 읽었고, 원본 표기 일치와 실무 기준 적합, 어긋남과 간섭은 오버레이 대조 필요. 201호·계단실은 아직 확인 전" loading="lazy" decoding="async" /></button><figcaption>그림 6: 읽은 것과 확인할 것: 방 이름, 외곽 치수, 레이어 색 분리는 읽었고, 원본 표기 일치와 실무 기준 적합, 어긋남과 간섭은 오버레이 대조 필요. 201호·계단실은 아직 확인 전</figcaption></figure>
+<div class="table-wrap"><table class="info-table post-table"><thead><tr><th>항목</th><th>테스트 결과</th><th>제가 확인할 것</th></tr></thead><tbody><tr><td>품질 감사</td><td>78.8/100, 0 오류</td><td>도구가 스스로 채점한 값입니다. 도면이 맞다는 뜻이 아닙니다</td></tr><tr><td>자동 스케일</td><td>~18.2 mm/px(AI)</td><td>미보정 값입니다. 내보내기 전 &quot;픽 2 포인트&quot;로 실제 mm를 잡아야 합니다</td></tr><tr><td>한글 방 이름</td><td>주방·침실·거실(다가구주택 202호)·안방·욕실·발코니·확장발코니</td><td>원본 표기와 같은지 봅니다</td></tr><tr><td>외곽 치수</td><td>9,100 · 8,900 · 7,750</td><td>원본 도면과 같은지 봅니다</td></tr><tr><td>레이어</td><td>벽체 해치·문 스윙·창문·주방 설비를 색으로 분리</td><td>레이어 이름과 색이 실무 기준에 맞는지 봅니다</td></tr><tr><td>감지 요소</td><td>우측 &quot;일정 46&quot;개</td><td>무엇을 잡은 것인지 봅니다</td></tr><tr><td>어긋남</td><td>일부 어긋남과 간섭</td><td>원본과 겹쳐(오버레이) 대조합니다</td></tr></tbody></table></div>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-06.jpg" alt="그림 6: 읽은 것과 확인할 것: 방 이름, 외곽 치수, 레이어 색 분리는 인식 / 원본 표기 일치·실무 기준 적합·어긋남과 간섭은 오버레이 대조 필요" loading="lazy" decoding="async" /></button><figcaption>그림 6: 읽은 것과 확인할 것: 방 이름, 외곽 치수, 레이어 색 분리는 인식 / 원본 표기 일치·실무 기준 적합·어긋남과 간섭은 오버레이 대조 필요</figcaption></figure>
 <h2 id="sec3">3. 점수 0 오류가 가장 조심할 숫자입니다</h2>
 <p>78.8점과 0 오류는 반가운 숫자입니다. 그러나 이 점수는 도구가 자기 결과를 채점한 자동 감사입니다. 원본 도면과 겹쳐 보는 일은 따로 해야 합니다. 기록에도 &quot;일부 어긋남·간섭이 있어 오버레이 대조 필요&quot;라고 적혀 있습니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-07.jpg" alt="그림 7: 점수 0 오류의 뜻: 78.8점·0 오류는 도구가 스스로 채점한 자동 감사일 뿐, 도면이 원본과 맞다는 뜻은 아님" loading="lazy" decoding="async" /></button><figcaption>그림 7: 점수 0 오류의 뜻: 78.8점·0 오류는 도구가 스스로 채점한 자동 감사일 뿐, 도면이 원본과 맞다는 뜻은 아님</figcaption></figure>
@@ -106,10 +106,9 @@
 <p>화면의 자동 스케일은 ~18.2 mm/px(AI)입니다. AI가 잡은 값이고, 보정되지 않았습니다. 보정하지 않고 그대로 내보내면 픽셀당 1단위가 됩니다. 내보내기 전에 &quot;픽 2 포인트&quot;로 실제 mm를 잡아야 합니다.</p>
 <figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-08.jpg" alt="그림 8: 자동 스케일 ~18.2 mm/px(AI)은 미보정 값이다. 내보내기 전 &quot;픽 2 포인트&quot;로 실제 mm를 잡아야 하고, 그대로 두면 픽셀당 1단위" loading="lazy" decoding="async" /></button><figcaption>그림 8: 자동 스케일 ~18.2 mm/px(AI)은 미보정 값이다. 내보내기 전 &quot;픽 2 포인트&quot;로 실제 mm를 잡아야 하고, 그대로 두면 픽셀당 1단위</figcaption></figure>
 <p>스케일을 잡기 전에는 치수를 믿을 수 없습니다. 화면에 읽힌 9,100, 8,900, 7,750도 보정을 거쳐야 실제 mm가 됩니다.</p>
-<h2 id="sec5">5. 아직 확인하지 못한 것</h2>
-<p>201호와 계단실은 오버레이 결과를 아직 보지 못했습니다. 스케일 보정 후의 대조 결과도 남아 있습니다. 테스트에 쓴 평면도의 비식별 처리 여부와 공개 가능 범위도 확인하지 않았습니다. 확인은 이 순서로 하려고 합니다. 먼저 스케일을 보정합니다. 다음에 원본과 겹쳐 어긋남과 간섭을 봅니다. 그다음 201호와 계단실을 봅니다.</p>
-<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-09.jpg" alt="그림 9: 아직 확인하지 못한 것: 스케일 보정 후 오버레이 대조 결과, 201호·계단실 결과, 테스트 이미지의 비식별 처리 여부와 공개 가능 범위" loading="lazy" decoding="async" /></button><figcaption>그림 9: 아직 확인하지 못한 것: 스케일 보정 후 오버레이 대조 결과, 201호·계단실 결과, 테스트 이미지의 비식별 처리 여부와 공개 가능 범위</figcaption></figure>
-<p>스케일 보정 뒤의 오버레이 대조와 201호·계단실 결과, 테스트 이미지의 비식별 처리 여부와 공개 가능 범위는 아직 확인 전입니다.</p>
+<h2 id="sec5">5. 다음에 확인할 순서</h2>
+<p>확인할 순서가 분명합니다. 먼저 스케일을 보정합니다. 다음에 원본과 겹쳐 어긋남과 간섭을 봅니다. 이어서 201호와 계단실 상세를 하나씩 대조합니다.</p>
+<figure class="post-figure"><button class="figure-zoom" type="button" aria-label="이미지 크게 보기"><img src="/assets/posts/ai-guideline-ch1-01-cadfromimage-78/slide-09.jpg" alt="그림 9: 다음 확인 순서: 스케일 보정 / 원본 오버레이 대조 / 201호·계단실 상세 확인" loading="lazy" decoding="async" /></button><figcaption>그림 9: 다음 확인 순서: 스케일 보정 / 원본 오버레이 대조 / 201호·계단실 상세 확인</figcaption></figure>
 <h2 id="sec6">6. 왜 직접 써 보게 됐나</h2>
 <p>수집한 건축 AI 자료는 130건입니다. 도구와 질문이 110건이고 건축 실무가 20건입니다. 출처는 유튜브 일반 영상 60건, Shorts 9건, Threads 17건입니다. Instagram Reels 13건, 웹 도구 30건, GitHub 1건이 더해집니다.</p>
 <p>표 3. 수집한 건축 AI 자료 130건의 출처</p>
