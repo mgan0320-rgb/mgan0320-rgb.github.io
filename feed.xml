@@ -53,6 +53,60 @@
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch1-05-checklist-10/slide-01.jpg" type="image/jpeg" length="0" />
   </item>
   <item>
+    <title>필지 하나로 규모를 가늠합니다, 대지·사업성 도구 8개</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-01-site-feasibility-8/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-01-site-feasibility-8/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>지도에서 필지 하나를 누르면 용적률과 높이 한도, 근거 고시가 한 화면에 나옵니다. 랜드북, TestFit, 플렉시티, 빌드잇, 밸류맵, 26 Studio, 하우빌드, 비드래프트 여덟 도구를 대지 확인, 규모 검토, 사업성 세 자리로 나눠 정리했습니다. 무료 범위로 먼저 가늠하고 조례와 지구단위계획 원문으로 확인하는 순서입니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch2-01-site-feasibility-8/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>국내 법규검토, 결제 전에 무료 공공도구부터</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-02-free-law-tools/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-02-free-law-tools/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>법규 질문 하나를 로그인 없이 던지면 28.5초 만에 각주 6개가 붙은 답이 돌아옵니다. 건축공간연구원의 ALRIS, 법제처 API를 쓰는 국가법령정보 MCP, 매월 법령 개정을 6단계로 정리하는 무료 웹도구를 무료 공공도구부터 쓰는 순서로 정리했습니다. 답은 후보이고, 각주에서 원문으로 내려가는 일이 남습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch2-02-free-law-tools/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>조례·인허가 민간 도구 4개, 같은 질문으로 비교합니다</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-03-ordinance-private-tools/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-03-ordinance-private-tools/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>상위법 상한이 1,300%라도 지자체 조례값은 800%일 수 있습니다. 아키박스, 로키텍트, PlanReviewer, Glazir Draft 네 민간 도구를 조례 계산, 적용 법규 선별, 도면 검토, 웹 CAD 법규 검사 네 자리로 나눠 비교했습니다. 네 도구 모두 답은 참고자료이고, 조례 시행일과 원문 대조는 사람이 합니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch2-03-ordinance-private-tools/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>지구단위계획을 빠뜨리면 규모가 틀립니다</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-04-district-unit-plan/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-04-district-unit-plan/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>300제곱미터 대지가 토지이음만 보면 7층이지만, 지구단위계획까지 보면 허용 용적률 440%, 기준높이 20m, 건축한계선 1m가 먼저 막아 5층 약 300%가 됩니다. 도구마다 이 계획을 자동으로 넣는지, 직접 입력하게 하는지가 다릅니다. 공공 API로 토지이음·브이월드·지구단위계획을 모은 사례도 함께 봅니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch2-04-district-unit-plan/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>인허가 자동화는 어디까지 오나, 목표와 현재</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-05-permit-automation/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-05-permit-automation/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>국책연구 AIBIM은 기획 30%, 상세설계 80%, 인허가 90% 자동화를 목표로 내놓았습니다. 허가·검사 1,353항목 가운데 약 90%를 자동화하고 체크리스트와 연계하는 계획입니다. 목표와 현재를 나눠 보고, 주차전용건축물 자동설계 사례 ARCHIFACE의 8단계도 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch2-05-permit-automation/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
+    <title>해외 도구는 참고만, 2장 대지 검토 8단계</title>
+    <link>https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-06-foreign-tools-checklist-8/</link>
+    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/ai-guideline-ch2-06-foreign-tools-checklist-8/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+    <category>AI·자동화</category>
+    <description>호주 Archistar, 미국 CodeComply.AI, Autodesk Forma 세 해외 도구는 화면이 정교하지만 한국 법규를 계산해 주지는 않습니다. 가져올 것은 근거 표시와 비교 방식입니다. 2장 여섯 편을 대지 검토 순서 8단계 체크리스트로 줄이고, 2장에서 다룬 여섯 편을 한 표로 정리했습니다.</description>
+    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/ai-guideline-ch2-06-foreign-tools-checklist-8/slide-01.jpg" type="image/jpeg" length="0" />
+  </item>
+  <item>
     <title>아파트 발코니 확장 양성화 개정안, 아직 법이 아니다</title>
     <link>https://mgan0320-rgb.github.io/posts/special-act-balcony-extension-amendment-2027/</link>
     <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/special-act-balcony-extension-amendment-2027/</guid>
@@ -487,60 +541,6 @@
     <category>건축물 정기점검</category>
     <description>옥상조경 위에 덮개가 덮여 있다. 물이 샌다는 민원 때문에 덮었다고 관리자가 말했다. 왜 덮었는지는 들은 대로 적었다. 덮개 밑의 넓이는 볼 수 없으니 '확인불가'라고 적었다. 언제 덮었는지, 무엇으로 만들었는지는 기록에 없다.</description>
     <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-06/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #07] 옥상 공조기 위에 지붕이? 설비인가 증축인가 — 긴급점검에서 찾은 것</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-07/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-07/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>교회 옥상 공조기 위에 지붕이 덮여 있었다. 벽은 없고 기둥만 있다. 기계의 일부로 볼까, 건물을 늘린 것으로 볼까. 법에는 딱 맞는 말이 없었다. 어떻게 따져 보았는지 적었다. 마지막 판단과 보고서 문장은 기록에 없다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-07/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #08] 피난계단 2개소로는 부족했다 — 소방서 의견, 그러나 서류는 없었다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-08/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-08/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>교회에 사람이 많이 모이는데 피난계단은 두 개뿐이었다. 계단이 하나 더 생겼지만 허가나 신고가 없었다. 소방서가 먼저 권했다고 하는데 그것을 보여 줄 서류가 없었다. 들은 말과 확인한 것을 나눠 적었다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-08/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #09] 도면에 없는 베란다 지붕 — 용적률·건폐율·공지까지 한 번에 걸렸다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-09/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-09/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>도면에 없는 지붕이 2층 베란다 위에 있었다. 1층 음식점에는 창틀이 새로 들어가 있었다. 똑같이 허가 없이 단 것인데, 어디에 있느냐에 따라 걸리는 법이 달랐다. 하나씩 나눠 적고, 없는 도면은 사진과 협력업체로 채웠다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-09/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #10] 안 보이는 배수펌프, 주인이 모호한 옹벽 — 못 본 것은 비고에 남긴다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-10/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-10/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>지하에 배수펌프가 있는데 기계주차장에 막혀 볼 수 없었다. 옹벽은 누구 것인지 분명하지 않았다. 못 봤다고만 쓰지 않았다. 왜 못 봤는지, 지금은 어떤지, 언제 다시 볼지를 한 문장에 담았다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-10/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #11] 사용승인 때 없던 주차관리실 두 개 — '신고 중'이라는 말을 보고서에 담는 법</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-11/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-11/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>처음 지을 때 도면에 없던 주차관리실이 두 개 있었다. 관리자는 신고하는 중이라고 했다. "불법"이라고도 "괜찮다"고도 쓰지 않았다. 지금 무엇을 하고 있는지만 적었다. 신고가 끝났는지는 기록에 없다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-11/cover.jpg" type="image/jpeg" length="0" />
-  </item>
-  <item>
-    <title>[정기점검 이슈 #12] 옥상이 10층 세대의 정원이 됐다 — 드론은 보고, 도면은 몰랐다</title>
-    <link>https://mgan0320-rgb.github.io/posts/inspection-issue-12/</link>
-    <guid isPermaLink="true">https://mgan0320-rgb.github.io/posts/inspection-issue-12/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-    <category>건축물 정기점검</category>
-    <description>모두가 함께 쓰는 옥상을 10층 집이 정원으로 쓰고 있었다. 문을 열어 주지 않아 드론을 띄웠다. 지붕과 조경이 보였다. 도면에는 없었다. 옥상은 불이 났을 때 대피하는 곳이라고 보고서에 적었다. 조경 무게를 견디는지는 확인할 수 없었다.</description>
-    <enclosure url="https://mgan0320-rgb.github.io/assets/posts/inspection-issue-12/cover.jpg" type="image/jpeg" length="0" />
   </item>
 </channel>
 </rss>
