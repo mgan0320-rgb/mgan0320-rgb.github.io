@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://mgan0320-rgb.github.io/posts/office-app-web-planning-four-flows/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
-<meta name="theme-color" content="#0f2a4a" />
+<meta name="theme-color" content="#0a2547" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="제미나이에 남은 네 개의 기획 — 마케팅 자동화 분석, 건축법령 AI 앱 가이드, 맞춤형 앱 설문, ○○사무소 웹 기획안 | 미지안 건축사사무소" />
@@ -28,13 +28,42 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
-<link rel="stylesheet" href="/assets/css/home.css?v=a7a240a629" />
+<link rel="stylesheet" href="/assets/css/home.css?v=2af3cf685c" />
 </head>
 <body>
 <a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
-<header class="mast shell">
-  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
-  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
+
+<header class="site-head is-solid" id="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="/" aria-label="미지안 건축사사무소 홈">
+      <img class="brand-mark" src="/assets/field/brand-mark.svg" width="38" height="38" alt="" />
+      <span class="brand-txt"><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span>
+    </a>
+    <nav class="head-nav" aria-label="주 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/" aria-current="page">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-search" href="/blog/#find-record" aria-label="기록 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.6 15.6 21 21"/></svg><span>검색</span></a>
+      <a class="btn btn-orange head-btn" href="/contact/">문의하기</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="메뉴">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menu-panel">
+    <nav aria-label="모바일 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+      <a href="/contact/">문의하기</a>
+    </nav>
+    <p class="menu-contact">
+      <a href="tel:070-8211-0324">070-8211-0324</a>
+      <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a>
+    </p>
+  </div>
 </header>
 
 <main class="post-main">
@@ -188,26 +217,56 @@
 </main>
 <script>try{localStorage.setItem('mijian_interest_cat',"AI·자동화");}catch(_){}</script>
 <script src="/assets/js/site.js?v=6b18a2091a" defer></script>
-<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title" data-bg="#0f2d52"><div class="wrap subscribe-inner">
   <div class="subscribe-copy">
-    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <p class="eyebrow eyebrow--light">NEWSLETTER · 새 글 알림</p>
     <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
-    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
-      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다. 새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
   </div>
-  <div class="subscribe-box">
-    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
-      <div class="subscribe-row">
-        <label class="sr" for="subscribe-email">이메일 주소</label>
-        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
-        <button type="submit">구독하기</button>
+  <div class="subscribe-box cta-panel">
+    <form class="subscribe-form sub-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+  
+  <div class="sub-row subscribe-row">
+    <label class="sr" for="subscribe-email">이메일 주소</label>
+    <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+    <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="btn btn-orange" type="submit">구독하기</button>
+  </div>
+  <label class="sub-agree subscribe-agree">
+    <input name="agree" type="checkbox" required />
+    <span>개인정보 수집·이용에 동의합니다. 이메일 주소는 새 글 안내에만 씁니다.</span>
+  </label>
+  <p class="sub-msg subscribe-msg" role="status" aria-live="polite"></p>
+  <p class="sub-note">언제든 메일 하단 링크로 구독을 해지하실 수 있습니다. <a href="/feed.xml">RSS로 구독하기</a></p>
+</form>
+  </div>
+</div></section><script src="/assets/js/subscribe.js?v=1dc0097603" defer></script><footer class="site-foot">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <img src="/assets/field/brand-mark.svg" width="40" height="40" alt="" />
+      <div>
+        <p class="foot-mark">미지안 건축사사무소</p>
+        <p class="foot-en">MIGIAN Architects</p>
+        <p class="foot-tag">현장에서 만난 문제와 판단을 기록합니다.</p>
       </div>
-      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
-        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
-      <p class="subscribe-msg" role="status" aria-live="polite"></p>
-    </form>
-    <script src="/assets/js/subscribe.js?v=1dc0097603" defer></script>
-    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 구독을 해지하실 수 있습니다.</p>
+    </div>
+    <nav class="foot-nav" aria-label="바닥글 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+      <a href="/contact/">문의</a>
+    </nav>
+    <dl class="foot-info">
+      <div><dt>대표</dt><dd>서재원 건축사</dd></div>
+      <div><dt>주소</dt><dd>경기도 성남시 분당구 탄천상로 164, A동 4층 457호</dd></div>
+      <div><dt>전화</dt><dd><a href="tel:070-8211-0324">070-8211-0324</a></dd></div>
+      <div><dt>메일</dt><dd><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></dd></div>
+    </dl>
   </div>
-</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="/hanmunje/">한문제 7종</a><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
+  <div class="wrap foot-bottom">
+    <p>&copy; 2027 미지안 건축사사무소 MIGIAN Architects</p>
+    <p class="foot-links"><a href="/inspection/">건축물 정기점검 차례</a><span aria-hidden="true">·</span><a href="/ai/">건축 AI 차례</a><span aria-hidden="true">·</span><a href="/notion/">노션 33편 차례</a><span aria-hidden="true">·</span><a href="/hanmunje/">한문제 7종</a><span aria-hidden="true">·</span><a href="/admin/">관리자</a></p>
+  </div>
+</footer>
+<script src="/assets/js/ui.js?v=1e98c877ad" defer></script>
+</body></html>

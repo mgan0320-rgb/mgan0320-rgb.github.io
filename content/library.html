@@ -1,20 +1,26 @@
-<main class="library shell" id="records" data-view="grid">
-  
-  <h1>사례와 작업 노트</h1>
-  <div id="library-tools" hidden>
-    <div class="library-top-row">
-      <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명, 번호(#437)로 검색" autocomplete="off"></div>
-      <div class="view-switch" id="library-view-switch" role="group" aria-label="보기 방식">
-        <button type="button" data-view="grid" aria-pressed="true">바둑판</button>
-        <button type="button" data-view="list" aria-pressed="false">리스트</button>
+<main class="library" id="records" data-view="grid">
+  <header class="page-hero" data-bg="#0f2d52"><div class="shell">
+    <p class="rubric"><span class="dot"></span>Records · 현장 기록</p>
+    <h1>사례와 작업 노트</h1>
+    <p class="lead">현장에서 만난 문제와 판단을 분류와 검색으로 찾아봅니다. 양성화·정기점검·해체·석면·설계·AI·연구 기록 $total편이 있습니다.</p>
+  </div></header>
+
+  <div class="shell library-body">
+    <div id="library-tools" hidden>
+      <div class="library-top-row">
+        <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명, 번호(#437)로 검색" autocomplete="off" /></div>
+        <div class="view-switch" id="library-view-switch" role="group" aria-label="보기 방식">
+          <button type="button" data-view="grid" aria-pressed="true">바둑판</button>
+          <button type="button" data-view="list" aria-pressed="false">리스트</button>
+        </div>
       </div>
+      <div class="tabs-bar"><div class="filters" role="group" aria-label="글 분류">$filters</div></div>
+      <div class="sub-filters" role="group" aria-label="세부 분야" hidden>$sub_filters</div>
     </div>
-    <div class="filters" role="group" aria-label="글 분류">$filters</div>
-    <div class="sub-filters" role="group" aria-label="세부 분야" hidden>$sub_filters</div>
+    <p id="matches" class="meta" role="status">전체 $total편</p>
+    $groups
+    <p id="empty-search" hidden>일치하는 글이 없다. 검색어나 분야를 바꿔 보시기 바란다.</p>
   </div>
-  <p id="matches" class="meta" role="status">전체 $total편</p>
-  $groups
-  <p id="empty-search" hidden>일치하는 글이 없다. 검색어나 분야를 바꿔 보시기 바란다.</p>
 </main>
 <script>
   const mainEl = document.getElementById('records');
@@ -97,4 +103,8 @@
     const btn = event.target.closest('button');
     if (btn) applyView(btn.dataset.view);
   });
+  if (location.hash === '#find-record') {
+    search.focus({ preventScroll: true });
+    search.scrollIntoView({ block: 'center' });
+  }
 </script>

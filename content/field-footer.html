@@ -1,1 +1,29 @@
-<footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · $address</p></div><div><a href="/hanmunje/">한문제 7종</a><a href="mailto:$email">$email</a><a href="/admin/">관리자</a></div></div></footer>
+<footer class="site-foot">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <img src="/assets/field/brand-mark.svg" width="40" height="40" alt="" />
+      <div>
+        <p class="foot-mark">미지안 건축사사무소</p>
+        <p class="foot-en">MIGIAN Architects</p>
+        <p class="foot-tag">현장에서 만난 문제와 판단을 기록합니다.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="바닥글 메뉴">
+      <a href="${home_path}#services">주요 업무</a>
+      <a href="/blog/">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+      <a href="/contact/">문의</a>
+    </nav>
+    <dl class="foot-info">
+      <div><dt>대표</dt><dd>서재원 건축사</dd></div>
+      <div><dt>주소</dt><dd>${address}</dd></div>
+      <div><dt>전화</dt><dd><a href="tel:${tel}">${tel}</a></dd></div>
+      <div><dt>메일</dt><dd><a href="mailto:${email}">${email}</a></dd></div>
+    </dl>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>&copy; ${year} 미지안 건축사사무소 MIGIAN Architects</p>
+    <p class="foot-links"><a href="/inspection/">건축물 정기점검 차례</a><span aria-hidden="true">·</span><a href="/ai/">건축 AI 차례</a><span aria-hidden="true">·</span><a href="/notion/">노션 33편 차례</a><span aria-hidden="true">·</span><a href="/hanmunje/">한문제 7종</a><span aria-hidden="true">·</span><a href="/admin/">관리자</a></p>
+  </div>
+</footer>
+<script src="/assets/js/ui.js?v=${ui_ver}" defer></script>

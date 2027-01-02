@@ -74,6 +74,8 @@ def asset_version(path):
 
 CSS_VER = asset_version(CSS_FILE)
 JS_VER = asset_version(JS_FILE)
+UI_JS_VER = asset_version(ROOT / "assets" / "js" / "ui.js")
+HOME_JS_VER = asset_version(ROOT / "assets" / "js" / "home.js")
 
 # 분류는 (이름, 안내 한 줄) 순서대로 쓰인다. 이름이 곧 글의 category 값이고 칩·필터 문구가 된다.
 # 순서를 바꾸면 목록의 필터 칩과 분류 안내 순서가 함께 바뀐다.
@@ -194,34 +196,44 @@ def subscribe_api():
     return SUBSCRIBE.get("api", "").strip()
 
 
-def subscribe_band():
-    """모든 페이지 푸터 위에 붙는 '새 글 알림' 띠. 이메일 구독 + RSS."""
+def subscribe_form_html(title=None, lead=None):
+    """새 글 알림 구독 폼. subscribe.js 가 .subscribe-form · input[name] 을 읽어 Code.gs 로 보낸다."""
     api = subscribe_api()
-    if api:
-        form = f'''<form class="subscribe-form" data-api="{esc(api)}" novalidate>
-      <div class="subscribe-row">
-        <label class="sr" for="subscribe-email">이메일 주소</label>
-        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
-        <button type="submit">구독하기</button>
-      </div>
-      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
-        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
-      <p class="subscribe-msg" role="status" aria-live="polite"></p>
-    </form>
-    <script src="/assets/js/subscribe.js?v={asset_version(ROOT / "assets/js/subscribe.js")}" defer></script>'''
-    else:
-        form = '<p class="subscribe-soon">이메일 구독은 곧 열립니다. 지금은 RSS로 새 글을 받아 보실 수 있습니다.</p>'
-    return f'''<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
-  <div class="subscribe-copy">
-    <p class="rubric"><span class="dot"></span>새 글 알림</p>
-    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
-    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
-      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+    if not api:
+        return '<p class="sub-notice">이메일 구독은 곧 열립니다. 지금은 <a href="/feed.xml">RSS</a>로 새 글을 받아 보실 수 있습니다.</p>'
+    head_html = ""
+    if title:
+        head_html += f'<h3 class="sub-title">{esc(title)}</h3>'
+    if lead:
+        head_html += f'<p class="sub-lead">{esc(lead)}</p>'
+    return f'''<form class="subscribe-form sub-form" data-api="{esc(api)}" novalidate>
+  {head_html}
+  <div class="sub-row subscribe-row">
+    <label class="sr" for="subscribe-email">이메일 주소</label>
+    <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+    <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="btn btn-orange" type="submit">구독하기</button>
   </div>
-  <div class="subscribe-box">
+  <label class="sub-agree subscribe-agree">
+    <input name="agree" type="checkbox" required />
+    <span>개인정보 수집·이용에 동의합니다. 이메일 주소는 새 글 안내에만 씁니다.</span>
+  </label>
+  <p class="sub-msg subscribe-msg" role="status" aria-live="polite"></p>
+  <p class="sub-note">언제든 메일 하단 링크로 구독을 해지하실 수 있습니다. <a href="/feed.xml">RSS로 구독하기</a></p>
+</form>'''
+
+
+def subscribe_band():
+    """내부 페이지 본문 끝에 붙는 '새 글 알림' 띠(짙은 남색). 이메일 구독 + RSS."""
+    form = subscribe_form_html()
+    return f'''<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title" data-bg="#0f2d52"><div class="wrap subscribe-inner">
+  <div class="subscribe-copy">
+    <p class="eyebrow eyebrow--light">NEWSLETTER · 새 글 알림</p>
+    <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다. 새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+  </div>
+  <div class="subscribe-box cta-panel">
     {form}
-    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 구독을 해지하실 수 있습니다.</p>
   </div>
 </div></section>'''
 
@@ -398,15 +410,21 @@ FIELDS = [
 
 def contact_band():
     """내부 페이지 끝에 붙는 문의 띠. 홈의 contact 섹션과 같은 문구·같은 번호를 쓴다."""
-    return f"""<section class="contact shell"><div>
-  <h2>건축물 검토를 의뢰하려면</h2>
-  <p>정기점검과 감리는 사무소로 문의해 주시기 바랍니다.<br />
-  위반건축물 양성화는 무료 사전진단을 신청하실 수 있습니다.</p>
-</div>
-<div class="contact-actions">
-  <a class="primary" href="{SITE['diagnosis_url']}">양성화 무료 진단 신청 <i aria-hidden="true">↗</i></a>
-  <a class="text-link" href="tel:{SITE['tel']}">전화 문의 · {SITE['tel']}</a>
-</div></section>"""
+    return f'''<section class="cta contact-cta" aria-labelledby="contact-cta-title" data-bg="#0f2d52">
+  <div class="wrap cta-grid cta-grid--single">
+    <div class="cta-copy">
+      <p class="eyebrow eyebrow--light">CONTACT · 문의</p>
+      <h2 id="contact-cta-title">건축물 검토를 의뢰하려면</h2>
+      <p class="cta-lead">정기점검과 감리는 사무소로 문의해 주시기 바랍니다. 위반건축물 양성화는 무료 사전진단을 신청하실 수 있습니다.</p>
+      <div class="cta-actions">
+        <a class="btn btn-orange btn-lg" href="{SITE['diagnosis_url']}" target="_blank" rel="noopener">양성화 무료 진단 신청
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 10h12M10.8 4.6 16.2 10l-5.4 5.4"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="tel:{SITE['tel']}">전화 문의 · {SITE['tel']}</a>
+      </div>
+    </div>
+  </div>
+</section>'''
 
 
 # ---------------------------------------------------------------- 유틸
@@ -807,7 +825,7 @@ def head(title, description, canonical, og_image=None, stylesheet="style.css"):
 <link rel="canonical" href="{canonical}" />
 <meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}" />
 <meta name="naver-site-verification" content="{NAVER_SITE_VERIFICATION}" />
-<meta name="theme-color" content="#0f2a4a" />
+<meta name="theme-color" content="#0a2547" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="{esc(SITE['name'])}" />
 <meta property="og:title" content="{esc(title)}" />
@@ -961,11 +979,24 @@ def page_hero(eyebrow, title, lead):
 
 # ---------------------------------------------------------------- 홈
 
-def field_layout(body, home_path="", current=""):
-    """메인·내부 페이지가 함께 쓰는 틀(머리·본문·푸터).
+SEARCH_BUTTON_HTML = (
+    '<button class="head-search" id="search-open" type="button" aria-haspopup="dialog" '
+    'aria-controls="search-panel" aria-label="기록 검색">'
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.6 15.6 21 21"/></svg>'
+    '<span>검색</span></button>'
+)
+SEARCH_LINK_HTML = (
+    '<a class="head-search" href="/blog/#find-record" aria-label="기록 검색">'
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.6 15.6 21 21"/></svg>'
+    '<span>검색</span></a>'
+)
 
-    home_path 는 '홈의 업무 분야' 앵커를 부를 때만 쓰고, current 는 지금 보고 있는
-    메뉴(blog/about/contact)에 aria-current="page" 를 붙이는 데 쓴다.
+
+def field_layout(body, home_path="", current="", notice="", home=False, subscribe=True):
+    """메인·내부 페이지가 함께 쓰는 틀(머리·본문·구독 띠·푸터).
+
+    home=True 이면 홈의 투명 머리글(표지 위)과 검색 버튼을 쓴다. 내부 페이지는
+    흰 바탕 고정 머리글에 검색은 /blog/ 로 보낸다.
     """
     header = Template((ROOT / "content/field-header.html").read_text(encoding="utf-8"))
     footer = Template((ROOT / "content/field-footer.html").read_text(encoding="utf-8"))
@@ -973,15 +1004,30 @@ def field_layout(body, home_path="", current=""):
     def mark(key):
         return ' aria-current="page"' if key == current else ""
 
-    return header.substitute(
-        home_path=home_path,
-        blog_current=mark("blog"),
-        practice_current=mark("practice"),
-        about_current=mark("about"),
-        contact_current=mark("contact"),
-    ) + body + subscribe_band() + footer.substitute(
-        email=esc(SITE["email"]), address=esc(SITE["address"]),
-    ) + "</body></html>"
+    if home:
+        head_class, head_attr = " is-over", ' data-transparent data-bg="#071d3a"'
+        records_href, search_control = "#records", SEARCH_BUTTON_HTML
+    else:
+        head_class, head_attr = " is-solid", ""
+        records_href, search_control = "/blog/", SEARCH_LINK_HTML
+
+    header_html = header.substitute(
+        home_path=home_path, notice=notice, head_class=head_class, head_attr=head_attr,
+        records_href=records_href, search_control=search_control,
+        blog_current=mark("blog"), practice_current=mark("practice"),
+        about_current=mark("about"), contact_current=mark("contact"),
+        records_current=mark("blog"), tel=esc(SITE["tel"]), email=esc(SITE["email"]),
+    )
+    footer_html = footer.substitute(
+        email=esc(SITE["email"]), address=esc(SITE["address"]), tel=esc(SITE["tel"]),
+        year=date.today().year, ui_ver=UI_JS_VER, home_path=home_path,
+    )
+    tail = subscribe_band() if subscribe else ""
+    sub_script = (
+        f'<script src="/assets/js/subscribe.js?v={asset_version(ROOT / "assets/js/subscribe.js")}" defer></script>'
+        if subscribe_api() else ""
+    )
+    return header_html + body + tail + sub_script + footer_html + "</body></html>"
 
 
 def thumb_for(post):
@@ -1028,147 +1074,159 @@ def record_card(post, topic, title, place, summary, badge, extra=False):
 </article>"""
 
 
+SERVICE_PILLARS = [
+    ("01", "위반건축물 양성화", "건축사 업무대행, 용도변경, 무료 사전진단.", "위반건축물 양성화", "w3"),
+    ("02", "건축물 정기점검", "정기점검, 관리계획서 수립, 점검 AI.", "건축물 정기점검", "w3"),
+    ("03", "해체·석면 설계·감리", "석면 해체·제거 설계, 해체·석면 감리, 해체계획서.", "해체·석면", "w2"),
+    ("04", "설계·VE", "설계 VE, 시설개선 설계, 대가·법규·설계 제안.", "설계·실무", "w2"),
+    ("05", "건축사의 AI", "피클·클로드·노션. AI를 사무소 일에 붙인 기록과 도구 탐구.", "AI·자동화", "w2"),
+]
+
+# 홈 아카이브 첫 화면에 보이는 카드 수(home.js 의 PAGE 와 맞춘다 — 모바일 8, 데스크톱 12)
+HOME_PAGE_SIZE = 12
+
+
 def page_home(posts):
-    by_slug = {post["slug"]: post for post in posts}
+    """홈(v3): 남색 듀오톤 표지 → 사명·숫자 3칸 → 주요 업무 5갈래 → 440편 기록 → 문의·구독 밴드."""
+    counts = Counter(p["category"] for p in posts)
+    total = len(posts)
+    categories = list(dict.fromkeys(SITE["categories"][1:] + [p["category"] for p in posts]))
     entries = json.loads((ROOT / "content/home-notes.json").read_text(encoding="utf-8"))
     entries_by_slug = {e["slug"]: e for e in entries}
-    categories = list(dict.fromkeys(SITE["categories"][1:] + [p["category"] for p in posts]))
+    by_slug = {post["slug"]: post for post in posts}
 
-    # 대표 현장 기록(분야별 1건씩 — 기본값은 최신 '위반건축물 양성화')
-    preferred_hero = {
-        "위반건축물 양성화": None,  # 항상 최신 양성화 글 사용
-        "건축물 정기점검": "inspection-ai-00-overview",
-        "해체·석면": "haeche-plan-factory-case",
-        "설계·실무": "ve-yongin-school",
-        "AI·자동화": None,
-    }
-    hero_by_cat = {}
-    for cat in categories:
-        pref_slug = preferred_hero.get(cat)
-        p = by_slug.get(pref_slug) if pref_slug else None
-        if p is None:
-            p = next((x for x in posts if x["category"] == cat and thumb_for(x)), None) or next((x for x in posts if x["category"] == cat), None)
-        if p is None:
-            continue
-        ent = entries_by_slug.get(p["slug"])
-        if cat == "해체·석면" and p["slug"] == "haeche-plan-factory-case":
-            hero_by_cat[cat] = {
-                "category": cat,
-                "title": "철골 공장 두 동, 무엇이 달랐나?",
-                "lead": "9동의 길이는 138m, 16동은 72m였습니다. 같은 부지에서도 건물마다 장비가 들어갈 구역과 순서를 다르게 잡았습니다.",
-                "href": p["href"],
-                "btn": "해체 검토 기록 읽기",
-                "img": "/assets/field/factory-09.jpg",
-                "alt": "철골조 공장 9동의 창 배열과 외벽 높이가 드러나는 현장 조사 사진",
-                "cap_left": "공장 9동 · 해체 전 외관",
-                "cap_right": "해체계획서 원본 p.20 · 2023.01",
-            }
-        else:
-            hero_by_cat[cat] = {
-                "category": cat,
-                "title": ent["title"] if ent else p["title"],
-                "lead": (ent["finding"] if ent else p["summary"]) or p["title"],
-                "href": p["href"],
-                "btn": f"{cat.split('(')[0].strip()} 기록 읽기",
-                "img": thumb_for(p) or "/assets/field/factory-09.jpg",
-                "alt": p["cover_alt"] or p["title"],
-                "cap_left": ent["place"] if ent else cat,
-                "cap_right": f"{p['display_date']} · 대표 사례",
-            }
+    # --- 상단 공지 띠: 가장 최근에 올린 기록
+    latest = posts[0]
+    notice = (
+        '<div class="notice" id="notice" role="region" aria-label="새 기록 안내"><div class="wrap notice-in">'
+        '<p class="notice-txt"><span class="notice-tag">NEW</span>'
+        f'<a class="notice-link" href="{latest["href"]}">{esc(latest["title"])}</a></p>'
+        '<button class="notice-close" id="notice-close" type="button" aria-label="공지 닫기"><span>닫기</span>'
+        '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg></button>'
+        "</div></div>"
+    )
 
-    default_hero = hero_by_cat.get("위반건축물 양성화") or next(iter(hero_by_cat.values()))
-
-    # 분야별 대표 글 (분야당 최대 4편)
-    used = set()
-    home_items = []
-    for entry in entries:
-        post = by_slug.get(entry["slug"])
-        if post is None:
-            continue
-        used.add(post["slug"])
-        home_items.append({
-            "post": post,
-            "topic": post["category"],
-            "place": entry["place"],
-            "title": entry["title"],
-            "summary": entry["finding"],
-            "badge": f'{entry["number"]}{entry["unit"]} · {entry["measure"]}',
-        })
-    per_cat = {c: sum(1 for x in home_items if x["topic"] == c) for c in categories}
-    for cat in categories:
-        for post in posts:
-            if per_cat[cat] >= 4:
-                break
-            if post["slug"] in used or post["category"] != cat:
-                continue
-            used.add(post["slug"])
-            per_cat[cat] += 1
-            home_items.append({
-                "post": post,
-                "topic": cat,
-                "place": cat,
-                "title": post["title"],
-                "summary": post["summary"] or "",
-                "badge": post["display_date"],
-            })
-
-    cards = [
-        record_card(item["post"], item["topic"], item["title"], item["place"], item["summary"], item["badge"])
-        for item in home_items
+    # --- 사명 + 숫자 3칸 (실제 글 수로 계산)
+    stats = [
+        (total, "현장·실무 기록"),
+        (counts.get("건축물 정기점검", 0), "건축물 정기점검"),
+        (counts.get("해체·석면", 0), "해체·석면 설계·감리"),
     ]
-    # 대분류를 골랐을 때는 그 분류의 전체 글을 보여 준다. 기본 화면(전체)에는 나오지 않고,
-    # 대분류를 고르거나 세부 탭으로 걸러 볼 때만 드러나도록 숨김 카드로만 실어 둔다
-    # (대분류당 4편인 홈 구성을 그대로 두기 위해서). 세부 탭이 없는 분류도 빠짐없이 싣는다.
-    shown_slugs = {item["post"]["slug"] for item in home_items}
-    for cat in categories:
-        for post in posts:
-            if post["category"] != cat or post["slug"] in shown_slugs:
-                continue
-            cards.append(record_card(
-                post, cat, post["title"], "", post["summary"], post["display_date"], extra=True,
-            ))
+    stat_cards = "".join(
+        f'<div class="stat" role="listitem"><p class="stat-n"><span class="stat-num">{n}</span>'
+        f'<span class="stat-plus" aria-hidden="true">+</span></p><p class="stat-k">{esc(k)}</p></div>'
+        for n, k in stats
+    )
+    note_order = [c for c in ["위반건축물 양성화", "설계·실무", "AI·자동화", "학술·연구 아카이브"] if c in categories]
+    note_order += [c for c in categories if c not in note_order and c not in ("건축물 정기점검", "해체·석면")]
+    short_name = {"위반건축물 양성화": "양성화"}
+    today = date.today()
+    stats_note = (
+        " · ".join(f"{short_name.get(c, c)} {counts.get(c, 0)}" for c in note_order)
+        + f"을 더해 공개 기록 {total}편({today.year}. {today.month}. {today.day}. 기준)입니다."
+    )
 
-    filters = '<button type="button" value="" aria-pressed="true">전체</button>' + "".join(
-        f'<button type="button" value="{esc(cat)}" aria-pressed="false">{esc(cat)}</button>'
-        for cat in categories
-    )
-    services = "".join(
-        f'<div><dt>{esc(label)}</dt><dd>{esc(" · ".join(items))}</dd></div>'
-        for _, label, items in SERVICES
-    )
-    office = []
-    for post in [p for p in posts if p["category"] == AI_CATEGORY][:3]:
-        office.append(
-            f'<li><a href="{post["href"]}">'
-            f'<span class="desk-thumb">{thumb_html(post)}</span>'
-            f'<span><small>{esc(post["category"])}</small>{esc(post["title"])}</span>'
-            f'</a></li>'
+    # --- 주요 업무 카드 5개: 누르면 그 분류로 아카이브가 걸러진다
+    svc_cards = ""
+    for no, name, desc, axis, w in SERVICE_PILLARS:
+        svc_cards += (
+            f'<li class="svc-cell svc-cell--{w}"><a class="svc-card" href="#records" data-axis="{esc(axis)}">'
+            f'<span class="svc-no">{no}</span>'
+            '<span class="svc-arrow" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3.5 10h12M10.8 4.6 16.2 10l-5.4 5.4"/></svg></span>'
+            f'<h3 class="svc-name">{esc(name)}</h3><p class="svc-desc">{esc(desc)}</p>'
+            f'<span class="svc-count">기록 <b>{counts.get(axis, 0)}</b>편</span></a></li>'
         )
+
+    # --- 분류 탭
+    tabs_html = f'<button type="button" class="tab" data-topic="" aria-pressed="true">전체 <span class="tab-n">{total}</span></button>'
+    for cat in categories:
+        tabs_html += (
+            f'<button type="button" class="tab" data-topic="{esc(cat)}" aria-pressed="false">'
+            f'{esc(cat)} <span class="tab-n">{counts.get(cat, 0)}</span></button>'
+        )
+
+    # --- 기록 카드: 홈 대표 기록(home-notes.json)을 먼저, 나머지는 최신순
+    records = []
+    seen = set()
+
+    def add_record(post, entry=None):
+        title = (entry or {}).get("title") or post["title"]
+        place = (entry or {}).get("place") or post["category"]
+        summary = (entry or {}).get("finding") or post["summary"] or ""
+        records.append({
+            "post": post,
+            "title": title,
+            "place": place,
+            "sum": summary,
+            "img": thumb_for(post) or "",
+            "alt": post["cover_alt"] or title,
+            "no_sub": post["no_sub"] if post["no_sub"] is not None else "",
+        })
+
+    for e in entries:
+        post = by_slug.get(e["slug"])
+        if post is None or post["slug"] in seen:
+            continue
+        seen.add(post["slug"])
+        add_record(post, entries_by_slug.get(post["slug"]))
+    for post in posts:
+        if post["slug"] in seen:
+            continue
+        seen.add(post["slug"])
+        add_record(post)
+
+    cards_html = []
+    for i, r in enumerate(records):
+        p = r["post"]
+        hidden = " hidden" if i >= HOME_PAGE_SIZE else ""
+        if r["img"]:
+            media = (
+                f'<img src="{esc(r["img"])}" alt="{esc(r["alt"])}" width="1600" height="1000" '
+                f'loading="{"eager" if i < 3 else "lazy"}" decoding="async">'
+            )
+        else:
+            media = (
+                '<div class="thumb-fallback" aria-hidden="true">'
+                f'<span>{esc(p["category"])}</span><strong>{esc(r["title"])}</strong></div>'
+            )
+        place_html = f'<p class="rec-place">{esc(r["place"])}</p>' if r["place"] and r["place"] != p["category"] else ""
+        cards_html.append(
+            f'<article class="rec" data-topic="{esc(p["category"])}" data-sub="{esc(p["sub_category"])}" '
+            f'data-no-all="{p["no_all"]}" data-no-cat="{p["no_cat"]}" data-no-sub="{r["no_sub"]}" '
+            f'data-title="{esc(r["title"])}" data-place="{esc(r["place"])}" data-sum="{esc(r["sum"])}" '
+            f'data-img="{esc(r["img"])}" data-href="{esc(p["href"])}"{hidden}>'
+            f'<a class="rec-link" href="{p["href"]}">'
+            f'<div class="rec-media">{media}</div>'
+            f'<div class="rec-body"><p class="rec-top"><span class="rec-cat">{esc(p["category"])}</span>'
+            f'<span class="rec-no">#{p["no_all"]}</span></p>'
+            f'<h3 class="rec-title">{esc(r["title"])}</h3>{place_html}</div></a></article>'
+        )
+
+    sub_form = subscribe_form_html("새 기록 받아보기", "새 글이 올라오는 날에만, 하루 한 번 묶어서 보내 드립니다.")
     body = Template((ROOT / "content/home.html").read_text(encoding="utf-8")).substitute(
-        hero_cat=esc(default_hero["category"]),
-        hero_title=esc(default_hero["title"]),
-        hero_lead=esc(default_hero["lead"]),
-        hero_href=esc(default_hero["href"]),
-        hero_btn=esc(default_hero["btn"]),
-        hero_img=esc(default_hero["img"]),
-        hero_alt=esc(default_hero["alt"]),
-        hero_cap_left=esc(default_hero["cap_left"]),
-        hero_cap_right=esc(default_hero["cap_right"]),
-        hero_map_json=json.dumps(hero_by_cat, ensure_ascii=False),
-        notes="".join(cards), filters=filters, sub_filters=sub_filters_html(), sub_tabs=sub_tabs_json(), services=services, office="".join(office),
-        total=len(posts),
-        diagnosis=esc(SITE["diagnosis_url"]), tel=esc(SITE["tel"]), email=esc(SITE["email"]),
+        total=total,
+        stat_cards=stat_cards,
+        stats_note=esc(stats_note),
+        svc_cards=svc_cards,
+        tabs=tabs_html,
+        records="\n".join(cards_html),
+        extras=hanmunje_band() + ebook_cta(),
+        tel=esc(SITE["tel"]),
+        email=esc(SITE["email"]),
         address=esc(SITE["address"]),
+        sub_form=sub_form,
+        sub_tabs=sub_tabs_json(),
+        home_js_ver=HOME_JS_VER,
     )
     intro = head(
         f"{SITE['name']} · 건축물 정기점검과 현장 기록", SITE["description"],
-        SITE["url"] + "/", SITE["url"] + default_hero["img"],
+        SITE["url"] + "/", SITE["url"] + "/assets/field/factory-09.jpg",
         stylesheet="home.css",
     )
-    body = body.replace("</main>", hanmunje_band() + ebook_cta() + "\n</main>", 1)
-    (ROOT / "index.html").write_text(intro + field_layout(body), encoding="utf-8")
-
-
+    (ROOT / "index.html").write_text(
+        intro + field_layout(body, "", "", notice=notice, home=True, subscribe=False),
+        encoding="utf-8",
+    )
 
 
 # ---------------------------------------------------------------- 사례·블로그 목록

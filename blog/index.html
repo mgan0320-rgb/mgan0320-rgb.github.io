@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://mgan0320-rgb.github.io/blog/" />
 <meta name="google-site-verification" content="CPSnRluv2YkHwpxY9lZZl_7kvQIeuLdchBEMHU2-Y2I" />
 <meta name="naver-site-verification" content="af997c3e3bae9db9b397706ecbfd350166b986b0" />
-<meta name="theme-color" content="#0f2a4a" />
+<meta name="theme-color" content="#0a2547" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="미지안 건축사사무소" />
 <meta property="og:title" content="사례와 작업 노트 | 미지안 건축사사무소" />
@@ -28,30 +28,64 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
-<link rel="stylesheet" href="/assets/css/home.css?v=a7a240a629" />
+<link rel="stylesheet" href="/assets/css/home.css?v=2af3cf685c" />
 </head>
 <body>
 <a class="skip" href="/#records">현장 기록으로 건너뛰기</a>
-<header class="mast shell">
-  <a class="identity" href="/" aria-label="미지안 건축사사무소 홈"><img src="/assets/field/brand-mark.svg" width="43" height="43" alt=""><span><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span></a>
-  <nav aria-label="주 메뉴"><a href="/blog/" aria-current="page">사례·작업노트</a><a href="/#practice">업무 분야</a><a href="/about/">사무소 소개</a><a class="contact-link" href="/contact/">문의하기 <i aria-hidden="true">↗</i></a></nav>
-</header>
-<main class="library shell" id="records" data-view="grid">
-  
-  <h1>사례와 작업 노트</h1>
-  <div id="library-tools" hidden>
-    <div class="library-top-row">
-      <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명, 번호(#437)로 검색" autocomplete="off"></div>
-      <div class="view-switch" id="library-view-switch" role="group" aria-label="보기 방식">
-        <button type="button" data-view="grid" aria-pressed="true">바둑판</button>
-        <button type="button" data-view="list" aria-pressed="false">리스트</button>
-      </div>
+
+<header class="site-head is-solid" id="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="/" aria-label="미지안 건축사사무소 홈">
+      <img class="brand-mark" src="/assets/field/brand-mark.svg" width="38" height="38" alt="" />
+      <span class="brand-txt"><b>미지안 건축사사무소</b><small>MIGIAN Architects</small></span>
+    </a>
+    <nav class="head-nav" aria-label="주 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/" aria-current="page">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-search" href="/blog/#find-record" aria-label="기록 검색"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.6 15.6 21 21"/></svg><span>검색</span></a>
+      <a class="btn btn-orange head-btn" href="/contact/">문의하기</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="메뉴">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
     </div>
-    <div class="filters" role="group" aria-label="글 분류"><button type="button" value="" aria-pressed="true">전체</button><button type="button" value="위반건축물 양성화" aria-pressed="false">위반건축물 양성화</button><button type="button" value="건축물 정기점검" aria-pressed="false">건축물 정기점검</button><button type="button" value="해체·석면" aria-pressed="false">해체·석면</button><button type="button" value="설계·실무" aria-pressed="false">설계·실무</button><button type="button" value="AI·자동화" aria-pressed="false">AI·자동화</button><button type="button" value="학술·연구 아카이브" aria-pressed="false">학술·연구 아카이브</button></div>
-    <div class="sub-filters" role="group" aria-label="세부 분야" hidden><span class="sub-label" aria-hidden="true">세부 분야</span><button type="button" value="" data-cat="" aria-pressed="true">전체</button><button type="button" value="사례·보고서" data-cat="건축물 정기점검" aria-pressed="false" hidden>사례·보고서</button><button type="button" value="점검 AI" data-cat="건축물 정기점검" aria-pressed="false" hidden>점검 AI</button><button type="button" value="해체계획서" data-cat="해체·석면" aria-pressed="false" hidden>해체계획서</button><button type="button" value="해체·공사 감리" data-cat="해체·석면" aria-pressed="false" hidden>해체·공사 감리</button><button type="button" value="석면 감리" data-cat="해체·석면" aria-pressed="false" hidden>석면 감리</button><button type="button" value="석면 설계" data-cat="해체·석면" aria-pressed="false" hidden>석면 설계</button><button type="button" value="해체 도구·AI" data-cat="해체·석면" aria-pressed="false" hidden>해체 도구·AI</button><button type="button" value="설계 VE" data-cat="설계·실무" aria-pressed="false" hidden>설계 VE</button><button type="button" value="대가·법규·설계 제안" data-cat="설계·실무" aria-pressed="false" hidden>대가·법규·설계 제안</button><button type="button" value="피클 실무" data-cat="AI·자동화" aria-pressed="false" hidden>피클 실무</button><button type="button" value="설계공모·LLM" data-cat="AI·자동화" aria-pressed="false" hidden>설계공모·LLM</button><button type="button" value="클로드랑 친해지기" data-cat="AI·자동화" aria-pressed="false" hidden>클로드랑 친해지기</button><button type="button" value="노션 20편" data-cat="AI·자동화" aria-pressed="false" hidden>노션 20편</button><button type="button" value="건축AI 도구 탐구" data-cat="AI·자동화" aria-pressed="false" hidden>건축AI 도구 탐구</button><button type="button" value="BF 실무·연구" data-cat="학술·연구 아카이브" aria-pressed="false" hidden>BF 실무·연구</button><button type="button" value="학술논문" data-cat="학술·연구 아카이브" aria-pressed="false" hidden>학술논문</button><button type="button" value="정책·학위" data-cat="학술·연구 아카이브" aria-pressed="false" hidden>정책·학위</button></div>
   </div>
-  <p id="matches" class="meta" role="status">전체 440편</p>
-  <section class="library-group"><h2>현장 사례·점검 자료</h2><div class="library-list"><article class="library-item" data-category="위반건축물 양성화" data-subcat="" data-no-all="440" data-no-cat="30" data-no-sub="" data-keywords="아파트 발코니 확장 양성화 개정안, 아직 법이 아니다 국회에 아파트와 연립주택의 발코니 불법 확장을 한시적으로 양성화해 주는 법안이 발의됐다. 대상은 세대당 전용면적 165제곱미터 이하의 발코니 확장 부분이고, 대피공간을 확장한 부분은 빠진다. 2027년 1월 1일 지금은 국토교통위원회 심사 단계라 아직 법이 아니다. 발코니 확장 위반건축물 양성화 특정건축물 특별조치법 일부개정법률안 의안 2224464 김종양 의원 대피공간 공동주택관리법 제35조 건축법 시행령 제46조 이행강제금 국토교통위원회 입법예고">
+  <div class="menu-panel" id="menu-panel">
+    <nav aria-label="모바일 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+      <a href="/contact/">문의하기</a>
+    </nav>
+    <p class="menu-contact">
+      <a href="tel:070-8211-0324">070-8211-0324</a>
+      <a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a>
+    </p>
+  </div>
+</header>
+<main class="library" id="records" data-view="grid">
+  <header class="page-hero" data-bg="#0f2d52"><div class="shell">
+    <p class="rubric"><span class="dot"></span>Records · 현장 기록</p>
+    <h1>사례와 작업 노트</h1>
+    <p class="lead">현장에서 만난 문제와 판단을 분류와 검색으로 찾아봅니다. 양성화·정기점검·해체·석면·설계·AI·연구 기록 440편이 있습니다.</p>
+  </div></header>
+
+  <div class="shell library-body">
+    <div id="library-tools" hidden>
+      <div class="library-top-row">
+        <div class="search-group"><label for="find-record">글 검색</label><input type="search" id="find-record" placeholder="지역, 건물명, 업무명, 번호(#437)로 검색" autocomplete="off" /></div>
+        <div class="view-switch" id="library-view-switch" role="group" aria-label="보기 방식">
+          <button type="button" data-view="grid" aria-pressed="true">바둑판</button>
+          <button type="button" data-view="list" aria-pressed="false">리스트</button>
+        </div>
+      </div>
+      <div class="tabs-bar"><div class="filters" role="group" aria-label="글 분류"><button type="button" value="" aria-pressed="true">전체</button><button type="button" value="위반건축물 양성화" aria-pressed="false">위반건축물 양성화</button><button type="button" value="건축물 정기점검" aria-pressed="false">건축물 정기점검</button><button type="button" value="해체·석면" aria-pressed="false">해체·석면</button><button type="button" value="설계·실무" aria-pressed="false">설계·실무</button><button type="button" value="AI·자동화" aria-pressed="false">AI·자동화</button><button type="button" value="학술·연구 아카이브" aria-pressed="false">학술·연구 아카이브</button></div></div>
+      <div class="sub-filters" role="group" aria-label="세부 분야" hidden><span class="sub-label" aria-hidden="true">세부 분야</span><button type="button" value="" data-cat="" aria-pressed="true">전체</button><button type="button" value="사례·보고서" data-cat="건축물 정기점검" aria-pressed="false" hidden>사례·보고서</button><button type="button" value="점검 AI" data-cat="건축물 정기점검" aria-pressed="false" hidden>점검 AI</button><button type="button" value="해체계획서" data-cat="해체·석면" aria-pressed="false" hidden>해체계획서</button><button type="button" value="해체·공사 감리" data-cat="해체·석면" aria-pressed="false" hidden>해체·공사 감리</button><button type="button" value="석면 감리" data-cat="해체·석면" aria-pressed="false" hidden>석면 감리</button><button type="button" value="석면 설계" data-cat="해체·석면" aria-pressed="false" hidden>석면 설계</button><button type="button" value="해체 도구·AI" data-cat="해체·석면" aria-pressed="false" hidden>해체 도구·AI</button><button type="button" value="설계 VE" data-cat="설계·실무" aria-pressed="false" hidden>설계 VE</button><button type="button" value="대가·법규·설계 제안" data-cat="설계·실무" aria-pressed="false" hidden>대가·법규·설계 제안</button><button type="button" value="피클 실무" data-cat="AI·자동화" aria-pressed="false" hidden>피클 실무</button><button type="button" value="설계공모·LLM" data-cat="AI·자동화" aria-pressed="false" hidden>설계공모·LLM</button><button type="button" value="클로드랑 친해지기" data-cat="AI·자동화" aria-pressed="false" hidden>클로드랑 친해지기</button><button type="button" value="노션 20편" data-cat="AI·자동화" aria-pressed="false" hidden>노션 20편</button><button type="button" value="건축AI 도구 탐구" data-cat="AI·자동화" aria-pressed="false" hidden>건축AI 도구 탐구</button><button type="button" value="BF 실무·연구" data-cat="학술·연구 아카이브" aria-pressed="false" hidden>BF 실무·연구</button><button type="button" value="학술논문" data-cat="학술·연구 아카이브" aria-pressed="false" hidden>학술논문</button><button type="button" value="정책·학위" data-cat="학술·연구 아카이브" aria-pressed="false" hidden>정책·학위</button></div>
+    </div>
+    <p id="matches" class="meta" role="status">전체 440편</p>
+    <section class="library-group"><h2>현장 사례·점검 자료</h2><div class="library-list"><article class="library-item" data-category="위반건축물 양성화" data-subcat="" data-no-all="440" data-no-cat="30" data-no-sub="" data-keywords="아파트 발코니 확장 양성화 개정안, 아직 법이 아니다 국회에 아파트와 연립주택의 발코니 불법 확장을 한시적으로 양성화해 주는 법안이 발의됐다. 대상은 세대당 전용면적 165제곱미터 이하의 발코니 확장 부분이고, 대피공간을 확장한 부분은 빠진다. 2027년 1월 1일 지금은 국토교통위원회 심사 단계라 아직 법이 아니다. 발코니 확장 위반건축물 양성화 특정건축물 특별조치법 일부개정법률안 의안 2224464 김종양 의원 대피공간 공동주택관리법 제35조 건축법 시행령 제46조 이행강제금 국토교통위원회 입법예고">
   <a href="/posts/special-act-balcony-extension-amendment-2027/">
     <div class="library-thumb"><img src="/assets/posts/special-act-balcony-extension-amendment-2027/slide-01.jpg" alt="아파트 발코니 확장 양성화 개정안, 아직 법이 아니다" loading="lazy" decoding="async"></div>
     <div class="library-info">
@@ -3572,7 +3606,8 @@
       <p class="library-summary">불이 나면 &quot;이쪽으로 나가십시오&quot; 하고 말하는 비상구 등이 있다. 이 등을 어디에 달아야 하는지 적힌 법이 없다. 빈자리를 찾고, 어떻게 채울지 연구 계획으로 정리했다.</p>
     </div>
   </a></article></div></section>
-  <p id="empty-search" hidden>일치하는 글이 없다. 검색어나 분야를 바꿔 보시기 바란다.</p>
+    <p id="empty-search" hidden>일치하는 글이 없다. 검색어나 분야를 바꿔 보시기 바란다.</p>
+  </div>
 </main>
 <script>
   const mainEl = document.getElementById('records');
@@ -3655,27 +3690,61 @@
     const btn = event.target.closest('button');
     if (btn) applyView(btn.dataset.view);
   });
+  if (location.hash === '#find-record') {
+    search.focus({ preventScroll: true });
+    search.scrollIntoView({ block: 'center' });
+  }
 </script>
-<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title"><div class="shell subscribe-inner">
+<section class="subscribe" id="subscribe" aria-labelledby="subscribe-title" data-bg="#0f2d52"><div class="wrap subscribe-inner">
   <div class="subscribe-copy">
-    <p class="rubric"><span class="dot"></span>새 글 알림</p>
+    <p class="eyebrow eyebrow--light">NEWSLETTER · 새 글 알림</p>
     <h2 id="subscribe-title">새 사례가 올라오면<br />메일로 알려 드립니다.</h2>
-    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다.
-      새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
+    <p>양성화·정기점검·해체감리 실무와 건축 업무에 AI를 붙이는 기록입니다. 새 글이 있는 날에만, 하루 한 번 묶어서 보내 드립니다.</p>
   </div>
-  <div class="subscribe-box">
-    <form class="subscribe-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
-      <div class="subscribe-row">
-        <label class="sr" for="subscribe-email">이메일 주소</label>
-        <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
-        <button type="submit">구독하기</button>
+  <div class="subscribe-box cta-panel">
+    <form class="subscribe-form sub-form" data-api="https://script.google.com/macros/s/AKfycbwQsVpqv9F2nGbdpYj7b9c396LDDlEGfI_2cxMQsrQ2xZ5PS4mgJWjMMJNrkx_kJswt/exec" novalidate>
+  
+  <div class="sub-row subscribe-row">
+    <label class="sr" for="subscribe-email">이메일 주소</label>
+    <input id="subscribe-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="이메일 주소" required />
+    <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="btn btn-orange" type="submit">구독하기</button>
+  </div>
+  <label class="sub-agree subscribe-agree">
+    <input name="agree" type="checkbox" required />
+    <span>개인정보 수집·이용에 동의합니다. 이메일 주소는 새 글 안내에만 씁니다.</span>
+  </label>
+  <p class="sub-msg subscribe-msg" role="status" aria-live="polite"></p>
+  <p class="sub-note">언제든 메일 하단 링크로 구독을 해지하실 수 있습니다. <a href="/feed.xml">RSS로 구독하기</a></p>
+</form>
+  </div>
+</div></section><script src="/assets/js/subscribe.js?v=1dc0097603" defer></script><footer class="site-foot">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <img src="/assets/field/brand-mark.svg" width="40" height="40" alt="" />
+      <div>
+        <p class="foot-mark">미지안 건축사사무소</p>
+        <p class="foot-en">MIGIAN Architects</p>
+        <p class="foot-tag">현장에서 만난 문제와 판단을 기록합니다.</p>
       </div>
-      <input class="subscribe-trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <label class="subscribe-agree"><input name="agree" type="checkbox" required />
-        <span>개인정보 수집·이용에 동의합니다. <small>(수집 항목: 이메일 · 목적: 새 글 안내 메일 발송 · 보유: 구독 해지 시 즉시 삭제)</small></span></label>
-      <p class="subscribe-msg" role="status" aria-live="polite"></p>
-    </form>
-    <script src="/assets/js/subscribe.js?v=1dc0097603" defer></script>
-    <p class="subscribe-alt"><a href="/feed.xml">RSS로 구독하기</a><span aria-hidden="true">·</span>언제든 메일 하단 링크로 구독을 해지하실 수 있습니다.</p>
+    </div>
+    <nav class="foot-nav" aria-label="바닥글 메뉴">
+      <a href="/#services">주요 업무</a>
+      <a href="/blog/">현장 기록</a>
+      <a href="/about/">사무소 소개</a>
+      <a href="/contact/">문의</a>
+    </nav>
+    <dl class="foot-info">
+      <div><dt>대표</dt><dd>서재원 건축사</dd></div>
+      <div><dt>주소</dt><dd>경기도 성남시 분당구 탄천상로 164, A동 4층 457호</dd></div>
+      <div><dt>전화</dt><dd><a href="tel:070-8211-0324">070-8211-0324</a></dd></div>
+      <div><dt>메일</dt><dd><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a></dd></div>
+    </dl>
   </div>
-</div></section><footer><div class="shell foot"><div><b>미지안 건축사사무소</b><p>대표 서재원 건축사 · 경기도 성남시 분당구 탄천상로 164, A동 4층 457호</p></div><div><a href="/hanmunje/">한문제 7종</a><a href="mailto:mabc0320@gmail.com">mabc0320@gmail.com</a><a href="/admin/">관리자</a></div></div></footer></body></html>
+  <div class="wrap foot-bottom">
+    <p>&copy; 2027 미지안 건축사사무소 MIGIAN Architects</p>
+    <p class="foot-links"><a href="/inspection/">건축물 정기점검 차례</a><span aria-hidden="true">·</span><a href="/ai/">건축 AI 차례</a><span aria-hidden="true">·</span><a href="/notion/">노션 33편 차례</a><span aria-hidden="true">·</span><a href="/hanmunje/">한문제 7종</a><span aria-hidden="true">·</span><a href="/admin/">관리자</a></p>
+  </div>
+</footer>
+<script src="/assets/js/ui.js?v=1e98c877ad" defer></script>
+</body></html>
